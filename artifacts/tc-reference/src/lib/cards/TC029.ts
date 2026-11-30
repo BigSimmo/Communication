@@ -55,22 +55,39 @@ export const TC029: CardData = {
     },
   ],
   id: "TC029",
+  sources: [
+    {
+      label:
+        "Koudenburg, Postmes & Gordijn (2011), Disrupting the flow: brief silences in conversation (JESP)",
+      url: "https://doi.org/10.1016/j.jesp.2010.12.006",
+    },
+    {
+      label:
+        "Stivers et al. (2009), Universals and cultural variation in turn-taking (PNAS)",
+      url: "https://doi.org/10.1073/pnas.0903616106",
+    },
+    {
+      label: "Kleinke (1986), Gaze and eye contact review (Psychol Bull)",
+      url: "https://doi.org/10.1037/0033-2909.100.1.78",
+    },
+  ],
   whyItWorks:
-    "Strategic silence is a brief, warm, intentional pause after something important (a meaningful question, a reflection, a disclosure, an objection, a request, or a key point) so the other person has room to think, feel, continue, or decide. It is warm attention plus restraint: your face, posture, and tone keep signalling that you are present and listening, not rushing them. It works because the second answer is usually more honest and specific than the first, important words are given time to land rather than being buried, and you come across as calmer and less needy for not scrambling to prove, rescue, fix, or fill every gap.",
+    "Strategic silence is a warm 3 to 8 second listening floor after you ask a meaningful question, reflect a feeling, or make a clear invitation, handing the space to the other person so they can think, feel, or go deeper. Unlike a strategic pause (TC035), which is 1 to 3 seconds of punctuation around your own speaking, strategic silence hands the floor over. Across languages, ordinary turn gaps average roughly 200 ms (Stivers et al., 2009), and brief unexplained silences can quickly feel awkward or threatening to belonging (Koudenburg et al., 2011). Keeping a relaxed face, soft gaze, and attentive posture (Kleinke, 1986) turns that gap into safe room rather than pressure, so the truer second thought can surface.",
   whatItIsNot: [
     "It is not awkward freezing, stonewalling, sulking, intimidation, or passive-aggression.",
     "It is not a trick to force a confession or compliance. If it feels cold, punishing, or superior, it damages trust.",
     "It is not making the other person guess what you want. You are clear first, then you pause.",
+    "It is not short 1 to 3 second punctuation around your own line (that is TC035 Strategic pause); this hands the listening floor over.",
     "It works when the silence feels like space. It fails the moment it feels like pressure.",
   ],
   overview: {
     coreFormula: [
-      "Meaningful moment + warm pause + one useful next move.",
-      "Say the key sentence, pause, let them continue, then reflect or ask one useful question.",
-      '"That sounds like it mattered." [pause] "What part is still with you?"',
-      '"My recommendation is option B." [pause] "What concerns would you have?"',
-      '"I can do Friday, but not Thursday." [pause] "Would Friday still help?"',
-      '"What part of this feels most unresolved?" [pause]',
+      "Meaningful moment + warm 3 to 8 second listening floor + one useful next move.",
+      "Say the key question or reflection, hold soft attentive gaze while they think, then follow what surfaces.",
+      'Say "That sounds like it mattered," pause warmly, then ask "What part is still with you?"',
+      'Say "My recommendation is option B," pause warmly, then ask "What concerns would you have?"',
+      'Say "I can do Friday, but not Thursday," pause warmly, then ask "Would Friday still help?"',
+      'Ask "What part of this feels most unresolved?" and hold soft attention while they think.',
     ],
     minimumViableMove:
       "Say the key sentence or question, then pause warmly for one slow breath before speaking again.",
@@ -144,10 +161,10 @@ export const TC029: CardData = {
       tag: "Work, meetings: say it, then pause",
       tone: "Professional",
       phrases: [
-        "I'll pause there because that's the key trade-off.",
-        "I don't want to over-talk the recommendation.",
+        "That's the main trade-off as I see it. How does it look from your side?",
+        "I'll stop there so you can tell me where the gaps are.",
         "I'll stop there and hear your concern.",
-        "Bottom line: I recommend X.",
+        "Bottom line: I'd go with the second option.",
         "What's your reaction?",
         "Let me put the option on the table and then hear you.",
       ],
@@ -172,10 +189,10 @@ export const TC029: CardData = {
       tag: "Concise: ask, then pause",
       tone: "Direct",
       phrases: [
-        "I'll keep it brief and pause there.",
+        "That's the short version. What's your read?",
         "Your read?",
         "What would you challenge?",
-        "I'll stop there rather than over-explain.",
+        "I'll leave it there for your take.",
         "Happy to be challenged.",
       ],
     },
@@ -198,11 +215,11 @@ export const TC029: CardData = {
       tag: "Softening a pause that landed wrong",
       tone: "Repair",
       phrases: [
-        "Sorry, I went quiet because I was thinking, not judging.",
-        "That pause probably felt more intense than I meant.",
+        "Sorry, I went quiet there, just thinking it through.",
+        "Didn't mean to make that quiet feel heavy. Just taking it in.",
         "I didn't want to rush past that, but we can move on.",
         "I'm not trying to put you on the spot.",
-        "I was giving that space, but I may have overdone it.",
+        "Sorry, I left a big gap there. Didn't mean to put you on the spot.",
         "No pressure to answer quickly.",
       ],
     },
@@ -212,7 +229,7 @@ export const TC029: CardData = {
       condition: "They continue with more detail",
       action: "Stay quiet, listen, then reflect the new information back.",
       phrase:
-        "So the real concern is the ongoing ownership, not the task itself.",
+        "So the real concern is who looks after it long term, not the task itself.",
     },
     {
       condition: "They go thoughtful and quiet",
@@ -244,37 +261,37 @@ export const TC029: CardData = {
     {
       weak: '"My recommendation is option B, because... does that make sense? I mean, basically..." (asks, then fills the gap)',
       better: '"My recommendation is option B." (then a short pause)',
-      best: '"My recommendation is option B." [pause] "What concerns would you have?" (then wait for the answer)',
+      best: '"My recommendation is option B. What concerns would you have?"',
     },
     {
       weak: "\"That's awful. Anyway, at least it's over now.\" (rushes past it)",
       better: '"That sounds hard." (a brief pause, then moves on)',
-      best: '"That sounds hard." [pause, soft face] Let them keep going before you say anything else.',
+      best: '"That sounds hard. What part hit hardest?"',
     },
     {
       weak: "Fills every gap with words to kill the silence.",
       better: "Lets one pause land after the key point.",
-      best: "Treats silence as a normal, comfortable part of the exchange.",
+      best: "That makes sense. Take your time.",
     },
   ],
   scenarios: [
     {
       situation: "A friend shares something painful",
-      move: "Reflect briefly, then pause and let them lead.",
+      move: "Reflect briefly, pause 3 to 5 seconds with warm eyes, and let them lead.",
       phrase:
-        "That sounds like it stayed with you. [pause] What part is still sitting with you?",
+        "That sounds like it stayed with you. What part is still sitting with you?",
     },
     {
       situation: "Making a professional recommendation",
-      move: "Make the recommendation once, then stop.",
+      move: "Make the recommendation once, then stop and wait for their reaction.",
       phrase:
-        "My recommendation is option B because it reduces risk. I'll pause there. What concerns would you have?",
+        "My recommendation is option B because it reduces risk. What concerns would you have?",
     },
     {
       situation: "Conflict",
-      move: "Validate, pause, then clarify the real issue.",
+      move: "Acknowledge, pause for one slow breath, then clarify the real issue.",
       phrase:
-        "I can see why that felt unfair. [pause] What part felt most unfair?",
+        "I can see why that felt unfair. What part felt most unfair?",
     },
     {
       situation: "Negotiation",
@@ -283,12 +300,12 @@ export const TC029: CardData = {
     },
     {
       situation: "High-status or busy person",
-      move: "Be concise and do not over-justify.",
-      phrase: "Bottom line: I'd choose X. Happy to be challenged.",
+      move: "Be concise, name the call, and wait without over-justifying.",
+      phrase: "Bottom line: I'd back the Friday deadline. Happy to hear pushback.",
     },
     {
       situation: "Shy or guarded person",
-      move: "Use a shorter pause plus an exit.",
+      move: "Use a shorter pause plus an easy exit.",
       phrase: "No rush. You don't have to go into it if you'd rather not.",
     },
   ],
@@ -299,7 +316,7 @@ export const TC029: CardData = {
       "They look thoughtful rather than abandoned.",
       "The pace slows and becomes more grounded.",
       "They name the real concern.",
-      'They say "Actually..." or "The real issue is...".',
+      'They open up with "Actually, the real issue is..." and name what matters.',
     ],
     adjust: [
       "They look confused, awkward, exposed, or pressured: soften at once.",
@@ -326,12 +343,12 @@ export const TC029: CardData = {
     {
       day: "Day 3",
       title: "Recommend and stop",
-      task: "In one professional conversation, make your recommendation once and stop before adding extra justifications.",
+      task: "In one work conversation, make your recommendation once and stop before adding extra justifications.",
     },
     {
       day: "Day 4",
       title: "Reflect, pause, wait",
-      task: "In one supportive conversation, reflect once, pause, and let the person continue before asking anything else.",
+      task: "In one supportive conversation, reflect once, hold soft attentive gaze, and let the person continue before asking anything else.",
     },
     {
       day: "Day 5",
@@ -341,7 +358,7 @@ export const TC029: CardData = {
     {
       day: "Day 6",
       title: "Recover cleanly",
-      task: 'When a pause lands awkwardly, use one recovery line ("I went quiet because I was thinking, not judging") and carry on.',
+      task: 'When a pause lands awkwardly, use one recovery line ("Sorry, I went quiet there, just thinking it through") and carry on.',
     },
     {
       day: "Day 7",
@@ -360,7 +377,7 @@ export const TC029: CardData = {
   example: {
     without: [
       "Person: I think I'm worried this will create more work.",
-      "You: No, it will be fine. The first step is simple, and once that's done it shouldn't be hard, and honestly it saves time later...",
+      "You: No, it will be fine. The first step is simple, and once that's done it shouldn't be hard, and honestly it saves time later.",
       "Why it's weak:",
       "fills the silence with reassurance before the concern is even understood",
       "buries the real worry under persuasion",
@@ -369,14 +386,14 @@ export const TC029: CardData = {
     with: [
       "Person: I think I'm worried this will create more work.",
       "You: That's a fair concern.",
-      "You: [pause]",
+      "(You hold soft eye contact and wait three calm seconds.)",
       "Person: Mostly I'm worried it becomes another thing I have to manage.",
-      "You: So the concern isn't the task itself. It's the ongoing ownership?",
-      "Person: I'm not sure I want to commit to this.",
+      "You: So the concern isn't the task itself. It's who carries it afterwards?",
+      "Person: Yeah, I'm not sure I want to commit to that.",
       "You: That makes sense. It's not a small decision.",
-      "You: [pause]",
+      "(You pause warmly again and let them finish thinking.)",
       "Person: I think I need to know what the exit option is.",
-      "You: That's the useful question. Let's make the exit path explicit before deciding.",
+      "You: That's the useful question. Let's agree on how we review it first.",
       "Why this works:",
       "the pause stops immediate persuasion from crowding the concern",
       "it lets the person reveal the real issue beneath the first answer",
@@ -408,11 +425,11 @@ export const TC029: CardData = {
   },
   fieldTip: {
     headline: "If the moment has weight, don't fill it with words.",
-    body: "The instinct after something meaningful is to fill the gap: reassure, explain, move on. Resist it for one breath. The space is doing the work. Your next sentence can wait.",
+    body: "The instinct after something meaningful is to fill the gap: reassure, explain, move on. Resist it for one breath while keeping a soft face. The space is doing the work. Your next sentence can wait.",
     example:
-      '"That sounds like it mattered." [pause] "What part is still with you?"',
-    dont: '"No, it\'ll be fine, honestly, because..." Rushing to reassure.',
-    do: '"That\'s a fair concern." [pause] Then let them keep going.',
+      '"That sounds like it mattered." Hold three warm seconds, then ask "What part is still with you?"',
+    dont: '"No, it\'ll be fine, honestly, because we\'ve got plenty of time." Rushing to reassure.',
+    do: '"That\'s a fair concern." Hold a warm pause and let them keep going.',
   },
   method: [
     {
@@ -439,7 +456,7 @@ export const TC029: CardData = {
     {
       step: "4",
       title: "Hold the pause",
-      body: "Give one slow breath at minimum. In deeper moments, allow a few seconds while watching their cues rather than counting the time.",
+      body: "Give three to eight seconds when the moment has real weight, watching their cues rather than staring at a clock.",
     },
     {
       step: "5",
@@ -466,7 +483,7 @@ export const TC029: CardData = {
   liveThreadClues: [
     "They have just said something vulnerable, surprising, or difficult.",
     "You have just asked a real question about values, feelings, or trade-offs.",
-    "You have just reflected, labelled, validated, or summarised.",
+    "You have just reflected, labelled, or summarised.",
     "You have just made a recommendation, set a boundary, or made a clean request.",
     "Emotion has spiked and needs a moment to settle.",
     "A negotiation point or calibrated question has just landed.",
@@ -475,23 +492,22 @@ export const TC029: CardData = {
     {
       depth: "Light",
       useWhen: "Casual chat or a busy person",
-      phrase: 'One beat, then move on: "Anyway. Your read?"',
+      phrase: '"Anyway, what\'s your read?"',
     },
     {
       depth: "Warm",
       useWhen: "Rapport forming, a meaningful answer",
-      phrase: '"That sounds like it mattered." [pause]',
+      phrase: '"That sounds like it mattered."',
     },
     {
       depth: "Deep",
       useWhen: "Something vulnerable or a real decision",
-      phrase:
-        'Reflect, then hold a few seconds: "I don\'t want to rush past that."',
+      phrase: '"I don\'t want to rush past that."',
     },
     {
       depth: "Negotiation",
       useWhen: "After a calibrated question or recommendation",
-      phrase: '"My recommendation is B." [pause] Then let it sit.',
+      phrase: '"My recommendation is option B."',
     },
   ],
   commonMistakes: [
@@ -532,22 +548,22 @@ export const TC029: CardData = {
     },
   ],
   recoveryPhrases: [
-    "Sorry, I went quiet because I was thinking, not judging.",
-    "That pause probably felt more intense than I meant.",
+    "Sorry, I went quiet there, just thinking it through.",
+    "Didn't mean to make that quiet feel heavy. Just taking it in.",
     "I didn't want to rush past that, but we can move on.",
     "Let me say that more clearly.",
     "I'm not trying to put you on the spot.",
     "No pressure to answer quickly.",
-    "I was giving that space, but I may have overdone it.",
+    "Sorry, I left a big gap there. Didn't mean to put you on the spot.",
   ],
-  bestRecoveryLine: "Sorry, I went quiet because I was thinking, not judging.",
+  bestRecoveryLine: "Sorry, I went quiet there, just thinking it through.",
   chains: [
     {
       label: "Listening chain",
       sequence:
         "Reflective listening, strategic silence, summary check, then live-thread follow-up",
       example: [
-        '"So the hard part was the uncertainty, not the work." [pause]',
+        '"So the hard part was the uncertainty, not the work."',
         '"Let me check I have it: the ask is more clarity up front?"',
         '"What would make that clarity feel real to you?"',
       ],
@@ -557,7 +573,7 @@ export const TC029: CardData = {
       sequence:
         "Validate the concern, strategic silence, clarify the objection, then ask what would make it workable",
       example: [
-        '"I can see why that felt unfair." [pause]',
+        '"I can see why that felt unfair."',
         '"What part felt most unfair?"',
         '"What would make this workable from your side?"',
       ],
@@ -568,8 +584,8 @@ export const TC029: CardData = {
         "Clean request, autonomy release, strategic silence, then handle the response",
       example: [
         '"Could you take the Friday slot?"',
-        '"It\'s genuinely your call." [pause]',
-        "Then let them answer without filling the gap.",
+        '"It\'s genuinely your call."',
+        "Then wait calmly and let them answer without filling the gap.",
       ],
     },
     {
@@ -577,7 +593,7 @@ export const TC029: CardData = {
       sequence:
         "Values-based framing, concise recommendation, strategic silence, then invite concerns",
       example: [
-        '"Since the priority is reducing risk, I\'d choose option B." [pause]',
+        '"Since the priority is reducing risk, I\'d choose option B."',
         '"What concerns would you have?"',
       ],
     },
@@ -586,12 +602,17 @@ export const TC029: CardData = {
     {
       id: "TC035",
       reason:
-        "The closest neighbour. TC035 Strategic pause is the micro-pause for emphasis or timing within your own delivery. TC029 is the fuller silence you leave for the other person to think, feel, or continue.",
+        "The closest neighbour. TC035 Strategic pause is 1 to 3 second punctuation around your own delivery. TC029 is the fuller 3 to 8 second listening floor you leave for the other person to think, feel, or continue.",
+    },
+    {
+      id: "TC116",
+      reason:
+        "TC116 Clean silent beat is a sub-second quiet gap inside your own clause to swap out fillers like 'um'. TC029 hands the floor to the other person after a question or reflection.",
     },
     {
       id: "TC031",
       reason:
-        "Both create space. Use TC029 to leave a warm gap after a meaningful point. Use TC031 Slow down under pressure when your own pace is the problem and you need to deliberately slow while under pressure.",
+        "Both create space. Use TC029 to leave a warm listening gap. Use TC031 Slow down under pressure when adrenaline is speeding up your own reply.",
     },
     {
       id: "TC033",
