@@ -133,7 +133,7 @@ export const TC017: CardData = {
       tag: "Naming the value gently",
       tone: "Warm",
       phrases: [
-        "The thing I keep hearing you value is fairness, am I reading that right?",
+        "Sounds like fairness matters a lot to you, am I reading that right?",
         "It sounds like being honest with them matters to you a lot.",
         "You seem to care most about not letting people down.",
         "I might be wrong, but loyalty seems to be doing a lot of the work here.",
@@ -381,7 +381,7 @@ export const TC017: CardData = {
       "Colleague: I'm not sure whether to tell the team now or wait.",
       "You: You've mentioned trust a few times. Does telling them earlier fit that better, or is there a reason to wait?",
       "Colleague: Earlier probably fits better, though I need to be careful.",
-      "You: The value I keep hearing is trust, and I don't want to oversimplify it. If trust is the main thing, maybe the question is what they need to know now versus what would be premature.",
+      "You: Trust keeps coming up for you here, and I don't want to oversimplify it. If trust is the main thing, maybe the question is what they need to know now versus what would be premature.",
       "Colleague: Yes, that's the balance.",
       "Why this works:",
       "names a value they actually stated (trust)",
@@ -557,7 +557,7 @@ export const TC017: CardData = {
         "TC012 Full-attention signal, TC017 Values-based framing, then TC011 Summary check",
       example: [
         "Give them your full attention while they lay out the problem.",
-        '"The value I keep hearing is trust. Does the earlier option fit that better?"',
+        '"Trust keeps coming up for you here. Does the earlier option fit that better?"',
         '"So the main thing is trust, and the question is timing. Have I got that right?"',
       ],
     },

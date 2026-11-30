@@ -135,7 +135,7 @@ export const TC137: CardData = {
       tag: "Saying it once and moving on",
       tone: "Direct",
       phrases: [
-        "I've said my bit, sit with it for a couple of days and see how it feels.",
+        "I've said my bit, sleep on it for a couple of days and see how it feels.",
         "You don't have to agree today. Just watch how next week runs and see what you think.",
         "Let's park this for forty-eight hours and come back with fresh eyes.",
         "I'll leave that thought right there, we don't need to hash it out tonight.",
@@ -150,8 +150,8 @@ export const TC137: CardData = {
       tone: "Repair",
       phrases: [
         "Actually, I'm pushing for an answer today when you don't need to decide yet. Leave it with you.",
-        "Forget answering me now, sit with it and tell me next week.",
-        "Actually, no need to decide this right now. Sit with it for a few days and we'll pick it up later.",
+        "Forget answering me now, chew on it and tell me next week.",
+        "Actually, no need to decide this right now. Think it over for a few days and we'll pick it up later.",
         "I'm rushing you when this doesn't even start till next month. Mull it over.",
         "Sorry, I kept coming back to it. I'll leave it in your court now.",
       ],
@@ -183,7 +183,7 @@ export const TC137: CardData = {
         "You realise you're pushing for an answer that isn't needed today",
       action: "Step back and hand them a couple of days to chew on it.",
       phrase:
-        "Actually, no need to decide this right now. Sit with it for a few days and we'll pick it up later.",
+        "Actually, no need to decide this right now. Think it over for a few days and we'll pick it up later.",
     },
     {
       condition: "They say 'Wait, tell me what you mean by that' right away",
@@ -212,7 +212,7 @@ export const TC137: CardData = {
     {
       weak: "Are you sure? What about now? Have you changed your mind yet?",
       better: "Take a little time to decide.",
-      best: "I've said my bit, sit with it for a couple of days and see how it feels.",
+      best: "I've said my bit, sleep on it for a couple of days and see how it feels.",
     },
   ],
   scenarios: [
@@ -238,7 +238,7 @@ export const TC137: CardData = {
       situation: "Catching yourself pushing too hard mid-conversation",
       move: "Back off on the spot and give them space.",
       phrase:
-        "Actually, no need to decide this right now. Sit with it for a few days and we'll pick it up later.",
+        "Actually, no need to decide this right now. Think it over for a few days and we'll pick it up later.",
     },
     {
       situation: "Ending a disagreement without forcing instant agreement",
@@ -288,7 +288,7 @@ export const TC137: CardData = {
     {
       day: "Day 6",
       title: "Practise stepping back",
-      task: "Use 'Actually, no need to decide this right now, sit with it for a few days' if a talk gets tense.",
+      task: "Use 'Actually, no need to decide this right now, think it over for a few days' if a talk gets tense.",
     },
     {
       day: "Day 7",
@@ -315,7 +315,7 @@ export const TC137: CardData = {
   },
   influencePayoff: {
     feeling:
-      "\"They didn't try to force me—and now that I've thought about it, that actually makes sense.\"",
+      "\"They didn't try to force me, and now that I've thought about it, that actually makes sense.\"",
     principle:
       "Removing the demand for an instant yes lowers defensive pride so a clear idea can settle in on its own merits.",
     gains: [
@@ -337,7 +337,7 @@ export const TC137: CardData = {
     example:
       '"Zero need to call this in today\'s meeting, just worth wondering if a two-week trial answers both worries."',
     dont: "Drop cryptic snarky remarks or ask 'So what do you reckon?' three times.",
-    do: '"I\'ve said my bit, sit with it for a couple of days and see how it feels."',
+    do: '"I\'ve said my bit, sleep on it for a couple of days and see how it feels."',
   },
   method: [
     {
@@ -359,7 +359,7 @@ export const TC137: CardData = {
     {
       step: "3",
       title: "Move on cleanly",
-      body: "Shift to the next topic or wrap up warmly—no circling back in the same conversation.",
+      body: "Shift to the next topic or wrap up warmly—don't bring it back up in the same conversation.",
     },
   ],
   liveThreadClues: [
@@ -390,7 +390,7 @@ export const TC137: CardData = {
       depth: "Step back after pushing",
       useWhen: "you caught yourself pushing too hard",
       phrase:
-        "Actually, no need to decide this right now. Sit with it for a few days and we'll pick it up later.",
+        "Actually, no need to decide this right now. Think it over for a few days and we'll pick it up later.",
     },
   ],
   commonMistakes: [
@@ -419,14 +419,14 @@ export const TC137: CardData = {
     },
   ],
   recoveryPhrases: [
-    "Actually, no need to decide this right now. Sit with it for a few days and we'll pick it up later.",
+    "Actually, no need to decide this right now. Think it over for a few days and we'll pick it up later.",
     "Actually, I'm pushing for an answer today when you don't need to decide yet. Leave it with you.",
-    "Forget answering me now, sit with it and tell me next week.",
+    "Forget answering me now, let it stew for a few days and tell me next week.",
     "I'm rushing you when this doesn't even start till next month. Mull it over.",
     "Sorry, I kept bringing that up, I'll leave it in your court now.",
   ],
   bestRecoveryLine:
-    "Actually, no need to decide this right now. Sit with it for a few days and we'll pick it up later.",
+    "Actually, no need to decide this right now. Think it over for a few days and we'll pick it up later.",
   chains: [
     {
       label: "Seed then graceful exit",

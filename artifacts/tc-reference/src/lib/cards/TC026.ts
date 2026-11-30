@@ -284,7 +284,7 @@ export const TC026: CardData = {
   scenarios: [
     {
       situation: "Social conversation",
-      move: "Echo the emotionally loaded word and let them unpack it.",
+      move: "Echo the emotionally loaded word and let them explain it.",
       phrase: "Weirdly intense?",
     },
     {

@@ -321,7 +321,7 @@ export const TC132: CardData = {
   },
   influencePayoff: {
     feeling:
-      '"Right—we\'re fighting over something tiny when we actually want the same thing."',
+      '"Right, we\'re fighting over something tiny when we actually want the same thing."',
     principle:
       "Stepping up one level of abstraction breaks tunnel vision and lets both people let go of point-scoring without losing face.",
     gains: [

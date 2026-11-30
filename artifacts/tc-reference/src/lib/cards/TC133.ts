@@ -309,7 +309,7 @@ export const TC133: CardData = {
     note: "One ten-word real reason turned an annoying arbitrary deadline into obvious teamwork.",
   },
   influencePayoff: {
-    feeling: '"Oh, that\'s why they need it—fair enough."',
+    feeling: '"Oh, that\'s why they need it, fair enough."',
     principle:
       "A single honest reason removes the guesswork and turns a bare demand into a sensible, cooperative ask.",
     gains: [

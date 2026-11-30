@@ -309,7 +309,7 @@ export const TC130: CardData = {
     note: "Cutting the trailing explanation into a sharp two-part contrast moved the chat straight into assigning the work.",
   },
   influencePayoff: {
-    feeling: '"That made complete sense—and I\'ll remember it tomorrow."',
+    feeling: '"That made complete sense, and I\'ll remember it tomorrow."',
     principle:
       "Clean contrast and balanced three-beat structure lower mental effort so your core point lands and sticks.",
     gains: [

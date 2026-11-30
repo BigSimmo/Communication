@@ -288,7 +288,7 @@ export const TC134: CardData = {
     {
       day: "Day 6",
       title: "Practise the bail-out",
-      task: "If you catch yourself mid-pitch, stop and say 'I jumped to solutions before asking what matters—what does a good result look like?'",
+      task: "If you catch yourself mid-pitch, stop and say 'I jumped to solutions before asking what matters. What does a good result look like?'",
     },
     {
       day: "Day 7",

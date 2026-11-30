@@ -499,12 +499,12 @@ export const TC124: CardData = {
     {
       id: "TC026",
       reason:
-        "Tactical mirroring opens a vague word; TC124 follows up once you want to unpack the practical constraint.",
+        "Tactical mirroring opens a vague word; TC124 follows up once you want to explore the practical constraint.",
     },
     {
       id: "TC093",
       reason:
-        "How-so prompt unpacks a compressed opinion ('You prefer B, how so?'), whereas TC124 explores forward options and blockers.",
+        "How-so prompt explores a compressed opinion ('You prefer B, how so?'), whereas TC124 explores forward options and blockers.",
     },
     {
       id: "TC134",
