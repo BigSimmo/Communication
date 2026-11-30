@@ -55,6 +55,17 @@ export const TC078: CardData = {
     },
   ],
   id: "TC078",
+  sources: [
+    {
+      label: "Clark & Brennan (1991), Grounding in communication (APA)",
+      url: "https://doi.org/10.1037/10096-006",
+    },
+    {
+      label:
+        "Yeomans, Schweitzer & Brooks (2022), The Conversational Circumplex (Curr Opin Psychol)",
+      url: "https://doi.org/10.1016/j.copsyc.2021.10.001",
+    },
+  ],
   whyItWorks:
     "A callback bridge returns to an earlier detail, feeling, unfinished thread, or promised topic after the conversation has moved on, using a short bridge that makes the return feel natural rather than abrupt. It usually has four parts: a light marker, the earlier thread, a reason for returning, and a small invitation. It works because it shows continuity. You did not merely hear a line, you held it in mind and cared enough to come back to it.",
   whatItIsNot: [
@@ -67,13 +78,14 @@ export const TC078: CardData = {
   overview: {
     coreFormula: [
       "Callback marker + earlier thread + light reason + small invitation",
-      "Can I go back to something you said earlier, X? I didn't want to lose that. What was behind it?",
-      "You mentioned X before. That sounded important. Do you want to say more about it?",
-      "Looping back to X for a second: what should I understand there?",
-      "Before we move on, I want to return to X. Is that still worth going into?",
-      'Short version: "Quick callback to X. What did you mean by that?"',
+      "Can I go back to what you said earlier about the house move? I didn't want to lose that. What's making it feel rushed?",
+      "You mentioned the quote came in late before. That sounded important. Do you want to say more about it?",
+      "Jumping back to your sister's visit for a second: what made that stressful?",
+      "Before we move on, I want to return to the Friday deadline. Is that still worth going into?",
+      '"Quick jump back to the roster change. What did you mean by that?"',
     ],
-    minimumViableMove: "Can I come back to the part where you said X?",
+    minimumViableMove:
+      "Call back to a specific earlier detail when it naturally deepens the current point.",
     impact: "Low",
     difficulty: "Medium",
     misuse:
@@ -100,14 +112,14 @@ export const TC078: CardData = {
       tag: "Short one-line returns",
       tone: "Quick",
       phrases: [
-        "Quick callback to X. What did you mean by that?",
-        "Can I come back to X for a second?",
-        "Small thing, you mentioned X earlier.",
-        "Before I forget, can we loop back to X?",
+        "Quick jump back to the house move. What's making it feel rushed?",
+        "Can I come back to the timing point for a second?",
+        "Small thing, you mentioned the lease renewal earlier.",
+        "Before I forget, can we loop back to the Friday deadline?",
         "Can I go back to something you said earlier?",
-        "Looping back to X. What was behind it?",
-        "Going back to X for a moment.",
-        "One quick return: you said X.",
+        "Jumping back to that quote. What was behind it?",
+        "Going back to the venue idea for a moment.",
+        "One quick return: you said the group felt flat.",
       ],
     },
     {
@@ -155,7 +167,7 @@ export const TC078: CardData = {
         "Returning to your first point, since it's the one that affects the deadline.",
         "On the thread you started earlier about scope. What's the one thing to fix?",
         "Bringing your earlier question back up: what should I understand there?",
-        "You flagged X a few messages ago. Still worth a proper answer?",
+        "You flagged the catering cost a few messages ago. Still worth a proper answer?",
       ],
     },
     {
@@ -165,10 +177,10 @@ export const TC078: CardData = {
       tone: "Repair",
       phrases: [
         "No need to go there if it's not useful.",
-        "Only if you want to. Can we return to X for a moment?",
-        "We can leave this alone, but I noticed X came up earlier. Is that still part of the picture?",
-        "Let me put that more lightly: is X still relevant, or should we leave it?",
-        "Tell me if this isn't useful, but I didn't want to ignore what you said about X.",
+        "Only if you want to. Can we return to the weekend clash for a moment?",
+        "We can leave this alone, though I noticed the commute came up earlier. Is that still part of the picture?",
+        "Let me put that more lightly: is the roster swap still relevant, or should we leave it?",
+        "Tell me if this isn't useful, though I didn't want to ignore what you said about feeling sidelined.",
         "I might be over-weighting this. Is the earlier point still live, or done?",
         "We can keep it light. I was just curious about the shift you mentioned.",
         "Happy to leave this for later. I only wanted to make sure it didn't get lost.",
@@ -180,13 +192,13 @@ export const TC078: CardData = {
       tag: "Guarded or high-pressure returns",
       tone: "High-stakes",
       phrases: [
-        "I want to be careful here. You mentioned X earlier. Is it useful to return to that, or should we stay with the current issue?",
-        "There was one thread I don't want to ignore, but only if it's okay to revisit. You said X.",
+        "I want to be careful here. You mentioned feeling rushed earlier. Is it useful to return to that, or should we stay with the current issue?",
+        "There was one thread I don't want to ignore, only if it's okay to revisit. You said the wrap-up felt messy.",
         "Earlier you said the apology felt late. Is timing the part that still matters?",
         "You said the timing mattered more than the content. Is that still the key point?",
         "I don't want to reopen this to score a point, but the thing you named earlier still seems to matter.",
         "Only if it helps: you mentioned feeling ignored earlier. Do you want to say more, or leave it?",
-        "Quick callback to X. Does that change the next step, or should we stay with the plan?",
+        "Quick jump back to the budget cap. Does that change the next step, or should we stay with the plan?",
         "I hear the current issue is urgent. Can I hold the earlier point for later rather than lose it?",
       ],
     },
@@ -204,13 +216,14 @@ export const TC078: CardData = {
         "The current thread has reached a natural pause or transition.",
       action:
         "If it is still active, wait or bookmark it. Return only at a clean break.",
-      phrase: "Before we move on, can I go back to X?",
+      phrase: "Before we move on, can I go back to the budget point?",
     },
     {
       condition: "The earlier point is safe and appropriate to revisit.",
       action:
         "If it is sensitive or the relationship does not support it, release it.",
-      phrase: "Only if it's useful. Is X still worth returning to?",
+      phrase:
+        "Only if it's useful. Is the timing question still worth returning to?",
     },
     {
       condition:
@@ -221,7 +234,8 @@ export const TC078: CardData = {
     {
       condition: "You can phrase it as an invitation, not a summons.",
       action: "If it sounds like a demand, soften it or ask permission first.",
-      phrase: "Can I loop back to X, or would you rather stay here?",
+      phrase:
+        "Can I loop back to the venue choice, or would you rather stay here?",
     },
     {
       condition: "They respond with more detail or warmth.",
@@ -307,7 +321,7 @@ export const TC078: CardData = {
     },
     {
       day: "Day 2",
-      title: "Triage each one",
+      title: "Sort each one",
       task: "For the three threads, decide whether each deserves a callback, a bookmark for later, or no return at all.",
     },
     {
@@ -386,9 +400,10 @@ export const TC078: CardData = {
   fieldTip: {
     headline: "The best callback bridge sounds like care, not control.",
     body: "Use it once, at a pause, with a small invitation. If they pick the thread up, follow it one step. If they do not, let it go without a second attempt.",
-    example: "Can I come back to X? I didn't want to lose that thread.",
-    dont: "You never actually answered: earlier you said X.",
-    do: "I didn't want to lose the X thread. Is it still worth a moment?",
+    example:
+      "Can I come back to what you said about the move? I didn't want to lose that thread.",
+    dont: "You never actually answered: earlier you said the timing was off.",
+    do: "I didn't want to lose that timing thread. Is it still worth a moment?",
   },
   method: [
     {
@@ -446,7 +461,28 @@ export const TC078: CardData = {
     {
       step: "6",
       title: "Follow or release",
-      body: 'If they re-engage, follow one step. If they hesitate or set a boundary, release the pressure immediately and stay with the current topic. Minimum viable move: "Can I come back to the part where you said X?"',
+      body: 'If they re-engage, follow one step. If they hesitate or set a boundary, release the pressure immediately and stay with the current topic. One clean line is enough: "Can I come back to the part where you mentioned the move?"',
+    },
+  ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "Casual chat where an interesting detail slipped past earlier",
+      phrase:
+        "Before I forget, what happened with the dog story you started earlier?",
+    },
+    {
+      depth: "Medium",
+      useWhen: "Deepening a practical or work thread at a natural pause",
+      phrase:
+        "Quick jump back to what you said about the move, what's making it feel rushed?",
+    },
+    {
+      depth: "Deep",
+      useWhen:
+        "Revisiting a personal or sensitive detail with an explicit exit",
+      phrase:
+        "Only if you feel like it, earlier you mentioned the new role felt isolating. Want to say more, or leave it there?",
     },
   ],
   liveThreadClues: [
@@ -468,23 +504,25 @@ export const TC078: CardData = {
     {
       mistake: "Too much memory display",
       soundsLike: "You said three things earlier. First X, then Y, then Z...",
-      better: "There was one thing I didn't want to lose: you mentioned X.",
+      better:
+        "There was one thing I didn't want to lose: you mentioned the Friday cutoff.",
     },
     {
       mistake: "Returning to a closed topic",
       soundsLike: "I know you moved on, but let's get back to it.",
-      better: "Only if it's still useful. Is X worth a moment, or is it done?",
+      better:
+        "Only if it's still useful. Is the roster swap worth a moment, or is it done?",
     },
     {
       mistake: "Using the callback as a trap",
-      soundsLike: "Earlier you said X, but now you say Y.",
+      soundsLike: "Earlier you said yes, and now you're saying no.",
       better:
-        "I want to understand, earlier X sounded key. How does it fit with this?",
+        "I want to understand, earlier the budget sounded key. How does it fit with this?",
     },
     {
       mistake: "Stacking callbacks",
       soundsLike: "And another thing you said... and also earlier...",
-      better: "I'll pick just one: the X point. Can we return to that?",
+      better: "I'll pick just one: the staffing point. Can we return to that?",
     },
     {
       mistake: "Overclaiming importance",
@@ -494,14 +532,15 @@ export const TC078: CardData = {
     {
       mistake: "Ignoring the current thread",
       soundsLike: "Jumping back before they've finished the point",
-      better: "That makes sense, and before we move on, can I loop back to X?",
+      better:
+        "That makes sense, and before we move on, can I loop back to the quote?",
     },
   ],
   recoveryPhrases: [
     "No need to go there if it's not useful.",
     "I may have over-weighted that point. We can stay with the current topic.",
     "That came out more intense than I meant. I was trying to keep the thread from getting lost.",
-    "Let me put that more lightly: is X still relevant, or should we leave it?",
+    "Let me put that more lightly: is that point still relevant, or should we leave it?",
     "Fair, we don't need to go into that.",
     "Thanks for clarifying. I won't force that thread.",
     "I realise I jumped back too suddenly. Please finish the point you were making.",
@@ -535,7 +574,7 @@ export const TC078: CardData = {
     {
       label: "Conflict chain",
       sequence:
-        "Validate the concern, callback bridge, permission to disagree, then recovery phrase",
+        "Acknowledge the concern, callback bridge, permission to disagree, then recovery phrase",
       example: [
         "I can see why that felt ignored.",
         "Earlier you said the timing mattered more than the content.",
@@ -546,9 +585,9 @@ export const TC078: CardData = {
   ],
   relatedTechniques: [
     {
-      id: "TC001",
+      id: "TC156",
       reason:
-        "Live thread follow-ups catch the thread that is alive right now. The callback bridge returns to one that was missed earlier. If the cue is current, follow live. If it is earlier, bridge back.",
+        "Light inside-joke callbacks bring back a fun shared moment for warmth. TC078 is a practical callback to a serious or useful detail when timing fits.",
     },
     {
       id: "TC065",
@@ -558,22 +597,22 @@ export const TC078: CardData = {
     {
       id: "TC071",
       reason:
-        "Conversation re-entry after interruption restores a speaker or topic that was cut off. The callback bridge returns to a point that simply drifted or was passed over. Interruption calls for re-entry. Drift calls for a callback.",
+        "Conversation re-entry after interruption restores a speaker or topic that was cut off. The callback bridge returns to a point that simply drifted or was passed over.",
     },
     {
       id: "TC038",
       reason:
-        "Conversation threading manages several threads across a whole conversation. The callback bridge cleanly re-opens just one. One return means bridge. Map-level management means thread.",
+        "Conversation threading manages several threads across a whole conversation. The callback bridge cleanly re-opens just one.",
+    },
+    {
+      id: "TC062",
+      reason:
+        "Thread return picks up an unfinished earlier thread the chat drifted past. TC078 brings back a specific detail to deepen the current point.",
     },
     {
       id: "TC025",
       reason:
-        "Exact word pickup reuses the person's precise word as the doorway. The callback bridge returns because of timing and meaning, even if you paraphrase. Wording as the cue means pickup. The return itself as the cue means bridge.",
-    },
-    {
-      id: "TC041",
-      reason:
-        "Topic energy tracking is still testing where energy rises or drops. The callback bridge is used once you already know an earlier point mattered enough to revisit.",
+        "Exact word pickup reuses the person's precise word right away. Callback bridge returns to an earlier detail later on.",
     },
   ],
 };

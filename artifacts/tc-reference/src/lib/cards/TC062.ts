@@ -55,6 +55,17 @@ export const TC062: CardData = {
     },
   ],
   id: "TC062",
+  sources: [
+    {
+      label:
+        "Yeomans, Schweitzer & Brooks (2022), The Conversational Circumplex (Curr Opin Psychol)",
+      url: "https://doi.org/10.1016/j.copsyc.2021.10.001",
+    },
+    {
+      label: "Clark & Brennan (1991), Grounding in communication (APA)",
+      url: "https://doi.org/10.1037/10096-006",
+    },
+  ],
   whyItWorks:
     "Thread return means coming back cleanly to an earlier open thread after the conversation has drifted, without making the drift wrong. You bridge back lightly, name the thread specifically, and give the person an easy choice to continue or move on. It works because it shows you were tracking meaning across the whole conversation, not just the last sentence, and it surfaces the real issue before anyone acts on a shallow version of it.",
   whatItIsNot: [
@@ -73,7 +84,7 @@ export const TC062: CardData = {
       "One thread I want to pick back up is the budget constraint. Is that still the blocker?",
     ],
     minimumViableMove:
-      'Notice the earlier open thread, then bridge back with one line: "Can I come back to the part about X for a second?"',
+      "Bridge back cleanly to an earlier unfinished point once the moment opens up.",
     impact: "Low",
     difficulty: "Medium",
     misuse:
@@ -215,25 +226,26 @@ export const TC062: CardData = {
       action:
         "Stay present. Bookmark the earlier thread for later if it still matters.",
       phrase:
-        "One thread we shouldn't lose, when there's room, is that part about X.",
+        "One thread we shouldn't lose, when there's room, is that part about the deadline.",
     },
     {
       condition: "It is safe to return (low sensitivity)",
       action:
         "Bridge back lightly, name the thread, and ask one clean question.",
-      phrase: "Can I come back to X for a second? What made that the hard bit?",
+      phrase:
+        "Can I come back to the roster for a second? What made that the hard bit?",
     },
     {
       condition: "The thread is sensitive or you hold more power",
       action: "Return softer and fully optional, with an easy way out.",
       phrase:
-        "We can leave it if it's not useful, but earlier you mentioned X.",
+        "We can leave it if it's not useful, though earlier you mentioned things felt tight at home.",
     },
     {
       condition: "They expand after the return",
       action:
         "Follow with one reflection or summary. If they hesitate, add an opt-out. If they decline, release.",
-      phrase: "So the real issue was X, not Y.",
+      phrase: "So the real issue was the timing, not the budget.",
     },
   ],
   ladder: [
@@ -279,7 +291,7 @@ export const TC062: CardData = {
     },
     {
       situation: "Sales or discovery",
-      move: "A stakeholder raises budget uncertainty, then asks about features. Return to the budget before features.",
+      move: "Someone raises budget uncertainty, then asks about features. Return to the budget before features.",
       phrase:
         "Happy to cover features. Before that, can I return to the budget uncertainty? Is that likely to affect timing?",
     },
@@ -400,9 +412,9 @@ export const TC062: CardData = {
     headline: "Return softly, not abruptly.",
     body: "A good return sounds like care for continuity, not correction. Use the field rule: bridge, name, ask, then watch. If the other person does not come back with you, release the thread cleanly.",
     example:
-      "I don't want to lose the thread about the handover. What changed there?",
+      "I don't want to lose the thread about the travel dates. What changed there?",
     dont: "Anyway, back to what I was saying.",
-    do: "Before we leave that, can I come back to the handover for a second?",
+    do: "Before we leave that, can I come back to the travel dates for a second?",
   },
   method: [
     {
@@ -453,6 +465,26 @@ export const TC062: CardData = {
       body: "If they answer with detail, warmth, or relief, continue and summarise what got clarified. If they flatten, deflect, or look pressured, release the thread cleanly and return to where they were going. The core behaviour is returning in a way that preserves the other person's sense of choice.",
     },
   ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "Casual chat or an easy practical point that drifted past",
+      phrase: "Before we move on, can I jump back to the trip for a sec?",
+    },
+    {
+      depth: "Medium",
+      useWhen:
+        "A work or everyday decision needs an earlier constraint back on the table",
+      phrase:
+        "I don't want to lose what you said about the budget. Is that still the main blocker?",
+    },
+    {
+      depth: "Deep",
+      useWhen: "Returning to a personal or sensitive aside with full opt-out",
+      phrase:
+        "We can totally leave it if now's not great, though earlier you mentioned work's been heavy. Want to say more, or leave it there?",
+    },
+  ],
   liveThreadClues: [
     '"Anyway..." They wave off something they just raised',
     '"It\'s not a big deal" said about something that clearly landed',
@@ -460,7 +492,7 @@ export const TC062: CardData = {
     '"We can talk about that later"',
     "A concern, feeling, or value named once, then the topic jumps",
     "A word or phrase that keeps resurfacing",
-    "Someone gets interrupted mid-point and does not circle back",
+    "Someone gets interrupted mid-point and does not get back to it",
     'A trailing "...it got a bit weird, but..." left unfinished',
   ],
   commonMistakes: [
@@ -522,8 +554,8 @@ export const TC062: CardData = {
       label: "Return then confirm",
       sequence: "Topic energy tracking, thread return, then summary check",
       example: [
-        '"You seemed more specific when you mentioned the handover. Can I come back to that?"',
-        '"So the handover gap is the real constraint."',
+        '"You seemed more specific when you mentioned the timing. Can I come back to that?"',
+        '"So the timing gap is the real snag."',
       ],
     },
     {
@@ -538,8 +570,8 @@ export const TC062: CardData = {
       label: "Return then decide",
       sequence: "Thread return, two-option questions, then clean request",
       example: [
-        '"Can we return to ownership? Is this more a design decision or a resourcing decision?"',
-        '"Could you take the resourcing call by Friday?"',
+        '"Can we return to who\'s running this? Is this more a design call or a budget call?"',
+        '"Could you make the budget call by Friday?"',
       ],
     },
     {
@@ -569,9 +601,9 @@ export const TC062: CardData = {
         "Topic energy tracking follows where energy rises or drops. Use TC062 when a thread is unfinished or decision-relevant even though the energy has moved on.",
     },
     {
-      id: "TC030",
+      id: "TC078",
       reason:
-        "Echo plus question repeats a key phrase and adds a short question in the current flow. Use TC062 when the point is returning to an earlier topic, not just expanding a phrase.",
+        "Callback bridge brings back an earlier detail to deepen or connect the current point. Use TC062 to reopen an unparked thread that got drifted past.",
     },
     {
       id: "TC065",
@@ -581,7 +613,7 @@ export const TC062: CardData = {
     {
       id: "TC071",
       reason:
-        "Conversation re-entry handles recovery after a hard interruption breaks the exchange. Use TC062 when the conversation kept flowing but drifted off a thread.",
+        "Conversation re-entry rescues someone else after an external interruption breaks the exchange. Use TC062 when the conversation kept flowing on its own and drifted off a thread.",
     },
   ],
 };

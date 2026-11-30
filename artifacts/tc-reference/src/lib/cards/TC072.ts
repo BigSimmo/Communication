@@ -55,6 +55,17 @@ export const TC072: CardData = {
     },
   ],
   id: "TC072",
+  sources: [
+    {
+      label:
+        "Carpenter (2013), But You Are Free meta-analysis (Communication Studies)",
+      url: "https://doi.org/10.1080/10510974.2012.727941",
+    },
+    {
+      label: "Brown & Levinson (1987), Politeness (Cambridge UP)",
+      url: "https://doi.org/10.1017/CBO9780511813085",
+    },
+  ],
   whyItWorks:
     "A low-pressure invitation opens a door and keeps the choice genuinely free. You name what you are inviting someone into (a plan, a conversation, a reply, a disclosure) and you make declining, delaying, or joining at a lighter level completely safe. It works because people engage more honestly when refusing would not be awkward: the warmth plus a real exit ramp lowers defensiveness and proves that connecting with you is not a trap.",
   whatItIsNot: [
@@ -137,7 +148,7 @@ export const TC072: CardData = {
         "Would you like to be in on the next review, or would you rather I just send the summary?",
         "Optional: I can include you in the review. It's about a thirty-minute read, so please decline if your week is full.",
         "I'm gathering quick reactions to the onboarding draft. One confusing bit would be useful, and if not, no problem.",
-        "If you have capacity, one quick reaction by tomorrow would help. If your week's full, no need. I can move with what I have.",
+        "If you've got the time, one quick reaction by tomorrow would help. If your week's full, no need. I can move with what I have.",
         "We're testing the new format on Friday. Sit in if it's helpful, skip it if it's not.",
       ],
     },
@@ -245,7 +256,7 @@ export const TC072: CardData = {
       weak: "Can you give me feedback by tomorrow? No pressure.",
       better:
         "If you have time, could you send one quick reaction by tomorrow?",
-      best: "If you have capacity, one quick reaction by tomorrow would help. If your week's full, no need. I can move with what I have.",
+      best: "If you've got the energy, one quick reaction by tomorrow would help. If your week's full, no need. I can move with what I have.",
     },
     {
       weak: "Come on, tell me what actually happened.",
@@ -489,7 +500,7 @@ export const TC072: CardData = {
       mistake: 'Saying "no pressure" on a loaded message',
       soundsLike: "I really need this. No pressure though.",
       better:
-        "If you have capacity it'd help. If not, no need. I can work with what I have.",
+        "If your week's got room, it'd help. If not, no need. I can work with what I have.",
     },
     {
       mistake: "Leaving the invitation vague",

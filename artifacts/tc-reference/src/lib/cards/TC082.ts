@@ -60,9 +60,14 @@ export const TC082: CardData = {
       label: "Gottman Institute: Turn towards instead of away",
       url: "https://www.gottman.com/blog/turn-toward-instead-of-away/",
     },
+    {
+      label:
+        "Driver & Gottman (2004), Daily Marital Interactions Among Newlywed Couples (Family Process)",
+      url: "https://doi.org/10.1111/j.1545-5300.2004.00024.x",
+    },
   ],
   whyItWorks:
-    'Turn-toward bids means noticing a small bid for contact, attention, help, humour or acknowledgement, then giving it a clear, warm response instead of ignoring it, dismissing it or competing with it. Bids are sometimes obvious ("Can I show you something?") but more often indirect: a sigh, a joke, a side comment, a photo or a tiny update. People rarely judge warmth by big speeches. They judge it by whether you noticed the small reach, and answered bids build trust that compounds. In one Gottman study of 130 newlywed couples followed for six years, couples still married at the end had turned toward bids 86 percent of the time. Couples who divorced averaged 33 percent.',
+    'Turn-toward bids means noticing a small bid for contact, attention, help, humour or acknowledgement, then giving it a clear, warm response instead of ignoring it, dismissing it or competing with it. Bids are sometimes obvious ("Can I show you something?") but more often indirect: a sigh, a joke, a side comment, a photo or a tiny update. People rarely judge warmth by big speeches. They judge it by whether you noticed the small reach, and answered bids build trust that compounds. In observational coding of a longitudinal cohort of 130 newlywed couples followed for six years (Driver & Gottman, 2004), couples still married at the end turned toward bids 86 percent of the time, compared with 33 percent for those who divorced (correlational cohort data, not a randomised trial of isolated phrases).',
   whatItIsNot: [
     "Not constant availability, and not letting every small signal override your task, boundary, or fatigue.",
     "Not interrogation: turning every bid into a long question chain.",
@@ -77,7 +82,7 @@ export const TC082: CardData = {
       "Follow through: ask one relevant question, celebrate, help, laugh with them, or schedule a return.",
       "Calibrate: watch whether they relax, expand, smile, clarify, or pull back.",
       'Minimum viable sentence: "I saw that. Tell me the important part."',
-      'Boundary version: "I want to turn toward this, but not while I finish this. Can I come back in ten minutes?"',
+      'Boundary version: "I want to hear this properly, give me ten minutes to finish dinner dishes?"',
     ],
     minimumViableMove:
       "Look up or reply, name the signal in ordinary language, and add one small follow-through, or, if you cannot respond well now, acknowledge the bid and schedule a clean return.",
@@ -178,8 +183,8 @@ export const TC082: CardData = {
         "I want to respond well. The cleanest time is after this meeting.",
         "I want to hear this properly. I can't do it well right now. Can we come back at 3?",
         "I can give this five real minutes after the call.",
-        "I want to answer that, and I'm at capacity. Can I respond after dinner?",
-        "I want to turn toward this, but not while I finish this task. Can I come back in ten minutes?",
+        "I want to answer that, though my head's full right now. Can I reply after dinner?",
+        "I want to hear this properly, give me ten minutes to finish dinner dishes?",
         "I want to hear it properly. I'm finishing this, then I can give you five minutes.",
       ],
     },
@@ -221,7 +226,7 @@ export const TC082: CardData = {
     {
       condition: "You can respond now: match the type of bid.",
       action:
-        "Win: celebrate. Concern: validate. Humour: join. Help: clarify. Presence: slow down and show attention.",
+        "Win: celebrate. Concern: acknowledge. Humour: join. Help: clarify. Presence: slow down and show attention.",
       phrase: "Nice. What changed?",
     },
     {
@@ -291,7 +296,7 @@ export const TC082: CardData = {
       situation: "You are overloaded when a bid arrives.",
       move: "Acknowledge plus boundary, so warmth does not curdle into resentment.",
       phrase:
-        "I want to answer that, and I'm at capacity. Can I respond after dinner?",
+        "I want to answer that, though my head's full right now. Can I reply after dinner?",
     },
   ],
   calibration: {
@@ -434,7 +439,7 @@ export const TC082: CardData = {
     {
       step: "4",
       title: "Give one matching response",
-      body: "One move, matched to the type: acknowledge, join, ask a light follow-up, celebrate, validate, or set a respectful timing boundary. Small bid, small real response. Important bid, a slower one. Boundary-violating bid, a respectful limit.",
+      body: "One move, matched to the type: acknowledge, join, ask a light follow-up, celebrate, hear the concern, or set a respectful timing boundary. Small bid, small real response. Important bid, a slower one. Boundary-violating bid, a respectful limit.",
       examples: [
         {
           label: "Live",

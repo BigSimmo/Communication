@@ -55,6 +55,17 @@ export const TC065: CardData = {
     },
   ],
   id: "TC065",
+  sources: [
+    {
+      label: "Schegloff & Sacks (1973), Opening up closings (Semiotica)",
+      url: "https://doi.org/10.1515/semi.1973.8.4.289",
+    },
+    {
+      label:
+        "Yeomans, Schweitzer & Brooks (2022), The Conversational Circumplex (Curr Opin Psychol)",
+      url: "https://doi.org/10.1016/j.copsyc.2021.10.001",
+    },
+  ],
   whyItWorks:
     "Conversation bookmarking is the habit of explicitly marking an important point so you can return to it later without forcing the conversation to stay on it right now. When a useful thread appears, you name it, say why it matters, and tell the other person when or how you will come back to it. It works because it keeps a promising topic visible while stopping the conversation from becoming scattered: the speaker feels heard because their point is named, and the exchange stays coherent because you are not chasing every side-thread the moment it appears.",
   whatItIsNot: [
@@ -66,14 +77,13 @@ export const TC065: CardData = {
   overview: {
     coreFormula: [
       "Marker + Value + Return path + Continue.",
-      'Marker: "I want to bookmark that."',
-      'Value: "...because it may change the decision / because I don\'t want to lose it."',
-      'Return path: "...after this point / before we close / in the next message."',
-      'Continue: "For now, keep going with what happened next."',
-      'Full example: "I want to bookmark the budget concern because it may change the decision. After the customer example, let\'s come back to it. For now, keep going."',
+      '"Hold that thought on the budget, it could change the whole call."',
+      '"Let\'s finish this example first, then come straight back to it."',
+      '"Keep going with what happened next."',
+      '"Hold that thought on the budget because it may change what we pick. Let\'s finish this story first and come straight back to it."',
     ],
     minimumViableMove:
-      'Name the point and say when you will come back: "Bookmarking the timeline issue. I want to return to it after this example."',
+      'Name the side-point, say why it matters and when you will come back to it, then let the current thread finish: "Hold that thought on the roster, let\'s finish this bit and come right back to it."',
     impact: "Low",
     difficulty: "Easy-Medium",
     misuse:
@@ -104,11 +114,11 @@ export const TC065: CardData = {
       tone: "Quick",
       phrases: [
         "Can I put a pin in that?",
-        "Let me bookmark that.",
-        "Bookmarking that so we don't lose it.",
-        "Hold that thought. I want to come back to it.",
+        "Hold that thought, I want to come back to it.",
+        "Let's park that for a minute so we don't lose it.",
+        "Good point, I'll come right back to it.",
         "Noting that. Back to it shortly.",
-        "One to save for later, not to drop.",
+        "One to save for a minute, not to drop.",
       ],
     },
     {
@@ -118,7 +128,7 @@ export const TC065: CardData = {
       tone: "Warm",
       phrases: [
         "Can I put a little pin in that? I want to come back when we have space.",
-        "I want to bookmark that story about your sister. It sounds like there's a lot there. Finish this part first.",
+        "Hold that thought about your sister, it sounds like there's a lot there. Finish this part first.",
         "That matters to me. Let me hold it so it doesn't get lost, and come back once you've finished.",
         "I don't want to rush past that. Can we finish this bit, then I want to hear the rest?",
         "Keep going, I'm parking that gently, and I promise to come back to it.",
@@ -131,12 +141,12 @@ export const TC065: CardData = {
       tag: "Work and facilitation",
       tone: "Professional",
       phrases: [
-        "Let's bookmark the resourcing issue and return to it before we close the agenda.",
-        "I'm capturing that as a bookmark: customer training. We'll return after the current decision.",
-        "Bookmarking the testing risk. It may affect launch confidence. Let's finish scope, then return before we decide.",
-        "Good point. I'm noting it under a separate heading so it gets a proper slot, not a rushed one.",
-        "Two threads here. Timeline and staffing. Let's finish timeline, then return to staffing as the decision check.",
-        "I've captured that under customer training so it's visible to everyone, not just held in my head.",
+        "Let's park the budget question for five minutes and come back to it before we close the agenda.",
+        "I'm jotting down customer training so we definitely return to it after this decision.",
+        "Hold that testing risk, it may affect launch confidence. Let's finish scope, then return before we decide.",
+        "Good point. I'm writing it under a separate heading so it gets a proper slot, not a rushed one.",
+        "Two threads here, timeline and staffing. Let's finish timeline, then return to staffing as the decision check.",
+        "I've put customer training up on the notes so it's visible to everyone, not just held in my head.",
       ],
     },
     {
@@ -145,9 +155,9 @@ export const TC065: CardData = {
       tag: "Clear, four-part saves",
       tone: "Direct",
       phrases: [
-        "I want to bookmark the staffing concern because it may affect the whole plan. After the timeline, let's return to it before we decide.",
-        "I want to bookmark that because it matters. Let's come back after this part.",
-        "Bookmarking the budget concern because it may change the decision. For now, keep going with what happened next.",
+        "Hold that thought on the staffing concern, it may affect the whole plan. After the timeline, let's return to it before we decide.",
+        "Let's hold that point because it matters. Let's come back right after this part.",
+        "Let's park the budget concern for a moment because it may change the call. For now, keep going with what happened next.",
         "I'm parking this deliberately: we finish scope first, then come back to it before any decision.",
         "Let's name it now and answer it properly later, rather than half-answer it now.",
         "I'm hearing two threads. Can we finish this one, then take that one as the next item?",
@@ -159,10 +169,10 @@ export const TC065: CardData = {
       tag: "Findable written saves",
       tone: "Quick",
       phrases: [
-        "Bookmarking this thread: the handoff risk is separate from the design question. I'll respond to it below.",
-        "Bookmark: vendor approval is a separate blocker. I'll answer the design question first, then address it under a new heading.",
-        "Bookmarking your overload point here so it doesn't get buried. Timeline first, then overload in a separate paragraph.",
-        "Parking this for the next pass: the onboarding risk is separate from the launch-date decision.",
+        "Parking this point separately: the rollout timing is distinct from the design question, so I'll answer it below.",
+        "Quick note: vendor approval is a separate blocker. I'll answer the design question first, then cover it under a new heading.",
+        "Flagging your workload point here so it doesn't get buried. Timeline first, then workload in a separate paragraph.",
+        "Saving this for the next message: the onboarding snag is separate from the launch-date call.",
         "Noted and flagged: a separate reply is coming on this one so it doesn't vanish in the scroll.",
         "Pinning this above so we can find it later: the pricing question needs its own thread.",
       ],
@@ -173,11 +183,11 @@ export const TC065: CardData = {
       tag: "Protecting a loaded point",
       tone: "High-stakes",
       phrases: [
-        "I don't want to lose the safety concern. I'm bookmarking it now, and I want us to address it before any decision.",
-        "I want to bookmark the older pattern. It matters. Can we finish what happened today first, then come back to it?",
+        "I don't want to lose the safety concern. Let's hold it clearly and address it before any decision.",
+        "I want to hold onto that older pattern because it matters. Can we finish what happened today first, then come back to it?",
         "I'm not moving away from it. I want it to get a proper answer rather than a rushed one. Let's come back to it before we close.",
         "This is important enough that I don't want to squeeze it in now. Let's give it a real slot before we decide.",
-        "I hear the resentment. I'm saving it deliberately so we handle it fully, not in passing.",
+        "I hear the frustration. I'm holding that deliberately so we handle it fully, not in passing.",
         "That's too important to answer half-way. Can we hold it and give it the time it needs?",
       ],
     },
@@ -187,12 +197,12 @@ export const TC065: CardData = {
       tag: "Coming back and mending",
       tone: "Repair",
       phrases: [
-        "I realise I bookmarked that and didn't come back. Let me return to it now.",
-        "I bookmarked your point earlier and missed the return. Let me pick it up now.",
+        "I realise I parked that and didn't come back. Let me return to it now.",
+        "I held your point earlier and missed the return. Let me pick it up now.",
         "That may have sounded like I was pushing it aside. I do think it matters.",
         "I tried to save that for later, but I can see it's actually the central issue. Let's address it now.",
-        "We have three saved threads. Let's choose which one matters most before we add any more.",
-        "Earlier I bookmarked the staffing risk. Can we return to it now?",
+        "We have three parked threads. Let's choose which one matters most before we add any more.",
+        "Earlier I asked to hold the staffing risk. Can we return to it now?",
       ],
     },
   ],
@@ -223,15 +233,16 @@ export const TC065: CardData = {
     },
     {
       condition: "You can name it and give a genuine return condition",
-      action: "Bookmark with Marker + Value + Return path + Continue.",
+      action: "Park it with Marker + Value + Return path + Continue.",
       phrase:
-        "I want to bookmark that because it matters. Back to it after this part.",
+        "Hold that thought, it matters. Let's come right back to it after this part.",
     },
     {
       condition: "The moment to return arrives, or you notice you missed it",
-      action: "Reopen the bookmark explicitly, or repair if you let it slip.",
+      action:
+        "Reopen the saved thread explicitly, or repair if you let it slip.",
       phrase:
-        "Earlier I bookmarked the staffing risk. Can we return to it now?",
+        "Earlier I asked to hold the staffing risk. Can we return to it now?",
     },
   ],
   ladder: [
@@ -239,18 +250,18 @@ export const TC065: CardData = {
       weak: '"Anyway, we\'ll get back to that." Vague, dismissive, and easy to forget.',
       better:
         "\"Let's come back to that after this.\" Promises a return, but doesn't show why the point matters.",
-      best: '"I want to bookmark the staffing concern because it may affect the whole plan. After the timeline, let\'s return to it before we decide."',
+      best: '"Hold that thought on the staffing concern, it may affect the whole plan. After the timeline, let\'s return to it before we decide."',
     },
     {
       weak: '"Will circle back." No anchor, disappears in the scroll.',
       better:
         '"Noting your overload point for later." Saved, but not findable or timed.',
-      best: '"Bookmarking your overload point here so it doesn\'t get buried. Timeline first, then overload in its own paragraph."',
+      best: '"Flagging your workload point here so it doesn\'t get buried. Timeline first, then workload in its own paragraph."',
     },
     {
-      weak: "Bookmark, then never mention it again.",
+      weak: "Park it, then never mention it again.",
       better: "Return only if the other person raises it first.",
-      best: 'Return within the window you promised, unprompted: "Earlier I bookmarked staffing. Let\'s take it now."',
+      best: 'Return within the window you promised, unprompted: "Earlier we parked staffing. Let\'s take it now."',
     },
   ],
   scenarios: [
@@ -258,37 +269,37 @@ export const TC065: CardData = {
       situation: "Social catch-up",
       move: "A friend mentions a serious family issue mid-way through a travel story. Save the heavier thread, let them finish the lighter one, then return.",
       phrase:
-        "I want to bookmark the family part because it sounds important. Finish the travel story, then I want to ask about it.",
+        "Hold that thought on the family part because it sounds important. Finish the travel story, then I want to ask about it.",
     },
     {
       situation: "Team meeting",
       move: "A developer raises a testing risk during a roadmap discussion. Name the risk, tie it to the decision, and set a return point after the current item.",
       phrase:
-        "Bookmarking testing risk. It may affect launch confidence. Let's finish scope, then return before we decide.",
+        "Let's hold that testing risk because it affects launch confidence. Finish scope first, then return before we decide.",
     },
     {
       situation: "Conflict repair",
       move: "Someone brings up an old resentment while you are discussing today's incident. Protect the older pattern without letting it swallow the current issue.",
       phrase:
-        "I want to bookmark the older pattern. It matters. Can we finish what happened today first, then come back to it?",
+        "I want to hold onto that older pattern because it matters. Can we finish what happened today first, then come back to it?",
     },
     {
       situation: "Coaching",
       move: "A client mentions a career value while explaining a tactical problem. Save the deeper theme and stay with the concrete example for now.",
       phrase:
-        "I want to bookmark the autonomy piece. It may be the deeper theme. Keep going with the current example first.",
+        "Let's pin that autonomy piece because it sounds like the deeper theme. Keep going with the current example first.",
     },
     {
       situation: "Digital work thread",
       move: "A message mixes a design question with a separate blocker. Split the threads and answer them in order under clear headings.",
       phrase:
-        "Bookmark: vendor approval is a separate blocker. I'll answer the design question first, then address it under a new heading.",
+        "Quick note: vendor approval is a separate blocker. I'll answer the design question first, then cover it under a new heading.",
     },
     {
       situation: "Group facilitation",
-      move: "Several useful side issues pile up while the group needs one decision. Capture each bookmark visibly so contributors feel saved, not shut down.",
+      move: "Several useful side issues pile up while the group needs one decision. Capture each point visibly so contributors feel saved, not shut down.",
       phrase:
-        "I'm capturing that as a bookmark under customer training. We'll return after this decision.",
+        "I've put customer training up on the notes so we come back to it right after this decision.",
     },
   ],
   calibration: {
@@ -365,7 +376,7 @@ export const TC065: CardData = {
     ],
     with: [
       'Alex: "The timeline worries me, but the bigger issue might be that the team is already overloaded."',
-      'Sam: "I want to bookmark overload because it may change what timeline is realistic. Can we finish the timeline facts first, then return to overload before we choose a date?"',
+      'Sam: "Hold that thought on overload, it may change what timeline is realistic. Can we finish the timeline facts first, then come straight back to overload before we choose a date?"',
       'Alex: "Yes, as long as we actually come back to it."',
       'Sam: "We will. It\'s the decision check, not a footnote."',
       "Why this works:",
@@ -374,7 +385,7 @@ export const TC065: CardData = {
       'sets a concrete return condition, not a vague "later"',
       "protects flow while keeping Alex's point alive",
     ],
-    note: "Digital version: \"Bookmarking your overload point here so it doesn't get buried. I'll answer timeline first, then address overload in a separate paragraph.\"",
+    note: "Digital version: \"Flagging your overload point here so it doesn't get buried. I'll answer timeline first, then cover overload in a separate paragraph.\"",
   },
   influencePayoff: {
     feeling:
@@ -390,19 +401,19 @@ export const TC065: CardData = {
       "A reputation for following through on what you say you will revisit",
     ],
     whyMostFail: [
-      "They bookmark to bury a concern rather than protect it.",
-      "They never return, so future bookmarks start to sound false.",
+      "They park a point to bury a concern rather than protect it.",
+      "They never return, so future saves start to sound false.",
       "They save too many threads and the agenda turns to clutter.",
-      "They deliver it mechanically, so it lands as a brush-off instead of care.",
+      "They say 'bookmarking' out loud mechanically, so it lands like a script instead of care.",
     ],
   },
   fieldTip: {
-    headline: "A bookmark is only as trustworthy as your return.",
-    body: 'Use fewer bookmarks and honour them quickly. The field cue: the moment you say "I want to bookmark that," add two more words, "because..." and "when...". The "because" shows value. The "when" proves it is not a brush-off.',
+    headline: "A parked thread is only as trustworthy as your return.",
+    body: 'Save fewer points and honour them quickly. The field cue: the moment you say "Hold that thought," add why it matters and when you\'ll return. The why shows respect. The when proves it is not a brush-off.',
     example:
-      '"I want to bookmark that because it matters. Let\'s come back after this part."',
+      '"Hold that thought on the budget because it matters. Let\'s come back right after this part."',
     dont: '"Good point, we\'ll park it." No reason, no return, so it lands as a brush-off in disguise.',
-    do: '"Bookmarking the timeline issue. I want to return to it right after this example."',
+    do: '"Hold that thought on the roster, let\'s finish this bit and come right back to it."',
   },
   method: [
     {
@@ -423,21 +434,21 @@ export const TC065: CardData = {
     },
     {
       step: "3",
-      title: "Say the bookmark",
-      body: "Say a short bookmark (Marker, then Value, then Return path) and hand the floor back so the current thread continues.",
+      title: "Name it and set the return",
+      body: "Say a short marker (Marker, then Value, then Return path) and hand the floor back so the current thread continues.",
       examples: [
-        { label: "Marker", text: '"I want to bookmark that..."' },
-        { label: "Value", text: '"...because it may change the decision..."' },
+        { label: "Marker", text: '"Hold that thought on the budget..."' },
+        { label: "Value", text: '"...because it may change the call..."' },
         {
           label: "Return path",
-          text: '"...let\'s come back to it before we close."',
+          text: '"...let\'s come back to it before we wrap up."',
         },
       ],
     },
     {
       step: "4",
       title: "Watch how it lands",
-      body: "Watch whether they relax and continue, or look worried the point was dismissed. Relief means the bookmark landed. Doubt means the point may need attention now.",
+      body: "Watch whether they relax and continue, or look worried the point was dismissed. Relief means the hold landed. Doubt means the point may need attention now.",
     },
     {
       step: "5",
@@ -446,14 +457,35 @@ export const TC065: CardData = {
       examples: [
         {
           label: "Strengthen",
-          text: '"I\'m not dropping it. I want to come back to it after this part."',
+          text: '"I\'m not dropping it. I want to come back to it right after this part."',
         },
       ],
     },
     {
       step: "6",
       title: "Come back to it later",
-      body: "Later, reopen the bookmark explicitly with a thread return or callback bridge, so saving the point actually leads to answering it.",
+      body: "Later, reopen the saved point explicitly with a thread return (TC062) or callback bridge (TC078), so saving the point actually leads to answering it.",
+    },
+  ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "Casual chat where a good story or detail pops up mid-flow",
+      phrase:
+        "Put a pin in that, I want to hear it right after you finish this bit.",
+    },
+    {
+      depth: "Medium",
+      useWhen: "Work or planning chat where a side-point affects the decision",
+      phrase:
+        "Hold that thought on the roster, it matters. Let's finish this bit and come right back to it.",
+    },
+    {
+      depth: "Deep",
+      useWhen:
+        "A tense or emotionally weighted point arises while another thread is open",
+      phrase:
+        "I don't want to rush past that because it matters. Can we finish today's piece first, then give that proper time before we wrap?",
     },
   ],
   liveThreadClues: [
@@ -469,19 +501,19 @@ export const TC065: CardData = {
       mistake: "Bookmarking as polite deflection",
       soundsLike: '"Good point, we\'ll park it." (no return path)',
       better:
-        '"I want to bookmark that because it may change the decision. Let\'s return to it before we close."',
+        '"Hold that thought, it may change the call. Let\'s come right back to it before we wrap."',
     },
     {
-      mistake: "Bookmarking too many things",
+      mistake: "Saving too many things",
       soundsLike: "Five saved threads and a cluttered agenda",
       better:
-        '"We have three saved threads. Let\'s choose which matters most before we add more."',
+        '"We have three parked threads. Let\'s choose which matters most before we add more."',
     },
     {
       mistake: "Forgetting to return",
-      soundsLike: "The bookmark is never mentioned again",
+      soundsLike: "The saved point is never mentioned again",
       better:
-        'Return within the promised window, unprompted: "Earlier I bookmarked staffing. Let\'s take it now."',
+        'Return within the promised window, unprompted: "Earlier we parked staffing. Let\'s take it now."',
     },
     {
       mistake: "Overformal language in intimate moments",
@@ -491,47 +523,47 @@ export const TC065: CardData = {
         '"Can I put a pin in that? I want to come back when we have space."',
     },
     {
-      mistake: "Interrupting to bookmark too early",
+      mistake: "Interrupting to park too early",
       soundsLike:
         "Inserting a marker while they're about to finish the thread anyway",
       better:
         "Let them finish, then save what's left: \"There's more there. I want to come back to it.\"",
     },
     {
-      mistake: "Bookmarking an emotion that needs acknowledging",
+      mistake: "Parking an emotion that needs acknowledging",
       soundsLike:
         '"Let\'s park the betrayal point" right after "I felt betrayed"',
       better:
-        'Validate first, then save the factual subtopic: "That sounds painful. Can we come back to the timeline of it after this?"',
+        'Acknowledge first, then save the factual subtopic: "That sounds painful. Can we come back to the timeline of it after this?"',
     },
   ],
   recoveryPhrases: [
     "I realise that may have sounded like I was pushing it aside. I do think it matters.",
-    "I bookmarked your point earlier and missed the return. Let me pick it up now.",
+    "I parked your point earlier and missed the return. Let me pick it up now.",
     "I tried to save that for later, but I can see it's actually the central issue. Let's address it now.",
     "We have three saved threads now. Let's choose which one matters most before we add more.",
     "I'm not trying to move away from it. I want it to get a proper answer rather than a rushed one.",
-    "I bookmarked that and didn't come back. Let me return to it now.",
+    "I parked that and didn't come back. Let me return to it now.",
     "That came out more procedural than I meant. Your point isn't a footnote to me.",
   ],
   bestRecoveryLine:
-    "I bookmarked your point earlier and missed the return. Let me pick it up now.",
+    "I parked your point earlier and missed the return. Let me pick it up now.",
   chains: [
     {
       label: "Bookmark, then thread return",
       sequence: "Save the thread, then reopen it explicitly later.",
       example: [
-        '"I want to bookmark the staffing risk because it may affect the plan."',
-        "...later...",
-        '"Earlier I bookmarked the staffing risk. Can we return to it now?"',
+        '"Hold that thought on the staffing risk, it may affect the plan."',
+        "Later, once the current topic wraps up:",
+        '"Earlier we held the staffing risk. Can we return to it now?"',
       ],
     },
     {
       label: "Bookmark, then summary check",
       sequence:
-        "After several points, list the saved bookmarks and ask which comes next.",
+        "After several points, list the saved points and ask which comes next.",
       example: [
-        '"We\'ve bookmarked staffing, budget, and testing."',
+        '"We\'ve parked staffing, budget, and testing."',
         '"Which of those should we take first before we decide?"',
       ],
     },
@@ -540,14 +572,14 @@ export const TC065: CardData = {
       sequence:
         "Save a useful thread, then follow the topic with more energy right now.",
       example: [
-        '"Let me bookmark the pricing question."',
+        '"Let\'s put a pin in the pricing question for a moment."',
         '"You lit up on the onboarding idea. Let\'s stay there for a moment."',
       ],
     },
     {
       label: "Bookmark, then validation without agreement",
       sequence:
-        "When the saved point is a concern, validate it before you evaluate it.",
+        "When the saved point is a concern, acknowledge it before you evaluate it.",
       example: [
         '"Earlier you flagged the overload risk. That\'s a fair worry."',
         '"Let\'s look at whether the timeline actually causes it."',
@@ -566,9 +598,9 @@ export const TC065: CardData = {
         "Bookmarking puts a visible marker on one saved point. Conversation threading manages several active threads at once. Saving one thread, bookmark. Weaving several, thread.",
     },
     {
-      id: "TC041",
+      id: "TC071",
       reason:
-        "Bookmarking preserves an unhandled point even as energy moves elsewhere. Topic energy tracking chooses which topic to follow based on the person's aliveness. Noticing energy, track. Preserving a point, bookmark.",
+        "Conversation re-entry rescues someone else after an external interruption breaks the exchange. Bookmarking holds a side point deliberately before moving on.",
     },
     {
       id: "TC062",
@@ -576,9 +608,9 @@ export const TC065: CardData = {
         "Bookmarking is the act of saving a thread before you leave it. Thread return is the act of coming back to it. Bookmark before leaving. Return when reopening.",
     },
     {
-      id: "TC064",
+      id: "TC078",
       reason:
-        "Bookmarking saves a point you are not ready to interpret yet. Checking verifies what the person actually meant. If meaning is unclear, check. If only the timing is wrong, bookmark.",
+        "Callback bridge brings back an earlier detail when timing fits later in the chat. Bookmarking announces the hold upfront so nothing feels dropped.",
     },
   ],
 };

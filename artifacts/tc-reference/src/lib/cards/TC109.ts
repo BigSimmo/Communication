@@ -45,6 +45,14 @@ export const TC109: CardData = {
         "Center for Understanding in Conflict, Looping for Understanding cheat sheet",
       url: "https://understandinginconflict.org/wp-content/uploads/2024/07/Looping-Quick-Reference-Guide-2.pdf",
     },
+    {
+      label: "Clark & Brennan (1991), Grounding in communication (APA)",
+      url: "https://doi.org/10.1037/10096-006",
+    },
+    {
+      label: "Yeomans et al. (2020), Conversational receptiveness (OBHDP)",
+      url: "https://doi.org/10.1016/j.obhdp.2020.03.011",
+    },
   ],
   whyItWorks:
     'Looping is taught by the Center for Understanding in Conflict and described by mediators Gary Friedman and Jack Himmelstein in their book Challenging Conflict. You say back what you understood, especially what seems to matter most to the person, and then check: "Did I get that right?" If not, you ask what you missed and try again until they say yes. As they put it, people are far more willing to understand you once they feel understood themselves. The check is what makes it different from just paraphrasing: it proves you\'re listening rather than assuming.',
@@ -59,7 +67,7 @@ export const TC109: CardData = {
   overview: {
     coreFormula: [
       "Listen for what matters most to them (strong words, emotion).",
-      'Say what you understood: "So what matters to you is..."',
+      'Say what you understood in one clear line, e.g. "So what matters to you is getting home on time."',
       'Check: "Did I get that right?"',
       'If not: "What did I miss?"',
       "Loop again until you get a real yes.",
@@ -76,7 +84,7 @@ export const TC109: CardData = {
       "Family arguments that go in circles.",
       "Before you give your own view.",
       "Hearing a complaint you want to resolve.",
-      "A patient, client or family member who feels nobody is listening.",
+      "Someone close to you, a friend, or a customer who feels nobody is listening.",
       "Team disagreements where people keep talking past each other.",
     ],
   },
@@ -96,7 +104,7 @@ export const TC109: CardData = {
       tag: "Say it, check it",
       tone: "Quick",
       phrases: [
-        "So you're saying... Is that right?",
+        "So you're saying the date matters more than the price. Is that right?",
         "Let me check I've got this.",
         "Did I get that right?",
         "What did I miss?",
@@ -154,14 +162,14 @@ export const TC109: CardData = {
         "So the priority for you is hitting the date, even if scope drops. Right?",
         "Let me play that back to make sure I've got it.",
         "So your concern is the client hearing it from someone else first. Is that it?",
-        "So for you the main risk is the handover, not the roster. Is that right?",
+        "So for you the main risk is the timing, not the price. Is that right?",
         "Let me make sure I've got the priority. It's the Thursday deadline above everything else?",
         "So what you need from me is a clear answer by Friday. Did I get that?",
       ],
     },
     {
       id: "care-settings",
-      label: "Patients, clients and families",
+      label: "Friends, clients and families",
       tag: "When someone feels unheard",
       tone: "Warm",
       phrases: [
@@ -187,7 +195,8 @@ export const TC109: CardData = {
     {
       condition: "They seem unheard",
       action: "Loop what matters most.",
-      phrase: "So what upset you most was... Is that right?",
+      phrase:
+        "So what upset you most was hearing it second-hand. Is that right?",
     },
     {
       condition: 'They say "sort of"',
@@ -376,7 +385,7 @@ export const TC109: CardData = {
     body: 'The check is the magic. "Did I get that right?" shows you care more about understanding than being right. If you get anything less than "yes, exactly", ask what you missed.',
     example: '"So you felt left out. Did I get that right?"',
     dont: '"I know exactly what you mean, but..."',
-    do: '"So what matters most is... Is that right?"',
+    do: '"So what matters most is getting a straight answer. Is that right?"',
   },
   method: [
     {
@@ -545,6 +554,11 @@ export const TC109: CardData = {
       id: "TC004",
       reason:
         "Reflective listening is the lighter everyday version. Looping adds the check.",
+    },
+    {
+      id: "TC005",
+      reason:
+        "Pair looping with a short permission check before switching to your own view or offering advice.",
     },
     {
       id: "TC011",

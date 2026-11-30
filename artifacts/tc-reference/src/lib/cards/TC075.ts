@@ -55,6 +55,17 @@ export const TC075: CardData = {
     },
   ],
   id: "TC075",
+  sources: [
+    {
+      label: "Grant & Gino (2010), A little thanks goes a long way (JPSP)",
+      url: "https://doi.org/10.1037/a0017935",
+    },
+    {
+      label:
+        "Algoe, Haidt & Gable (2008), Beyond reciprocity: Gratitude in everyday life (Emotion)",
+      url: "https://doi.org/10.1037/1528-3542.8.3.425",
+    },
+  ],
   whyItWorks:
     'Acknowledge effort is a short, grounded recognition move: you notice the work behind someone\'s action (preparation, persistence, care, restraint, recovery or emotional labour) and say so specifically before you evaluate the outcome, advise, correct or move on. It changes the emotional economics of the exchange. Once people know the labour behind an outcome has been seen, they can take correction, next steps or disappointment without hearing it as erasure. The key is not "good job" but "I see what this took."',
   whatItIsNot: [
@@ -66,7 +77,7 @@ export const TC075: CardData = {
   ],
   overview: {
     coreFormula: [
-      "You [specific action] despite [friction/constraint], and that [impact/choice] matters.",
+      "Name the specific action, the friction it happened under, and why it mattered.",
       "You kept this moving even with unclear inputs, and that made the decision easier.",
       "You came back to the conversation instead of avoiding it, and I appreciate that.",
       "You held back from escalating when it was tense, and that took discipline.",
@@ -161,7 +172,7 @@ export const TC075: CardData = {
       phrases: [
         "You've been trying to handle this carefully. That matters.",
         "I know this has taken a lot more energy than it looks from the outside.",
-        "You kept showing up for it, even when it wasn't giving much back.",
+        "You kept turning up for it, even when it wasn't giving much back.",
         "That was a lot to carry, and I don't want to skip over that.",
         "You've been trying to hold this together for a while. That's not nothing.",
       ],
@@ -225,7 +236,7 @@ export const TC075: CardData = {
     {
       condition: "The person is emotionally activated",
       action:
-        "Pair it with emotional labelling or validation before any feedback.",
+        "Pair it with emotional labelling or acknowledgement before any feedback.",
       phrase:
         "This sounds draining, and you've still been trying to handle it carefully.",
     },
@@ -250,7 +261,7 @@ export const TC075: CardData = {
     {
       weak: "At least you're trying.",
       better: "You've been trying hard.",
-      best: "You've kept showing up for this even when it has been draining. I don't want to skip over that.",
+      best: "You've kept turning up for this even when it has been draining. I don't want to skip over that.",
     },
     {
       weak: "I appreciate the effort, but...",
@@ -272,9 +283,9 @@ export const TC075: CardData = {
     },
     {
       situation: "Friend trying to cope",
-      move: "Name the sustained effort without forcing optimism.",
+      move: "Name the sustained effort without forcing a silver lining.",
       phrase:
-        "You've kept showing up for this even though it has been draining.",
+        "You've kept turning up for this even though it has been draining.",
     },
     {
       situation: "Direct report missed the target",
@@ -328,7 +339,7 @@ export const TC075: CardData = {
     {
       day: "Day 2",
       title: "One-sentence formula",
-      task: 'Take three of yesterday\'s signals and write one sentence each using: "You [specific action] despite [constraint], and that [effect] matters." Keep every version to a single sentence.',
+      task: 'Take three of yesterday\'s signals and write one grounded sentence each (e.g. "You pulled that roster together on short notice, and it saved everyone a headache"). Keep every version to a single sentence.',
     },
     {
       day: "Day 3",
@@ -562,7 +573,7 @@ export const TC075: CardData = {
         "Acknowledge effort, summary check, permission-based advice, then small ask",
       example: [
         "I can see the groundwork you did here.",
-        "The core point is X and the open issue is Y, right?",
+        "The core point is the timeline and the open issue is staffing, right?",
         "Would it be useful to hear one way to tighten it?",
         "Can you revise the recommendation to one sentence?",
       ],
@@ -596,7 +607,7 @@ export const TC075: CardData = {
       example: [
         "You did the work of making this easy to follow.",
         "Put the decision needed at the top.",
-        "Do you want A or B?",
+        "Do you want the shorter summary or the full breakdown?",
         "A one-line reply is fine.",
       ],
     },

@@ -55,6 +55,13 @@ export const TC056: CardData = {
     },
   ],
   id: "TC056",
+  sources: [
+    {
+      label:
+        "Yeomans, Schweitzer & Brooks (2022), The Conversational Circumplex (Curr Opin Psychol)",
+      url: "https://doi.org/10.1016/j.copsyc.2021.10.001",
+    },
+  ],
   whyItWorks:
     "Topic preference detection is noticing where someone's attention becomes more alive (more detail, emotion, pace, specificity, humour, questions or callbacks) and then lightly checking whether they want to stay there. It is not guessing a hidden motive but reading observable signals and testing them with a respectful check. It works because people enjoy a conversation more when the other person notices what has life for them and does not force a dead branch. You become easier to talk with not by asking more, but by testing interest and handing back the choice.",
   whatItIsNot: [
@@ -69,10 +76,10 @@ export const TC056: CardData = {
       "When you mentioned the new role, you had a lot more detail. Is that the thread to stay with?",
       "You lit up a bit when travel came up. Want to talk about that, or keep this practical?",
       "Your answer got more specific around the customer side. Should we spend more time there?",
-      "More energy showed up around [topic]. Stay there, or move on?",
+      "More energy showed up around the road trip. Want to stay there, or keep moving?",
     ],
     minimumViableMove:
-      'Notice the one topic that had more energy, name it softly, and hand over the choice: "You seemed more interested when we got to [topic], want to stay there, or keep moving?"',
+      'Notice the one topic that had more energy, name it softly, and hand over the choice: "You seemed more interested when we got to the climbing trip, want to stay there, or keep moving?"',
     impact: "Low",
     difficulty: "Medium",
     misuse:
@@ -101,12 +108,12 @@ export const TC056: CardData = {
       tag: "Short one-liners",
       tone: "Quick",
       phrases: [
-        "More energy on [topic]?",
-        "Is [topic] the more interesting thread here?",
-        "Stay with [topic], or keep moving?",
+        "More energy on the move?",
+        "Is the new place the more interesting thread here?",
+        "Stay with the weekend plan, or keep moving?",
         "That part seems to have more juice. Is it?",
         "You lit up a bit there. Want to stay with it?",
-        "More detail showed up around [topic]. Stay there, or move on?",
+        "More detail showed up around the renovation. Stay there, or move on?",
         "Want me to follow this thread?",
       ],
     },
@@ -116,10 +123,10 @@ export const TC056: CardData = {
       tag: "Warm social checks",
       tone: "Warm",
       phrases: [
-        "You seemed more animated when you mentioned [topic]. Want to stay there for a bit?",
-        "You sounded a little brighter on the [topic] part. Want to talk about that, or is work the main thing?",
-        "I noticed you smiled when [topic] came up. Is that a better thread?",
-        "We can keep going here, or go back to [topic] if that's more interesting.",
+        "You seemed more animated when you mentioned the road trip. Want to stay there for a bit?",
+        "You sounded a little brighter on the pottery class part. Want to talk about that, or is work the main thing?",
+        "I noticed you smiled when your sister's visit came up. Is that a better thread?",
+        "We can keep going here, or go back to the garden project if that's more fun.",
         "You had more detail on the climbing trip than on work. Want to stay with that?",
         "That sounds like the part you actually enjoy. Shall we start there?",
       ],
@@ -130,12 +137,12 @@ export const TC056: CardData = {
       tag: "Workplace focus selection",
       tone: "Professional",
       phrases: [
-        "The [topic] part seems to have more substance. Should we focus there?",
-        "You gave more detail on [topic]. Is that where the real issue is?",
-        "I'm hearing more energy around [topic] than [topic B]. Which should we prioritise?",
-        "Would it be useful to pause on [topic], or keep the agenda moving?",
-        "The [topic] thread seems to have more signal than the timeline. Should we spend five minutes there?",
-        "Implementation risk seems to be the more important thread. Should we cover that before budget?",
+        "The training part seems to have more substance. Should we focus there?",
+        "You gave more detail on the roster. Is that where the real issue is?",
+        "I'm hearing more energy around client support than the rollout date. Which should we prioritise?",
+        "Would it be useful to pause on the budget, or keep the agenda moving?",
+        "The onboarding thread seems to have more signal than the timeline. Should we spend five minutes there?",
+        "The rollout snag seems to be the more important thread. Should we cover that before budget?",
       ],
     },
     {
@@ -144,12 +151,12 @@ export const TC056: CardData = {
       tag: "Explicit two-option checks",
       tone: "Direct",
       phrases: [
-        "We can stay with [topic], or I can answer the original question directly. Which is more useful?",
+        "We can stay with the venue choice, or I can answer the original question directly. Which is more useful?",
         "Do you want to go into the people side or the process side? I noticed more energy around the people side.",
         "Which thread is most useful to stay with right now?",
-        "Should we spend two minutes on [topic], or keep moving?",
-        "Is [topic] the part that needs attention, or is it just context?",
-        "We can park [topic] and follow [topic B] for five minutes. Your call.",
+        "Should we spend two minutes on the staffing plan, or keep moving?",
+        "Is the timing gap the part that needs attention, or is it just context?",
+        "We can park the catering and follow the guest list for five minutes. Your call.",
       ],
     },
     {
@@ -158,11 +165,11 @@ export const TC056: CardData = {
       tag: "Text-based calibration",
       tone: "Quick",
       phrases: [
-        "Your last reply had a lot more detail around [topic]. Want to say more about that?",
-        "Seems like [topic] may be the more useful thread. I can follow that if you want.",
+        "Your last reply had a lot more detail around the new house. Want to say more about that?",
+        "Seems like the trip dates may be the more useful thread. I can follow that if you want.",
         "This part seems to have more detail for you. Want me to follow it?",
-        "You came back to [topic] twice. Worth a proper thread?",
-        "Happy to stay on [topic] or answer the original question. Whichever helps.",
+        "You came back to the cafe idea twice. Worth a proper chat?",
+        "Happy to stay on the weekend plan or answer the original question. Whichever helps.",
       ],
     },
     {
@@ -171,10 +178,10 @@ export const TC056: CardData = {
       tag: "Guarded or consent-sensitive contexts",
       tone: "High-stakes",
       phrases: [
-        "I don't want to overread this. Is [topic] the key issue, or should I stay with the original point?",
-        "Only if useful: should we spend two minutes on [topic]?",
+        "I don't want to overread this. Is the job change the key issue, or should I stay with the original point?",
+        "Only if useful: should we spend two minutes on the team shift?",
         "I may be misreading the signal. What would be most useful to focus on?",
-        "No need to go into it if it's private. I noticed [topic] might matter, so I wanted to check.",
+        "No need to go into it if it's private. I noticed your mum's move might matter, so I wanted to check.",
         "We can leave that alone. I only named it because it seemed relevant.",
         "If that's not a topic for now, we can move on.",
         "Only if useful. We can skip this entirely.",
@@ -200,7 +207,7 @@ export const TC056: CardData = {
       condition: "A topic clearly lifted in energy, detail, or specificity",
       action: "Name the signal softly and offer a choice",
       phrase:
-        "I noticed more detail around [topic]. Worth staying with, or should we move on?",
+        "I noticed more detail around the new role. Worth staying with, or should we move on?",
     },
     {
       condition:
@@ -222,7 +229,7 @@ export const TC056: CardData = {
     {
       condition: "They correct you",
       action: "Thank them and follow the correction, not your read",
-      phrase: "Thanks, so the real thread is [topic B]. Let's go there.",
+      phrase: "Thanks, so the real thread is the timing. Let's go there.",
     },
     {
       condition: "They contract, or the topic matters but the timing is wrong",
@@ -260,7 +267,7 @@ export const TC056: CardData = {
       situation: "Client conversation",
       move: "Follow the thread they expand on, but never use the signal to pressure a buying decision.",
       phrase:
-        "Implementation risk seems to be the more important thread. Should we cover that before budget?",
+        "The rollout snag seems to be the more important thread. Should we cover that before budget?",
     },
     {
       situation: "Mentoring or coaching",
@@ -278,7 +285,7 @@ export const TC056: CardData = {
       situation: "High-power-difference setting",
       move: "Add extra consent so the check can be declined at no cost.",
       phrase:
-        "Only if useful. We can skip this. Is [topic] worth a couple of minutes?",
+        "Only if useful, we can skip this. Is the training side worth a couple of minutes?",
     },
   ],
   calibration: {
@@ -315,7 +322,7 @@ export const TC056: CardData = {
     {
       day: "Day 3",
       title: "Soft-check reps",
-      task: 'Write five versions of "I noticed more [signal] around [topic]. Is that the useful thread?", each one softer and less certain than the last.',
+      task: 'Write five softer, less certain checks based on real topics from your week, e.g. "You gave a lot more detail on the move. Is that the useful thread?"',
     },
     {
       day: "Day 4",
@@ -335,7 +342,7 @@ export const TC056: CardData = {
     {
       day: "Day 7",
       title: "Compare and choose",
-      task: 'In a conversation with two live threads, name both and hand over the choice ("I\'m seeing [A] and [B]. Which is more useful?") then follow their answer, not your preference.',
+      task: 'In a conversation with two live threads, name both and hand over the choice ("I\'m hearing more around the venue than the menu. Which is more useful?") then follow their answer, not your preference.',
     },
   ],
   checklist: [
@@ -395,9 +402,9 @@ export const TC056: CardData = {
   fieldTip: {
     headline: "Give the steering wheel back.",
     body: "Do not claim ownership of someone's preference. One version takes it. The other hands it back. The field rhythm is simple: notice the spark, name it softly, offer a choice, follow the answer.",
-    example: 'Smallest usable move: "More energy on [topic]?"',
-    dont: "You want to talk about X.",
-    do: "X seemed to have more energy. Stay there, or move on?",
+    example: 'Smallest usable move: "More energy on the trip?"',
+    dont: "You obviously want to talk about the move.",
+    do: "The move seemed to have more energy. Stay there, or move on?",
   },
   method: [
     {
@@ -418,7 +425,7 @@ export const TC056: CardData = {
         { label: "Overclaimed", text: "You obviously care about this most." },
         {
           label: "Tentative",
-          text: "I may be misreading it, but [topic] seemed to have more life.",
+          text: "I may be misreading it, but the new house seemed to have more life.",
         },
       ],
     },
@@ -429,11 +436,11 @@ export const TC056: CardData = {
       examples: [
         {
           label: "Clean version",
-          text: "I noticed you had more to say when we got to [topic]. Is that the useful thread to stay with, or should we keep moving?",
+          text: "I noticed you had more to say when we got to the climbing trip. Is that the useful thread to stay with, or should we keep moving?",
         },
         {
           label: "Shorter version",
-          text: "Is [topic] the more interesting thread here?",
+          text: "Is the design side the more interesting thread here?",
         },
       ],
     },
@@ -446,6 +453,26 @@ export const TC056: CardData = {
       step: "6",
       title: "Bookmark only with permission",
       body: "If the topic matters but the timing is wrong, ask whether it should be saved for later rather than pressing on now. A consented bookmark keeps the thread alive without cornering anyone.",
+    },
+  ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "Casual chat or an early read where you want zero pressure",
+      phrase: "You lit up a bit there. Want to stay with it?",
+    },
+    {
+      depth: "Medium",
+      useWhen: "Two threads are live in a catch-up or work chat",
+      phrase:
+        "You sounded brighter talking about the pottery class. Want to stay on that, or stick with the work stuff?",
+    },
+    {
+      depth: "Deep",
+      useWhen:
+        "A sensitive or personal topic flickers past and consent matters",
+      phrase:
+        "No need to go into it if you'd rather not, though it sounded like the move mattered. Worth staying with, or move on?",
     },
   ],
   liveThreadClues: [
@@ -479,7 +506,8 @@ export const TC056: CardData = {
     {
       mistake: "Asking too many diagnostic questions",
       soundsLike: "Why that? And why then? And how did that feel?",
-      better: "One check is enough: is [topic] the useful thread here?",
+      better:
+        "One check is enough: is the roster shift the useful thread here?",
     },
     {
       mistake: "Naming private material too bluntly",

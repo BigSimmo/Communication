@@ -57,7 +57,11 @@ export const TC096: CardData = {
   id: "TC096",
   sources: [
     {
-      label: "Gable et al. 2004, capitalisation (JPSP)",
+      label: "Gable et al. (2004), What do you do when things go right? (JPSP)",
+      url: "https://doi.org/10.1037/0022-3514.87.2.228",
+    },
+    {
+      label: "Gable et al. (2004), PubMed record",
       url: "https://pubmed.ncbi.nlm.nih.gov/15301629/",
     },
   ],
@@ -78,7 +82,8 @@ export const TC096: CardData = {
       "That's worth enjoying. Want to tell me the headline version, or should we just mark it and keep moving?",
       "Good news. Glad that came through.",
     ],
-    minimumViableMove: "That's worth enjoying. What was the best part?",
+    minimumViableMove:
+      "Savour their good news gently with one warm follow-up that lets them enjoy the win.",
     impact: "Medium",
     difficulty: "Easy-Medium",
     misuse:
@@ -213,7 +218,7 @@ export const TC096: CardData = {
     {
       condition: "No positive event was actually shared",
       action:
-        "Don't force it. Listen, validate, or ask a normal question instead.",
+        "Don't force it. Listen, acknowledge, or ask a normal question instead.",
       phrase: "",
     },
     {
@@ -264,7 +269,7 @@ export const TC096: CardData = {
       situation: "A colleague solves a hard problem",
       move: "Name the specific difficulty, then ask what moved it.",
       phrase:
-        "Strong result, especially given the messy handoffs. What made it finally move?",
+        "Strong result, especially given the messy lead-up. What made it finally move?",
     },
     {
       situation: "A partner shares relief",
@@ -534,7 +539,7 @@ export const TC096: CardData = {
       better: '"You seem quietly pleased. That\'s allowed too."',
     },
     {
-      mistake: "Premature optimisation",
+      mistake: "Rushing straight to next steps",
       soundsLike: '"Great, so what\'s the next step?"',
       better: '"Before we move on, what shouldn\'t get lost about this?"',
     },
@@ -593,7 +598,8 @@ export const TC096: CardData = {
       sequence: "TC096 Capitalisation extension, then TC021 Autonomy release",
       example: [
         "Extend once, then hand control of the celebration back to them.",
-        '"What was the best part? ... No need to go into it if you\'re already moving on."',
+        '"What was the best part?"',
+        '"No need to go into it if you\'re already moving on."',
       ],
     },
   ],
@@ -622,6 +628,11 @@ export const TC096: CardData = {
       id: "TC054",
       reason:
         'TC054 bonds through a real, shared similarity. TC096 keeps the focus on their win. If "same here" serves their moment, chain briefly. If it shifts focus to you, stay with TC096.',
+    },
+    {
+      id: "TC099",
+      reason:
+        "TC099 offers a grounded compliment aimed at their specific action or judgement, while TC096 lets them savour and expand on the event itself.",
     },
   ],
 };

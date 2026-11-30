@@ -55,8 +55,15 @@ export const TC060: CardData = {
     },
   ],
   id: "TC060",
+  sources: [
+    {
+      label:
+        "Bradbury & Fincham (1990), Attributions in marriage: Review and critique (Psychol Bull)",
+      url: "https://doi.org/10.1037/0033-2909.107.1.3",
+    },
+  ],
   whyItWorks:
-    "Positive assumption means starting from a respectful, benign reading of an ambiguous action before you ask, correct or disagree. Placed just before a question, correction, request or boundary, it quietly signals that you are not starting from the worst interpretation of them. It works because people explain far more honestly when they do not feel attacked before the facts are understood, so accountability stays possible without starting from blame.",
+    "Positive assumption means starting from a respectful, benign reading of an ambiguous action before you ask, correct or disagree. Placed just before a question, correction, request or boundary, it quietly signals that you are not starting from the worst interpretation of them. Attribution research shows benign attributions protect relationship warmth and lower defensiveness so people explain more honestly, though positive assumption should never excuse repeated boundary breaches or real harm.",
   whatItIsNot: [
     "Not blind optimism, forced trust, conflict avoidance, or fake praise. It does not pretend the behaviour is fine.",
     'Not a way to excuse harm: "You obviously meant well, so there\'s no problem."',
@@ -67,13 +74,13 @@ export const TC060: CardData = {
   overview: {
     coreFormula: [
       "Assume a reasonable reason + name the observable issue + invite correction or a next step.",
-      "I'm assuming [reasonable reason / good intent / constraint], and I noticed [observable issue]. Can we [check / decide / repair / agree a next step]?",
-      "I may be wrong, but I'm reading this as [benign interpretation], not [negative interpretation]. Is that right?",
-      "My guess is [charitable reason]. If that's off, correct me. What happened?",
-      "Minimum viable: \"I'm assuming there's a reasonable reason. Can you walk me through it?\"",
+      "\"I'm assuming something came up this week, and I noticed the file hasn't landed yet. Can we agree a new time?\"",
+      '"I may be wrong, but I\'m reading this as brief rather than sharp. Is that right?"',
+      '"My guess is things got busy on your end. If that\'s off, correct me. What happened?"',
+      '"I figured something came up, everything okay?"',
     ],
     minimumViableMove:
-      "Notice the ambiguity, choose the most plausible benign reading, say it in one light sentence, ask for the missing context, then respond to the facts: \"I'm assuming there's a reasonable reason. Can you walk me through it?\"",
+      'Notice the ambiguity, pick the most plausible benign reading, say it in one light sentence, ask for the missing context, then respond to the facts: "I figured something came up, everything okay?"',
     impact: "High",
     difficulty: "Medium",
     misuse:
@@ -220,7 +227,7 @@ export const TC060: CardData = {
     },
     {
       condition: "Is someone voicing a concern?",
-      action: "Validate the concern before assuming intent.",
+      action: "Acknowledge the concern before assuming intent.",
       phrase:
         "That worry makes sense. Let me make sure I understand it before we move on.",
     },
@@ -261,7 +268,7 @@ export const TC060: CardData = {
   scenarios: [
     {
       situation: "Missed deadline",
-      move: "Assume bandwidth or constraint, then reset the next action.",
+      move: "Assume a busy week or constraint, then reset the next action.",
       phrase:
         "I'm assuming this slipped because the week got crowded, not because it stopped mattering. What's the realistic reset?",
     },
@@ -452,7 +459,28 @@ export const TC060: CardData = {
     {
       step: "6",
       title: "Move to a next step",
-      body: "Move quickly into a clean request, validation without agreement, a summary check, or repair. Long reassurance after the assumption sounds like nervousness or manipulation.",
+      body: "Move quickly into a clean request, validation without agreement (TC005), a summary check, or repair. Long reassurance after the assumption sounds like nervousness or manipulation.",
+    },
+  ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "Small everyday slip like a late reply or terse text",
+      phrase: "I figured something came up, everything okay?",
+    },
+    {
+      depth: "Medium",
+      useWhen:
+        "A missed commitment or friction needs both goodwill and a reset",
+      phrase:
+        "I'm assuming this got crowded out by a busy week rather than dropped. Can we lock in a new date?",
+    },
+    {
+      depth: "Deep",
+      useWhen:
+        "Higher tension where you want to check motive without excusing impact",
+      phrase:
+        "I don't think you meant this to land badly, and the delay still put us behind. Walk me through what happened on your side?",
     },
   ],
   liveThreadClues: [

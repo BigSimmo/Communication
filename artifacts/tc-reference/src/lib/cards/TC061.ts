@@ -55,6 +55,16 @@ export const TC061: CardData = {
     },
   ],
   id: "TC061",
+  sources: [
+    {
+      label: "Itzchakov et al. (2018), The Listener Sets the Tone (PSPB)",
+      url: "https://doi.org/10.1177/0146167217747874",
+    },
+    {
+      label: "Clark & Brennan (1991), Grounding in communication (APA)",
+      url: "https://doi.org/10.1037/10096-006",
+    },
+  ],
   whyItWorks:
     "Tone reflection names the emotional colour or stance carried inside someone's message (guarded hope, quiet disappointment, relief, irritation, pride, caution, strain) and then checks it gently, as a possible read rather than a verdict. It works because it mirrors how something is being held emotionally, not just the facts, so the other person feels you have heard the human signal inside the content. Because the read is tentative and correctable, they stay free to say \"No, it's more like...\", which surfaces misunderstandings early and softens hard conversations before the content is debated.",
   whatItIsNot: [
@@ -67,13 +77,13 @@ export const TC061: CardData = {
   overview: {
     coreFormula: [
       "Notice the tone signal, name it softly, attach it to the topic, check the read, follow the correction.",
-      '"I might be hearing [tone] around [topic]. Is that close?"',
-      "\"I could be wrong, but there's a [tone] quality in how you're talking about [topic]. Am I reading that fairly?\"",
+      '"I might be picking up some caution around the timeline. Is that close?"',
+      '"I could be wrong, though you sound a bit guarded about the move. Am I reading that fairly?"',
       '"There\'s a tired quality in how you talk about the launch, like you got it done, but it took more out of you than people realised. Is that close?"',
       'Reflect the signal, not the identity: "I\'m hearing some caution around this," not "You\'re a cautious person."',
     ],
     minimumViableMove:
-      "I might be hearing a bit of [tone] in that. Is that right?",
+      "Check the tone you heard gently in one line and let them correct your read.",
     impact: "Medium",
     difficulty: "Medium",
     misuse:
@@ -157,7 +167,7 @@ export const TC061: CardData = {
         "Is this a firm no, or a not-yet?",
         "Tell me if I've read the tone of this wrong.",
         "I'd rather ask than assume the tone. Which is closer?",
-        "Short version: are we frustrated, or just clarifying?",
+        "Are we frustrated here, or just trying to sort out the details?",
       ],
     },
     {
@@ -169,7 +179,7 @@ export const TC061: CardData = {
         "Before we decide, I want to check the tone: are you worried, frustrated, or mainly needing clarity?",
         "I'm hearing urgency, but not panic. Is that the right read?",
         "This sounds tense and important. I don't want to rush past that.",
-        "I might be hearing that this landed as dismissive. If that's right, I want to understand it before I respond.",
+        "It sounded like that landed as dismissive. If that's right, I want to understand it before I respond.",
         "The tone I hear isn't just upset. It's wanting reassurance this will be taken seriously.",
         "I'm hearing frustration around how it was handled, not just the decision itself.",
         "This sounds hard to feel optimistic about right now.",
@@ -241,7 +251,7 @@ export const TC061: CardData = {
     {
       weak: "So you're angry with me.",
       better: "I'm wondering whether this landed badly.",
-      best: "I'm hearing that this may have landed as dismissive. If that's right, I want to understand it before I respond.",
+      best: "It sounded like that landed as dismissive. If that's right, I want to understand it before I respond.",
     },
   ],
   scenarios: [
@@ -389,7 +399,7 @@ export const TC061: CardData = {
     headline: "Use a tone word like a sticky note, not a label maker.",
     body: 'A sticky note says, "This might be what I\'m hearing. Move it if it\'s wrong." A label maker says, "This is what you are." Tone reflection works when it is light enough to correct and specific enough to be useful.',
     example:
-      "I might be hearing [tone] around [topic]. Is that close, or would you put it differently?",
+      "You sounded a bit hesitant just then around the new roster, did something feel off?",
     dont: "You sound bitter.",
     do: "I might be hearing some disappointment around this. Is that close?",
   },

@@ -55,6 +55,18 @@ export const TC087: CardData = {
     },
   ],
   id: "TC087",
+  sources: [
+    {
+      label:
+        "Pasupathi (2001), Social construction of the personal past (Psychol Bull)",
+      url: "https://doi.org/10.1037/0033-2909.127.5.651",
+    },
+    {
+      label:
+        "Bavelas, Coates & Johnson (2000), Listeners as co-narrators (JPSP)",
+      url: "https://doi.org/10.1037/0022-3514.79.6.941",
+    },
+  ],
   whyItWorks:
     'A story invitation asks someone to share the human sequence behind a statement, decision, change or reaction (the lead-up, turning point, obstacle or lesson) rather than interrogating the facts. When a person hints there is more behind what they said ("I left that role", "That year changed a lot"), notice the cue, offer one low-pressure invitation, then let them choose how much to tell. People rarely give their full context on the first pass, and they trust a listener who can hold the whole sequence instead of reacting only to the conclusion. Curiosity that protects autonomy earns far more openness than pressure.',
   whatItIsNot: [
@@ -561,7 +573,7 @@ export const TC087: CardData = {
       sequence:
         "Premature-advice restraint, story invitation, then permission-based advice",
       example: [
-        '"Before I jump in with ideas -"',
+        '"Before I jump in with ideas,"',
         '"what led up to this from your side?"',
         '"Given all that, do you want a suggestion or just a sounding board?"',
       ],

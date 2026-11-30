@@ -55,6 +55,18 @@ export const TC098: CardData = {
     },
   ],
   id: "TC098",
+  sources: [
+    {
+      label:
+        "Lieberman et al. (2007), Putting feelings into words: Affect labeling disrupts amygdala activity (Psychol Sci)",
+      url: "https://doi.org/10.1111/j.1467-9280.2007.01916.x",
+    },
+    {
+      label:
+        "Shenk & Fruzzetti (2011), Impact of validating and invalidating responses on emotional reactivity (J Soc Clin Psychol)",
+      url: "https://doi.org/10.1521/jscp.2011.30.2.163",
+    },
+  ],
   whyItWorks:
     "Emotion before facts means acknowledging the emotional impact of what someone is saying before you explain, correct, analyse, defend or move into details. It is a response-ordering technique: when people are upset, facts land better once the feeling has been met. You are not abandoning accuracy, only sequencing it so it does not sound like dismissal, and often one short, sincere sentence is enough. It matters most when the facts are true but badly timed, because a true fact delivered too early can sound like a refusal to care.",
   whatItIsNot: [
@@ -68,15 +80,15 @@ export const TC098: CardData = {
   ],
   overview: {
     coreFormula: [
-      "Feeling signal, brief validation, permission or bridge, then facts, details or next step.",
+      "Feeling signal, brief acknowledgement, permission or bridge, then facts, details or next step.",
       'Feeling signal: name the emotional weight without overclaiming, "That sounds frustrating."',
-      'Brief validation: show why it makes sense from their side, "I can see why it landed that way."',
-      'Bridge: signal the turn, "The piece I want to check is..." (never "but" first).',
+      'Brief acknowledgement: show why it makes sense from their side, "I can see why it landed that way."',
+      'Bridge: signal the turn, "The piece I want to check is when the message landed" (never "but" first).',
       "Facts: give the accurate information, correction or next step without erasing the emotion.",
-      'Compact: "That sounds [feeling]. I want to acknowledge that first. The factual piece is [fact]."',
+      '"That sounds heavy. I want to acknowledge that first. The factual detail is the email went out at three."',
     ],
     minimumViableMove:
-      'Start with one short emotion-first sentence before any explanation: "That sounds really frustrating. The detail I want to check is..."',
+      'Start with one short emotion-first sentence before any explanation: "That sounds really frustrating. The detail I want to check is when it arrived."',
     impact: "High",
     difficulty: "Medium",
     misuse:
@@ -114,7 +126,7 @@ export const TC098: CardData = {
         "I can see why that landed badly.",
         "That's a lot to take in.",
         "I hear you.",
-        "That sounds rough. The fact piece is...",
+        "That sounds rough. Here's what actually happened on our side.",
       ],
     },
     {
@@ -142,8 +154,8 @@ export const TC098: CardData = {
         "It makes sense that people are worried. I'll speak to that first, then walk through the plan.",
         "That result was disappointing. Let's name that first, then look at what the data tells us.",
         "I hear the pressure. Let's acknowledge the load first, then sort what has to move.",
-        "I get why that would land badly. The factual piece I should add is...",
-        "That's a poor experience to have. I won't minimise it. The next practical step is...",
+        "I get why that would land badly. The factual detail I should add is when the message went out.",
+        "That's a poor experience to have. I won't minimise it. The next practical step is checking the log together.",
       ],
     },
     {
@@ -152,12 +164,12 @@ export const TC098: CardData = {
       tag: "Clarify or correct without dismissing",
       tone: "Direct",
       phrases: [
-        "The feeling makes sense from what you saw. The fact I need to correct is...",
-        "I want to stay with the feeling and also get the facts right.",
+        "The feeling makes sense from what you saw. The fact I need to correct is the send time.",
+        "I want to acknowledge the feeling and also get the facts right.",
         "Can we separate the impact from the sequence for a moment?",
-        "One detail that may change the picture is...",
-        "The detail I want to check is...",
-        "I can see why that felt alarming. The fact I need to correct is...",
+        "One detail that may change the picture is when the change was logged.",
+        "The detail I want to check is when the message arrived.",
+        "I can see why that felt alarming. The fact I need to correct is that nothing was deleted.",
         "I can see that landed badly. I want to address that before explaining my intent.",
       ],
     },
@@ -231,7 +243,7 @@ export const TC098: CardData = {
       condition: "Do you need to correct or clarify facts?",
       action:
         'Bridge after the acknowledgement. Never lead the bridge with "but."',
-      phrase: "The detail I want to check is...",
+      phrase: "The detail I want to check is when the message arrived.",
     },
     {
       condition: "Did they settle or confirm?",
@@ -258,7 +270,8 @@ export const TC098: CardData = {
     },
     {
       weak: 'They say "Your team wasted my time." You: "Actually, our records show we replied within policy."',
-      better: '"I\'m sorry it felt like a waste of time. Our records show..."',
+      better:
+        "\"I'm sorry it felt like a waste of time. Here's what our records show about the timing.\"",
       best: "\"That's a frustrating experience, and I wouldn't want to feel bounced around either. I'll address the impact first, then check the record so we solve it accurately.\"",
     },
     {
@@ -282,9 +295,9 @@ export const TC098: CardData = {
     },
     {
       situation: "You need to correct misinformation",
-      move: "Validate the feeling, then separate the fact.",
+      move: "Acknowledge the feeling, then separate the fact.",
       phrase:
-        "I can see why that felt alarming. The fact I need to correct is...",
+        "I can see why that felt alarming. The fact I need to correct is that nothing was deleted.",
     },
     {
       situation: "You are receiving criticism",
@@ -407,7 +420,7 @@ export const TC098: CardData = {
   },
   fieldTip: {
     headline: "Put one human sentence before the factual one.",
-    body: 'If you can do nothing else, do that. A reliable default is: "That sounds [emotion or impact]. The detail I want to check is [fact]." Emotion-first is not fact-last. The goal isn\'t to bury reality but to make it easier to hear.',
+    body: 'If you can do nothing else, do that. A reliable default is: "That sounds really frustrating. The detail I want to check is when the email went out." Emotion-first is not fact-last. The goal isn\'t to bury reality but to make it easier to hear.',
     example:
       '"That sounds really stressful. The one detail I want to check is when the email actually went out."',
     dont: "Don't confuse emotion-first with fact-last, or let the acknowledgement become an excuse to avoid the facts.",
@@ -454,7 +467,7 @@ export const TC098: CardData = {
       examples: [
         {
           label: "Separate them",
-          text: '"The feeling makes sense from what you saw. The fact I need to check is..."',
+          text: '"The feeling makes sense from what you saw. The fact I need to check is when it went out."',
         },
       ],
     },
@@ -479,6 +492,28 @@ export const TC098: CardData = {
           text: '"I jumped to the facts too fast. Let me back up."',
         },
       ],
+    },
+  ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen:
+        "Minor frustration or early venting where facts still need to move quickly",
+      phrase: "That sounds rough. Here's what actually happened on our side.",
+    },
+    {
+      depth: "Medium",
+      useWhen:
+        "Visible disappointment, unfairness, or misunderstanding around details",
+      phrase:
+        "I can see that landed badly. I want to address that before explaining my intent.",
+    },
+    {
+      depth: "Deep",
+      useWhen:
+        "High emotional activation or a serious complaint before any repair or fact-check",
+      phrase:
+        "You're right to be annoyed. That was my miss, and here's what I'll do.",
     },
   ],
   liveThreadClues: [
@@ -557,7 +592,7 @@ export const TC098: CardData = {
       example: [
         "When someone is activated and the story is a knot.",
         "Pause, acknowledge the emotion before facts, then run a summary check.",
-        '"...(let the silence sit). That sounds like a lot. Let me check I have the sequence right."',
+        '"(Let a second of silence sit.) That sounds like a lot. Let me check I have the sequence right."',
       ],
     },
     {

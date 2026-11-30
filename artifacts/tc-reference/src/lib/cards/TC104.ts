@@ -41,6 +41,11 @@ export const TC104: CardData = {
   ],
   sources: [
     {
+      label:
+        "Carrère & Gottman (1999), Predicting divorce among newlyweds from the first three minutes of a marital conflict discussion (Fam Process)",
+      url: "https://doi.org/10.1111/j.1545-5300.1999.00293.x",
+    },
+    {
       label: "Gottman Institute, How to Fight Smarter: Soften Your Start-Up",
       url: "https://www.gottman.com/blog/softening-startup/",
     },
@@ -50,7 +55,7 @@ export const TC104: CardData = {
     },
   ],
   whyItWorks:
-    'The Gottman Institute\'s research on couples found that how a conflict conversation starts largely predicts how it ends. A harsh start-up ("You always...", "Why don\'t you ever...") is heard as an attack on character, so the other person defends. A soft start-up complains about a situation without blaming the person: say what you feel, about what specific situation, and what you need, phrased as a positive request. It\'s the Gottman antidote to criticism, and it works just as well with flatmates, family and colleagues.',
+    'Carrère and Gottman (1999) found in an observational study of married couples that how the first three minutes of a conflict conversation begin is linked to later relationship outcomes, though the pattern is observational rather than proof that one opening causes every outcome. A harsh start-up ("You always...", "Why don\'t you ever...") is heard as an attack on character, so the other person defends. A soft start-up complains about a situation without blaming the person: say what you feel, about what specific situation, and what you need, phrased as a positive request. It\'s a practical antidote to criticism, and it works just as well with flatmates, family and colleagues.',
   whatItIsNot: [
     "Not hiding the complaint. You still raise it.",
     'Not "I feel like you never listen", which is still blame in disguise.',
@@ -60,9 +65,9 @@ export const TC104: CardData = {
   ],
   overview: {
     coreFormula: [
-      "I feel... (one emotion word)",
-      "about... (the specific situation, not their character)",
-      "I need... (what you'd like to happen, said positively)",
+      "I feel frustrated (one emotion word)",
+      "about the dishes piling up (the specific situation, not their character)",
+      "I need us to split weeknights evenly (what you'd like to happen, said positively)",
       "Add please and appreciation where you can.",
     ],
     minimumViableMove:
@@ -77,7 +82,7 @@ export const TC104: CardData = {
       "Bringing up a recurring annoyance before it builds.",
       "Any complaint where you want the other person on your side.",
       "Raising a workload or rostering issue with a colleague or manager.",
-      "Bringing up a recurring handover or communication problem in a team.",
+      "Bringing up a recurring chore or communication snag in a team or house.",
     ],
   },
   notFor: [
@@ -113,7 +118,7 @@ export const TC104: CardData = {
         "We've cancelled the last three dinners.",
         "I've done the school run every day this week.",
         "Your phone was out for most of dinner.",
-        "The handover notes were missing on Tuesday and Thursday.",
+        "The front door was left unlocked on Tuesday and Thursday.",
         "The last two meetings ran half an hour over.",
       ],
     },
@@ -153,8 +158,8 @@ export const TC104: CardData = {
         "I'm a bit worried about the deadline. Could we agree on check-ins?",
         "I felt caught off guard in the meeting. Could you give me a heads-up next time?",
         "I'm finding the late changes hard. Could we lock the brief by Wednesday?",
-        "I'm feeling stretched with the extra referrals. Could we look at how they're shared?",
-        "I'm concerned the handovers are getting rushed. Could we try a quick checklist?",
+        "I'm feeling stretched with the extra workload. Could we look at how jobs are shared?",
+        "I'm concerned the weekly updates are getting rushed. Could we try a quick checklist?",
         "I felt a bit sidelined when the plan changed without me. Could you loop me in next time?",
       ],
     },
@@ -224,7 +229,7 @@ export const TC104: CardData = {
       condition: "It's a workplace issue",
       action: "Keep the feeling word mild and the request practical.",
       phrase:
-        "I'm a bit concerned about the handovers. Could we try a short checklist?",
+        "I'm a bit concerned about the weekly updates. Could we try a short checklist?",
     },
   ],
   ladder: [
@@ -275,16 +280,16 @@ export const TC104: CardData = {
         '"I feel judged when my job comes up. I\'d love it if we talked about other things at dinner."',
     },
     {
-      situation: "A colleague keeps leaving handover notes incomplete",
+      situation: "A colleague keeps leaving project notes incomplete",
       move: "Mild feeling, specific situation, practical request.",
       phrase:
-        '"I\'m a bit concerned about the handover notes. The last two were missing the plan. Could we use the checklist each time?"',
+        '"I\'m a bit concerned about the shared notes. The last two were missing the next steps. Could we use the checklist each time?"',
     },
     {
       situation: "A manager adds work without asking",
       move: "Name the situation and ask for a process, not a confession.",
       phrase:
-        '"I\'m feeling stretched since the new referrals came in. Could we look at priorities together on Monday?"',
+        '"I\'m feeling stretched since the extra jobs came in. Could we look at priorities together on Monday?"',
     },
   ],
   calibration: {
@@ -496,9 +501,9 @@ export const TC104: CardData = {
     },
     {
       mistake: "A question that's really an accusation",
-      soundsLike: '"Why didn\'t you do the handover properly?"',
+      soundsLike: '"Why didn\'t you do the notes properly?"',
       better:
-        '"I\'m concerned the handover missed the plan. Could we use the checklist?"',
+        '"I\'m concerned the shared notes missed the next steps. Could we use the checklist?"',
     },
     {
       mistake: "Feeling words that are really judgements",
@@ -508,7 +513,7 @@ export const TC104: CardData = {
     {
       mistake: "Burying the request",
       soundsLike: "Describing the problem and stopping there.",
-      better: 'End with what you\'d like: "Could we...?"',
+      better: 'End with what you\'d like, e.g. "Could we swap Tuesdays?"',
     },
   ],
   recoveryPhrases: [
@@ -542,7 +547,7 @@ export const TC104: CardData = {
       label: "Soft start-up, then clean request",
       sequence: "Make the need specific enough to say yes to.",
       example: [
-        '"I\'m feeling stretched with the referrals."',
+        '"I\'m feeling stretched with the extra jobs."',
         '"Could we share them between the three of us from Monday?"',
       ],
     },
