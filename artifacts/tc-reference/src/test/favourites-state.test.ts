@@ -1,6 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import {
   loadFavouritesState,
+  migrateFavouritesState,
   saveFavouritesState,
   toggleFavouriteCard,
   toggleFavouritePhrase,
@@ -165,6 +166,43 @@ describe("loadFavouritesState", () => {
         JSON.stringify({ cardIds: [], phrases: [lone] }),
       );
       expect(loadFavouritesState().phrases).toEqual([lone]);
+    });
+
+    it("merges saved copies that end up as the same line", () => {
+      const map = {
+        TC900: { "Old one.": "New line.", "Old two.": "New line." },
+      };
+      const state: FavouritesState = {
+        cardIds: [],
+        phrases: [
+          phrase("TC900", "Old one."),
+          phrase("TC900", "Old two."),
+          phrase("TC900", "New line."),
+          phrase("TC901", "New line."),
+        ],
+      };
+      expect(migrateFavouritesState(state, map).phrases).toEqual([
+        phrase("TC900", "New line."),
+        phrase("TC901", "New line."),
+      ]);
+    });
+
+    it("returns the same state object when nothing changes", () => {
+      const state: FavouritesState = {
+        cardIds: ["TC001"],
+        phrases: [phrase("TC001", "Already clean.")],
+      };
+      expect(migrateFavouritesState(state, { TC001: { Other: "x" } })).toBe(
+        state,
+      );
+    });
+
+    it("ignores inherited keys when looking up rewordings", () => {
+      const state: FavouritesState = {
+        cardIds: [],
+        phrases: [phrase("constructor", "toString")],
+      };
+      expect(migrateFavouritesState(state, {})).toBe(state);
     });
   });
 

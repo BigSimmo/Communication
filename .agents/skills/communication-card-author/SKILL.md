@@ -65,7 +65,7 @@ Each card has a light entry in `artifacts/tc-reference/src/lib/data.ts` so the L
 
 People save phrases as card id plus exact text, so rewording a saveable line (phrase bank, `ladder[].best`, `scenarios[].phrase`, `recoveryPhrases`) would silently drop their saved copy.
 
-1. Map the old text to the new text in `artifacts/tc-reference/src/lib/rephrased-phrases.ts`. Key it by the old text after one full wrap of quotes is stripped. The app loads this map lazily, after first paint and only for people who have saved phrases.
+1. Map the old text to the new text in `artifacts/tc-reference/src/lib/rephrased-phrases.ts`. The saved-phrase guard hashes each key exactly as written, so normally the key is the old text verbatim. The one exception is an old line wrapped in a full pair of quotes: the app strips that wrap before looking the key up, so key it without the outer quotes and also add the guard's printed hash for the quoted original to `retired`. The app loads this map lazily, after first paint and only for people who have saved phrases.
 2. If a line is removed with no replacement, add the hash printed by the guard to `retired` in `artifacts/tc-reference/src/test/fixtures/saved-phrase-snapshot.json`.
 3. Refresh the snapshot once nothing is unaccounted for:
 

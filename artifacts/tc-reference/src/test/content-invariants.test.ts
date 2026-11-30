@@ -48,10 +48,12 @@ function positiveSpokenLines(card: CardData): string[] {
     ...card.phraseBank.flatMap((g) => g.phrases).filter(isSpeakablePhrase),
     ...card.ladder.map((l) => l.best),
     ...card.scenarios.map((s) => s.phrase),
+    ...card.decisionTree.map((d) => d.phrase),
     ...card.example.with,
     ...(card.recoveryPhrases ?? []),
     ...(card.bestRecoveryLine ? [card.bestRecoveryLine] : []),
     ...(card.depthDial ?? []).map((d) => d.phrase),
+    ...(card.chains ?? []).flatMap((c) => c.example),
   ];
 }
 

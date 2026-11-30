@@ -42,7 +42,43 @@ function normalisePhraseText(
   // Strip a single full wrap of double or single quotes
   if (t.length > 1 && t.startsWith('"') && t.endsWith('"')) t = t.slice(1, -1);
   if (t.length > 1 && t.startsWith("'") && t.endsWith("'")) t = t.slice(1, -1);
-  return rephrased[cardId]?.[t] ?? t;
+  // Card ids and texts come from storage, so only own keys count (never
+  // inherited ones such as "constructor").
+  const forCard = Object.hasOwn(rephrased, cardId)
+    ? rephrased[cardId]
+    : undefined;
+  return forCard && Object.hasOwn(forCard, t) ? forCard[t] : t;
+}
+
+/**
+ * Normalise every saved phrase and drop repeats of the same (cardId, text):
+ * two old wordings can map to one new line, and a line saved while the map
+ * was loading can already hold the new wording. Keeps the first copy, and
+ * returns the same state object when nothing changes.
+ */
+export function migrateFavouritesState(
+  state: FavouritesState,
+  rephrased: RephrasedMap = NO_REPHRASES,
+): FavouritesState {
+  let changed = false;
+  const seen = new Set<string>();
+  const phrases: FavouritePhrase[] = [];
+  for (const p of state.phrases) {
+    const text = normalisePhraseText(p.cardId, p.text, rephrased);
+    const key = `${p.cardId}\u0000${text}`;
+    if (seen.has(key)) {
+      changed = true;
+      continue;
+    }
+    seen.add(key);
+    if (text === p.text) {
+      phrases.push(p);
+    } else {
+      changed = true;
+      phrases.push({ ...p, text });
+    }
+  }
+  return changed ? { ...state, phrases } : state;
 }
 
 function isFavouritePhrase(value: unknown): value is FavouritePhrase {
@@ -78,19 +114,9 @@ export function loadFavouritesState(
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return DEFAULT;
     const state = sanitiseFavouritesState(safeParseJSON(raw));
-    let changed = false;
-    const phrases = state.phrases.map((p) => {
-      const text = normalisePhraseText(p.cardId, p.text, rephrased);
-      if (text === p.text) return p;
-      changed = true;
-      return { ...p, text };
-    });
-    if (changed) {
-      const next = { ...state, phrases };
-      saveFavouritesState(next);
-      return next;
-    }
-    return state;
+    const next = migrateFavouritesState(state, rephrased);
+    if (next !== state) saveFavouritesState(next);
+    return next;
   } catch {
     return DEFAULT;
   }
