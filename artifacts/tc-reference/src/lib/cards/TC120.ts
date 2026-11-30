@@ -182,35 +182,45 @@ export const TC120: CardData = {
   ],
   decisionTree: [
     {
-      condition: "You are standing chest-to-chest with one person at a social event",
-      action: "Keep your feet angled outward at 45 degrees so a natural open V invites a third person.",
+      condition:
+        "You are standing chest-to-chest with one person at a social event",
+      action:
+        "Keep your feet angled outward at 45 degrees so a natural open V invites a third person.",
       phrase: "Come jump in, we've got room.",
     },
     {
-      condition: "Someone hovers near the edge holding a drink looking for an opening",
-      action: "Step half a pace back, angle your shoulder toward them, catch their eye, and hand them the topic.",
-      phrase: "Hey, join us, we were just debating the best coffee near the office.",
+      condition:
+        "Someone hovers near the edge holding a drink looking for an opening",
+      action:
+        "Step half a pace back, angle your shoulder toward them, catch their eye, and hand them the topic.",
+      phrase:
+        "Hey, join us, we were just debating the best coffee near the office.",
     },
     {
-      condition: "Your current partner is mid-sentence when a newcomer walks up",
-      action: "Open your stance quietly without cutting off the speaker, smile briefly, and bridge once the sentence ends.",
+      condition:
+        "Your current partner is mid-sentence when a newcomer walks up",
+      action:
+        "Open your stance quietly without cutting off the speaker, smile briefly, and bridge once the sentence ends.",
       phrase: "Come grab a spot, we're just wrapping up this point.",
     },
     {
       condition: "A conversation actually needs privacy",
-      action: "Keep your backs toward the busy corner or step into a quiet booth intentionally.",
+      action:
+        "Keep your backs toward the busy corner or step into a quiet booth intentionally.",
       phrase: "Let's grab two minutes in the quiet room for this one.",
     },
   ],
   ladder: [
     {
       weak: "Two colleagues stand chest-to-chest while a newcomer hovers silently two metres away and leaves.",
-      better: "Glances over briefly without stepping back to make physical space.",
+      better:
+        "Glances over briefly without stepping back to make physical space.",
       best: '"Come join us, we were just debating the best coffee near the office."',
     },
     {
       weak: "Turns entire back on current speaker to yell across the room at a friend.",
-      better: "Waves newcomer over, leaving them standing awkwardly behind someone's shoulder.",
+      better:
+        "Waves newcomer over, leaving them standing awkwardly behind someone's shoulder.",
       best: '"Hey, good timing, have you met Priya?"',
     },
     {
@@ -223,7 +233,8 @@ export const TC120: CardData = {
     {
       situation: "Friday drinks when a new team member hovers nearby",
       move: "Take half a step back, turn your outer foot 45 degrees toward them, smile, and hand them a one-line topic.",
-      phrase: "Come join us, we were just debating the best coffee near the office.",
+      phrase:
+        "Come join us, we were just debating the best coffee near the office.",
     },
     {
       situation: "Chatting 1-on-1 in an open networking room",
@@ -238,7 +249,8 @@ export const TC120: CardData = {
     {
       situation: "Notice you've accidentally blocked a doorway or hallway",
       move: "Shuffle the group back two steps toward the wall and wave people through.",
-      phrase: "Sorry, we'd completely boxed the walkway off there. Come on through.",
+      phrase:
+        "Sorry, we'd completely boxed the walkway off there. Come on through.",
     },
     {
       situation: "Adding a newcomer smoothly without breaking the story",
@@ -380,23 +392,29 @@ export const TC120: CardData = {
     {
       depth: "Warm bridge",
       useWhen: "Bringing a newcomer straight into the conversation",
-      phrase: '"Hey Alex, come on in, we were just talking about weekend spots."',
+      phrase:
+        '"Hey Alex, come on in, we were just talking about weekend spots."',
     },
   ],
   commonMistakes: [
     {
       mistake: "Inviting with zero physical space",
-      soundsLike: "Saying 'Join us!' while keeping a tight closed shoulder wall.",
-      better: "Step back half a pace first so there is an actual spot to stand.",
+      soundsLike:
+        "Saying 'Join us!' while keeping a tight closed shoulder wall.",
+      better:
+        "Step back half a pace first so there is an actual spot to stand.",
     },
     {
       mistake: "No topic clue",
-      soundsLike: "Pulling someone in silently so they stand confused for three minutes.",
-      better: "Give a five-word recap of what the group was just talking about.",
+      soundsLike:
+        "Pulling someone in silently so they stand confused for three minutes.",
+      better:
+        "Give a five-word recap of what the group was just talking about.",
     },
     {
       mistake: "Opening a private chat",
-      soundsLike: "Waving someone into a delicate personal or performance talk.",
+      soundsLike:
+        "Waving someone into a delicate personal or performance talk.",
       better: "Take private chats to a quiet corner or room.",
     },
   ],
@@ -423,7 +441,7 @@ export const TC120: CardData = {
       sequence: "Open group stance, then bringing quiet voices in",
       example: [
         '"Come grab a spot, we\'re just comparing notes on the roster."',
-        '"Sam, how\'s Tuesday looking from your side, no stress if you haven\'t checked yet?"',
+        "\"Sam, how's Tuesday looking from your side, no stress if you haven't checked yet?\"",
       ],
     },
   ],

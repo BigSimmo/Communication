@@ -67,7 +67,7 @@ export const TC119: CardData = {
   overview: {
     coreFormula: [
       "Bring hands out of pockets or behind your back + gesture lightly in the mid-torso zone when counting, comparing, or showing scale + let hands rest quietly when finished.",
-      'Contrast: "So on one hand it\'s great, on the other it\'s a lot of travel."',
+      "Contrast: \"So on one hand it's great, on the other it's a lot of travel.\"",
       'Steps: "Step one is sorting access, step two is testing."',
       'Repair: "Talking with my hands here, nearly knocked my mug over."',
     ],
@@ -189,23 +189,28 @@ export const TC119: CardData = {
   ],
   decisionTree: [
     {
-      condition: "You realise your hands are shoved in pockets or gripped behind your back",
-      action: "Bring one or both hands out naturally while illustrating your next contrast or count.",
+      condition:
+        "You realise your hands are shoved in pockets or gripped behind your back",
+      action:
+        "Bring one or both hands out naturally while illustrating your next contrast or count.",
       phrase: "We have two main options on the table.",
     },
     {
       condition: "You are on a video call and gesturing below the camera frame",
-      action: "Sit back slightly or lift hands naturally near chest height so movements don't look like hidden fidgeting.",
+      action:
+        "Sit back slightly or lift hands naturally near chest height so movements don't look like hidden fidgeting.",
       phrase: "Step one is sorting access, step two is testing.",
     },
     {
-      condition: "You finish making your point and the other person starts talking",
+      condition:
+        "You finish making your point and the other person starts talking",
       action: "Let your hands drop easily to rest on the table or lap (TC114).",
       phrase: "What's your take on those two?",
     },
     {
       condition: "An enthusiastic gesture nearly clips a glass or napkin",
-      action: "Smile lightly, move the cup an inch aside, and carry straight on.",
+      action:
+        "Smile lightly, move the cup an inch aside, and carry straight on.",
       phrase: "Talking with my hands here, nearly knocked my mug over.",
     },
   ],
@@ -315,7 +320,7 @@ export const TC119: CardData = {
       "Why it's weak: hiding hands stiffens your whole delivery and forces the listener to picture layout purely from words.",
     ],
     with: [
-      '(Hands free at waist level, gesturing naturally left and right to separate the two spaces, then letting hands drop when finished.)',
+      "(Hands free at waist level, gesturing naturally left and right to separate the two spaces, then letting hands drop when finished.)",
       'You: "Step one is sorting access, step two is testing. Here\'s where the two timelines split."',
       'Colleague: "Got it, that makes way more sense."',
       "Why this works: simple, uncluttered gestures show structure visually, boosting comprehension with zero extra words.",
@@ -341,7 +346,7 @@ export const TC119: CardData = {
     headline: "Gesture on meaning, rest on silence.",
     body: "Keep hands out of pockets and let them illustrate real counts, sizes, and contrasts in the mid-torso zone. As soon as you finish speaking, let them rest quietly.",
     example:
-      '"On one hand it\'s great, on the other it\'s a lot of travel." (hands naturally separate the two options, then rest)',
+      "\"On one hand it's great, on the other it's a lot of travel.\" (hands naturally separate the two options, then rest)",
     dont: "Don't point fingers at faces or memorise politician poses.",
     do: "Let natural hand movement reinforce structure, then return to calm stillness.",
   },
@@ -392,7 +397,8 @@ export const TC119: CardData = {
     {
       mistake: "Memorised 'steeple' poses",
       soundsLike: "Fingertips pressed together like a cartoon villain.",
-      better: "Keep fingers relaxed and only gesture when illustrating a point.",
+      better:
+        "Keep fingers relaxed and only gesture when illustrating a point.",
     },
     {
       mistake: "Finger pointing",
@@ -412,12 +418,12 @@ export const TC119: CardData = {
     "Getting animated about traffic again, let me slow down.",
     "Hard to explain without a whiteboard, here's the simple version.",
   ],
-  bestRecoveryLine:
-    "Talking with my hands here, nearly knocked my mug over.",
+  bestRecoveryLine: "Talking with my hands here, nearly knocked my mug over.",
   chains: [
     {
       label: "Clear explanation",
-      sequence: "Natural open gestures, plain-English translation, then vocal pace and contrast",
+      sequence:
+        "Natural open gestures, plain-English translation, then vocal pace and contrast",
       example: [
         '"We have two main options on the table."',
         '"Step one is sorting access, step two is testing."',
@@ -425,7 +431,8 @@ export const TC119: CardData = {
     },
     {
       label: "Speak then listen",
-      sequence: "Natural open gestures, downward inflection, then calm stillness",
+      sequence:
+        "Natural open gestures, downward inflection, then calm stillness",
       example: [
         '"Let\'s keep those two decisions separate."',
         '"What\'s your read on the first one?"',

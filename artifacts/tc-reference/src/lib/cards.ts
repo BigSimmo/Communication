@@ -110,6 +110,56 @@ import { TC106 } from "./cards/TC106";
 import { TC107 } from "./cards/TC107";
 import { TC108 } from "./cards/TC108";
 import { TC109 } from "./cards/TC109";
+import { TC110 } from "./cards/TC110";
+import { TC111 } from "./cards/TC111";
+import { TC112 } from "./cards/TC112";
+import { TC113 } from "./cards/TC113";
+import { TC114 } from "./cards/TC114";
+import { TC115 } from "./cards/TC115";
+import { TC116 } from "./cards/TC116";
+import { TC117 } from "./cards/TC117";
+import { TC118 } from "./cards/TC118";
+import { TC119 } from "./cards/TC119";
+import { TC120 } from "./cards/TC120";
+import { TC121 } from "./cards/TC121";
+import { TC122 } from "./cards/TC122";
+import { TC123 } from "./cards/TC123";
+import { TC124 } from "./cards/TC124";
+import { TC125 } from "./cards/TC125";
+import { TC126 } from "./cards/TC126";
+import { TC127 } from "./cards/TC127";
+import { TC128 } from "./cards/TC128";
+import { TC129 } from "./cards/TC129";
+import { TC130 } from "./cards/TC130";
+import { TC131 } from "./cards/TC131";
+import { TC132 } from "./cards/TC132";
+import { TC133 } from "./cards/TC133";
+import { TC134 } from "./cards/TC134";
+import { TC135 } from "./cards/TC135";
+import { TC136 } from "./cards/TC136";
+import { TC137 } from "./cards/TC137";
+import { TC138 } from "./cards/TC138";
+import { TC139 } from "./cards/TC139";
+import { TC140 } from "./cards/TC140";
+import { TC141 } from "./cards/TC141";
+import { TC142 } from "./cards/TC142";
+import { TC143 } from "./cards/TC143";
+import { TC144 } from "./cards/TC144";
+import { TC145 } from "./cards/TC145";
+import { TC146 } from "./cards/TC146";
+import { TC147 } from "./cards/TC147";
+import { TC148 } from "./cards/TC148";
+import { TC149 } from "./cards/TC149";
+import { TC150 } from "./cards/TC150";
+import { TC151 } from "./cards/TC151";
+import { TC152 } from "./cards/TC152";
+import { TC153 } from "./cards/TC153";
+import { TC154 } from "./cards/TC154";
+import { TC155 } from "./cards/TC155";
+import { TC156 } from "./cards/TC156";
+import { TC157 } from "./cards/TC157";
+import { TC158 } from "./cards/TC158";
+import { TC159 } from "./cards/TC159";
 
 export const CARD_DATA: Record<string, CardData> = {
   TC001,
@@ -219,4 +269,54 @@ export const CARD_DATA: Record<string, CardData> = {
   TC107,
   TC108,
   TC109,
+  TC110,
+  TC111,
+  TC112,
+  TC113,
+  TC114,
+  TC115,
+  TC116,
+  TC117,
+  TC118,
+  TC119,
+  TC120,
+  TC121,
+  TC122,
+  TC123,
+  TC124,
+  TC125,
+  TC126,
+  TC127,
+  TC128,
+  TC129,
+  TC130,
+  TC131,
+  TC132,
+  TC133,
+  TC134,
+  TC135,
+  TC136,
+  TC137,
+  TC138,
+  TC139,
+  TC140,
+  TC141,
+  TC142,
+  TC143,
+  TC144,
+  TC145,
+  TC146,
+  TC147,
+  TC148,
+  TC149,
+  TC150,
+  TC151,
+  TC152,
+  TC153,
+  TC154,
+  TC155,
+  TC156,
+  TC157,
+  TC158,
+  TC159,
 };

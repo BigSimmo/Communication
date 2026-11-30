@@ -46,8 +46,7 @@ export const TC121: CardData = {
       url: "https://doi.org/10.1016/S0022-1031(03)00056-8",
     },
     {
-      label:
-        "Bruk, Scholl & Bless (2018), Beautiful mess effect (JPSP)",
+      label: "Bruk, Scholl & Bless (2018), Beautiful mess effect (JPSP)",
       url: "https://doi.org/10.1037/pspa0000120",
     },
     {
@@ -72,7 +71,7 @@ export const TC121: CardData = {
   overview: {
     coreFormula: [
       "Notice the visible wobble (dry mouth, shaky voice, blank) + drop one light, plain line + sip or breathe + move straight into substance.",
-      'Tiny internal flutter: say nothing, breathe once, keep going.',
+      "Tiny internal flutter: say nothing, breathe once, keep going.",
       'Visible stumble: "Brain just skipped a beat there, anyway, the main point is we need another week."',
       'Toast or interview: "Bit of adrenaline kicking in, bear with me for two seconds. Here\'s what I wanted to share."',
     ],
@@ -194,18 +193,24 @@ export const TC121: CardData = {
   ],
   decisionTree: [
     {
-      condition: "Your heart is racing internally, though your voice sounds totally normal",
-      action: "Keep it to yourself (illusion of transparency), breathe once, and keep speaking.",
+      condition:
+        "Your heart is racing internally, though your voice sounds totally normal",
+      action:
+        "Keep it to yourself (illusion of transparency), breathe once, and keep speaking.",
       phrase: "Here are the three numbers that matter.",
     },
     {
-      condition: "Your voice clearly catches, shakes, or goes dry in the opening seconds",
-      action: "Smile lightly, name it in five words, take a tiny breath or sip, and move on.",
+      condition:
+        "Your voice clearly catches, shakes, or goes dry in the opening seconds",
+      action:
+        "Smile lightly, name it in five words, take a tiny breath or sip, and move on.",
       phrase: "Bear with me a sec, dry mouth.",
     },
     {
-      condition: "You notice you're about to say 'I'm so bad at this, sorry everyone!'",
-      action: "Stop the self-putdown immediately; state only the neutral moment and return to your point.",
+      condition:
+        "You notice you're about to say 'I'm so bad at this, sorry everyone!'",
+      action:
+        "Stop the self-putdown immediately; state only the neutral moment and return to your point.",
       phrase: "Words got ahead of me there, take two.",
     },
     {
@@ -216,7 +221,7 @@ export const TC121: CardData = {
   ],
   ladder: [
     {
-      weak: '"Oh sorry everyone, I\'m so nervous, I\'m really terrible at public speaking, sorry!" (looks down, spirals)',
+      weak: "\"Oh sorry everyone, I'm so nervous, I'm really terrible at public speaking, sorry!\" (looks down, spirals)",
       better: '"Sorry, bit nervous today, anyway..."',
       best: '"Bit of dry mouth on the opener there. Huge thanks to everyone who pulled tonight together."',
     },
@@ -241,8 +246,7 @@ export const TC121: CardData = {
     {
       situation: "Blanking briefly in a job interview",
       move: "Do not apologise profusely; take one breath, glance at your prep sheet if you have one, and give the structured answer.",
-      phrase:
-        "Give me a second to find the exact figure rather than guess.",
+      phrase: "Give me a second to find the exact figure rather than guess.",
     },
     {
       situation: "Getting tongue-tied at the start of a team update",
@@ -319,7 +323,7 @@ export const TC121: CardData = {
   example: {
     without: [
       "(Voice shakes slightly on line one of a speech, so you panic and look down at your notes.)",
-      'You: "Oh sorry everyone, I\'m so nervous, I\'m really bad at public speaking, sorry..."',
+      "You: \"Oh sorry everyone, I'm so nervous, I'm really bad at public speaking, sorry...\"",
       "(The room goes tense and feels awkward for you rather than enjoying the night.)",
       "Why it's weak: fighting and apologising for a tiny shake turns a forgettable second into the main event.",
     ],
@@ -332,7 +336,8 @@ export const TC121: CardData = {
     note: "People forgive a momentary wobble in half a second—they only feel awkward when you fight it or apologise for it.",
   },
   influencePayoff: {
-    feeling: '"They handled that moment with real ease, totally human and steady."',
+    feeling:
+      '"They handled that moment with real ease, totally human and steady."',
     principle:
       "When you are prepared, owning a brief visible wobble in one relaxed beat disarms tension and builds warmth instead of leaking panic.",
     gains: [
@@ -394,23 +399,27 @@ export const TC121: CardData = {
     {
       depth: "One-line light nod",
       useWhen: "Noticeable stumble, dry mouth, or brief blank",
-      phrase: '"Brain just skipped a beat there, anyway, the main point is we need another week."',
+      phrase:
+        '"Brain just skipped a beat there, anyway, the main point is we need another week."',
     },
     {
       depth: "Honest steadier",
       useWhen: "Big wedding toast, interview, or tough room",
-      phrase: '"Bit of adrenaline kicking in, bear with me for two seconds. Here\'s what I wanted to share."',
+      phrase:
+        '"Bit of adrenaline kicking in, bear with me for two seconds. Here\'s what I wanted to share."',
     },
   ],
   commonMistakes: [
     {
       mistake: "Self-putdown spiral",
-      soundsLike: '"Oh god I\'m awful at talks, please ignore my shaking hands."',
+      soundsLike:
+        '"Oh god I\'m awful at talks, please ignore my shaking hands."',
       better: '"Bit of dry mouth on the opener there, bear with me a sec."',
     },
     {
       mistake: "Announcing hidden nerves",
-      soundsLike: "Telling a calm room you are terrified when you sounded fine.",
+      soundsLike:
+        "Telling a calm room you are terrified when you sounded fine.",
       better: "Keep private butterflies private and just start your point.",
     },
     {
@@ -430,7 +439,8 @@ export const TC121: CardData = {
   chains: [
     {
       label: "Toast or speech recovery",
-      sequence: "Grounded posture reset, owning nerves lightly, then strategic pause",
+      sequence:
+        "Grounded posture reset, owning nerves lightly, then strategic pause",
       example: [
         '"Bit of dry mouth on the opener there."',
         '"Huge thanks to everyone who helped pull tonight together."',

@@ -21,43 +21,28 @@ const STORAGE_KEY = FAVOURITES_STORAGE_KEY;
 const DEFAULT: FavouritesState = { cardIds: [], phrases: [] };
 
 // Favourite phrases are keyed by (cardId, text). Card content was normalised
-// at one point (full-wrap quotes stripped, Unicode ellipsis -> "...", a few
-// duplicated phrases reworded), so stored favourites saved before that would
-// no longer match. This idempotent migration applies the same transforms to
-// stored favourites on load.
-// Keys are the OLD text after the generic normalisation below has run
-// (quotes stripped, ellipsis converted).
-// When a saveable phrase on a card is reworded, add it here (old -> new) so
-// saved copies follow it; src/test/saved-phrase-guard.test.ts fails until
-// every reworded or removed phrase is accounted for.
-export const REPHRASED: Readonly<
+// at one point (full-wrap quotes stripped, Unicode ellipsis -> "..."), and
+// saveable lines get reworded, so stored favourites saved before a change
+// would no longer match. This idempotent migration applies the generic
+// transforms on every load, plus the reworded-line map when the caller passes
+// it. The map lives in ./rephrased-phrases and is loaded lazily by
+// ./favourites-context so it stays off the first-paint bundle.
+export type RephrasedMap = Readonly<
   Record<string, Readonly<Record<string, string>>>
-> = {
-  TC028: {
-    "Let me think for a second.": "Let me take a second with that.",
-    "The honest answer is...": "My honest take is...",
-  },
-  TC003: {
-    "In one sentence: ...": "Up front: ...",
-  },
-  TC015: {
-    "The next step is X, and [name] owns it by [date].":
-      "The next step is X, and [Name] owns it by [date].",
-    "The next step is X, [name] owns it, deadline is Y. Sound right?":
-      "The next step is X, [Name] owns it, deadline is Y. Sound right?",
-  },
-  TC026: {
-    "The decision owner is [name]. We are here to inform it, not to make it.":
-      "The decision owner is [Name]. We are here to inform it, not to make it.",
-  },
-};
+>;
 
-function normalisePhraseText(cardId: string, text: string): string {
+const NO_REPHRASES: RephrasedMap = {};
+
+function normalisePhraseText(
+  cardId: string,
+  text: string,
+  rephrased: RephrasedMap,
+): string {
   let t = text.replaceAll("…", "...");
   // Strip a single full wrap of double or single quotes
   if (t.length > 1 && t.startsWith('"') && t.endsWith('"')) t = t.slice(1, -1);
   if (t.length > 1 && t.startsWith("'") && t.endsWith("'")) t = t.slice(1, -1);
-  return REPHRASED[cardId]?.[t] ?? t;
+  return rephrased[cardId]?.[t] ?? t;
 }
 
 function isFavouritePhrase(value: unknown): value is FavouritePhrase {
@@ -86,14 +71,16 @@ export function sanitiseFavouritesState(value: unknown): FavouritesState {
   };
 }
 
-export function loadFavouritesState(): FavouritesState {
+export function loadFavouritesState(
+  rephrased: RephrasedMap = NO_REPHRASES,
+): FavouritesState {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return DEFAULT;
     const state = sanitiseFavouritesState(safeParseJSON(raw));
     let changed = false;
     const phrases = state.phrases.map((p) => {
-      const text = normalisePhraseText(p.cardId, p.text);
+      const text = normalisePhraseText(p.cardId, p.text, rephrased);
       if (text === p.text) return p;
       changed = true;
       return { ...p, text };

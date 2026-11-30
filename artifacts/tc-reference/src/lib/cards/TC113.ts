@@ -185,7 +185,8 @@ export const TC113: CardData = {
   decisionTree: [
     {
       condition: "You realise you pasted on a grin before looking at them",
-      action: "Let your face relax for a beat, meet their eyes warmly, and greet cleanly.",
+      action:
+        "Let your face relax for a beat, meet their eyes warmly, and greet cleanly.",
       phrase: "Good to see you properly, how's your week been?",
     },
     {
@@ -200,7 +201,8 @@ export const TC113: CardData = {
     },
     {
       condition: "You are stepping onto a video call",
-      action: "Look at the camera lens for half a second as video connects, then smile.",
+      action:
+        "Look at the camera lens for half a second as video connects, then smile.",
       phrase: "Morning, thanks for hopping on the call.",
     },
   ],
@@ -350,17 +352,13 @@ export const TC113: CardData = {
       step: "2",
       title: "Meet their eyes for half a second",
       body: "Pause for a fraction of a second in quiet recognition as your eyes meet.",
-      examples: [
-        { label: "Cue", text: "Eye contact first, smile second." },
-      ],
+      examples: [{ label: "Cue", text: "Eye contact first, smile second." }],
     },
     {
       step: "3",
       title: "Let a natural smile arrive and greet",
       body: "Let the smile reach your eyes easily as you deliver a short, warm greeting.",
-      examples: [
-        { label: "Warm", text: '"There you are, glad you made it."' },
-      ],
+      examples: [{ label: "Warm", text: '"There you are, glad you made it."' }],
     },
   ],
   liveThreadClues: [
@@ -377,7 +375,8 @@ export const TC113: CardData = {
     },
     {
       depth: "Warm recognition (~1s)",
-      useWhen: "Catching up with a friend or meeting someone you've been keen to talk to",
+      useWhen:
+        "Catching up with a friend or meeting someone you've been keen to talk to",
       phrase: '"There you are, glad you made it."',
     },
     {
@@ -394,7 +393,8 @@ export const TC113: CardData = {
     },
     {
       mistake: "Pre-loaded hospitality grin",
-      soundsLike: "Smiling identically before you've even looked at their face.",
+      soundsLike:
+        "Smiling identically before you've even looked at their face.",
       better: "Relax your mouth until your eyes meet theirs.",
     },
     {
@@ -414,7 +414,8 @@ export const TC113: CardData = {
   chains: [
     {
       label: "First impression",
-      sequence: "Arrival presence, warm eye contact, delayed smile, then downward inflection",
+      sequence:
+        "Arrival presence, warm eye contact, delayed smile, then downward inflection",
       example: [
         '"Hi, I\'m Sam, good to meet you."',
         '"Lovely spot you\'ve picked here."',

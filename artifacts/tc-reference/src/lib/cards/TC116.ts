@@ -190,21 +190,25 @@ export const TC116: CardData = {
   decisionTree: [
     {
       condition: "You hear yourself starting every turn with 'So, um, yeah'",
-      action: "Take one quiet nose breath before opening your mouth and start on the real first word.",
+      action:
+        "Take one quiet nose breath before opening your mouth and start on the real first word.",
       phrase: "Tuesday works for me.",
     },
     {
       condition: "You hit a word gap mid-sentence and feel 'uhh' rising",
-      action: "Close your lips gently for half a second, exhale softly, and say the next clear word.",
+      action:
+        "Close your lips gently for half a second, exhale softly, and say the next clear word.",
       phrase: "The main risk is timing.",
     },
     {
-      condition: "The word search lasts longer than a second and people look expectant",
+      condition:
+        "The word search lasts longer than a second and people look expectant",
       action: "Name the tiny search warmly instead of going stone-silent.",
       phrase: "Hold on, the name's on the tip of my tongue.",
     },
     {
-      condition: "You notice a tangle of 'like, basically, sort of' already came out",
+      condition:
+        "You notice a tangle of 'like, basically, sort of' already came out",
       action: "Stop, drop a half-second beat, and give the one clean sentence.",
       phrase: "Let me start that sentence again cleanly.",
     },
@@ -355,9 +359,7 @@ export const TC116: CardData = {
       step: "2",
       title: "Take one quiet breath before starting",
       body: "Let your first syllable be a real word instead of 'So, um, yeah'.",
-      examples: [
-        { label: "Clean start", text: '"Short answer: yes."' },
-      ],
+      examples: [{ label: "Clean start", text: '"Short answer: yes."' }],
     },
     {
       step: "3",
@@ -369,7 +371,10 @@ export const TC116: CardData = {
       title: "Name longer gaps lightly",
       body: "If a name or figure takes longer than a second to retrieve, drop in a brief warm line rather than staring blankly.",
       examples: [
-        { label: "Warm hold", text: '"Hold on, the name\'s on the tip of my tongue."' },
+        {
+          label: "Warm hold",
+          text: '"Hold on, the name\'s on the tip of my tongue."',
+        },
       ],
     },
   ],
@@ -404,7 +409,8 @@ export const TC116: CardData = {
     },
     {
       mistake: "Three-second mid-clause vacuum",
-      soundsLike: "Stopping dead in the middle of a phrase so people think you finished.",
+      soundsLike:
+        "Stopping dead in the middle of a phrase so people think you finished.",
       better: "Keep the beat under one second, or say 'Give me a tick.'",
     },
     {

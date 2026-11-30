@@ -39,7 +39,7 @@ function byteLength(source: string | Uint8Array): number {
 export function verifyCardBuildContract(
   manifest: ViteManifest,
   serviceWorkerSource: string,
-  expectedCardCount = 107,
+  expectedCardCount: number,
   buildFiles?: BuildFileContents,
 ): CardBuildProof {
   const cardDetailKey = Object.keys(manifest).find((key) =>
@@ -223,6 +223,11 @@ export function verifyCardChunkList(
 async function main() {
   const scriptDir = path.dirname(fileURLToPath(import.meta.url));
   const outputDir = path.resolve(scriptDir, "../dist/public");
+  // Every card source module must come out as its own chunk, so the expected
+  // count follows the source tree rather than a number to keep in step.
+  const expectedCardCount = (
+    await readdir(path.resolve(scriptDir, "../src/lib/cards"))
+  ).filter((file) => /^TC\d{3}\.ts$/.test(file)).length;
   const [manifestSource, serviceWorkerSource, chunkListSource] =
     await Promise.all([
       readFile(path.join(outputDir, ".vite/manifest.json"), "utf8"),
@@ -242,7 +247,7 @@ async function main() {
   const proof = verifyCardBuildContract(
     manifest,
     serviceWorkerSource,
-    107,
+    expectedCardCount,
     buildFiles,
   );
   process.stdout.write(`CARD_BUILD_CONTRACT ${JSON.stringify(proof)}\n`);

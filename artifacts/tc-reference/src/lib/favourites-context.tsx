@@ -1,4 +1,4 @@
-import { createContext, useContext, useState } from "react";
+import { createContext, useContext, useEffect, useState } from "react";
 import type { FavouritesState, FavouritePhrase } from "./favourites-state";
 import { useStorageSync } from "./storage-sync";
 import {
@@ -25,6 +25,29 @@ export function FavouritesProvider({
   children: React.ReactNode;
 }) {
   const [state, setState] = useState<FavouritesState>(loadFavouritesState);
+
+  // Saved phrases whose card line was reworded follow the new wording. The
+  // reworded-line map is large, so it loads after first paint and only for
+  // someone who has saved phrases.
+  useEffect(() => {
+    if (loadFavouritesState().phrases.length === 0) return;
+    let cancelled = false;
+    import("./rephrased-phrases")
+      .then(({ REPHRASED }) => {
+        if (cancelled) return;
+        const migrated = loadFavouritesState(REPHRASED);
+        setState((current) =>
+          JSON.stringify(current) === JSON.stringify(migrated)
+            ? current
+            : migrated,
+        );
+      })
+      // Offline before the chunk was cached: keep the saved texts as they are.
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   // Another tab changed favourites: reload so our next toggle builds on it.
   useStorageSync([FAVOURITES_STORAGE_KEY], () =>

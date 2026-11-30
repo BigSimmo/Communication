@@ -7,6 +7,7 @@ import {
   CARD_DATA,
   inferPhraseTone,
   isSpeakablePhrase,
+  type CardData,
 } from "@/lib/cards";
 import { CORE_CARD_IDS, LIBRARY_CATEGORIES } from "@/lib/data";
 import { loadAllAggregatedPhrases } from "@/lib/phrases-data";
@@ -27,15 +28,35 @@ const LIBRARY_CARDS = Object.values(LIBRARY_CATEGORIES).flat();
 
 // The catalogue is the Top500 sequence TC001–TC100 with two intentional gaps:
 // TC055 and TC097 were duplicate builds in the source set (of TC054 and TC096),
-// so those ids are deliberately absent. TC101–TC109 were added in Oct 2026 for gap techniques. Result: 107 unique techniques.
+// so those ids are deliberately absent. TC101–TC109 were added in Oct 2026 for
+// gap techniques and TC110–TC159 in Nov 2026 for everyday charisma, presence,
+// framing, recovery and clarity. Result: 157 unique techniques.
 const MISSING_IDS = new Set(["TC055", "TC097"]);
 const EXPECTED_IDS = Array.from(
-  { length: 109 },
+  { length: 159 },
   (_, i) => `TC${String(i + 1).padStart(3, "0")}`,
 ).filter((id) => !MISSING_IDS.has(id));
 
+/**
+ * Lines a reader copies or says out loud as written. They must be finished,
+ * ready-to-say sentences: no [slot] to fill, no bare X/Y/Z variable and no
+ * trailing "..." where the real words should be. (Weak/"without" examples
+ * may trail off on purpose, so they are not listed here.)
+ */
+function positiveSpokenLines(card: CardData): string[] {
+  return [
+    ...card.phraseBank.flatMap((g) => g.phrases).filter(isSpeakablePhrase),
+    ...card.ladder.map((l) => l.best),
+    ...card.scenarios.map((s) => s.phrase),
+    ...card.example.with,
+    ...(card.recoveryPhrases ?? []),
+    ...(card.bestRecoveryLine ? [card.bestRecoveryLine] : []),
+    ...(card.depthDial ?? []).map((d) => d.phrase),
+  ];
+}
+
 describe("card content invariants", () => {
-  it("has all 107 techniques (TC001–TC109 minus TC055/TC097) in both cards.ts and data.ts", () => {
+  it("has all 157 techniques (TC001–TC159 minus TC055/TC097) in both cards.ts and data.ts", () => {
     expect(CARD_IDS.slice().sort()).toEqual(EXPECTED_IDS);
     expect(LIBRARY_CARDS.map((c) => c.id).sort()).toEqual(EXPECTED_IDS);
   });
@@ -124,7 +145,7 @@ describe("card content invariants", () => {
 
   it("gives every card a one-line summary of 90 characters or fewer", () => {
     // List rows show the summary on one line on an iPhone-width screen.
-    expect(LIBRARY_CARDS).toHaveLength(107);
+    expect(LIBRARY_CARDS).toHaveLength(157);
     for (const libCard of LIBRARY_CARDS) {
       const summary = libCard.summary;
       expect(summary.trim(), libCard.id).toBe(summary);
@@ -226,10 +247,50 @@ describe("card content invariants", () => {
         ...card.example.without,
         ...(card.recoveryPhrases ?? []),
         ...(card.bestRecoveryLine ? [card.bestRecoveryLine] : []),
+        ...(card.depthDial ?? []).map((d) => d.phrase),
+        ...(card.chains ?? []).flatMap((c) => c.example),
+        card.overview.minimumViableMove,
       ];
       for (const line of spoken) {
         expect(line, `${id}: ${line}`).not.toMatch(/[—;→]/);
       }
+    }
+    for (const libCard of LIBRARY_CARDS) {
+      expect(libCard.summary, libCard.id).not.toMatch(/[—;→]/);
+    }
+  });
+
+  it("keeps ready-to-say lines finished: no [slots], bare X/Y/Z or trailing ...", () => {
+    // These lines get copied and said as written (bestLine() copies
+    // ladder[0].best straight to the clipboard), so a template slot or a
+    // sentence that trails off leaves the reader with nothing usable.
+    for (const [id, card] of Object.entries(CARD_DATA)) {
+      for (const line of positiveSpokenLines(card)) {
+        expect(line, `${id} has a [slot]: ${line}`).not.toMatch(/\[[^\]]*\]/);
+        expect(line, `${id} has a bare X/Y/Z: ${line}`).not.toMatch(
+          /\b[XYZ]\b/,
+        );
+        expect(line, `${id} trails off: ${line}`).not.toMatch(
+          /(\.\.\.|…)["'”’)]*\s*$/,
+        );
+      }
+    }
+    for (const libCard of LIBRARY_CARDS) {
+      expect(libCard.summary, libCard.id).not.toMatch(/\[[^\]]*\]|\b[XYZ]\b/);
+    }
+  });
+
+  it("gives every card https sources, a depth dial and live thread clues", () => {
+    for (const [id, card] of Object.entries(CARD_DATA)) {
+      expect(card.sources?.length ?? 0, `${id} sources`).toBeGreaterThan(0);
+      for (const source of card.sources ?? []) {
+        expect(source.url, `${id} source`).toMatch(/^https:\/\//);
+      }
+      expect(card.depthDial?.length ?? 0, `${id} depthDial`).toBeGreaterThan(0);
+      expect(
+        card.liveThreadClues?.length ?? 0,
+        `${id} liveThreadClues`,
+      ).toBeGreaterThan(0);
     }
   });
 

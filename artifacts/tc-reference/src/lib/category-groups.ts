@@ -1,4 +1,4 @@
-// Subgroups for the Library's large categories, so a 54-card list reads as a
+// Subgroups for the Library's large categories, so a 60-card list reads as a
 // handful of short runs named by what the reader wants to do. Light metadata
 // only (ids), like ./data: the Library imports it on first paint.
 //
@@ -15,21 +15,67 @@ export interface CategoryGroup {
 export const CATEGORY_GROUPS: Readonly<
   Record<string, readonly CategoryGroup[]>
 > = {
+  "Voice / Presence": [
+    {
+      name: "Steady your body and room presence",
+      ids: ["TC111", "TC123", "TC114", "TC119", "TC120"],
+    },
+    {
+      name: "Use face, eyes, and energy",
+      ids: ["TC112", "TC113", "TC117", "TC121"],
+    },
+    {
+      name: "Shape your voice and tone",
+      ids: ["TC028", "TC118", "TC122", "TC110", "TC115"],
+    },
+    {
+      name: "Hold pauses and pacing under pressure",
+      ids: ["TC029", "TC035", "TC031", "TC116"],
+    },
+  ],
+  "Influence / Framing": [
+    {
+      name: "Ask and open their view",
+      ids: ["TC026", "TC124", "TC131", "TC134"],
+    },
+    {
+      name: "Frame the choice clearly",
+      ids: ["TC017", "TC129", "TC132", "TC133", "TC135", "TC136"],
+    },
+    {
+      name: "Bring ideas to life",
+      ids: ["TC126", "TC127", "TC128", "TC130"],
+    },
+    {
+      name: "Keep it safe and voluntary",
+      ids: ["TC021", "TC027", "TC106", "TC125", "TC137"],
+    },
+  ],
   "Connection / Warmth": [
     {
-      name: "Open and build rapport",
+      name: "Open and introduce warmly",
       ids: [
         "TC010",
         "TC024",
         "TC036",
+        "TC072",
+        "TC108",
+        "TC154",
+        "TC158",
+        "TC159",
+      ],
+    },
+    {
+      name: "Build rapport and common ground",
+      ids: [
         "TC032",
         "TC039",
         "TC054",
         "TC057",
         "TC063",
         "TC067",
-        "TC072",
-        "TC108",
+        "TC155",
+        "TC156",
       ],
     },
     {
@@ -78,7 +124,7 @@ export const CATEGORY_GROUPS: Readonly<
     },
     {
       name: "Appreciate and turn toward",
-      ids: ["TC016", "TC018", "TC022", "TC075", "TC082", "TC096"],
+      ids: ["TC016", "TC018", "TC022", "TC075", "TC082", "TC096", "TC157"],
     },
     {
       name: "Steer and return to threads",
@@ -108,8 +154,10 @@ export const CATEGORY_GROUPS: Readonly<
         "TC048",
         "TC049",
         "TC050",
-        "TC066",
         "TC088",
+        "TC147",
+        "TC148",
+        "TC151",
       ],
     },
     {
@@ -124,11 +172,23 @@ export const CATEGORY_GROUPS: Readonly<
         "TC051",
         "TC080",
         "TC086",
+        "TC149",
+        "TC150",
       ],
     },
     {
-      name: "Raise a problem or say no",
-      ids: ["TC052", "TC053", "TC074", "TC081", "TC095", "TC102"],
+      name: "Set limits and handle tough messages",
+      ids: [
+        "TC052",
+        "TC053",
+        "TC066",
+        "TC074",
+        "TC081",
+        "TC095",
+        "TC102",
+        "TC152",
+        "TC153",
+      ],
     },
   ],
   "Resilience / Recovery": [
@@ -143,15 +203,20 @@ export const CATEGORY_GROUPS: Readonly<
         "TC089",
         "TC092",
         "TC107",
+        "TC144",
       ],
     },
     {
+      name: "Defuse digs, interruptions, and banter",
+      ids: ["TC138", "TC139", "TC140", "TC143"],
+    },
+    {
       name: "Repair after a misstep",
-      ids: ["TC101", "TC103", "TC105"],
+      ids: ["TC101", "TC103", "TC105", "TC141", "TC145", "TC146"],
     },
     {
       name: "Avoid common traps",
-      ids: ["TC008", "TC076", "TC085", "TC091", "TC099"],
+      ids: ["TC008", "TC076", "TC085", "TC091", "TC099", "TC142"],
     },
   ],
 };

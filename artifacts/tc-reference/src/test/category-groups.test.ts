@@ -41,7 +41,7 @@ describe("groupCategoryCards", () => {
   const card = (id: string) => ({ id });
 
   it("returns one unnamed run for an ungrouped category", () => {
-    expect(groupCategoryCards("Voice / Presence", [card("TC028")])).toEqual([
+    expect(groupCategoryCards("Other", [card("TC028")])).toEqual([
       { name: null, cards: [card("TC028")] },
     ]);
   });

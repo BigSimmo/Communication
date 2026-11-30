@@ -208,12 +208,14 @@ export const TC110: CardData = {
     },
     {
       condition: "You actually want their opinion after stating yours",
-      action: "Land your statement down, pause half a beat, then ask an open question.",
+      action:
+        "Land your statement down, pause half a beat, then ask an open question.",
       phrase: "I'd go with option B. How does that look from your side?",
     },
     {
       condition: "You are introducing yourself in a noisy room",
-      action: "Say your name at steady volume with a clean settle on your surname or greeting.",
+      action:
+        "Say your name at steady volume with a clean settle on your surname or greeting.",
       phrase: "Hi, I'm Alex, good to meet you.",
     },
   ],
@@ -334,7 +336,7 @@ export const TC110: CardData = {
     without: [
       'Colleague: "Can we push this live today?"',
       'You (pitch rising on tight and wait): "Look, the testing\'s a bit tight? Maybe we could wait?"',
-      'Colleague: "Oh, it\'ll probably be fine, let\'s just send it anyway."',
+      "Colleague: \"Oh, it'll probably be fine, let's just send it anyway.\"",
       "Why it's weak: the rising ending makes a firm judgement sound like a nervous guess, inviting pushback.",
     ],
     with: [
@@ -381,7 +383,10 @@ export const TC110: CardData = {
       title: "Keep the start warm and easy",
       body: "Begin at your normal conversational pitch with relaxed shoulders and jaw. Do not drop into a fake bass register.",
       examples: [
-        { label: "Natural start", text: '"The budget caps out at four thousand."' },
+        {
+          label: "Natural start",
+          text: '"The budget caps out at four thousand."',
+        },
       ],
     },
     {
@@ -426,7 +431,7 @@ export const TC110: CardData = {
   commonMistakes: [
     {
       mistake: "Trailing 'if that makes sense?' tag",
-      soundsLike: '"I\'d wait till Friday, if that\'s okay?"',
+      soundsLike: "\"I'd wait till Friday, if that's okay?\"",
       better: '"I\'d wait till Friday. How does that fit your schedule?"',
     },
     {
@@ -447,7 +452,8 @@ export const TC110: CardData = {
     {
       mistake: "Dropping pitch when already angry",
       soundsLike: "A sharp bark that escalates the room.",
-      better: "Pair downward pitch with warm vocal baseline (TC028) and relaxed shoulders.",
+      better:
+        "Pair downward pitch with warm vocal baseline (TC028) and relaxed shoulders.",
     },
   ],
   recoveryPhrases: [

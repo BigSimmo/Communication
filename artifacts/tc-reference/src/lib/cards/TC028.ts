@@ -57,8 +57,7 @@ export const TC028: CardData = {
   id: "TC028",
   sources: [
     {
-      label:
-        "Schroeder & Epley (2015), The Sound of Intellect (Psychol Sci)",
+      label: "Schroeder & Epley (2015), The Sound of Intellect (Psychol Sci)",
       url: "https://doi.org/10.1177/0956797615572906",
     },
     {

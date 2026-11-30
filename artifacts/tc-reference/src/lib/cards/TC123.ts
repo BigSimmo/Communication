@@ -188,24 +188,31 @@ export const TC123: CardData = {
   ],
   decisionTree: [
     {
-      condition: "You realise mid-meeting you're slumped low over your desk while criticised",
-      action: "Plant both feet flat silently, slide hips back, lift ribs lightly, and exhale shoulders down.",
+      condition:
+        "You realise mid-meeting you're slumped low over your desk while criticised",
+      action:
+        "Plant both feet flat silently, slide hips back, lift ribs lightly, and exhale shoulders down.",
       phrase: "That's a fair pick-up. Which part caused the biggest hassle?",
     },
     {
-      condition: "You catch your knees locked or weight slumped on one hip while standing",
-      action: "Soften your knees and balance evenly across both feet before your next sentence.",
+      condition:
+        "You catch your knees locked or weight slumped on one hip while standing",
+      action:
+        "Soften your knees and balance evenly across both feet before your next sentence.",
       phrase: "Here's where I stand on the timeline.",
     },
     {
-      condition: "Your chest feels tight right before a tricky phone call or talk",
-      action: "Stand for ten seconds, roll shoulders back once, exhale slowly, then dial.",
+      condition:
+        "Your chest feels tight right before a tricky phone call or talk",
+      action:
+        "Stand for ten seconds, roll shoulders back once, exhale slowly, then dial.",
       phrase: "Good, I'm ready.",
     },
     {
       condition: "Someone notices you shifting posture abruptly",
       action: "Own it plainly in one casual line so it never looks dramatic.",
-      phrase: "Been hunched over a screen all morning, nice to stretch out and chat.",
+      phrase:
+        "Been hunched over a screen all morning, nice to stretch out and chat.",
     },
   ],
   ladder: [
@@ -232,7 +239,8 @@ export const TC123: CardData = {
       phrase: "That's a fair pick-up. Which part caused the biggest hassle?",
     },
     {
-      situation: "Before walking into a stressful negotiation or performance review",
+      situation:
+        "Before walking into a stressful negotiation or performance review",
       move: "Take ten seconds to stand evenly, lift your ribs gently, and take two slow exhales.",
       phrase: "Thanks for laying that out cleanly.",
     },
@@ -242,7 +250,8 @@ export const TC123: CardData = {
       phrase: "Here's where I stand on the timeline.",
     },
     {
-      situation: "Catching yourself curled over a phone before answering a call",
+      situation:
+        "Catching yourself curled over a phone before answering a call",
       move: "Scoot back in your chair, plant both feet, exhale, and let your voice carry from an open chest.",
       phrase: "Good, I'm ready.",
     },
@@ -322,7 +331,8 @@ export const TC123: CardData = {
     note: "A grounded posture reset doesn't change your hormones—it gives your lungs air and drops physical tension so your calm response actually comes out calm.",
   },
   influencePayoff: {
-    feeling: '"They stayed completely steady and grounded even when things got tricky."',
+    feeling:
+      '"They stayed completely steady and grounded even when things got tricky."',
     principle:
       "Shifting out of a collapsed or braced posture opens breathing space, lowers physical tension, and supports steadier mood and voice under stress.",
     gains: [
@@ -398,13 +408,17 @@ export const TC123: CardData = {
     },
     {
       mistake: "Forgetting the exhale",
-      soundsLike: "Sitting up straight while still holding breath in the upper chest.",
-      better: "Always pair sitting up with one quiet exhale that drops the shoulders.",
+      soundsLike:
+        "Sitting up straight while still holding breath in the upper chest.",
+      better:
+        "Always pair sitting up with one quiet exhale that drops the shoulders.",
     },
     {
       mistake: "Treating it as a hormone trick",
-      soundsLike: "Holding a two-minute superhero pose expecting magic confidence.",
-      better: "Use a three-second physical reset for breathing ease and composure.",
+      soundsLike:
+        "Holding a two-minute superhero pose expecting magic confidence.",
+      better:
+        "Use a three-second physical reset for breathing ease and composure.",
     },
   ],
   recoveryPhrases: [
@@ -419,7 +433,8 @@ export const TC123: CardData = {
   chains: [
     {
       label: "Steadying under heat",
-      sequence: "Grounded posture reset, slow down under pressure, then steady voice projection",
+      sequence:
+        "Grounded posture reset, slow down under pressure, then steady voice projection",
       example: [
         '"Hold on, let\'s slow down and look at the facts."',
         '"Here\'s what I can commit to by Friday."',
@@ -427,7 +442,8 @@ export const TC123: CardData = {
     },
     {
       label: "Resetting after a slip",
-      sequence: "Grounded posture reset, shaking off a social slip, then warm vocal baseline",
+      sequence:
+        "Grounded posture reset, shaking off a social slip, then warm vocal baseline",
       example: [
         '"Felt myself getting tense there, give me a breath to reset."',
         '"Anyway, here\'s the main bit I wanted to cover."',

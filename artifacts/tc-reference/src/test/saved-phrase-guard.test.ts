@@ -4,7 +4,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 import { CARD_DATA, type CardData } from "@/lib/cards";
-import { REPHRASED } from "@/lib/favourites-state";
+import { REPHRASED } from "@/lib/rephrased-phrases";
 
 /**
  * Saved phrases are stored as (cardId, exact text). If a card's wording
@@ -14,7 +14,7 @@ import { REPHRASED } from "@/lib/favourites-state";
  *
  * When it fails:
  *  - Reworded a phrase: add REPHRASED[cardId]["old text"] = "new text" in
- *    src/lib/favourites-state.ts (saved copies then follow the new wording).
+ *    src/lib/rephrased-phrases.ts (saved copies then follow the new wording).
  *  - Removed a phrase on purpose: add its hash, as printed, to "retired" in
  *    the snapshot file.
  * Then refresh the snapshot (it refuses while anything is unaccounted for):
@@ -99,7 +99,7 @@ function failureMessage(missing: { cardId: string; hash: string }[]): string {
     ...lines,
     "",
     "Find the change with `git diff` on the card file, then for each one:",
-    '  - reworded: add REPHRASED[cardId]["old text"] = "new text" in src/lib/favourites-state.ts',
+    '  - reworded: add REPHRASED[cardId]["old text"] = "new text" in src/lib/rephrased-phrases.ts',
     '  - removed on purpose: add the hash to "retired" in src/test/fixtures/saved-phrase-snapshot.json',
     "Then refresh the snapshot: UPDATE_PHRASE_SNAPSHOT=1 pnpm --filter @workspace/tc-reference exec vitest run src/test/saved-phrase-guard.test.ts",
   ].join("\n");
@@ -150,7 +150,7 @@ describe("saved phrase guard", () => {
       ),
     ).toEqual([]);
     expect(failureMessage([{ cardId: "TC900", hash: "abc" }])).toMatch(
-      /REPHRASED.*favourites-state\.ts[\s\S]*retired[\s\S]*UPDATE_PHRASE_SNAPSHOT=1/,
+      /REPHRASED.*rephrased-phrases\.ts[\s\S]*retired[\s\S]*UPDATE_PHRASE_SNAPSHOT=1/,
     );
   });
 });

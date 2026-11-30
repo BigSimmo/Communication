@@ -50,8 +50,7 @@ export const TC115: CardData = {
       url: "https://doi.org/10.1037/pspi0000193",
     },
     {
-      label:
-        "Schroeder & Epley (2015), The Sound of Intellect (Psychol Sci)",
+      label: "Schroeder & Epley (2015), The Sound of Intellect (Psychol Sci)",
       url: "https://doi.org/10.1177/0956797615572906",
     },
   ],
@@ -189,22 +188,26 @@ export const TC115: CardData = {
   decisionTree: [
     {
       condition: "You notice listeners glazing over during background detail",
-      action: "Speed smoothly past the rest of the setup, pause half a beat, and drop into the crux slowly.",
+      action:
+        "Speed smoothly past the rest of the setup, pause half a beat, and drop into the crux slowly.",
       phrase: "Anyway, here's the funny part.",
     },
     {
-      condition: "You realise you rattled straight through your main point at top speed",
+      condition:
+        "You realise you rattled straight through your main point at top speed",
       action: "Stop, smile lightly, and repeat just the takeaway slower.",
       phrase: "I'm rattling through the details there. The main bit is this.",
     },
     {
       condition: "The room is already tense or adversarial",
-      action: "Skip playful tempo swings and use TC031 (steady slow brake) instead.",
+      action:
+        "Skip playful tempo swings and use TC031 (steady slow brake) instead.",
       phrase: "The main issue is the Thursday cut-off.",
     },
     {
       condition: "You are sharing two options and people look confused",
-      action: "Breeze the minor one, then slow down sharply on the real distinction.",
+      action:
+        "Breeze the minor one, then slow down sharply on the real distinction.",
       phrase: "We have two roads here, and only one keeps us under budget.",
     },
   ],
@@ -221,7 +224,8 @@ export const TC115: CardData = {
     },
     {
       weak: "Rattles through numbers without marking which one matters.",
-      better: "Says 'This number is important' while keeping the same fast pace.",
+      better:
+        "Says 'This number is important' while keeping the same fast pace.",
       best: '"Lots of noise in the report, one number actually matters."',
     },
   ],
@@ -323,7 +327,8 @@ export const TC115: CardData = {
     note: "People don't get bored by long stories; they get bored when every sentence sounds equally important.",
   },
   influencePayoff: {
-    feeling: '"I followed every beat of that, and the main point jumped right out."',
+    feeling:
+      '"I followed every beat of that, and the main point jumped right out."',
     principle:
       "Acoustic contrast marks hierarchy in speech: speed signals 'this is just context', while a sudden slow, clear phrase signals 'catch this'.",
     gains: [
@@ -356,7 +361,10 @@ export const TC115: CardData = {
       title: "Move briskly through the context",
       body: "Keep routine setup light and conversational so listeners know you aren't stalling.",
       examples: [
-        { label: "Light setup", text: '"Background is simple, we ran two trials."' },
+        {
+          label: "Light setup",
+          text: '"Background is simple, we ran two trials."',
+        },
       ],
     },
     {
@@ -364,7 +372,10 @@ export const TC115: CardData = {
       title: "Drop a tiny beat, then slow the crux",
       body: "Pause for half a second and articulate the main sentence clearly and slightly slower.",
       examples: [
-        { label: "Clear crux", text: '"The surprise was cost dropped by a third."' },
+        {
+          label: "Clear crux",
+          text: '"The surprise was cost dropped by a third."',
+        },
       ],
     },
     {
@@ -399,17 +410,20 @@ export const TC115: CardData = {
   commonMistakes: [
     {
       mistake: "One-speed monotone",
-      soundsLike: "Giving background trivia and the big decision at the same flat tempo.",
+      soundsLike:
+        "Giving background trivia and the big decision at the same flat tempo.",
       better: "Speed through trivia, slow cleanly on the decision.",
     },
     {
       mistake: "Backwards contrast",
-      soundsLike: "Slow, heavy backstory followed by a rushed mumbled takeaway.",
+      soundsLike:
+        "Slow, heavy backstory followed by a rushed mumbled takeaway.",
       better: "Flip it: light setup, unhurried ending.",
     },
     {
       mistake: "Stage-actor melodrama",
-      soundsLike: "Whispering or pausing three seconds before ordinary updates.",
+      soundsLike:
+        "Whispering or pausing three seconds before ordinary updates.",
       better: "Keep the shift modest and natural.",
     },
   ],
@@ -425,15 +439,17 @@ export const TC115: CardData = {
   chains: [
     {
       label: "Story that lands",
-      sequence: "Drop-in story hook, vocal pace and contrast, then landing the plane",
+      sequence:
+        "Drop-in story hook, vocal pace and contrast, then landing the plane",
       example: [
         '"So we\'re standing in the rain, and out walks my old neighbour."',
-        '"Honestly, that\'s the part I didn\'t see coming."',
+        "\"Honestly, that's the part I didn't see coming.\"",
       ],
     },
     {
       label: "Crisp briefing",
-      sequence: "Light signposting, vocal pace and contrast, then strategic pause",
+      sequence:
+        "Light signposting, vocal pace and contrast, then strategic pause",
       example: [
         '"Two quick updates, and one decision we need today."',
         '"The surprise was cost dropped by a third."',

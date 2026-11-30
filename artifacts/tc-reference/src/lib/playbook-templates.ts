@@ -1,12 +1,12 @@
 // Starter playbooks: short, ordered sequences of existing technique cards for
-// common hospital and workplace conversations. They are communication practice
-// prompts only. Local policy and clinical procedures still apply.
+// everyday, workplace and hospital conversations. They are communication
+// practice prompts only. Local policy and clinical procedures still apply.
 
 export interface PlaybookTemplate {
   id: string;
   name: string;
   description: string;
-  context: "Clinical" | "Workplace";
+  context: "Clinical" | "Workplace" | "Everyday";
   /** Everyday communication and charisma playbooks are the main list. Medical
       and clinical ones are kept, but shown in their own separate section. */
   section: "everyday" | "medical";
@@ -118,5 +118,95 @@ export const PLAYBOOK_TEMPLATES: PlaybookTemplate[] = [
         url: "https://dbt.tools/interpersonal_effectiveness/dear-man.php",
       },
     ],
+  },
+  {
+    id: "walking-into-a-room",
+    name: "Walking into a room of strangers",
+    description:
+      "Pause at the doorway to settle your posture, make warm eye contact with one person, open on something you both see, and follow whatever thread lights up.",
+    context: "Everyday",
+    section: "everyday",
+    cardIds: ["TC111", "TC112", "TC036", "TC001"],
+  },
+  {
+    id: "effortless-first-impression",
+    name: "Making a warm first impression",
+    description:
+      "Use a relaxed, slightly delayed smile, keep an open stance that welcomes others in, ask a lively opener, and close with an easy next-day follow-up.",
+    context: "Everyday",
+    section: "everyday",
+    cardIds: ["TC113", "TC120", "TC158", "TC159"],
+  },
+  {
+    id: "handling-banter-and-digs",
+    name: "Handling banter and subtle digs",
+    description:
+      "Stay physically still for one beat, meet harmless ribbing lightly, clarify indirect digs plainly if needed, and hold steady under unfair blame.",
+    context: "Everyday",
+    section: "everyday",
+    cardIds: ["TC114", "TC138", "TC140", "TC144"],
+  },
+  {
+    id: "speaking-up-in-meetings",
+    name: "Holding the floor in a meeting",
+    description:
+      "Reclaim your turn smoothly if cut across, lead with your main point first, finish sentences with downward inflection, and land cleanly before handing back.",
+    context: "Workplace",
+    section: "everyday",
+    cardIds: ["TC139", "TC044", "TC110", "TC151"],
+  },
+  {
+    id: "telling-a-story-that-lands",
+    name: "Telling a story that lands",
+    description:
+      "Drop straight into the moment without long setup, vary your pace and silence for contrast, add an everyday analogy if helpful, and stick the landing.",
+    context: "Everyday",
+    section: "everyday",
+    cardIds: ["TC147", "TC115", "TC127", "TC151"],
+  },
+  {
+    id: "persuading-without-pressure",
+    name: "Making a persuasive pitch calmly",
+    description:
+      "Find out what matters to them first, name the honest downside upfront, pair your idea with one real reason, and leave a genuine out.",
+    context: "Workplace",
+    section: "everyday",
+    cardIds: ["TC134", "TC125", "TC133", "TC021"],
+  },
+  {
+    id: "recovering-from-a-slip",
+    name: "Bouncing back from a slip",
+    description:
+      "Reset your posture, shake off minor awkwardness in one light beat, admit knowledge gaps without bluster, or make a clean apology if harm was real.",
+    context: "Everyday",
+    section: "everyday",
+    cardIds: ["TC123", "TC141", "TC145", "TC101"],
+  },
+  {
+    id: "disagreeing-without-a-fight",
+    name: "Disagreeing without a fight",
+    description:
+      "Acknowledge what makes sense on their side, ask permission to offer a different read, keep your disagreement face-saving, and ask what would make it workable.",
+    context: "Workplace",
+    section: "everyday",
+    cardIds: ["TC005", "TC079", "TC092", "TC083"],
+  },
+  {
+    id: "making-people-feel-valued",
+    name: "Making people feel welcome and valued",
+    description:
+      "Connect people with warm introductions, bring quiet voices into the chat, share honest praise when someone is absent, and take compliments cleanly.",
+    context: "Everyday",
+    section: "everyday",
+    cardIds: ["TC154", "TC150", "TC157", "TC142"],
+  },
+  {
+    id: "rebuilding-a-drifted-link",
+    name: "Reconnecting after distance",
+    description:
+      "Send a short guilt-free note, keep the catch-up easy to decline, follow live threads once they reply, and send a warm note the day after.",
+    context: "Everyday",
+    section: "everyday",
+    cardIds: ["TC146", "TC020", "TC001", "TC159"],
   },
 ];

@@ -1,4 +1,4 @@
-// "Help me right now" situation map: the picker shows these nine situations,
+// "Help me right now" situation map: the picker shows these twelve situations,
 // and each answer screen leads with one technique, three lines to say, one
 // follow-on step and one thing to avoid.
 //
@@ -123,7 +123,7 @@ export const SITUATIONS: readonly Situation[] = [
     ],
     followOn: { cardId: "TC011", line: "Let me check I have this right." },
     avoid:
-      "You would only be pausing to perform composure or make someone wait",
+      "Not performance drama or a fake-wisdom pose: the strongest versions sound ordinary, not staged.",
   },
   {
     id: "ask-for-something",
@@ -131,8 +131,8 @@ export const SITUATIONS: readonly Situation[] = [
     tagline: "Make it easy to say yes",
     leadCardId: "TC013",
     lines: [
-      "The specific thing I need is...",
-      "Could you confirm the owner and deadline?",
+      "What would be realistic from your side?",
+      "Could you send the final version by four today?",
       "Can we agree who's doing what by when?",
     ],
     followOn: { cardId: "TC021", line: "No pressure if not." },
@@ -154,6 +154,51 @@ export const SITUATIONS: readonly Situation[] = [
     },
     avoid:
       "It works when the silence feels like space. It fails the moment it feels like pressure.",
+  },
+  {
+    id: "room-of-strangers",
+    label: "Walking into a room of strangers",
+    tagline: "Anchor yourself, then open lightly",
+    leadCardId: "TC036",
+    lines: [
+      "Looks like we both picked the busy time.",
+      "This is a quieter corner than the main room.",
+      "Have you been to one of these before, or is this your first time too?",
+    ],
+    followOn: { cardId: "TC001", line: "What made that stand out?" },
+    avoid: "Not a canned icebreaker, a pickup line, or a forced joke.",
+  },
+  {
+    id: "subtle-dig",
+    label: "Handling a subtle dig",
+    tagline: "Stay steady, ask plainly",
+    leadCardId: "TC140",
+    lines: [
+      "I'm not sure how to read that. What did you mean?",
+      "If something isn't working for you, I'd rather hear it straight.",
+      "Thanks, I'll take it from here.",
+    ],
+    followOn: {
+      cardId: "TC138",
+      line: "Fair call, I definitely earned that one.",
+    },
+    avoid: "Not saying 'You're being passive-aggressive right now.'",
+  },
+  {
+    id: "talked-over",
+    label: "Getting talked over",
+    tagline: "Hold your turn calmly",
+    leadCardId: "TC139",
+    lines: [
+      "Hold on one sec, let me land this point first.",
+      "I want to hear that. Give me ten seconds to finish this bit.",
+      "Can I quickly finish my thought from a minute ago?",
+    ],
+    followOn: {
+      cardId: "TC151",
+      line: "Good chat, let's lock in the next step before we move on.",
+    },
+    avoid: "Not shouting over the other person until they back down.",
   },
   {
     id: "distressed-or-unsafe",

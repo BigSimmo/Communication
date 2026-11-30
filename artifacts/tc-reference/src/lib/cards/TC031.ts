@@ -480,7 +480,7 @@ export const TC031: CardData = {
     {
       mistake: "Using the pause to dodge the question",
       soundsLike:
-        '"That\'s a really good question, and there\'s a lot to discuss."',
+        "\"That's a really good question, and there's a lot to discuss.\"",
       better: '"Give me a beat." (then actually answer it)',
     },
     {

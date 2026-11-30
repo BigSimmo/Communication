@@ -87,7 +87,7 @@ export const TC035: CardData = {
       'Before answering: say "Let me take a second with that," breathe once, then give the cleanest answer.',
       'After a point: say "The real constraint is workload," pause two seconds, then add "So we decide what we stop doing."',
       'After a question: ask "What would need to change for this to feel workable?" and hold one clean beat.',
-      'After an apology: say "I\'m sorry. I shouldn\'t have interrupted you," then close your mouth.',
+      "After an apology: say \"I'm sorry. I shouldn't have interrupted you,\" then close your mouth.",
     ],
     minimumViableMove:
       "After an important sentence, close your mouth and count one slow beat before adding anything else.",
@@ -502,7 +502,7 @@ export const TC035: CardData = {
     {
       depth: "Full-stop beat (~2s)",
       useWhen: "After a key point or a real question, so it can land",
-      phrase: '"So that\'s the call I\'m going with."',
+      phrase: "\"So that's the call I'm going with.\"",
     },
     {
       depth: "Paragraph beat (~3s)",
@@ -570,7 +570,7 @@ export const TC035: CardData = {
         'Notice pressure, "Let me take a second", pause one breath, answer the cleanest part, then stop before overexplaining',
       example: [
         '"Let me take a second with that."',
-        '"My concern isn\'t the goal. It\'s the amount we\'re trying to run at once."',
+        "\"My concern isn't the goal. It's the amount we're trying to run at once.\"",
       ],
     },
     {

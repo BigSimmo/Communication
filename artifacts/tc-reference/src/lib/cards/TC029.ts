@@ -290,8 +290,7 @@ export const TC029: CardData = {
     {
       situation: "Conflict",
       move: "Acknowledge, pause for one slow breath, then clarify the real issue.",
-      phrase:
-        "I can see why that felt unfair. What part felt most unfair?",
+      phrase: "I can see why that felt unfair. What part felt most unfair?",
     },
     {
       situation: "Negotiation",
@@ -301,7 +300,8 @@ export const TC029: CardData = {
     {
       situation: "High-status or busy person",
       move: "Be concise, name the call, and wait without over-justifying.",
-      phrase: "Bottom line: I'd back the Friday deadline. Happy to hear pushback.",
+      phrase:
+        "Bottom line: I'd back the Friday deadline. Happy to hear pushback.",
     },
     {
       situation: "Shy or guarded person",
@@ -428,7 +428,7 @@ export const TC029: CardData = {
     body: "The instinct after something meaningful is to fill the gap: reassure, explain, move on. Resist it for one breath while keeping a soft face. The space is doing the work. Your next sentence can wait.",
     example:
       '"That sounds like it mattered." Hold three warm seconds, then ask "What part is still with you?"',
-    dont: '"No, it\'ll be fine, honestly, because we\'ve got plenty of time." Rushing to reassure.',
+    dont: "\"No, it'll be fine, honestly, because we've got plenty of time.\" Rushing to reassure.",
     do: '"That\'s a fair concern." Hold a warm pause and let them keep going.',
   },
   method: [

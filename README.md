@@ -1,16 +1,16 @@
 # TC Reference Tool
 
-A mobile-first reference app for 107 communication techniques. It runs entirely in the browser, with user data kept in `localStorage`.
+A mobile-first reference app for 157 communication techniques. It runs entirely in the browser, with user data kept in `localStorage`.
 
 ---
 
 ## Features
 
-- 107 technique cards (voice/presence, influence/framing, clarity/direction, connection/warmth, resilience/recovery)
+- 157 technique cards (voice/presence, influence/framing, clarity/direction, connection/warmth, resilience/recovery)
 - Library with category, impact and difficulty filters, sort controls and a live result count
 - **Start here**: a guided path through the 15 core cards, with progress kept on the device
-- **Help me right now**: pick what is happening (eight common situations) and get one move, three lines to say, what to do next and one thing to avoid, without loading a full card
-- Phrase Bank (about 4,500 lines, filterable by tone and length and searchable); a line that several cards share is listed once, under its first card
+- **Help me right now**: pick what is happening (eleven everyday situations, plus one for when someone may not be safe) and get one move, three lines to say, what to do next and one thing to avoid, without loading a full card
+- Phrase Bank (about 6,400 lines, filterable by tone and length and searchable); a line that several cards share is listed once, under its first card
 - Daily drill: pick a track (Core 15, one category, a playbook or everything) and a pace, rate each technique Not yet, Getting there or Confident, and review it again when it comes due; streak tracking and undo included
 - Playbooks: chain techniques into your own step-by-step guides, or start from a template
 - Saved: keep cards and phrases (a line saved from any card that lists it shows as saved everywhere)
@@ -208,14 +208,6 @@ This is what Railway runs. For a quick local check, `serve` still runs
 | `/playbooks`    | Your playbooks and templates                          |
 | `/favourites`   | Saved cards and phrases (tab label "Saved"), Settings |
 | `/search`       | Full-screen search (`?q=` keeps the query)            |
-
---------------- | ---------------------------------------- |
-| `/` | Library |
-| `/card/:cardId` | Full technique card (e.g. `/card/TC001`) |
-| `/phrases` | Phrase browser |
-| `/drill` | Daily drill screen |
-| `/favourites` | Saved cards and phrases |
-| `/playbooks` | Your saved technique playbooks |
 
 ---
 

@@ -184,24 +184,30 @@ export const TC114: CardData = {
   ],
   decisionTree: [
     {
-      condition: "You notice your fingers clicking a pen or twisting a ring while listening",
-      action: "Put the pen down gently and rest your hands open on the table or lap.",
+      condition:
+        "You notice your fingers clicking a pen or twisting a ring while listening",
+      action:
+        "Put the pen down gently and rest your hands open on the table or lap.",
       phrase: "Let me just put my pen down so I'm listening properly.",
     },
     {
       condition: "You realise you are nodding rapidly like a bobble-head",
-      action: "Pause your head movement, breathe normally, and give one calm nod every few lines.",
+      action:
+        "Pause your head movement, breathe normally, and give one calm nod every few lines.",
       phrase: "Keep going, I'm listening.",
     },
     {
-      condition: "You catch yourself swaying or shifting weight while standing to speak",
-      action: "Plant both feet flat shoulder-width apart with knees soft and finish your sentence.",
+      condition:
+        "You catch yourself swaying or shifting weight while standing to speak",
+      action:
+        "Plant both feet flat shoulder-width apart with knees soft and finish your sentence.",
       phrase: "One thing I want to leave with the room.",
     },
     {
       condition: "Someone notices your fidgeting or asks if you're in a hurry",
       action: "Stop the habit straight away and reassure them lightly.",
-      phrase: "I'm fidgeting because I've had too much coffee, not because I'm rushing you.",
+      phrase:
+        "I'm fidgeting because I've had too much coffee, not because I'm rushing you.",
     },
   ],
   ladder: [
@@ -225,7 +231,8 @@ export const TC114: CardData = {
     {
       situation: "Receiving critical feedback from a colleague or partner",
       move: "Plant both feet, rest your hands lightly on the table, breathe normally, and hold rapid nodding back.",
-      phrase: "Thanks for telling me straight. Give me an example so I've got it right.",
+      phrase:
+        "Thanks for telling me straight. Give me an example so I've got it right.",
     },
     {
       situation: "Saying no in a tense meeting",
@@ -397,8 +404,10 @@ export const TC114: CardData = {
     },
     {
       mistake: "Killing expressive gestures",
-      soundsLike: "Keeping hands pinned stiffly down while telling a lively story.",
-      better: "Use natural open gestures (TC119) while illustrating points, rest when listening.",
+      soundsLike:
+        "Keeping hands pinned stiffly down while telling a lively story.",
+      better:
+        "Use natural open gestures (TC119) while illustrating points, rest when listening.",
     },
     {
       mistake: "Machine-gun nodding",
@@ -422,7 +431,8 @@ export const TC114: CardData = {
   chains: [
     {
       label: "Receiving hard feedback",
-      sequence: "Calm stillness, grounded posture reset, then receive feedback well",
+      sequence:
+        "Calm stillness, grounded posture reset, then receive feedback well",
       example: [
         '"Thanks for telling me straight. Give me an example so I\'ve got it right."',
         '"Okay, let me make sure I\'ve got the main part."',

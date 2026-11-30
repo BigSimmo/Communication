@@ -67,7 +67,7 @@ export const TC118: CardData = {
   overview: {
     coreFormula: [
       "Unclench back teeth and drop your jaw slightly + exhale cleanly + speak on relaxed breath from your ribs rather than a tight throat.",
-      'Phone pick-up: "Hi Maya, it\'s Sam calling about Thursday\'s booking." (easy, relaxed breath)',
+      "Phone pick-up: \"Hi Maya, it's Sam calling about Thursday's booking.\" (easy, relaxed breath)",
       'Greeting: "Really good to hear your voice."',
       'Repair: "Excuse the croaky voice, haven\'t talked all morning."',
     ],
@@ -189,18 +189,23 @@ export const TC118: CardData = {
   ],
   decisionTree: [
     {
-      condition: "You realise your jaw is clenched right before answering the phone",
-      action: "Let your back teeth part slightly, exhale once quietly, and speak on the next easy breath.",
+      condition:
+        "You realise your jaw is clenched right before answering the phone",
+      action:
+        "Let your back teeth part slightly, exhale once quietly, and speak on the next easy breath.",
       phrase: "Morning, it's Alex calling.",
     },
     {
-      condition: "Your voice comes out croaky or thin after hours of silent screen work",
-      action: "Do a silent hum or take a sip of water, drop your shoulders, and own it lightly if needed.",
+      condition:
+        "Your voice comes out croaky or thin after hours of silent screen work",
+      action:
+        "Do a silent hum or take a sip of water, drop your shoulders, and own it lightly if needed.",
       phrase: "Hang on, let me grab a sip of water and say that properly.",
     },
     {
       condition: "You catch yourself pushing your pitch artificially deep",
-      action: "Stop forcing it low; simply relax your throat and speak at your natural mid-pitch.",
+      action:
+        "Stop forcing it low; simply relax your throat and speak at your natural mid-pitch.",
       phrase: "Let's keep this simple.",
     },
     {
@@ -213,7 +218,7 @@ export const TC118: CardData = {
     {
       weak: "Braced shoulders, clenched jaw, tight nasal 'Hi! Yeah, um, sorry to bother you!'",
       better: "Clears throat abruptly and rushes into the booking details.",
-      best: '"Hi Maya, it\'s Sam calling about Thursday\'s booking."',
+      best: "\"Hi Maya, it's Sam calling about Thursday's booking.\"",
     },
     {
       weak: "Forced artificial baritone that sounds stiff and strained.",
@@ -316,7 +321,7 @@ export const TC118: CardData = {
     ],
     with: [
       "(Quiet exhale, shoulders dropped, relaxed jaw.)",
-      'You: "Hi Maya, it\'s Sam calling about Thursday\'s booking."',
+      "You: \"Hi Maya, it's Sam calling about Thursday's booking.\"",
       'Maya: "Hey Sam! No problem, let\'s pull that up for you."',
       "Why this works: relaxed vocal ease sounds grounded, friendly, and immediately pleasant on the ear.",
     ],
@@ -341,7 +346,7 @@ export const TC118: CardData = {
     headline: "Relax the squeeze; don't fake a low voice.",
     body: "Unclench your back teeth, exhale once quietly, and speak on an easy ribcage breath. When throat tension drops, your natural warmth shows up by itself.",
     example:
-      'Quiet hum/exhale first, then: "Hi Maya, it\'s Sam calling about Thursday\'s booking."',
+      "Quiet hum/exhale first, then: \"Hi Maya, it's Sam calling about Thursday's booking.\"",
     dont: "Don't push your larynx down into an unnatural baritone.",
     do: "Release jaw and shoulder tension and let natural resonance carry.",
   },
@@ -391,8 +396,10 @@ export const TC118: CardData = {
   commonMistakes: [
     {
       mistake: "Fake baritone push",
-      soundsLike: "Artificially deep, forced vocal tone that tires your throat.",
-      better: "Stay in your natural pitch and simply release jaw/throat tightness.",
+      soundsLike:
+        "Artificially deep, forced vocal tone that tires your throat.",
+      better:
+        "Stay in your natural pitch and simply release jaw/throat tightness.",
     },
     {
       mistake: "Breathy whisper",
@@ -417,15 +424,17 @@ export const TC118: CardData = {
   chains: [
     {
       label: "Warm phone call",
-      sequence: "Grounded posture reset, warm vocal resonance, then warm vocal baseline",
+      sequence:
+        "Grounded posture reset, warm vocal resonance, then warm vocal baseline",
       example: [
-        '"Hi Maya, it\'s Sam calling about Thursday\'s booking."',
+        "\"Hi Maya, it's Sam calling about Thursday's booking.\"",
         '"Thanks for ringing back so quickly."',
       ],
     },
     {
       label: "Calm boundary",
-      sequence: "Warm vocal resonance, downward inflection, then strategic pause",
+      sequence:
+        "Warm vocal resonance, downward inflection, then strategic pause",
       example: [
         '"No, I won\'t be able to make Thursday."',
         '"I can do Monday morning instead if that helps."',

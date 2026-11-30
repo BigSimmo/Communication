@@ -194,27 +194,35 @@ export const TC112: CardData = {
   decisionTree: [
     {
       condition: "Your eyes keep darting to the doorway, TV, or smartwatch",
-      action: "Turn your seat away from the distraction or take off the watch buzz, then re-engage.",
-      phrase: "Sorry, got distracted by the movement behind you. Say that last bit again?",
+      action:
+        "Turn your seat away from the distraction or take off the watch buzz, then re-engage.",
+      phrase:
+        "Sorry, got distracted by the movement behind you. Say that last bit again?",
     },
     {
       condition: "They seem shy, stressed, or uncomfortable with direct gaze",
-      action: "Soften your gaze, look down slightly at your cup occasionally, or angle 45 degrees.",
+      action:
+        "Soften your gaze, look down slightly at your cup occasionally, or angle 45 degrees.",
       phrase: "Take your time, I'm right here.",
     },
     {
       condition: "You look away to think and worry it reads as disinterest",
       action: "Name it lightly so they know you are still locked in.",
-      phrase: "I'm looking away just because I'm thinking, I'm still right with you.",
+      phrase:
+        "I'm looking away just because I'm thinking, I'm still right with you.",
     },
     {
-      condition: "You are on a video call and looking at their window instead of the lens",
-      action: "Move their video tile near the top of your screen under the camera.",
-      phrase: "On video I'm looking at your face on screen, so shout if it looks like I'm looking down.",
+      condition:
+        "You are on a video call and looking at their window instead of the lens",
+      action:
+        "Move their video tile near the top of your screen under the camera.",
+      phrase:
+        "On video I'm looking at your face on screen, so shout if it looks like I'm looking down.",
     },
     {
       condition: "You realise you are staring too hard during a quiet pause",
-      action: "Blink normally, soften your eyebrows, or glance gently down for a beat.",
+      action:
+        "Blink normally, soften your eyebrows, or glance gently down for a beat.",
       phrase: "No rush, just letting that sink in.",
     },
   ],
@@ -259,7 +267,8 @@ export const TC112: CardData = {
     {
       situation: "Thinking through a tricky question",
       move: "Glance to the side naturally while formulating your reply, then return your eyes on the key line.",
-      phrase: "I'm looking away just because I'm thinking, I'm still right with you.",
+      phrase:
+        "I'm looking away just because I'm thinking, I'm still right with you.",
     },
   ],
   calibration: {
@@ -352,8 +361,7 @@ export const TC112: CardData = {
   fieldTip: {
     headline: "Soft eyes to listen, natural glances to think.",
     body: "You don't need to lock onto someone's pupils without blinking. Look softly toward their eyes when greeting and listening, look away naturally when sorting out your own words, and keep screens out of reach.",
-    example:
-      '"Hang on, let me put my phone away so I\'m actually listening."',
+    example: '"Hang on, let me put my phone away so I\'m actually listening."',
     dont: "Don't stare unblinkingly during emotional silences.",
     do: "Meet eyes warmly at greetings and key points, and let your gaze breathe naturally.",
   },
@@ -368,7 +376,10 @@ export const TC112: CardData = {
       title: "Land the greeting",
       body: "Meet their eyes softly when saying hello so the opening lands personally.",
       examples: [
-        { label: "Warm", text: '"Good to actually look up from screens and talk."' },
+        {
+          label: "Warm",
+          text: '"Good to actually look up from screens and talk."',
+        },
       ],
     },
     {
@@ -410,7 +421,8 @@ export const TC112: CardData = {
     {
       mistake: "Unblinking stare",
       soundsLike: "Locked-on eyes that feel like an interrogation.",
-      better: "Keep eyelids relaxed, blink normally, and angle 45 degrees if needed.",
+      better:
+        "Keep eyelids relaxed, blink normally, and angle 45 degrees if needed.",
     },
     {
       mistake: "Phone-checking glances",
@@ -419,7 +431,8 @@ export const TC112: CardData = {
     },
     {
       mistake: "Nose-bridge staring hack",
-      soundsLike: "Fixed stare between the eyebrows that looks slightly vacant.",
+      soundsLike:
+        "Fixed stare between the eyebrows that looks slightly vacant.",
       better: "Look naturally at their face as a whole with relaxed warmth.",
     },
     {
@@ -440,7 +453,8 @@ export const TC112: CardData = {
   chains: [
     {
       label: "Undivided listening",
-      sequence: "Full-attention signal, warm eye contact, then strategic silence",
+      sequence:
+        "Full-attention signal, warm eye contact, then strategic silence",
       example: [
         '"Hold on, let me close my laptop for this."',
         '"I\'m listening, go on."',

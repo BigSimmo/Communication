@@ -7,6 +7,7 @@ import {
   type FavouritePhrase,
   type FavouritesState,
 } from "../lib/favourites-state";
+import { REPHRASED } from "../lib/rephrased-phrases";
 
 const KEY = "tc_favourites";
 const EMPTY: FavouritesState = { cardIds: [], phrases: [] };
@@ -139,12 +140,12 @@ describe("loadFavouritesState", () => {
           phrase("TC001", "Already clean."),
         ],
       };
-      expect(loadFavouritesState()).toEqual(expected);
+      expect(loadFavouritesState(REPHRASED)).toEqual(expected);
       // The migrated state is written back...
       expect(stored()).toEqual(expected);
       // ...and a second load is a no-op.
       const setItem = vi.spyOn(Storage.prototype, "setItem");
-      expect(loadFavouritesState()).toEqual(expected);
+      expect(loadFavouritesState(REPHRASED)).toEqual(expected);
       expect(setItem).not.toHaveBeenCalled();
     });
 
@@ -154,7 +155,7 @@ describe("loadFavouritesState", () => {
         KEY,
         JSON.stringify({ cardIds: [], phrases: [other] }),
       );
-      expect(loadFavouritesState().phrases).toEqual([other]);
+      expect(loadFavouritesState(REPHRASED).phrases).toEqual([other]);
     });
 
     it("leaves a lone quote character alone", () => {

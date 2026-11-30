@@ -35,6 +35,12 @@ const surface = {
   border: "1px solid var(--fg-07)",
 } as const;
 
+const EVERYDAY_SITUATIONS = SITUATIONS.filter((s) => !s.safetyNote);
+const LONE_EVERYDAY_ID =
+  EVERYDAY_SITUATIONS.length % 2 === 1
+    ? EVERYDAY_SITUATIONS[EVERYDAY_SITUATIONS.length - 1].id
+    : null;
+
 function Eyebrow({
   children,
   brand = false,
@@ -110,8 +116,13 @@ function HelpPicker() {
           <li
             key={s.id}
             // A safety situation spans the row so it stands apart and its
-            // longer label fits.
-            className={s.safetyNote ? "flex col-span-2" : "flex"}
+            // longer label fits. With an odd number of everyday tiles, the
+            // last one spans too rather than sitting alone on half a row.
+            className={
+              s.safetyNote || s.id === LONE_EVERYDAY_ID
+                ? "flex col-span-2"
+                : "flex"
+            }
           >
             <Link
               href={`/help/${s.id}`}

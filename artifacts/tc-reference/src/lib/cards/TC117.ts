@@ -189,28 +189,36 @@ export const TC117: CardData = {
   decisionTree: [
     {
       condition: "They arrive knackered, flat, or low-key",
-      action: "Drop your volume and tempo to match theirs softly on line one, then bring warm ease.",
+      action:
+        "Drop your volume and tempo to match theirs softly on line one, then bring warm ease.",
       phrase: "Long shift? Let's keep tonight easy.",
     },
     {
       condition: "They call panicked or rushed about a real problem",
-      action: "Match their seriousness and crisp focus first (not panic), then steer calmer on line two.",
+      action:
+        "Match their seriousness and crisp focus first (not panic), then steer calmer on line two.",
       phrase: "I hear how urgent this is, let's sort the first step now.",
     },
     {
       condition: "They are buzzing with good news",
-      action: "Lift your tone warmly to meet them so you don't accidentally rain on their parade.",
+      action:
+        "Lift your tone warmly to meet them so you don't accidentally rain on their parade.",
       phrase: "You sound stoked, tell me everything.",
     },
     {
-      condition: "You realise you barged in way too loud or cheerful for their mood",
-      action: "Catch it straight away with light humour and settle to their speed.",
-      phrase: "Came in way too bouncy there, didn't read the room. How's things actually going?",
+      condition:
+        "You realise you barged in way too loud or cheerful for their mood",
+      action:
+        "Catch it straight away with light humour and settle to their speed.",
+      phrase:
+        "Came in way too bouncy there, didn't read the room. How's things actually going?",
     },
     {
       condition: "They are angry and raising their voice",
-      action: "Acknowledge the seriousness firmly without matching volume, then use TC031.",
-      phrase: "I get why you're fired up. Here's what we can actually fix today.",
+      action:
+        "Acknowledge the seriousness firmly without matching volume, then use TC031.",
+      phrase:
+        "I get why you're fired up. Here's what we can actually fix today.",
     },
   ],
   ladder: [
@@ -329,7 +337,8 @@ export const TC117: CardData = {
     note: "Trying to yank someone from level 2 to level 9 in one sentence creates friction; meeting at level 3 and walking to 5 feels natural.",
   },
   influencePayoff: {
-    feeling: '"They just got what kind of day I was having without me explaining."',
+    feeling:
+      '"They just got what kind of day I was having without me explaining."',
     principle:
       "Meeting a partner's pace and tone first signals attunement, which gives you credibility to gently steady or lift the room next.",
     gains: [
@@ -427,7 +436,8 @@ export const TC117: CardData = {
   chains: [
     {
       label: "Calming an urgent call",
-      sequence: "Match then lead energy, slow down under pressure, then summary check",
+      sequence:
+        "Match then lead energy, slow down under pressure, then summary check",
       example: [
         '"I hear how urgent this is, let\'s sort the first step now."',
         '"So the main blocker is the Thursday delivery, got that right?"',

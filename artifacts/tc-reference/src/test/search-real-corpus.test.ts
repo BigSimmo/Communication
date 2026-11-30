@@ -71,9 +71,11 @@ describe("smart search on the real catalogue", () => {
   });
 
   it('"silent" finds Strategic silence', async () => {
-    expect((await searchCards("silent", NO_BOOSTS))[0]?.title).toBe(
-      "Strategic silence",
-    );
+    // "Clean silent beat" uses the word itself, so it may lead; the stem
+    // match must still bring Strategic silence in right behind it.
+    expect(
+      titles((await searchCards("silent", NO_BOOSTS)).slice(0, 2)),
+    ).toContain("Strategic silence");
   });
 
   it('"apolg" finds Effective apology and says it searched for apology', async () => {

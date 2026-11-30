@@ -190,23 +190,27 @@ export const TC111: CardData = {
   decisionTree: [
     {
       condition: "You realise your phone is still in your hand as you walk up",
-      action: "Pocket it before you reach the table, exhale, and look at faces first.",
+      action:
+        "Pocket it before you reach the table, exhale, and look at faces first.",
       phrase: "Hey, good to see you.",
     },
     {
       condition: "You arrive a few minutes late and feel flustered",
-      action: "Settle at the door for two seconds, give one brief apology, and sit cleanly.",
+      action:
+        "Settle at the door for two seconds, give one brief apology, and sit cleanly.",
       phrase: "Sorry I'm late, straight into it.",
     },
     {
       condition: "You enter a room full of strangers",
-      action: "Pause just inside the doorway to scan the room and pick an easy spot to join.",
+      action:
+        "Pause just inside the doorway to scan the room and pick an easy spot to join.",
       phrase: "Hey, mind if I join this corner?",
     },
     {
       condition: "You came in rushing and rambling",
       action: "Stop mid-spiral, take one breath, and reset warmly.",
-      phrase: "Came in a bit hot from the train, give me two seconds to catch my breath.",
+      phrase:
+        "Came in a bit hot from the train, give me two seconds to catch my breath.",
     },
     {
       condition: "You are about to click Join on a video call",
@@ -405,8 +409,10 @@ export const TC111: CardData = {
   commonMistakes: [
     {
       mistake: "Blocking the doorway",
-      soundsLike: "Stopping dead in a narrow entry while people queue behind you.",
-      better: "Take your two-second breath outside the door or one step to the side.",
+      soundsLike:
+        "Stopping dead in a narrow entry while people queue behind you.",
+      better:
+        "Take your two-second breath outside the door or one step to the side.",
     },
     {
       mistake: "Phone-in-hand entry",
@@ -436,7 +442,8 @@ export const TC111: CardData = {
   chains: [
     {
       label: "Warm entry",
-      sequence: "Arrival presence, warm eye contact, delayed smile, then contextual opener",
+      sequence:
+        "Arrival presence, warm eye contact, delayed smile, then contextual opener",
       example: [
         '"Hey, good to see you. Lovely spot you\'ve picked."',
         '"Have you been waiting long?"',
@@ -444,7 +451,8 @@ export const TC111: CardData = {
     },
     {
       label: "Meeting start",
-      sequence: "Arrival presence, grounded posture reset, then light signposting",
+      sequence:
+        "Arrival presence, grounded posture reset, then light signposting",
       example: [
         '"Morning all, ready when you are."',
         '"I\'ve got two quick updates and one call we need to make today."',

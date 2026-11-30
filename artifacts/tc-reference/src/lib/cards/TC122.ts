@@ -45,8 +45,7 @@ export const TC122: CardData = {
       url: "https://doi.org/10.1037/pspi0000193",
     },
     {
-      label:
-        "Scherer (2003), Vocal communication of emotion (Speech Commun)",
+      label: "Scherer (2003), Vocal communication of emotion (Speech Commun)",
       url: "https://doi.org/10.1016/S0167-6393(02)00084-5",
     },
     {
@@ -188,17 +187,22 @@ export const TC122: CardData = {
   decisionTree: [
     {
       condition: "People repeatedly ask 'Sorry, what was that?'",
-      action: "Sit up straight enough to take a full breath, look at the far corner, and articulate the ending cleanly.",
+      action:
+        "Sit up straight enough to take a full breath, look at the far corner, and articulate the ending cleanly.",
       phrase: "Bit quiet over here, let me say that again clearly.",
     },
     {
-      condition: "You realise you fade out on the last two words of every sentence",
-      action: "Keep steady breath support all the way through the final word and finish downward (TC110).",
+      condition:
+        "You realise you fade out on the last two words of every sentence",
+      action:
+        "Keep steady breath support all the way through the final word and finish downward (TC110).",
       phrase: "Mumbled the end of that sentence, Thursday at ten.",
     },
     {
-      condition: "A pub or venue is simply too loud for clear voice without straining",
-      action: "Pull chairs closer or step out of the noise instead of shredding your throat.",
+      condition:
+        "A pub or venue is simply too loud for clear voice without straining",
+      action:
+        "Pull chairs closer or step out of the noise instead of shredding your throat.",
       phrase: "Loud spot tonight, let's pull chairs in a bit closer.",
     },
     {
@@ -236,17 +240,20 @@ export const TC122: CardData = {
       phrase: "Can you hear me alright down that end?",
     },
     {
-      situation: "Catching yourself mumbling sentence endings in a quiet 1-on-1",
+      situation:
+        "Catching yourself mumbling sentence endings in a quiet 1-on-1",
       move: "Keep steady breath behind the final two syllables so numbers and dates don't vanish.",
       phrase: "Mumbled the end of that sentence, Thursday at ten.",
     },
     {
-      situation: "Giving an outdoor briefing on a windy sports sideline or site",
+      situation:
+        "Giving an outdoor briefing on a windy sports sideline or site",
       move: "Bring the group three steps closer rather than yelling against the wind.",
       phrase: "Everyone gather in a little closer so I don't have to shout.",
     },
     {
-      situation: "Realising you walked out of a noisy venue still talking at pub volume",
+      situation:
+        "Realising you walked out of a noisy venue still talking at pub volume",
       move: "Drop down immediately with a quick grin.",
       phrase: "Whoa, came out way louder than I meant in this quiet room.",
     },
@@ -320,7 +327,8 @@ export const TC122: CardData = {
     note: "Most people don't get talked over because others are rude—they get talked over because they aimed their voice at their own fork.",
   },
   influencePayoff: {
-    feeling: '"Everyone at the table heard them clearly, and they didn\'t even have to shout."',
+    feeling:
+      '"Everyone at the table heard them clearly, and they didn\'t even have to shout."',
     principle:
       "Breath-supported clarity aimed to the far edge of a group lets your point register naturally without throat strain or aggression.",
     gains: [
@@ -353,7 +361,10 @@ export const TC122: CardData = {
       title: "Look toward the far corner",
       body: "Your voice naturally follows your eyes; aim at someone across the room or far end of the table.",
       examples: [
-        { label: "Room check", text: '"Can you hear me alright down that end?"' },
+        {
+          label: "Room check",
+          text: '"Can you hear me alright down that end?"',
+        },
       ],
     },
     {
@@ -388,18 +399,22 @@ export const TC122: CardData = {
   commonMistakes: [
     {
       mistake: "Trailing off on the last word",
-      soundsLike: '"The meeting moved to... Thursday..." (inaudible by Thursday)',
+      soundsLike:
+        '"The meeting moved to... Thursday..." (inaudible by Thursday)',
       better: "Keep breath steady right through 'Thursday'.",
     },
     {
       mistake: "Shouting with a tight throat",
-      soundsLike: "High, strained volume that wears your voice out in ten minutes.",
-      better: "Relax jaw/throat (TC118), take a fuller breath, and sharpen consonants.",
+      soundsLike:
+        "High, strained volume that wears your voice out in ten minutes.",
+      better:
+        "Relax jaw/throat (TC118), take a fuller breath, and sharpen consonants.",
     },
     {
       mistake: "Pub volume in a small office",
       soundsLike: "Booming loudly two metres from someone in a quiet room.",
-      better: "Match volume to the furthest listener you actually need to reach.",
+      better:
+        "Match volume to the furthest listener you actually need to reach.",
     },
   ],
   recoveryPhrases: [
@@ -409,12 +424,12 @@ export const TC122: CardData = {
     "Loud room tonight, let me repeat the address.",
     "Sorry, forgot my voice carries in small rooms, let me dial it down.",
   ],
-  bestRecoveryLine:
-    "Bit quiet over here, let me say that again clearly.",
+  bestRecoveryLine: "Bit quiet over here, let me say that again clearly.",
   chains: [
     {
       label: "Holding the table",
-      sequence: "Grounded posture reset, steady voice projection, then downward inflection",
+      sequence:
+        "Grounded posture reset, steady voice projection, then downward inflection",
       example: [
         '"Quick check before we move on."',
         '"I want to make sure everyone caught that last decision."',
@@ -422,7 +437,8 @@ export const TC122: CardData = {
     },
     {
       label: "Warm room reach",
-      sequence: "Warm vocal resonance, steady voice projection, then graceful floor reclaim",
+      sequence:
+        "Warm vocal resonance, steady voice projection, then graceful floor reclaim",
       example: [
         '"Hold on, let me finish that thought."',
         '"Actually, we tried that last month and it saved us half a day."',
