@@ -4,10 +4,8 @@ remote="${1:-origin}"
 while read -r local_ref local_sha remote_ref remote_sha; do
   case "$remote_ref" in
     refs/heads/main|refs/heads/master)
-      if [ "${CONFIRM_PUSH_TO_MAIN:-}" != "I_CONFIRM_PUSH_TO_MAIN" ]; then
-        echo "[pre-push] Refusing push to protected branch ($remote_ref on $remote) without CONFIRM_PUSH_TO_MAIN=I_CONFIRM_PUSH_TO_MAIN." >&2
-        exit 1
-      fi
+      echo "[pre-push] Refusing push to protected branch ($remote_ref on $remote). Open a pull request instead." >&2
+      exit 1
       ;;
   esac
 done
