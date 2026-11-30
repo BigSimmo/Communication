@@ -8,6 +8,7 @@ import {
   type FavouritePhrase,
   type FavouritesState,
 } from "../lib/favourites-state";
+import { TC001 } from "../lib/cards/TC001";
 import { REPHRASED } from "../lib/rephrased-phrases";
 
 const KEY = "tc_favourites";
@@ -148,6 +149,41 @@ describe("loadFavouritesState", () => {
       const setItem = vi.spyOn(Storage.prototype, "setItem");
       expect(loadFavouritesState(REPHRASED)).toEqual(expected);
       expect(setItem).not.toHaveBeenCalled();
+    });
+
+    it("keeps the exact ladder phrase identity across two loads", () => {
+      const old = '"Weird how?" Then listens and follows their answer.';
+      const replacement = '"It was fine, just weird? Weird how?"';
+      expect(REPHRASED.TC001?.[old]).toBe(replacement);
+      expect(TC001.ladder.map((row) => row.best)).toContain(replacement);
+
+      saveFavouritesState({ cardIds: [], phrases: [phrase("TC001", old)] });
+      const first = loadFavouritesState(REPHRASED);
+      expect(first.phrases).toEqual([phrase("TC001", replacement)]);
+
+      // Startup reads storage before its lazy map is available.
+      const setItem = vi.spyOn(Storage.prototype, "setItem");
+      expect(loadFavouritesState()).toEqual(first);
+      const second = loadFavouritesState(REPHRASED);
+      expect(second).toEqual(first);
+      expect(setItem).not.toHaveBeenCalled();
+      expect(
+        toggleFavouritePhrase(second, phrase("TC001", replacement)).phrases,
+      ).toEqual([]);
+    });
+
+    it("repairs an already dequoted replacement and merges it with the exact copy", () => {
+      const replacement = '"It was fine, just weird? Weird how?"';
+      saveFavouritesState({
+        cardIds: [],
+        phrases: [
+          phrase("TC001", replacement.slice(1, -1)),
+          phrase("TC001", replacement),
+        ],
+      });
+      expect(loadFavouritesState(REPHRASED).phrases).toEqual([
+        phrase("TC001", replacement),
+      ]);
     });
 
     it("only applies rewordings to the card they belong to", () => {
