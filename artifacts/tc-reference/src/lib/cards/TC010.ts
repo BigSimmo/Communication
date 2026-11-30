@@ -55,6 +55,18 @@ export const TC010: CardData = {
     },
   ],
   id: "TC010",
+  sources: [
+    {
+      label:
+        "Kluger & Itzchakov (2022), The Power of Listening at Work (Annu Rev Organ Psychol)",
+      url: "https://doi.org/10.1146/annurev-orgpsych-012420-091013",
+    },
+    {
+      label:
+        "Itzchakov, Kluger & Castro (2017), High-quality listening and attitude ambivalence (PSPB)",
+      url: "https://doi.org/10.1177/0146167216675339",
+    },
+  ],
   whyItWorks:
     "Warm presence is the skill of making your attention, tone, pace, face, and body feel safe, receptive, and easy to approach. It works because warmth is not more talking. It lowers social threat while showing genuine interest and calm attention, so the other person can relax, open up, and take in whatever you say next.",
   whatItIsNot: [
@@ -73,7 +85,7 @@ export const TC010: CardData = {
       "Settle, orient, warm opener, low-pressure invitation, then responsive follow-up.",
     ],
     minimumViableMove:
-      "Slow down, orient to them, and make one low-pressure warm comment before your question or point.",
+      "Slow down, turn towards them, and drop one warm line before getting to the point.",
     impact: "High",
     difficulty: "Easy-Medium",
     misuse:
@@ -157,7 +169,7 @@ export const TC010: CardData = {
       tone: "Direct",
       phrases: [
         "I'll keep this tight.",
-        "The short version is...",
+        "The short version is we need a call before Friday.",
         "I want to be respectful of your time.",
         "I'd value your read on one thing.",
         "If now's not the right time, no issue.",
@@ -248,7 +260,7 @@ export const TC010: CardData = {
     {
       weak: '"I need your answer quickly."',
       better: '"I\'ll keep this brief."',
-      best: '"I want to be respectful of your time. The short version is..."',
+      best: '"I want to be respectful of your time. Here\'s the quick question."',
     },
     {
       weak: '"Tell me how you feel."',
@@ -274,7 +286,7 @@ export const TC010: CardData = {
     },
     {
       situation: "Conflict or objection",
-      move: "Add validation and reduce speed. Do not weaponise the warmth.",
+      move: "Acknowledge the concern and slow down. Do not weaponise the warmth.",
       phrase:
         "Let's slow it down for a second. I want to understand before I respond.",
     },
@@ -478,7 +490,7 @@ export const TC010: CardData = {
       examples: [
         {
           label: "Warm + clear",
-          text: "I see why that matters. My concern is...",
+          text: "I see why that matters. My concern is how tight Friday is.",
         },
       ],
     },
@@ -490,6 +502,31 @@ export const TC010: CardData = {
     "Someone is stressed, rushed, or overwhelmed",
     "A high-status or busy person you do not want to crowd",
     "You are about to ask, challenge, or give feedback and want it to land",
+  ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "busy person or brief hallway contact",
+      phrase: "Good to see you. I'll keep this tight.",
+    },
+    {
+      depth: "Warm",
+      useWhen: "ordinary catch-up or first meeting",
+      phrase:
+        "I'm glad we actually get a minute properly. How has the day been?",
+    },
+    {
+      depth: "Low-pressure",
+      useWhen: "they seem guarded, rushed, or unsure where to start",
+      phrase:
+        "No rush, give me the rough version first. Whatever comes to mind is fine.",
+    },
+    {
+      depth: "Warm + clear",
+      useWhen: "a tense moment or boundary conversation",
+      phrase:
+        "Let's slow it down for a second. I want to understand before I respond.",
+    },
   ],
   commonMistakes: [
     {
@@ -516,7 +553,7 @@ export const TC010: CardData = {
       soundsLike:
         "Over-agreeing, laughing too much, or softening every opinion.",
       better:
-        'Keep warmth and backbone together: "I see why that matters. My concern is..."',
+        'Keep warmth and backbone together: "I see why that matters. My concern is how tight Friday is."',
     },
     {
       mistake: "Too much intensity too soon",

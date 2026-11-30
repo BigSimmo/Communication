@@ -55,8 +55,19 @@ export const TC058: CardData = {
     },
   ],
   id: "TC058",
+  sources: [
+    {
+      label: "Center for Nonviolent Communication: NVC 101",
+      url: "https://www.cnvc.org/learn/nvc-101",
+    },
+    {
+      label:
+        "Shenk & Fruzzetti (2011), Validating and invalidating responses (J Soc Clin Psychol)",
+      url: "https://doi.org/10.1521/jscp.2011.30.2.163",
+    },
+  ],
   whyItWorks:
-    'Feeling-plus-need reflection pairs what someone seems to be feeling with the unmet need, value, or preference that may sit underneath it: said tentatively, so they can accept, adjust, or decline it. It works because people become clearer and less guarded when they feel that both their emotion and the practical need beneath it have been heard. It shifts a stuck exchange from "what happened" to "what mattered and what was needed" without forcing depth, and it keeps their autonomy intact because they remain the authority on their own experience.',
+    "Feeling-plus-need reflection pairs what someone seems to be feeling with the unmet need, value, or practical preference that may sit underneath it, said tentatively in ordinary everyday words so they can accept, adjust, or decline it. Drawn from Nonviolent Communication and validation research, it works best when translated out of stiff therapy formulas into plain speech: people become clearer and less guarded when they feel both their reaction and the practical need beneath it have been heard.",
   whatItIsNot: [
     'It is not mind reading, diagnosing, therapising, or telling someone what they "really" feel.',
     "It is not a way to corner someone into disclosing more than they want to.",
@@ -66,14 +77,14 @@ export const TC058: CardData = {
   overview: {
     coreFormula: [
       "Cue, feeling, likely need, tentative phrase, pause, then follow or release.",
-      'Basic: "It sounds like you are [feeling] because you needed [need]."',
-      'Softer: "I might be reading this wrong, but part of the [feeling] is needing [need]."',
-      'Professional: "The concern isn\'t the change itself, but needing clearer notice before decisions move."',
-      'Digital: "Sounds frustrating, especially if what you needed was clearer timing upfront."',
-      'Minimum: "It sounds frustrating because you needed clearer next steps."',
+      '"It sounds like you\'re frustrated because you needed clearer next steps."',
+      '"I might be reading this wrong, though part of the annoyance sounds like needing more warning."',
+      "\"The concern isn't the change itself, it's needing clearer notice before decisions move.\"",
+      '"Sounds frustrating, especially if what you needed was clearer timing upfront."',
+      '"Sounds annoying not knowing who\'s actually running that."',
     ],
     minimumViableMove:
-      'Name one feeling plus one likely need in a single tentative sentence, then pause and let them accept, adjust, or decline: e.g. "It sounds frustrating because you needed clearer next steps."',
+      'Name one feeling plus one practical need in a single tentative line, then pause and let them adjust it: "Sounds annoying not knowing who\'s actually running that."',
     impact: "Medium",
     difficulty: "Medium",
     misuse:
@@ -108,7 +119,7 @@ export const TC058: CardData = {
         "Makes sense that this would feel tense if reliability was the need.",
         "Sounds like acknowledgement would help before solutions.",
         "That sounds disappointing. You wanted it to matter to them.",
-        "I hear a need for a cleaner handoff. Is that close?",
+        "I hear a need for a clearer heads-up. Is that close?",
         "Sounds like the need is more notice, not less work.",
       ],
     },
@@ -209,7 +220,7 @@ export const TC058: CardData = {
     {
       condition: "Context is tense or too formal for the depth",
       action:
-        "Keep it practical or validate the concern rather than naming the need.",
+        "Keep it practical or acknowledge the concern rather than naming the need.",
       phrase: "That's a fair thing to be annoyed about.",
     },
     {
@@ -263,7 +274,7 @@ export const TC058: CardData = {
     },
     {
       situation: "Conflict or repair",
-      move: "Validate first if they feel dismissed, then name the need. Don't use it in place of an apology.",
+      move: "Acknowledge first if they feel dismissed, then name the need. Don't use it in place of an apology.",
       phrase:
         "I can see why that landed badly. It sounds like you needed acknowledgement before explanation.",
     },
@@ -319,7 +330,7 @@ export const TC058: CardData = {
     {
       day: "Day 3",
       title: "Write the sentence",
-      task: 'Turn five of them into one tentative sentence each: "It sounds like [feeling] because you needed [need]." Then cut each sentence by about a third.',
+      task: 'Turn five of them into one tentative sentence each, e.g. "Sounds annoying not knowing who\'s running that." Then cut each sentence by about a third.',
     },
     {
       day: "Day 4",
@@ -397,7 +408,7 @@ export const TC058: CardData = {
   },
   fieldTip: {
     headline: "Name one feeling plus one need, then stop.",
-    body: "The best field version is: \"It sounds [feeling] because you needed [need]. Is that close?\" Don't chase a perfect insight: the goal isn't to be impressive, it's to make the next response easier, safer, and more accurate. If the phrase wouldn't sound normal in your own voice, make it smaller.",
+    body: "Keep the phrasing natural enough for everyday chat, e.g. \"Sounds frustrating because you needed more warning. Is that close?\" Don't chase a perfect insight: the goal isn't to be impressive, it's to make the next response easier, safer, and more accurate. If the phrase wouldn't sound normal in your own voice, make it smaller.",
     example:
       "It sounds frustrating because you needed more warning. Is that close?",
     dont: "Stack three needs, or deliver it so confidently it sounds like a diagnosis.",
@@ -579,8 +590,8 @@ export const TC058: CardData = {
       sequence:
         "TC053 NVC / OFNR, TC058 Feeling-plus-need reflection, then TC013 Clean request",
       example: [
-        '"When the plan changed without warning..."',
-        '"...it sounds like what you needed was notice and respect for your time."',
+        '"The plan changed without warning, and it left you scrambling."',
+        '"It sounds like what you needed was notice and respect for your time."',
         '"Could we agree to flag changes a day ahead?"',
       ],
     },

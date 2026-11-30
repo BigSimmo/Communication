@@ -55,6 +55,17 @@ export const TC037: CardData = {
     },
   ],
   id: "TC037",
+  sources: [
+    {
+      label: "Motivational Interviewing Network of Trainers (MINT)",
+      url: "https://motivationalinterviewing.org/",
+    },
+    {
+      label:
+        "Itzchakov, Kluger & Castro (2017), High-quality listening and attitude ambivalence (PSPB)",
+      url: "https://doi.org/10.1177/0146167216675339",
+    },
+  ],
   whyItWorks:
     "Double-sided reflection is naming the two live sides of someone's mixed position in one balanced sentence, so they feel accurately understood without being pushed to choose. It works because once a person feels both halves of their ambivalence have been heard, the pressure to defend either half drops and they can think out loud instead of bracing.",
   whatItIsNot: [
@@ -72,7 +83,7 @@ export const TC037: CardData = {
       "Two sides, one balanced sentence, then silence.",
     ],
     minimumViableMove:
-      "Part of you wants one thing, and part of you is worried about the cost.",
+      "Name both sides of their mixed feelings calmly without pushing them either way.",
     impact: "Medium",
     difficulty: "Hard",
     misuse:
@@ -132,7 +143,7 @@ export const TC037: CardData = {
       phrases: [
         "You're sold on the direction, and not yet on the timeline.",
         "You want to back it, and you're not sure about the budget.",
-        "It sounds like we're aligned on the goal, and still working out the how.",
+        "It sounds like we agree on the goal, and are still working out the how.",
         "You think it's the right call, and you want more cover before you commit.",
         "You'd take the role, and you're weighing what it would ask of you.",
         "The plan makes sense on paper, and something about the pace worries you.",
@@ -441,6 +452,29 @@ export const TC037: CardData = {
     '"both, really"',
     '"torn"',
     "a sentence that leans one way then pulls back",
+  ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "everyday decision where they sound torn",
+      phrase: "Part of you wants to go, and part of you would rather stay in.",
+    },
+    {
+      depth: "Warm",
+      useWhen: "a bigger personal choice or mixed feelings",
+      phrase:
+        "Sounds like you're keen on the move, and also worried about losing your mates nearby.",
+    },
+    {
+      depth: "Work",
+      useWhen: "weighing direction against timeline or risk",
+      phrase: "You're sold on the direction, and not yet sold on the timeline.",
+    },
+    {
+      depth: "Repair",
+      useWhen: "your guess misses the mark",
+      phrase: "I may be reading that wrong. Tell me what actually fits.",
+    },
   ],
   commonMistakes: [
     {

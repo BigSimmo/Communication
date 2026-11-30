@@ -60,9 +60,14 @@ export const TC052: CardData = {
       label: "Center for Creative Leadership: SBI feedback model",
       url: "https://www.ccl.org/articles/leading-effectively-articles/sbi-feedback-model-a-quick-win-to-improve-talent-conversations-development/",
     },
+    {
+      label:
+        "Kluger & DeNisi (1996), Effects of feedback interventions on performance (Psychol Bull)",
+      url: "https://doi.org/10.1037/0033-2909.119.2.254",
+    },
   ],
   whyItWorks:
-    "SBI gives feedback by naming three things in order: the specific Situation, the observable Behaviour, and its concrete Impact, without attacking character or intention. Naming the moment tells the person exactly what you mean. Describing what they did rather than what you assume they meant keeps them from getting defensive. Stating the impact shows why it matters. Sequenced this way, feedback is easier to take in and harder to argue with, because you are describing what happened rather than judging who they are. The Center for Creative Leadership adds a fourth step, Intent (SBII): ask what they were aiming for, which turns one-way feedback into a two-way conversation and lets you both see any gap between intent and impact.",
+    "SBI is a practitioner feedback model (Center for Creative Leadership) that names three things in order: the specific Situation, the observable Behaviour, and its concrete Impact, without attacking character or intention. That behaviour focus aligns with Kluger and DeNisi's (1996) meta-analysis showing roughly a third of feedback interventions actually worsened performance when they directed attention to ego or character rather than specific task behaviour. Adding Intent (asking what they were aiming for) turns a one-way verdict into a practical conversation.",
   whatItIsNot: [
     "It is not a script to recite mechanically, or a model to announce out loud.",
     "It is not a way to avoid listening or to compress someone's feelings into a template.",
@@ -72,12 +77,11 @@ export const TC052: CardData = {
   overview: {
     coreFormula: [
       "Situation, behaviour, then impact.",
-      "In situation X, I noticed behaviour Y. The impact was Z. What were you going for?",
-      "In this morning's client call, you answered before Priya finished. The client looked unsure who to follow.",
+      "In this morning's call, you answered before Priya finished. The client looked unsure who to follow. What were you aiming for?",
       "In the review, you flagged the risk early. It saved us a fortnight.",
     ],
     minimumViableMove:
-      "Name one specific situation, the observable behaviour you actually saw, and the concrete impact it had, then ask what they intended and listen.",
+      "Name the situation, the behaviour you saw and its impact, then ask what they intended.",
     impact: "Medium",
     difficulty: "Easy-Medium",
     misuse:
@@ -111,8 +115,8 @@ export const TC052: CardData = {
         "Can I give you a quick bit of feedback?",
         "One thing I noticed today, then your take.",
         "Mind if I flag something from the meeting?",
-        "In situation X, I noticed behaviour Y. The impact was Z.",
-        "Short version: the timing was the issue, not the idea.",
+        "In yesterday's review, the numbers came in late, and we missed the print slot.",
+        "In short, the timing was the issue, not the idea.",
         "Two minutes of feedback, then I'll listen.",
         "Quick observation, no drama attached.",
       ],
@@ -238,17 +242,17 @@ export const TC052: CardData = {
     {
       weak: "Using SBI as a visible script, announcing each step and sounding rehearsed.",
       better: "Using SBI silently to organise a concise, specific response.",
-      best: "Using SBI flexibly, then checking whether the listener is clearer, more heard, and better able to respond.",
+      best: "\"In this morning's handover, the invoice total wasn't checked, so we sent the client the wrong figure. What got in the way?\"",
     },
     {
       weak: 'Naming character or motive: "you were careless".',
       better: 'Naming the behaviour: "the figures weren\'t checked".',
-      best: 'Naming behaviour and impact together: "the figures weren\'t checked, so we sent the wrong total".',
+      best: "\"At Tuesday's catch-up, the figures weren't checked, so we had to rerun the invoice before noon.\"",
     },
     {
       weak: 'Leaving the impact vague: "it wasn\'t great".',
       better: 'Naming a concrete impact: "we lost ten minutes".',
-      best: "Naming the impact, then pausing to let them respond before you fill the silence.",
+      best: '"When yesterday\'s draft went out without a read-through, the client spotted three errors and questioned our numbers."',
     },
   ],
   scenarios: [
@@ -451,6 +455,33 @@ export const TC052: CardData = {
       step: "5",
       title: "Check and adapt",
       body: "Watch whether the listener becomes clearer, more engaged and more able to act. If they seem confused or resistant, summarise and invite correction rather than pushing the structure harder.",
+    },
+  ],
+  liveThreadClues: [
+    "They nod or look puzzled rather than defensive: pause and ask what they intended.",
+    "They jump straight to justifying: acknowledge once and stay on the specific moment.",
+    "They share context you missed: update your read openly.",
+    "They shut down or go quiet: soften, drop the structure, and check if now is a bad time.",
+    "They ask for a specific example: name the exact time and place.",
+  ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "quick, everyday feedback with low stakes",
+      phrase:
+        "Quick note on the meeting: jumping in mid-slide cut off Sam's point.",
+    },
+    {
+      depth: "Medium",
+      useWhen: "standard feedback plus checking their intent",
+      phrase:
+        "In yesterday's review, when the numbers got skipped, it left the client unsure on price. What were you aiming for there?",
+    },
+    {
+      depth: "Deep",
+      useWhen: "recurring pattern or sensitive moment",
+      phrase:
+        "Can I share something tricky? In Friday's catch-up, interrupting twice made the newer folks go quiet. I want to check how it looked from your side.",
     },
   ],
   commonMistakes: [

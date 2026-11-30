@@ -55,6 +55,17 @@ export const TC025: CardData = {
     },
   ],
   id: "TC025",
+  sources: [
+    {
+      label:
+        "Yeomans et al. (2019), Cumulative benefits of follow-up questions (JPSP)",
+      url: "https://doi.org/10.1037/pspi0000220",
+    },
+    {
+      label: "Clark & Brennan (1991), Grounding in communication (APA)",
+      url: "https://doi.org/10.1037/10096-006",
+    },
+  ],
   whyItWorks:
     "Exact word pickup means noticing the exact word or phrase someone chose (usually a vivid adjective, metaphor, label, contrast or repeated phrase) and reusing that wording back to them instead of swapping in your own paraphrase. It works because a person's own word usually carries the meaning they care about most. Reflecting it back tells them you were listening to them specifically, not just to the gist. Keeping their word intact preserves the nuance and hands you the next natural thread, so the conversation deepens without turning into an interview.",
   whatItIsNot: [
@@ -73,7 +84,7 @@ export const TC025: CardData = {
       "'Not quite right' sounds specific. What was off?",
     ],
     minimumViableMove:
-      "Pick one distinctive word they used and ask '[word] how?' or 'What do you mean by [word]?'",
+      "Reuse their exact key word or image and ask what made it feel that way.",
     impact: "Medium",
     difficulty: "Easy-Medium",
     misuse:
@@ -149,7 +160,7 @@ export const TC025: CardData = {
       tone: "Repair",
       phrases: [
         "When you say it felt 'dismissive', what did that look like from your side?",
-        "'Unfair' is the key word I'm hearing. What part felt unfair?",
+        "'Unfair' keeps coming up. What part felt unfair?",
         "I don't want to miss your meaning. When you say 'ignored', what was the moment that felt like that?",
         "'Pressured' matters here. What made it feel pressured?",
         "Help me understand your word 'disrespected'. What was the part that landed that way?",
@@ -218,7 +229,7 @@ export const TC025: CardData = {
     {
       condition: "They correct your interpretation",
       action: "Accept the correction quickly and carry on with their version.",
-      phrase: "Got it, not X, more Y.",
+      phrase: "Got it, not stressed, just stretched thin.",
     },
     {
       condition: "They seem mocked or analysed",
@@ -228,7 +239,7 @@ export const TC025: CardData = {
     {
       condition: "They give a vague answer",
       action: "Offer two gentle options rather than pushing.",
-      phrase: "Do you mean X, or more Y?",
+      phrase: "Do you mean pushed for time, or stretched on budget?",
     },
     {
       condition: "They become vulnerable",
@@ -340,7 +351,7 @@ export const TC025: CardData = {
     {
       day: "Day 2",
       title: "Say the move aloud",
-      task: "Say the minimum viable move aloud three times until it sounds natural: '[word] how?' and 'What do you mean by [word]?'",
+      task: "Say the move aloud three times until it sounds natural: 'Freeing how?' and 'What do you mean by stuck?'",
     },
     {
       day: "Day 3",
@@ -471,7 +482,10 @@ export const TC025: CardData = {
       title: "Let them clarify or correct",
       body: "If they say 'not exactly', take the correction straight away. You're after accuracy, not proving your reading was right.",
       examples: [
-        { label: "Accept the correction", text: "Got it, not X, more Y." },
+        {
+          label: "Accept the correction",
+          text: "Got it, not stressed, just stretched thin.",
+        },
       ],
     },
     {
@@ -498,6 +512,28 @@ export const TC025: CardData = {
     "A label they coined: 'your kind of strange', 'a weird kind of relief'",
     "A hedge that hints at more: 'not quite right', 'off', 'heavy'",
   ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "casual chat with one vivid word",
+      phrase: "Weird how?",
+    },
+    {
+      depth: "Warm",
+      useWhen: "picking up an unusual phrase or image",
+      phrase: "'Oddly freeing' is interesting. What made it feel that way?",
+    },
+    {
+      depth: "Professional",
+      useWhen: "clarifying a specific work term without translating it away",
+      phrase: "When you say 'fragile', where is the fragility?",
+    },
+    {
+      depth: "Repair",
+      useWhen: "they refine or correct your read",
+      phrase: "Got it, not stressed, just stretched thin.",
+    },
+  ],
   commonMistakes: [
     {
       mistake: "Repeating too much",
@@ -512,7 +548,7 @@ export const TC025: CardData = {
     },
     {
       mistake: "Forensic quoting",
-      soundsLike: "'Earlier you said X, so clearly...'",
+      soundsLike: "'Earlier you said it was messy, so clearly...'",
       better: "Use their words to understand them, not to trap them.",
     },
     {
@@ -596,27 +632,32 @@ export const TC025: CardData = {
     {
       id: "TC001",
       reason:
-        "Live thread follow-ups follows the most alive part of a whole utterance. Reach for it when continuity matters more than reusing one exact word.",
+        "Live thread follow-ups is the broad umbrella for following the most alive part of what they said. Use TC025 when preserving their exact distinctive word or metaphor matters more than paraphrasing.",
     },
     {
       id: "TC023",
       reason:
-        "Loaded word follow-up picks up an emotionally charged word and asks what it carries. Use it when a charged word reveals the real issue, not just a vivid one.",
+        "Loaded word follow-up zooms in on a single emotionally charged word. TC025 focuses on keeping their exact wording or image intact rather than translating it into your words.",
     },
     {
       id: "TC026",
       reason:
-        "Tactical mirroring mirrors one to three key words and then pauses. Use it when you want to invite more with minimal steering, rather than adding a question.",
+        "Tactical mirroring repeats one to three key words and then pauses. Use it when you want more detail with minimal steering and no question.",
     },
     {
       id: "TC030",
       reason:
-        "Echo plus question echoes a key phrase and adds one clean forward question. Use it when you need both acknowledgement and movement in the same beat.",
+        "Echo plus question echoes a 1-3 word phrase and adds one forward question for momentum. Use TC025 when keeping their exact metaphor in play is the main move.",
+    },
+    {
+      id: "TC093",
+      reason:
+        "How-so prompt unpacks a compressed opinion or preference. Use TC025 when a vivid word or metaphor carries the nuance.",
     },
     {
       id: "TC038",
       reason:
-        "Conversation threading tracks and returns to the important thread across turns. Use it when the conversation has several branches to hold, not just one word.",
+        "Conversation threading tracks and returns to an earlier branch across turns. Use TC025 right in the moment.",
     },
   ],
 };

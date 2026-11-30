@@ -54,24 +54,39 @@ export const TC026: CardData = {
       group: "Practice Tools",
     },
   ],
+  sources: [
+    {
+      label:
+        "Van Quaquebeke & Felps (2018), Respectful Inquiry (Acad Manag Rev)",
+      url: "https://doi.org/10.5465/amr.2014.0537",
+    },
+    {
+      label: "Chartrand & Bargh (1999), The Chameleon Effect (JPSP)",
+      url: "https://doi.org/10.1037/0022-3514.76.6.893",
+    },
+    {
+      label: "The Black Swan Group, Simple Email Mirror",
+      url: "https://www.blackswanltd.com/newsletter/how-to-get-a-refund-with-a-simple-email-mirror",
+    },
+  ],
   id: "TC026",
   whyItWorks:
-    "Tactical mirroring is a compact listening prompt: you echo a short, meaningful word or phrase the other person just used, usually with a curious tone, then stop talking. It invites them to expand without you steering the conversation too hard. It works because people elaborate when they feel heard, and echoing the exact part that carried the weight shows you caught what actually mattered. So they open up, correct, or reveal the real issue instead of defending a position. The Black Swan Group, founded by Chris Voss, defines a mirror simply: repeat the last one to three words the person just said.",
+    "Tactical mirroring is a compact listening prompt: you echo a short, meaningful word or phrase the other person just used, usually with a curious tone, then stop talking. It invites them to expand without you steering the conversation. While popularised by Chris Voss and The Black Swan Group as a hostage-negotiation tool, the 1-to-3-word verbal mirror itself comes from practitioner coaching rather than isolated randomised trials; its underlying mechanism overlaps with active listening and respectful inquiry (Van Quaquebeke & Felps, 2018), as distinct from unconscious posture mimicry (Chartrand & Bargh, 1999). Used once or twice with genuine curiosity, it helps people clarify what really matters. Overused in everyday Australian conversation, it quickly sounds odd or manipulative.",
   whatItIsNot: [
     "Not body-language mimicry.",
     "Not parroting entire sentences.",
     "Not repeating every point they make.",
     "Not mocking, correcting, or teasing their wording.",
-    "Not a replacement for validation when emotion is high.",
+    "Not a replacement for empathy when emotion is high.",
     "Not a trick to force disclosure. It requires genuine interest and respectful pacing.",
   ],
   overview: {
     coreFormula: [
-      "Key phrase + curious tone + pause.",
-      "Key phrase, curious tone, pause, let them expand, then choose your next move.",
-      '"I\'m not sure it\'s workable.", "Workable?", then (pause)',
-      '"The price is too high.", "High?", then (pause)',
-      '"It got a bit messy.", "Messy?", then (pause)',
+      "Catch the meaningful word or short phrase they just used.",
+      "Echo those one to three words back with a warm, curious inflection.",
+      "Stop talking and hold a calm pause so they expand.",
+      'They say "I\'m not sure it\'s workable." You say "Workable?" and pause.',
+      'They say "It got a bit messy." You say "Messy?" and pause.',
     ],
     minimumViableMove: "Mirror one to three words, then pause.",
     impact: "Medium",
@@ -90,7 +105,7 @@ export const TC026: CardData = {
   },
   notFor: [
     "You have already mirrored several times in the same conversation.",
-    "They are distressed and need validation more than a prompt.",
+    "They are distressed and need empathy more than a prompt.",
     "Your tone might sound sarcastic, mocking or suspicious.",
     "They are giving very short answers and seem pressured.",
     "The phrase is trivial and not worth following.",
@@ -134,11 +149,11 @@ export const TC026: CardData = {
       tone: "Professional",
       phrases: [
         "The main blocker?",
-        "A resourcing issue?",
-        "The decision criteria?",
-        "The implementation risk?",
+        "Short on hands?",
+        "Not enough time?",
+        "Worried it'll stall?",
         "The timeline?",
-        "The dependency?",
+        "Waiting on sign-off?",
       ],
     },
     {
@@ -204,9 +219,9 @@ export const TC026: CardData = {
       phrases: [
         "The key risk?",
         "Timing?",
-        "The constraint?",
+        "The real catch?",
         "Priority?",
-        "Decision rights?",
+        "Not sure who decides?",
         "The real blocker?",
       ],
     },
@@ -240,7 +255,7 @@ export const TC026: CardData = {
     },
     {
       condition: "They become emotional",
-      action: "Move from mirror to validation or labelling.",
+      action: "Move from mirror to empathy or naming the feeling.",
       phrase: "That sounds like it really stung.",
     },
     {
@@ -253,23 +268,23 @@ export const TC026: CardData = {
     {
       weak: "\"So you're saying you're not sure it's workable?\" (parrots the whole sentence)",
       better: '"Workable?" (then jumps straight in with a defence)',
-      best: '"Workable?" (curious tone, then a full pause while they explain)',
+      best: "Workable?",
     },
     {
       weak: "Echoes with a flat or sceptical tone.",
       better: "Echoes with a plain, neutral tone.",
-      best: "Echoes with genuine curiosity, so it invites rather than challenges.",
+      best: "Feels risky?",
     },
     {
       weak: '"Timing?" "Ownership?" "Risk?" (mirror after mirror)',
       better: "One mirror, then a plain follow-up question.",
-      best: 'One mirror, then a reflection of what it revealed: "So the real worry is who owns it."',
+      best: "So the real worry is who owns it.",
     },
   ],
   scenarios: [
     {
       situation: "Social conversation",
-      move: "Echo the emotionally loaded word and let them unpack it.",
+      move: "Echo the emotionally loaded word and let them explain it.",
       phrase: "Weirdly intense?",
     },
     {
@@ -284,7 +299,7 @@ export const TC026: CardData = {
     },
     {
       situation: "Conflict",
-      move: "Mirror the grievance, then validate once they expand.",
+      move: "Mirror the grievance, then acknowledge once they expand.",
       phrase: "Left out?",
     },
     {
@@ -313,8 +328,8 @@ export const TC026: CardData = {
       "They seem mocked, analysed or interrogated.",
       "You've mirrored more than twice in a row.",
       "The conversation needs action, not more prompting.",
-      "The person is distressed and needs validation.",
-      "Fix: switch to a full reflection, a clean question, or validation.",
+      "The person is distressed and needs empathy first.",
+      "Fix: switch to a full reflection, a clean question, or empathy.",
       "Fix: share your own view, use a summary check, or respond directly.",
     ],
   },
@@ -352,7 +367,7 @@ export const TC026: CardData = {
     {
       day: "Day 7",
       title: "Know when to stop",
-      task: "Cap yourself at one or two mirrors per conversation all day, then deliberately switch to reflection, validation, or a direct answer.",
+      task: "Cap yourself at one or two mirrors per conversation all day, then deliberately switch to reflection, empathy, or a direct answer.",
     },
   ],
   checklist: [
@@ -376,11 +391,11 @@ export const TC026: CardData = {
     with: [
       'Person: "I\'m not sure the proposal is workable."',
       'You: "Workable?"',
-      'Person: "The idea is good, but the rollout could get messy."',
+      'Person: "The idea is good, though the rollout could get messy."',
       'You: "Messy because the process is unclear, or because people will push back?"',
       'Person: "Pushback. People will feel it was dropped on them."',
-      'You: "That makes sense. The adoption risk is the real issue."',
-      'Why this works: one mirrored word ("Workable?") opens the real objection, keeps you in their frame, and surfaces the adoption risk without pressure.',
+      'You: "That makes sense. How people will take it is the real issue."',
+      'Why this works: one mirrored word ("Workable?") opens the real objection, keeps you in their frame, and surfaces the rollout worry without pressure.',
     ],
     note: 'The lighter version is shorter still. Often a single "Workable?" is enough to get "The idea is fine. The issue is timing and who\'d own it." Reach for a follow-up question only if the first mirror doesn\'t open things up.',
   },
@@ -419,7 +434,7 @@ export const TC026: CardData = {
       examples: [
         {
           label: "Cue words",
-          text: '"but...", "honestly...", "the issue is...", "not really...", "messy", "risky", "too much"',
+          text: '"but", "honestly", "the issue is", "not really", "messy", "risky", "too much"',
         },
         {
           label: "They say",
@@ -458,7 +473,7 @@ export const TC026: CardData = {
     {
       step: "6",
       title: "Choose your next move",
-      body: "Once they've opened up, follow with a reflection, a validation, a clean question, a clean request, or a values-based frame: whatever the moment needs.",
+      body: "Once they've opened up, follow with a reflection, a clean question, a clear request, or a values-based frame: whatever the moment needs.",
     },
     {
       step: "7",
@@ -474,6 +489,33 @@ export const TC026: CardData = {
     '"messy"',
     '"risky"',
     '"too much"',
+  ],
+  depthDial: [
+    {
+      depth: "Single word",
+      useWhen: "they drop one loaded word and move past it",
+      phrase: "Messy?",
+    },
+    {
+      depth: "Short phrase",
+      useWhen: "the weight sits in two or three words",
+      phrase: "Dropped on them?",
+    },
+    {
+      depth: "Warm mirror",
+      useWhen: "the hint carries hurt or stress",
+      phrase: "A bit much to carry?",
+    },
+    {
+      depth: "Mirror plus softener",
+      useWhen: "a bare echo might feel too clipped",
+      phrase: "The timing feels tight?",
+    },
+    {
+      depth: "Switch to reflection",
+      useWhen: "you have already mirrored once or twice",
+      phrase: "So it's less the idea itself and more how fast it's moving.",
+    },
   ],
   commonMistakes: [
     {
@@ -498,7 +540,7 @@ export const TC026: CardData = {
       better: "Mirror, then stop. The silence is the move.",
     },
     {
-      mistake: "Mirroring when validation is needed",
+      mistake: "Mirroring when empathy is needed",
       soundsLike: 'They\'re upset and you say "Disrespected?" with no warmth.',
       better: 'Add warmth first: "That sounds like it felt disrespectful."',
     },
@@ -550,7 +592,7 @@ export const TC026: CardData = {
     {
       label: "Conflict chain",
       sequence:
-        "Mirror grievance, validate, clarify need, then propose next step",
+        "Mirror grievance, acknowledge, clarify need, then propose next step",
       example: [
         '"I felt completely left out."',
         '"Left out?"',
@@ -570,6 +612,11 @@ export const TC026: CardData = {
     },
   ],
   relatedTechniques: [
+    {
+      id: "TC124",
+      reason:
+        "TC124 Calibrated 'how' and 'what' questions pairs naturally after a mirror once they start unpacking the constraint.",
+    },
     {
       id: "TC023",
       reason:

@@ -55,6 +55,16 @@ export const TC071: CardData = {
     },
   ],
   id: "TC071",
+  sources: [
+    {
+      label: "Schegloff & Sacks (1973), Opening up closings (Semiotica)",
+      url: "https://doi.org/10.1515/semi.1973.8.4.289",
+    },
+    {
+      label: "Cooney et al. (2020), The many minds problem (Curr Opin Psychol)",
+      url: "https://doi.org/10.1016/j.copsyc.2019.06.032",
+    },
+  ],
   whyItWorks:
     "Conversation re-entry after interruption is a practical repair move: when a phone, a walk-in, a tangent, or a dropped call snaps the shared thread, you name the break lightly, hand back the last meaningful point, and offer a low-pressure bridge in. It works because interruptions create cognitive friction: people usually keep the feeling but lose the exact doorway back. A clean re-entry gives them the handle so they do not have to rebuild the moment from scratch. It is strongest when someone was mid-story, mid-concern, or about to say something vulnerable.",
   whatItIsNot: [
@@ -66,14 +76,14 @@ export const TC071: CardData = {
   ],
   overview: {
     coreFormula: [
-      "We got interrupted. You were saying [the specific thread]. Want to pick that back up?",
-      'Minimum: "You were saying [X]. Want to continue?"',
-      'High-care: "We got interrupted right as you got to [X]. I don\'t want to lose that if it still feels useful. Want to come back to it?"',
-      'Group: "Before we moved on, [Name] was making a point about [X]. [Name], do you want to finish that?"',
-      'Release: "Or we can leave it there if the moment has passed."',
+      "We got interrupted. You were saying the train got delayed right before the station. Want to pick that back up?",
+      '"You were saying the timeline felt tight. Want to continue?"',
+      '"We got interrupted right as you got to the budget snag. I don\'t want to lose that if it still feels useful. Want to come back to it?"',
+      '"Before we moved on, Maya was making a point about the rollout. Maya, do you want to finish that?"',
+      '"Or we can leave it there if the moment has passed."',
     ],
     minimumViableMove:
-      "You were saying [X] before we got interrupted: want to pick that back up?",
+      "Help an interrupted speaker pick up the exact thread they were cut off from.",
     impact: "Low",
     difficulty: "Easy-Medium",
     misuse:
@@ -135,9 +145,9 @@ export const TC071: CardData = {
       tone: "Professional",
       phrases: [
         "Before we were interrupted, you were outlining the risk around timing. Please carry on.",
-        "Coming back to your earlier point about the handover. What was the main concern?",
+        "Coming back to your earlier point about the quote delay. What was the main concern?",
         "The thread before the interruption was budget ownership. Should we resume there?",
-        "The open question before the tangent was whether the handover owner is clear.",
+        "The open question before the tangent was whether Friday's deadline still holds.",
         "Let's restore the thread. You were making the case that the rollout risk is mostly timing.",
         "Thanks for waiting. You were explaining the invoice error started after the plan change. Is that right?",
       ],
@@ -149,7 +159,7 @@ export const TC071: CardData = {
       tone: "Professional",
       phrases: [
         "The call froze right as you were explaining the customer issue. Could you continue from there?",
-        "We lost audio after 'the main blocker is...'. What was the blocker?",
+        "We lost audio right after you started naming the main blocker. What was the blocker?",
         "Picking up from your last message: you said the tone felt off. What part felt off?",
         "Threading this back, before the side chat, you asked about the timeline.",
         "The line dropped right after you said the deadline depends on legal review. Can you pick up there?",
@@ -174,7 +184,7 @@ export const TC071: CardData = {
       tag: "Handing the floor back in a group",
       tone: "High-stakes",
       phrases: [
-        "I want to make sure we don't lose Priya's point. Priya, you were on the dependency issue.",
+        "I want to make sure we don't lose Priya's point. Priya, you were on the roster issue.",
         "Before we moved on, Maya was making a point about the rollout. Maya, do you want to finish that?",
         "Jordan had the floor before the tangent. Jordan, you were saying the risk was mostly timing?",
         "We got interrupted during something personal. No pressure to keep going, but I'm still here if you want to.",
@@ -216,7 +226,7 @@ export const TC071: CardData = {
     {
       condition: "Does the person still have energy for the topic?",
       action:
-        "Clear energy (invite re-entry. Unclear) add a release clause. Gone: let it go.",
+        "Clear energy: invite re-entry. Unclear: add a release clause. Gone: let it go.",
       phrase:
         "You were saying the timeline felt tight, want to finish that, or leave it?",
     },
@@ -224,7 +234,7 @@ export const TC071: CardData = {
       condition: "Are you in a group?",
       action:
         "Protect the person who lost the floor by naming them and their point. Solo, use a direct personal bridge.",
-      phrase: "Priya, you were on the dependency issue. Do you want to finish?",
+      phrase: "Priya, you were on the roster issue. Do you want to finish?",
     },
     {
       condition: "Did the re-entry land?",
@@ -331,7 +341,7 @@ export const TC071: CardData = {
     {
       day: "Day 4",
       title: "Add the invitation",
-      task: 'Take five real threads and write each as "You were saying ___: want to pick that back up?" Say them aloud until they sound natural rather than scripted.',
+      task: 'Take five real threads and write each as a crisp invitation, e.g. "You were saying the plumber never got the plans, want to pick that back up?" Say them aloud until they sound natural.',
     },
     {
       day: "Day 5",
@@ -359,19 +369,19 @@ export const TC071: CardData = {
   ],
   example: {
     without: [
-      'Lina: "The handover got messy because the original owner left before-"',
-      "A colleague interrupts to ask about a calendar clash. The side issue gets resolved.",
+      'Lina: "The kitchen reno stalled because the plumber never got the-"',
+      "A neighbour knocks on the door to return a parcel. The brief chat ends.",
       'You: "Okay, where were we?"',
       "Lina: \"I'm not sure. Anyway, it's fine.\"",
       "Why it fails: the burden lands on Lina to rebuild the thread, and the moment loses its urgency.",
     ],
     with: [
-      'Lina: "The handover got messy because the original owner left before-"',
-      "A colleague interrupts about a calendar clash. The side issue gets resolved.",
-      "You: \"I want to make sure we don't lose Lina's point. Lina, you were saying the handover got messy because the original owner left before something was updated. Do you want to finish that?\"",
-      'Lina: "Yes, before the checklist was updated. That\'s the actual risk."',
-      "You: \"Got it. The risk isn't just staffing. It's checklist ownership after the handover.\"",
-      "Why it works: the break is repaired, Lina's floor is protected, and the re-entry lands on a useful summary instead of a blank.",
+      'Lina: "The kitchen reno stalled because the plumber never got the-"',
+      "A neighbour knocks on the door to return a parcel. The brief chat ends.",
+      'You: "Sorry about that. You were saying the kitchen reno stalled because the plumber never got something. Want to keep going?"',
+      'Lina: "Yes, the updated benchtop measurements. That\'s why nothing got fitted."',
+      'You: "Ah, so it wasn\'t just booking delays. It was missing the updated measurements."',
+      "Why it works: the break is repaired, Lina's thread is protected, and the re-entry lands on a clear anchor instead of a blank.",
     ],
     note: "The weak version asks Lina to do the remembering. The strong version does it for her and hands back a specific anchor.",
   },
@@ -399,7 +409,7 @@ export const TC071: CardData = {
     headline: "Do not ask people to rebuild a thread you can restore for them.",
     body: "Interruptions rarely erase the feeling. They erase the doorway back in. Hand the doorway back with one clean bridge: break, thread, choice.",
     example:
-      '"We got interrupted. You were saying the handover got messy after Friday. Want to pick that back up?"',
+      '"We got interrupted. You were saying the quote came in double what you expected. Want to pick that back up?"',
     dont: '"Where were we?" It makes them do the remembering.',
     do: 'Name the break, name the exact thread, then offer the choice. If they decline: "All good, we can leave it there."',
   },
@@ -421,7 +431,7 @@ export const TC071: CardData = {
         { label: "Weak", text: "Where were we?" },
         {
           label: "Best",
-          text: "You were saying the handover got messy after Friday.",
+          text: "You were saying the quote came in double after Friday.",
         },
       ],
     },
@@ -447,6 +457,27 @@ export const TC071: CardData = {
       ],
     },
   ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "Quick interruption like a waiter, coffee order, or phone buzz",
+      phrase:
+        "You were at the part where the train got delayed. What happened next?",
+    },
+    {
+      depth: "Medium",
+      useWhen: "Someone was cut across in a meeting or group chat",
+      phrase:
+        "Before we moved on, Maya was making a point about the rollout. Maya, do you want to finish that?",
+    },
+    {
+      depth: "Deep",
+      useWhen:
+        "A personal or vulnerable story was broken off and safety comes first",
+      phrase:
+        "We got interrupted during something personal. No pressure to keep going, though I'm still here if you want to.",
+    },
+  ],
   liveThreadClues: [
     "a phone rings or buzzes mid-sentence",
     "someone walks in or cuts across",
@@ -460,7 +491,8 @@ export const TC071: CardData = {
     {
       mistake: "Generic re-entry",
       soundsLike: '"Where were we?"',
-      better: '"You were saying the handover got messy, want to pick that up?"',
+      better:
+        '"You were saying the builder never got the plans, want to pick that up?"',
     },
     {
       mistake: "Over-recap that becomes a monologue",
@@ -475,8 +507,9 @@ export const TC071: CardData = {
     {
       mistake: "Wrong anchor: your part, not theirs",
       soundsLike:
-        '"You were talking about the budget." (when they were on the handover)',
-      better: '"You were saying the handover felt messy. That part?"',
+        '"You were talking about the budget." (when they were on the quote delay)',
+      better:
+        '"You were saying the quote delay threw the whole week. That part?"',
     },
     {
       mistake: "Blame framing",
@@ -511,9 +544,9 @@ export const TC071: CardData = {
       label: "Re-enter, then follow the thread",
       sequence: "TC071, TC001, then TC040",
       example: [
-        '"You were saying the handover felt chaotic. Want to pick that back up?"',
-        '"What made it feel chaotic?"',
-        '"So the real issue is trust in ownership."',
+        '"You were saying the plumber never got the plans. Want to pick that back up?"',
+        '"What threw the timing out?"',
+        '"So the real issue is getting sign-off earlier."',
       ],
     },
     {
@@ -544,19 +577,19 @@ export const TC071: CardData = {
   ],
   relatedTechniques: [
     {
-      id: "TC001",
+      id: "TC139",
       reason:
-        "Both use earlier content. TC001 follows a thread that is still live. TC071 rebuilds one that a break snapped. No interruption? Use TC001.",
+        "Graceful floor reclaim holds your own turn when you are cut across. TC071 rescues someone else after an external interruption breaks their flow.",
+    },
+    {
+      id: "TC150",
+      reason:
+        "Bringing quiet voices in invites someone who has not spoken yet. TC071 hands the floor back to someone who started speaking and got cut off.",
     },
     {
       id: "TC038",
       reason:
         "TC038 manages several open threads across a long conversation. TC071 restores the one an interruption cut off. Choosing among threads is TC038. Repairing a break is TC071.",
-    },
-    {
-      id: "TC041",
-      reason:
-        "TC041 reads which topic has the most energy right now. TC071 restores a disrupted one. If the old topic still has energy, re-enter. If energy has moved, track it with TC041.",
     },
     {
       id: "TC062",
@@ -571,7 +604,7 @@ export const TC071: CardData = {
     {
       id: "TC078",
       reason:
-        "TC078 revives an earlier shared reference for warmth. TC071 restores continuity after disruption. Connection is TC078. Repair is TC071.",
+        "TC078 revives an earlier shared detail for warmth or depth. TC071 restores continuity right after disruption.",
     },
   ],
 };

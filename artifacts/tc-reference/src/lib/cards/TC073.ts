@@ -48,22 +48,33 @@ export const TC073: CardData = {
     },
   ],
   id: "TC073",
+  sources: [
+    {
+      label:
+        "Moyers & Rollnick (2002), Motivational interviewing perspective on resistance in psychotherapy (J Clin Psychol / PubMed)",
+      url: "https://pubmed.ncbi.nlm.nih.gov/11793331/",
+    },
+    {
+      label: "Moyers & Rollnick (2002), Resistance in psychotherapy (DOI)",
+      url: "https://doi.org/10.1002/jclp.1142",
+    },
+  ],
   whyItWorks:
-    'Resistance as information means treating pushback (a pause, an objection, a delay, a "yes, but", a guarded answer) as data about a concern, constraint, value, risk or missing trust, rather than as an enemy to defeat. Notice the resistance, name it neutrally, and ask what it is telling you before you explain, defend, persuade or walk away. Met as a threat, resistance makes people argue or withdraw, which usually increases it. Met as information, it lowers the temperature and brings the real blocker into view, so you adapt to the actual concern instead of a guessed one.',
+    'Resistance as information means treating pushback (a pause, an objection, a delay, a "yes, but", a guarded answer) as data about a concern, constraint, value, risk or missing trust, rather than as an enemy to defeat. Notice the resistance, name it neutrally, and ask what it is telling you before you explain, defend, persuade or walk away. In Motivational Interviewing research (Moyers & Rollnick, 2002), resistance drops when met with curiosity rather than confrontation, bringing the real blocker into view so you adapt to the actual concern instead of a guessed one.',
   whatItIsNot: [
     "Not a trick for overcoming objections or a sales pressure tactic.",
     "Not a way to make people justify their boundaries or explain their no.",
     "Not passive agreement with every objection, and not endless processing that avoids a decision.",
-    'Not therapy language dressed up as workplace talk ("I sense resistance in your body").',
+    'Not therapy jargon dressed up as everyday talk ("I sense resistance in your body").',
     "Not a debate move for proving the other person inconsistent, or for banking their vulnerabilities to use later.",
   ],
   overview: {
     coreFormula: [
       "Notice resistance, name it neutrally, ask what it carries, reflect the answer, then adapt or stop.",
-      "Hesitation + neutral label + one diagnostic question + respect for the choice.",
-      "I'm hearing some hesitation. What's the main thing that doesn't work for you?",
-      "I'm noticing a yes-but. I don't want to push past it. Is the concern risk, timing, workload, trust, or fit?",
-      "If it reveals a constraint, adapt. If it reveals a value, validate it. If it reveals a firm boundary, stop.",
+      "Hesitation + neutral label + one focused question + respect for the choice.",
+      "Sounds like there's some hesitation. What's the main thing that doesn't work for you?",
+      "I noticed a yes-but there, and I don't want to push past it. Is the concern risk, timing, workload, trust, or fit?",
+      "If it reveals a constraint, adapt. If it reveals a value, acknowledge it. If it reveals a firm boundary, stop.",
     ],
     minimumViableMove:
       "Notice the resistance, name it neutrally, and ask once what it is telling you before you explain, defend, or persuade.",
@@ -96,10 +107,10 @@ export const TC073: CardData = {
       tag: "Minimum-viable one-liners",
       tone: "Quick",
       phrases: [
-        "I'm hearing some hesitation. What's the main thing that doesn't work for you?",
+        "Sounds like there's some hesitation. What's the main thing that doesn't work for you?",
         "Something in this isn't landing. What should I understand before I respond?",
-        "That resistance is useful information. What's it pointing to?",
-        "What's the resistance telling us?",
+        "That pushback is useful. What's it pointing to?",
+        "What's the hesitation telling us?",
         "I'd rather understand the hesitation than argue past it.",
         "What's the actual no or not-yet here?",
       ],
@@ -125,13 +136,13 @@ export const TC073: CardData = {
       tag: "Work, meetings, proposals",
       tone: "Professional",
       phrases: [
-        "I'm hearing resistance, which usually means we're missing a constraint. What constraint should we put on the table?",
+        "Sounds like something doesn't quite sit right, which usually means we're missing a constraint. What should we put on the table?",
         "Before I defend the proposal, what's the risk you're seeing?",
         "What information is the pushback giving us about the plan?",
         "Is your concern about priority, workload, trust, evidence, authority, or timing?",
         "What would need to be true for this to become workable?",
-        "The action isn't moving, which may be useful information. What's making it hard to commit?",
-        "Useful signal. Is the concern budget, value, timing, or internal approval?",
+        "The action isn't moving, which may be useful. What's making it hard to commit?",
+        "Fair pushback. Is the concern budget, value, timing, or sign-off?",
       ],
     },
     {
@@ -200,9 +211,9 @@ export const TC073: CardData = {
     },
     {
       condition: "You have not yet asked what the resistance means",
-      action: "Name it neutrally and ask one diagnostic question.",
+      action: "Name it neutrally and ask one clear question.",
       phrase:
-        "I'm hearing some hesitation. What's the main thing that doesn't work?",
+        "Sounds like there's some hesitation. What's the main thing that doesn't work?",
     },
     {
       condition:
@@ -213,7 +224,7 @@ export const TC073: CardData = {
     },
     {
       condition: "You asked but nothing concrete surfaced",
-      action: "Ask one narrower diagnostic question.",
+      action: "Ask one narrower question.",
       phrase:
         "Is the concern the idea, the timing, the trust level, or the pressure?",
     },
@@ -225,7 +236,7 @@ export const TC073: CardData = {
     {
       condition: "The blocker is now clear: choose the next move",
       action:
-        "Chain into the right package: validation for a concern, autonomy release for choice pressure, SBI for feedback pushback, NVC for an unmet need, a clean request for practical adaptation.",
+        "Chain into the right package: acknowledgement for a concern, autonomy release for choice pressure, SBI for feedback pushback, or a clean request for practical adaptation.",
       phrase: "That makes sense. What would make this workable?",
     },
   ],
@@ -233,7 +244,7 @@ export const TC073: CardData = {
     {
       weak: '"Why are you being so negative?"',
       better: '"I hear the concern. What\'s the biggest risk for you?"',
-      best: "\"I'm hearing some hesitation, and I don't want to push past it. What's the resistance telling us about the plan?\"",
+      best: "\"Sounds like there's some hesitation, and I don't want to push past it. What's the snag with the plan?\"",
     },
     {
       weak: '"You just don\'t understand the benefits."',
@@ -249,8 +260,8 @@ export const TC073: CardData = {
   scenarios: [
     {
       situation: "Team member resists a deadline",
-      move: "Pause defending the deadline. Name the timing resistance and find the real blocker: workload, approvals, quality risk, or unclear scope.",
-      phrase: "I'm hearing timing resistance. What's the blocker?",
+      move: "Pause defending the deadline. Name the timing hesitation and find the real blocker: workload, approvals, quality risk, or unclear scope.",
+      phrase: "Sounds like the timing feels tight. What's the main blocker?",
     },
     {
       situation: "A friend seems reluctant to attend",
@@ -262,19 +273,18 @@ export const TC073: CardData = {
       situation: "A client objects to price",
       move: "Treat it as a fit signal, not a hurdle. Find which concern it is before you respond, and do not use the answer to corner them.",
       phrase:
-        "Useful signal. Is the concern budget, value, timing, or internal approval?",
+        "Fair enough. Is the concern budget, value, timing, or getting sign-off?",
     },
     {
       situation: "A partner resists feedback",
       move: "Check how the feedback is landing before repeating it. Repair the tone if it is landing as blame.",
-      phrase:
-        "I think this may be landing as blame. What are you hearing me say?",
+      phrase: "I think this may be landing as blame. What did you hear me say?",
     },
     {
-      situation: "A stakeholder resists a change initiative",
+      situation: "A team lead resists a change",
       move: "Read polite-but-no-action as data. Look for authority, trust, incentives, or workload behind the stall.",
       phrase:
-        "The action isn't moving, which may be useful. What's making it hard to commit?",
+        "This hasn't moved yet, which tells me something's in the way. What's making it hard to commit?",
     },
   ],
   calibration: {
@@ -316,12 +326,12 @@ export const TC073: CardData = {
     {
       day: "Day 4",
       title: "Draft neutral labels",
-      task: 'Practise naming resistance without drama. Write three low-key labels you could say out loud: "I\'m hearing hesitation", "Something isn\'t landing", "There\'s a blocker here".',
+      task: 'Practise naming hesitation without drama. Write three low-key labels you could say out loud: "Sounds like there\'s some hesitation", "Something isn\'t landing", "Feels like there\'s a snag here".',
     },
     {
       day: "Day 5",
-      title: "Draft the diagnostic question",
-      task: 'Write one clean diagnostic question for each label: for example "What\'s the main thing that doesn\'t work?" or "Is this a no, a not-yet, or a yes-if?" Say each aloud once.',
+      title: "Draft the clarifying question",
+      task: 'Write one clean question for each label: for example "What\'s the main thing that doesn\'t work?" or "Is this a no, a not-yet, or a yes-if?" Say each aloud once.',
     },
     {
       day: "Day 6",
@@ -337,7 +347,7 @@ export const TC073: CardData = {
   checklist: [
     "What form did the resistance take, objection, silence, delay, humour, defensiveness, vague agreement, or firm no?",
     "Did I treat the resistance as information, or as an obstacle to remove?",
-    "Did I ask one clean diagnostic question, or did I interrogate?",
+    "Did I ask one clean clarifying question, or did I interrogate?",
     "What did it reveal, a constraint, risk, value, boundary, missing trust, or missing condition?",
     "Did my next move actually change based on what I learned?",
     "Did I restore autonomy if the person seemed pressured?",
@@ -354,14 +364,14 @@ export const TC073: CardData = {
     with: [
       'A: "Can you take on the client follow-up by Friday?"',
       'B: "I don\'t know. Friday seems unrealistic."',
-      "A: \"I'm hearing timing resistance. What's the main blocker?\"",
+      'A: "Sounds like timing is tight. What\'s the main blocker?"',
       'B: "I have two approvals stuck and I don\'t want to send half-accurate answers."',
       'A: "So the issue is quality risk, not unwillingness. What deadline would protect accuracy?"',
       'B: "Monday morning, unless someone clears the approvals today."',
       "Then, on a bigger disagreement:",
       'A: "I\'d like us to move to the new workflow next week."',
       "B: \"I'm not convinced. We've tried 'new workflows' before.\"",
-      "A: \"That sounds like more than a surface objection. I don't want to sell past it. What's the resistance telling us?\"",
+      "A: \"That sounds like more than a surface objection. I don't want to talk past it. What's the snag you're seeing?\"",
       'B: "People announce a new process, then the old urgent requests still come through. So it just becomes extra admin."',
       'A: "So the blocker is trust in enforcement, not the workflow itself."',
       'B: "Exactly."',
@@ -433,14 +443,14 @@ export const TC073: CardData = {
         { label: "Weak", text: '"Why are you being difficult?"' },
         {
           label: "Better",
-          text: '"I\'m hearing some hesitation." / "Something isn\'t landing."',
+          text: '"Sounds like there\'s some hesitation." / "Something isn\'t landing."',
         },
       ],
     },
     {
       step: "4",
       title: "Calibration: ask what it is pointing to",
-      body: "Invite the real information with one clean diagnostic question. Give categories if it helps, but do not force a narrow answer.",
+      body: "Invite the real information with one clean clarifying question. Give categories if it helps, but do not force a narrow answer.",
       examples: [
         {
           label: "Ask",
@@ -462,7 +472,7 @@ export const TC073: CardData = {
     {
       step: "6",
       title: "Chain: choose the next package",
-      body: "Depending on what you learn, chain into validation, autonomy release, double-sided reflection, NVC/OFNR, SBI, or a concrete request. The move should feel calm, curious, and practical: never like a trap.",
+      body: "Depending on what you learn, chain into acknowledgement, autonomy release, double-sided reflection, NVC/OFNR, SBI, or a concrete request. The move should feel calm, curious, and practical: never like a trap.",
       examples: [
         {
           label: "Then",
@@ -480,6 +490,31 @@ export const TC073: CardData = {
     "Over-justifying or repeating themselves",
     "Sarcasm or a sudden drop in energy",
     "Polite agreement followed by no action",
+  ],
+  depthDial: [
+    {
+      depth: "Light check",
+      useWhen: "mild hesitation from a friend or low-stakes chat",
+      phrase:
+        "No stress at all. Is it just a busy week, or does the plan feel off?",
+    },
+    {
+      depth: "Neutral name",
+      useWhen: "you spot a yes-but or repeated delay",
+      phrase:
+        "Sounds like something isn't quite sitting right. What's the main snag?",
+    },
+    {
+      depth: "Unpack constraint",
+      useWhen: "work pushback where timing, budget, or risk may be tangled",
+      phrase:
+        "Before I defend the plan, is the worry timing, workload, or trust in how it'll run?",
+    },
+    {
+      depth: "Respectful stop",
+      useWhen: "they look guarded, tired, or gave a clear no",
+      phrase: "You don't have to explain it. Happy to leave it there.",
+    },
   ],
   commonMistakes: [
     {
@@ -555,7 +590,7 @@ export const TC073: CardData = {
       sequence:
         "Resistance-as-information, autonomy release, then low-friction ask",
       example: [
-        "\"I'm hearing resistance. What's it pointing to?\"",
+        "\"Sounds like there's some hesitation. What's it pointing to?\"",
         '"A no is genuinely okay here."',
         '"Would a smaller next step help, or should we leave it?"',
       ],
@@ -573,7 +608,7 @@ export const TC073: CardData = {
       label: "After feedback",
       sequence: "Resistance-as-information, SBI, then repair",
       example: [
-        '"I think my feedback landed as blame. What are you hearing me say?"',
+        '"I think my feedback landed as blame. What did you hear me say?"',
         '"Here\'s the specific behaviour and its impact, cleanly."',
         '"Let\'s repair the process before going further."',
       ],

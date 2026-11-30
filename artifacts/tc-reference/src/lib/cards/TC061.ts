@@ -55,6 +55,16 @@ export const TC061: CardData = {
     },
   ],
   id: "TC061",
+  sources: [
+    {
+      label: "Itzchakov et al. (2018), The Listener Sets the Tone (PSPB)",
+      url: "https://doi.org/10.1177/0146167217747874",
+    },
+    {
+      label: "Clark & Brennan (1991), Grounding in communication (APA)",
+      url: "https://doi.org/10.1037/10096-006",
+    },
+  ],
   whyItWorks:
     "Tone reflection names the emotional colour or stance carried inside someone's message (guarded hope, quiet disappointment, relief, irritation, pride, caution, strain) and then checks it gently, as a possible read rather than a verdict. It works because it mirrors how something is being held emotionally, not just the facts, so the other person feels you have heard the human signal inside the content. Because the read is tentative and correctable, they stay free to say \"No, it's more like...\", which surfaces misunderstandings early and softens hard conversations before the content is debated.",
   whatItIsNot: [
@@ -67,13 +77,13 @@ export const TC061: CardData = {
   overview: {
     coreFormula: [
       "Notice the tone signal, name it softly, attach it to the topic, check the read, follow the correction.",
-      '"I might be hearing [tone] around [topic]. Is that close?"',
-      "\"I could be wrong, but there's a [tone] quality in how you're talking about [topic]. Am I reading that fairly?\"",
+      '"I might be picking up some caution around the timeline. Is that close?"',
+      '"I could be wrong, though you sound a bit guarded about the move. Am I reading that fairly?"',
       '"There\'s a tired quality in how you talk about the launch, like you got it done, but it took more out of you than people realised. Is that close?"',
-      'Reflect the signal, not the identity: "I\'m hearing some caution around this," not "You\'re a cautious person."',
+      'Reflect the signal, not the identity: "You sound a bit cautious around this," not "You\'re a cautious person."',
     ],
     minimumViableMove:
-      "I might be hearing a bit of [tone] in that. Is that right?",
+      "Check the tone you heard gently in one line and let them correct your read.",
     impact: "Medium",
     difficulty: "Medium",
     misuse:
@@ -102,11 +112,11 @@ export const TC061: CardData = {
       tag: "Tentative frames",
       tone: "Quick",
       phrases: [
-        "I might be hearing something underneath the words there.",
+        "Sounds like there might be something underneath the words there.",
         "There seems to be a bit more in that.",
         "It sounds like this has a particular quality to it.",
         "I could be wrong, but the tone feels different from the words.",
-        "I'm hearing this as more one thing than another. Can I check?",
+        "Sounds like this is more one thing than another. Can I check?",
         "Is that close, or would you put it differently?",
         "Am I reading that right?",
         "What word fits better for you?",
@@ -120,9 +130,9 @@ export const TC061: CardData = {
       phrases: [
         "That sounds quietly disappointing, not dramatic exactly.",
         "There's a bit of relief in that, but maybe not full ease yet.",
-        "I'm hearing some guarded hope there.",
+        "You sound quietly hopeful there.",
         "That sounds like it stung more than you expected.",
-        "There's a quiet pride in that, maybe mixed with relief. Am I hearing that right?",
+        "There's a quiet pride in that, maybe mixed with relief. Am I reading that right?",
         "That sounds more tired than upset. Is that closer?",
         "It sounds like you're pleased, but bracing for the catch.",
         "That sounds like it mattered more than you're letting on.",
@@ -134,12 +144,12 @@ export const TC061: CardData = {
       tag: "Professional",
       tone: "Professional",
       phrases: [
-        "I'm hearing some caution around the timeline.",
+        "You sound a bit cautious around the timeline.",
         "That sounds like a measured yes, not an enthusiastic one.",
         "There's a practical concern in your tone, not just resistance.",
-        "I'm hearing some fatigue behind the update.",
+        "You sound pretty worn out behind that update.",
         "This sounds like cautious agreement rather than full buy-in, am I reading it right?",
-        "I'm hearing a reluctant yes. I don't want to treat that as full agreement if there's a concern underneath.",
+        "That sounded like a reluctant yes. I don't want to treat that as full agreement if there's a concern underneath.",
         "That sounds like risk concern around implementation, not opposition.",
         "The tone I'm getting is interested, but not yet convinced. Correct?",
       ],
@@ -151,13 +161,13 @@ export const TC061: CardData = {
       tone: "Direct",
       phrases: [
         "Reading this back, I may be picking up frustration. Is that accurate?",
-        "The tone I'm hearing in your message is tense. Am I reading it right?",
+        "Your message came across a bit tense. Am I reading it right?",
         "This reads as cautious agreement rather than full buy-in. Fair?",
         "I want to check I'm not misreading the tone here.",
         "Is this a firm no, or a not-yet?",
         "Tell me if I've read the tone of this wrong.",
         "I'd rather ask than assume the tone. Which is closer?",
-        "Short version: are we frustrated, or just clarifying?",
+        "Are we frustrated here, or just trying to sort out the details?",
       ],
     },
     {
@@ -167,11 +177,11 @@ export const TC061: CardData = {
       tone: "High-stakes",
       phrases: [
         "Before we decide, I want to check the tone: are you worried, frustrated, or mainly needing clarity?",
-        "I'm hearing urgency, but not panic. Is that the right read?",
+        "Sounds like urgency, not panic. Is that the right read?",
         "This sounds tense and important. I don't want to rush past that.",
-        "I might be hearing that this landed as dismissive. If that's right, I want to understand it before I respond.",
-        "The tone I hear isn't just upset. It's wanting reassurance this will be taken seriously.",
-        "I'm hearing frustration around how it was handled, not just the decision itself.",
+        "It sounded like that landed as dismissive. If that's right, I want to understand it before I respond.",
+        "It sounds like you're less angry and more wanting to know this will be taken seriously.",
+        "Sounds like you're frustrated around how it was handled, not just the decision itself.",
         "This sounds hard to feel optimistic about right now.",
         "I don't want to treat a reluctant yes as a clean yes. What's the hesitation?",
       ],
@@ -214,7 +224,7 @@ export const TC061: CardData = {
       condition: "You are unsure they will welcome it",
       action: "Ask permission before reflecting.",
       phrase:
-        "Can I check the tone I'm hearing, or would you rather stay practical?",
+        "Can I check the tone I picked up, or would you rather stay practical?",
     },
     {
       condition: "The reflection only partly landed",
@@ -230,8 +240,8 @@ export const TC061: CardData = {
   ladder: [
     {
       weak: "You sound annoyed.",
-      better: "I might be hearing some frustration in that.",
-      best: "I might be hearing some frustration around how the decision was handled, not just the decision itself. Is that close?",
+      better: "It sounds like there's some frustration in that.",
+      best: "It sounds like there's some frustration around how the decision was handled, not just the decision itself. Is that close?",
     },
     {
       weak: "You're being negative.",
@@ -241,7 +251,7 @@ export const TC061: CardData = {
     {
       weak: "So you're angry with me.",
       better: "I'm wondering whether this landed badly.",
-      best: "I'm hearing that this may have landed as dismissive. If that's right, I want to understand it before I respond.",
+      best: "It sounded like that landed as dismissive. If that's right, I want to understand it before I respond.",
     },
   ],
   scenarios: [
@@ -257,7 +267,7 @@ export const TC061: CardData = {
         "A team member gives reluctant agreement: \"Okay, if that's what we're doing.\"",
       move: "Flag the reluctant yes so you do not bank false agreement.",
       phrase:
-        "I'm hearing a reluctant yes. I don't want to treat that as full agreement if there's a concern underneath.",
+        "That sounded like a reluctant yes. I don't want to treat that as full agreement if there's a concern underneath.",
     },
     {
       situation:
@@ -358,7 +368,7 @@ export const TC061: CardData = {
     ],
     with: [
       'A: "Sure, we can do it that way."',
-      "B: \"I might be hearing a reluctant yes rather than a clean one. I don't want to treat that as agreement if there's a real concern underneath. What's the hesitation?\"",
+      "B: \"That sounded like a reluctant yes rather than a clean one. I don't want to treat that as agreement if there's a real concern underneath. What's the hesitation?\"",
       'A: "The plan is okay, but the deadline creates risk for support."',
       "B: \"So it's not opposition. It's risk concern around implementation. That helps.\"",
       'A: "Exactly. I can live with the plan if we protect the support side."',
@@ -387,11 +397,11 @@ export const TC061: CardData = {
   },
   fieldTip: {
     headline: "Use a tone word like a sticky note, not a label maker.",
-    body: 'A sticky note says, "This might be what I\'m hearing. Move it if it\'s wrong." A label maker says, "This is what you are." Tone reflection works when it is light enough to correct and specific enough to be useful.',
+    body: 'A sticky note says, "Sounds like this might be the snag. Move it if it\'s wrong." A label maker says, "This is what you are." Tone reflection works when it is light enough to correct and specific enough to be useful.',
     example:
-      "I might be hearing [tone] around [topic]. Is that close, or would you put it differently?",
+      "You sounded a bit hesitant just then around the new roster, did something feel off?",
     dont: "You sound bitter.",
-    do: "I might be hearing some disappointment around this. Is that close?",
+    do: "It sounds like there's some disappointment around this. Is that close?",
   },
   method: [
     {
@@ -417,14 +427,14 @@ export const TC061: CardData = {
     {
       step: "3",
       title: "Make it tentative",
-      body: 'Frame it as a possible read, not a claim: "I might be hearing...", "It sounds like...", "There seems to be...", "I could be wrong, but..."',
+      body: 'Frame it as a possible read, not a claim: "It sounds like...", "You came across as...", "There seems to be...", "I could be wrong, but..."',
     },
     {
       step: "4",
       title: "Attach it to the topic, not the person",
       body: 'Say "around this change" or "in how this landed", not "you\'re always...". Reflect the communication signal, not their identity.',
       examples: [
-        { label: "Signal", text: "I'm hearing some caution around this." },
+        { label: "Signal", text: "You sound a bit cautious around this." },
         { label: "Identity", text: "You're a cautious person." },
       ],
     },
@@ -457,12 +467,12 @@ export const TC061: CardData = {
     {
       depth: "Soft",
       useWhen: "Early or low-trust conversation",
-      phrase: "I might be hearing a bit of caution here.",
+      phrase: "It sounds like there's a bit of caution here.",
     },
     {
       depth: "Tied to topic",
       useWhen: "Standard use",
-      phrase: "I'm hearing some frustration around how this was handled.",
+      phrase: "Sounds like you're frustrated around how this was handled.",
     },
     {
       depth: "With paraphrase",
@@ -481,12 +491,12 @@ export const TC061: CardData = {
     {
       mistake: "Saying the tone as a verdict",
       soundsLike: "You're angry.",
-      better: "I might be hearing some frustration. Is that close?",
+      better: "It sounds like there's some frustration. Is that close?",
     },
     {
       mistake: "Using a loaded word",
       soundsLike: "You sound bitter / defensive / passive-aggressive.",
-      better: "I might be hearing some disappointment around this.",
+      better: "It sounds like there's some disappointment around this.",
     },
     {
       mistake: "Turning reflection into analysis",
@@ -546,7 +556,7 @@ export const TC061: CardData = {
       label: "Check, then offer",
       sequence: "Tone reflection, permission-based advice (TC061, then TC027)",
       example: [
-        '"I\'m hearing uncertainty rather than resistance. Would it be useful if I suggested two ways to reduce the risk?"',
+        '"Sounds like uncertainty rather than resistance. Would it be useful if I suggested two ways to reduce the risk?"',
       ],
     },
     {

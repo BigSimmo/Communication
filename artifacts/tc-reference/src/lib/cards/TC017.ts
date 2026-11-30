@@ -54,22 +54,38 @@ export const TC017: CardData = {
       group: "Practice Tools",
     },
   ],
+  sources: [
+    {
+      label:
+        "Feinberg & Willer (2015), From Gulf to Bridge: Moral Reframing (PSPB)",
+      url: "https://doi.org/10.1177/0146167215607842",
+    },
+    {
+      label: "Ryan & Deci (2000), Self-Determination Theory (Am Psychol)",
+      url: "https://doi.org/10.1037/0003-066X.55.1.68",
+    },
+    {
+      label:
+        "Hettema, Steele & Miller (2005), Motivational Interviewing (Annu Rev Clin Psychol)",
+      url: "https://doi.org/10.1146/annurev.clinpsy.1.102803.143833",
+    },
+  ],
   id: "TC017",
   whyItWorks:
-    "Values-based framing connects a choice, request or interpretation to a value the person has already shown or stated, so the frame feels self-consistent rather than imposed. It works because people move towards a decision more readily when it fits who they already are than when it's pushed on them from outside. The rule that keeps it honest is simple: use values the person owns, and never lend them a value for your convenience.",
+    "Values-based framing connects a choice, request or interpretation to a value the person has already shown or stated, so the frame feels self-consistent rather than imposed. Research on moral reframing (Feinberg & Willer, 2015), self-determination theory (Ryan & Deci, 2000) and motivational interviewing (Hettema et al., 2005) shows people lean towards a decision far more readily when it fits what they genuinely care about and leaves choice in their hands. The rule that keeps it honest is simple: work only with values the person owns, and never lecture them or lend them a value for your convenience.",
   whatItIsNot: [
     "It is not projecting values onto someone, moralising, or reaching for buzzwords to sound principled.",
-    'It is not "as someone who cares about X..." when X has not actually been shown or stated.',
+    'It is not "as someone who cares about loyalty..." when loyalty has not actually been shown or stated.',
     "It is not a dominance move, a diagnostic label, or a way to manipulate someone's sense of identity.",
     "It is not a shortcut around consent and context, or a script to force closeness that has not been earned.",
   ],
   overview: {
     coreFormula: [
-      "Listen for an endorsed value, name it tentatively, connect it to the choice, then leave autonomy intact.",
-      "Given how much you care about fairness, the process might matter as much as the outcome.",
-      "You've said quality matters more than speed here. Does that change the decision?",
-      "If protecting trust is the value, the next step probably needs to be visible.",
-      "Because autonomy matters to you, I'd frame this as a choice rather than an instruction.",
+      "Listen for a value they already hold, name it tentatively, connect it to the choice, then leave the decision with them.",
+      "Because fairness matters to you, how we run this might matter just as much as the result.",
+      "You've said quality matters more than speed here. Does that change the call?",
+      "If trust is the main thing, people probably need to see how we got to the call.",
+      "I know you like having a say in how things run, so I'm putting this as an option, not a rule.",
     ],
     minimumViableMove:
       "Name one value the person has actually stated, link it to the choice in a single plain sentence, and leave the decision with them.",
@@ -117,7 +133,7 @@ export const TC017: CardData = {
       tag: "Naming the value gently",
       tone: "Warm",
       phrases: [
-        "The thing I keep hearing you value is fairness, am I reading that right?",
+        "Sounds like fairness matters a lot to you, am I reading that right?",
         "It sounds like being honest with them matters to you a lot.",
         "You seem to care most about not letting people down.",
         "I might be wrong, but loyalty seems to be doing a lot of the work here.",
@@ -132,13 +148,13 @@ export const TC017: CardData = {
       tag: "Meeting, client, decision",
       tone: "Professional",
       phrases: [
-        "You've framed reliability as the priority. Option B looks more consistent with that.",
+        "You've said reliability comes first. Option B holds up better on that.",
         "If quality matters more than speed here, the timeline might need to move.",
-        "Given the team values transparency, showing the reasoning may matter as much as the decision.",
+        "Because the team hates being kept in the dark, sharing how we got there probably matters as much as the call itself.",
         "You said the client relationship comes first. Does that change which we choose?",
-        "If protecting trust is the goal, the next step probably needs to be visible.",
-        "Since fairness is the standard we have set, the process should probably match it.",
-        "You've been clear that developing people matters. This call could reflect that.",
+        "If protecting trust is the goal, people probably need to see the next step clearly.",
+        "If we want this to feel fair to everyone, how we run it matters just as much.",
+        "You've said backing people to grow matters to you. This call could show that.",
       ],
     },
     {
@@ -147,12 +163,12 @@ export const TC017: CardData = {
       tag: "Requests, trade-offs",
       tone: "Direct",
       phrases: [
-        "Because autonomy matters to you, I'd put this as a choice, not an instruction.",
+        "I know you like having a say in how things run, so I'm putting this as an option, not a rule.",
         "You care about doing it once and doing it well. Can we build in the extra day?",
-        "Given how much fairness matters to you, would you be open to hearing both sides first?",
+        "Because fairness matters to you, would you be up for hearing both sides first?",
         "If consistency is what you value, could we apply the same rule here?",
-        "You've said clarity matters. Can I check I have understood before I ask?",
-        "Since you value people's time, shall we keep this to one decision?",
+        "You've said clarity matters. Can I check I've understood before I ask?",
+        "Since you hate wasting people's time, shall we keep this to one call?",
       ],
     },
     {
@@ -176,7 +192,7 @@ export const TC017: CardData = {
       tag: "Contested or guarded",
       tone: "High-stakes",
       phrases: [
-        "I'm not telling you what to value. I'm checking whether this fits what you already do.",
+        "I'm not lecturing you on what should matter. I'm checking if this fits what you already care about.",
         "You care about fairness, and so do I. Can we start from there?",
         "If we both value getting this right, the disagreement is about how, not whether.",
         "I know trust matters to you here, which is exactly why I want to be careful with it.",
@@ -193,7 +209,7 @@ export const TC017: CardData = {
         "To make sure I'm framing this right, is trust the thing that matters most here?",
         "Quick check: is this a fairness question or a speed question for you?",
         "Before I reply properly, which value should this decision protect?",
-        "Useful if I name what I think matters to you, or would that overstep?",
+        "Want me to say what I think matters most here, or is it better if you lay it out?",
         "One line: does this fit what you said you cared about, or not quite?",
       ],
     },
@@ -211,7 +227,7 @@ export const TC017: CardData = {
     },
     {
       condition: "They are resisting",
-      action: "Validate the concern before you offer a frame.",
+      action: "Acknowledge the concern before you offer a frame.",
       phrase: "That's fair. What feels off about it?",
     },
     {
@@ -222,7 +238,8 @@ export const TC017: CardData = {
     {
       condition: "The frame increased ease",
       action: "Continue, and connect it to the next step.",
-      phrase: "If that's the value, the next step might be to make it visible.",
+      phrase:
+        "If that's the priority, the next step might be showing people how we decided.",
     },
     {
       condition: "The frame reduced ease",
@@ -235,7 +252,7 @@ export const TC017: CardData = {
       weak: "If you were a good leader, you'd do this.",
       better:
         "You've said trust matters here, so a visible follow-up may matter.",
-      best: "Given that trust has been your stated priority, the strongest move may be the one that shows the team how the decision was made, not just what it is.",
+      best: "Because trust is the big thing for you here, showing the team how we made the call probably matters as much as the call itself.",
     },
     {
       weak: "Just pick the fast option, obviously.",
@@ -247,7 +264,7 @@ export const TC017: CardData = {
       weak: "Be fair and say yes.",
       better:
         "You value fairness, so it might be worth hearing them out first.",
-      best: "Since fairness is something you hold to, would it feel right to hear both sides before you decide?",
+      best: "Since fairness matters a lot to you, would it feel right to hear both sides before you decide?",
     },
   ],
   scenarios: [
@@ -261,7 +278,7 @@ export const TC017: CardData = {
       situation: "Professional discussion",
       move: "Name the action or concern clearly and tie the value to the decision at hand.",
       phrase:
-        "You've said reliability comes first. Option B is the more consistent one with that.",
+        "You've said reliability comes first. Option B holds up better on that.",
     },
     {
       situation: "Digital message",
@@ -270,7 +287,7 @@ export const TC017: CardData = {
     },
     {
       situation: "Conflict or objection",
-      move: "Validate or summarise the concern before you offer any values frame.",
+      move: "Acknowledge or summarise the concern before you offer any values frame.",
       phrase:
         "I get why that lands badly. We both want this to be fair. Can we start there?",
     },
@@ -302,7 +319,7 @@ export const TC017: CardData = {
       "They change the topic.",
       "Sarcasm creeps in.",
       "It starts to feel like the move is about your performance, not their decision.",
-      "Fix: drop the frame, validate the concern, or switch to plain language.",
+      "Fix: drop the frame, address their worry, or switch to plain language.",
     ],
   },
   drill: [
@@ -314,7 +331,7 @@ export const TC017: CardData = {
     {
       day: "Day 2",
       title: "Name it tentatively",
-      task: 'Take yesterday\'s cues and write a one-line tentative naming for each: "It sounds like X matters to you." No decision attached, no verdict.',
+      task: 'Take yesterday\'s cues and write a one-line tentative naming for each, like "It sounds like fairness matters to you." No decision attached, no verdict.',
     },
     {
       day: "Day 3",
@@ -324,7 +341,7 @@ export const TC017: CardData = {
     {
       day: "Day 4",
       title: "Add the autonomy tail",
-      task: 'Rewrite each of yesterday\'s lines so it ends by leaving the decision with them: "...but it\'s your call" or "...does that fit, or not quite?"',
+      task: 'Rewrite each of yesterday\'s lines so it hands the decision back at the end, like "It\'s your call either way" or "Does that fit, or not quite?"',
     },
     {
       day: "Day 5",
@@ -352,22 +369,22 @@ export const TC017: CardData = {
   ],
   example: {
     without: [
-      "A: I'm not sure whether to tell the team now or wait.",
-      "B: If you care about honesty, you obviously tell them now.",
-      "A: That sounds a bit loaded.",
+      "Colleague: I'm not sure whether to tell the team now or wait.",
+      "You: If you care about honesty, you obviously tell them now.",
+      "Colleague: That sounds a bit loaded.",
       "Why it's weak:",
-      'lends A a value ("honesty") as a lever, not something A named',
+      'lends them a value ("honesty") as a lever, not something they named',
       "turns a frame into a moral verdict",
       "leaves no room to disagree, so it invites pushback",
     ],
     with: [
-      "A: I'm not sure whether to tell the team now or wait.",
-      "B: You've mentioned trust a few times. Does telling them earlier fit that better, or is there a reason to wait?",
-      "A: Earlier probably fits better, but I need to be careful.",
-      "B: The value I keep hearing is trust, but I don't want to oversimplify it. If trust is the frame, maybe the question is what they need to know now versus what would be premature.",
-      "A: Yes, that's the balance.",
+      "Colleague: I'm not sure whether to tell the team now or wait.",
+      "You: You've mentioned trust a few times. Does telling them earlier fit that better, or is there a reason to wait?",
+      "Colleague: Earlier probably fits better, though I need to be careful.",
+      "You: Trust keeps coming up for you here, and I don't want to oversimplify it. If trust is the main thing, maybe the question is what they need to know now versus what would be premature.",
+      "Colleague: Yes, that's the balance.",
       "Why this works:",
-      "names a value A actually stated (trust)",
+      "names a value they actually stated (trust)",
       "offers it tentatively and leaves the decision open",
       "connects the value to the real trade-off instead of forcing a verdict",
     ],
@@ -431,12 +448,12 @@ export const TC017: CardData = {
     {
       step: "4",
       title: "Connect it to the choice",
-      body: 'Link the value to the decision or request in one plain sentence, without stacking reasons.\nExamples:\n"If reliability is the priority, option B seems more consistent."\n"If protecting trust is the value, the next step probably needs to be visible."\nOne clean connection lands better than three.',
+      body: 'Link the value to the decision or request in one plain sentence, without stacking reasons.\nExamples:\n"If reliability comes first, the second option holds up better."\n"If trust is the priority, people probably need to see how we made the call."\nOne clean connection lands better than three.',
     },
     {
       step: "5",
       title: "Leave autonomy intact",
-      body: 'Hand the decision back. The frame is an observation, not an instruction.\nExamples:\n"...but it\'s your call."\n"...does that change the decision, or not really?"\n"...I might be reading it wrong."\nThis is what separates framing from pressure.',
+      body: 'Hand the decision back. The frame is an observation, not an instruction.\nExamples:\n"It\'s your call either way."\n"Does that change the call, or not really?"\n"I might be reading it wrong."\nThis is what separates framing from pressure.',
     },
     {
       step: "6",
@@ -469,19 +486,19 @@ export const TC017: CardData = {
       depth: "Named",
       useWhen: "value clearly stated",
       phrase:
-        "You've said trust is the priority, so the visible option may fit better.",
+        "You've said trust is the priority, so the more transparent option may fit better.",
     },
     {
       depth: "Connected",
       useWhen: "value owned and decision live",
       phrase:
-        "If trust is the frame, the question is what they need to know now versus later.",
+        "If trust is the main thing, the question is what they need to know now versus later.",
     },
     {
       depth: "Full frame",
       useWhen: "strong trust, high stakes",
       phrase:
-        "Given trust has been your stated priority, the strongest move may be the one that shows how the decision was made, not just what it is.",
+        "Because trust is the big thing for you here, showing how we made the call probably matters just as much as the call itself.",
     },
   ],
   commonMistakes: [
@@ -540,8 +557,8 @@ export const TC017: CardData = {
         "TC012 Full-attention signal, TC017 Values-based framing, then TC011 Summary check",
       example: [
         "Give them your full attention while they lay out the problem.",
-        '"The value I keep hearing is trust. Does the earlier option fit that better?"',
-        '"So the frame is trust, and the question is timing. Have I got that right?"',
+        '"Trust keeps coming up for you here. Does the earlier option fit that better?"',
+        '"So the main thing is trust, and the question is timing. Have I got that right?"',
       ],
     },
     {
@@ -570,9 +587,14 @@ export const TC017: CardData = {
         "TC084 Listen for values is the upstream skill: hearing the value in the first place. Use TC017 once you have heard it and want to connect it to a choice.",
     },
     {
-      id: "TC040",
+      id: "TC134",
       reason:
-        "TC040 Meaning reflection reflects why something matters. Use TC017 when you need to frame a decision or request through that value, not just mirror it.",
+        "TC134 Discover their criteria first surfaces what makes a good outcome before you propose anything. Pair it with TC017 when priorities sit in values rather than logistics.",
+    },
+    {
+      id: "TC132",
+      reason:
+        "TC132 High-road reframing steps up above petty friction to a shared bigger goal, whereas TC017 links a specific decision to a value they already hold.",
     },
     {
       id: "TC021",

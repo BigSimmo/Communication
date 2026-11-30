@@ -55,18 +55,35 @@ export const TC031: CardData = {
     },
   ],
   id: "TC031",
+  sources: [
+    {
+      label:
+        "Guyer, Fabrigar & Vaughan-Johnston (2019), Speech rate, intonation, and pitch: vocal confidence on persuasion (PSPB)",
+      url: "https://doi.org/10.1177/0146167218787805",
+    },
+    {
+      label: "Van Zant & Berger (2020), How the voice persuades (JPSP)",
+      url: "https://doi.org/10.1037/pspi0000193",
+    },
+    {
+      label:
+        "Harrigan et al. (1996), Detecting anxiety and defensiveness from visual and auditory cues (J Pers)",
+      url: "https://doi.org/10.1111/j.1467-6494.1996.tb00526.x",
+    },
+  ],
   whyItWorks:
-    "Slow down under pressure is a deliberate voice move: the moment you feel pressure rising, you drop your speaking pace by a notch and answer with a shorter, calmer first sentence. It is a specific, observable action, not a personality trait. It works because pressure makes almost everyone speed up, and speed reads as anxiety, defensiveness or aggression. A slower first sentence signals control, buys your own thinking time to catch up, and lowers the temperature for the other person, who tends to match the pace you set.",
+    "Slow down under pressure is an acute adrenaline brake: the moment challenge or heat makes you rush, you take one breath and deliver a shorter, steadier first sentence. In calm conversation or presentations, a moderately brisk pace conveys energy and confidence (Guyer et al., 2019; Van Zant & Berger, 2020), so slowing everything down all the time is counterproductive (use TC115 Vocal pace and contrast for normal pacing). Under acute threat, though, rushing and clipped pitch leak anxiety and defensiveness (Harrigan et al., 1996). Dropping your pace by one notch on the first sentence gives your thinking a moment to catch up and helps lower the temperature in the room.",
   whatItIsNot: [
     "It is not a trick, a dominance move or a way to unsettle the other person.",
     "It is not stalling, going quiet or dodging the question. You still answer, just more slowly.",
     "It is not a fixed script. It is a real-time adjustment to how fast and how hard you are talking.",
+    "It is not deliberate fast-then-slow storytelling contrast (that is TC115 Vocal pace and contrast); this is an acute brake when heat or adrenaline hits.",
     "It is not passivity: a slow sentence can still be firm, clear and direct.",
   ],
   overview: {
     coreFormula: [
       "Cue, one beat, drop the pace, simplest true sentence, pause, then follow or release.",
-      '"Let me slow that down. The main point is..."',
+      '"Let me slow that down. The main point is the Thursday deadline."',
       '"I need a beat before I answer." (then answer, slowly)',
       '"One thing at a time. Here\'s the simple version."',
     ],
@@ -128,8 +145,8 @@ export const TC031: CardData = {
       tag: "Work / meeting / decisions",
       tone: "Professional",
       phrases: [
-        "The main point is...",
-        "The simple version is...",
+        "The main point is we're short on time, not effort.",
+        "The short version is the supplier slipped a week.",
         "Let me take these one at a time.",
         "Before I answer, let me make sure I've got the question.",
         "I'll give you a clear answer in a moment.",
@@ -146,7 +163,7 @@ export const TC031: CardData = {
         "Here's the short answer.",
         "The main thing is this.",
         "Let me be clear and brief.",
-        "One point, then I'll stop.",
+        "Here's the main thing.",
         "Straight answer: here it is.",
         "I'll say the important part first.",
       ],
@@ -173,7 +190,7 @@ export const TC031: CardData = {
       phrases: [
         "I hear the urgency. Give me one beat.",
         "I want to get this right, not just quick.",
-        "Let me slow us both down for a second.",
+        "Let's take these one at a time.",
         "I'm not dodging. I want to answer it properly.",
         "Let me take a breath and answer plainly.",
         "One thing at a time, even now.",
@@ -187,10 +204,29 @@ export const TC031: CardData = {
       phrases: [
         "Give me a bit to answer this properly.",
         "Short version now, fuller version later if useful.",
-        "Replying properly rather than quickly. The main point is...",
+        "Taking a minute to reply properly. The main issue is the Thursday cut-off.",
         "One thing at a time. Let me take the first.",
         "Let me come back to this clearly rather than fire off a quick reply.",
       ],
+    },
+  ],
+  depthDial: [
+    {
+      depth: "Micro-brake (~10% slower)",
+      useWhen: "Mild rush, interrupting, or talking too fast in a meeting",
+      phrase: '"The main reason was the supplier delay."',
+    },
+    {
+      depth: "Steady reset (1 beat + short answer)",
+      useWhen: "Put on the spot or pushed for an instant answer",
+      phrase:
+        '"I want to get this right, not just quick. Short answer is yes."',
+    },
+    {
+      depth: "Heat de-escalation (breath + single plain sentence)",
+      useWhen: "Voices rising, defensive heat, or conflict escalating",
+      phrase:
+        '"I hear the urgency. Give me one beat. Let\'s take the main point first."',
     },
   ],
   decisionTree: [
@@ -224,17 +260,17 @@ export const TC031: CardData = {
     {
       weak: "Answering everything at once, fast and defensive.",
       better: "One beat, then the simplest true sentence.",
-      best: "One beat, the simplest true sentence, then stop and watch how they take it.",
+      best: '"Give me one beat. The main reason was the supplier delay."',
     },
     {
       weak: '"That\'s wrong." (fast, sharp)',
-      better: '"The simple version is..." (slower, one point)',
-      best: '"I might be reading this wrong, but the simple version is..." (slow, one point, leaves them room)',
+      better: '"The simple version is we slipped a week." (slower, one point)',
+      best: '"I might be reading this wrong, but the short version is the timeline slipped a week."',
     },
     {
       weak: "Talking faster to win the moment.",
       better: "Slowing your first sentence to steady it.",
-      best: "Slowing your first sentence, then pausing so the other person can catch up too.",
+      best: '"Let\'s take these one at a time. First thing is the budget."',
     },
   ],
   scenarios: [
@@ -444,7 +480,7 @@ export const TC031: CardData = {
     {
       mistake: "Using the pause to dodge the question",
       soundsLike:
-        "\"That's a really good question, and there's a lot to unpack...\"",
+        '"That\'s a really good question, and there\'s a lot to discuss."',
       better: '"Give me a beat." (then actually answer it)',
     },
     {
@@ -498,12 +534,22 @@ export const TC031: CardData = {
       label: "Steady then go deeper",
       sequence: "Slow down under pressure, then meaning reflection",
       example: [
-        '"Give me a beat. The main thing I\'m hearing is you feel rushed on this."',
+        '"Give me a beat. Sounds like the deadline feels too tight from your side."',
         '"It sounds like what matters to you is having enough time to do it well."',
       ],
     },
   ],
   relatedTechniques: [
+    {
+      id: "TC115",
+      reason:
+        "TC115 Vocal pace and contrast uses fast-then-slow rhythm in normal stories and updates. TC031 is the acute brake when adrenaline makes you rush under pressure.",
+    },
+    {
+      id: "TC123",
+      reason:
+        "TC123 Grounded posture reset drops your shoulders and plants your feet on an exhale, giving TC031 a steady physical base before you speak.",
+    },
     {
       id: "TC029",
       reason:
@@ -512,7 +558,7 @@ export const TC031: CardData = {
     {
       id: "TC035",
       reason:
-        "Strategic pause punctuates a single point. Slowing down adjusts the pace of the whole response.",
+        "Strategic pause punctuates a single point. Slowing down adjusts the pace of your opening response.",
     },
     {
       id: "TC028",
@@ -523,11 +569,6 @@ export const TC031: CardData = {
       id: "TC011",
       reason:
         "Summary check comes after slowing down, when complexity still remains.",
-    },
-    {
-      id: "TC027",
-      reason:
-        "Permission-based advice is where to switch if, once things are calm, they actually want your advice.",
     },
   ],
 };

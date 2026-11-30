@@ -55,6 +55,18 @@ export const TC018: CardData = {
     },
   ],
   id: "TC018",
+  sources: [
+    {
+      label:
+        "Algoe, Haidt & Gable (2008), Beyond reciprocity: Gratitude in everyday life (Emotion)",
+      url: "https://doi.org/10.1037/1528-3542.8.3.425",
+    },
+    {
+      label:
+        "Gordon et al. (2012), Gratitude promotes relationship maintenance (JPSP)",
+      url: "https://doi.org/10.1037/a0028723",
+    },
+  ],
   whyItWorks:
     "Specific appreciation is one small move: name a particular behaviour, effort, judgement or quality the person showed, and the effect it had, so they know exactly what landed and why it mattered. It works because people trust praise they can verify. A vague \"you're amazing\" gives them nothing to hold on to and can read as flattery. Naming the evidence makes the appreciation believable, lowers defensiveness, and quietly reinforces the behaviour you'd like to see again.",
   whatItIsNot: [
@@ -71,7 +83,7 @@ export const TC018: CardData = {
       '"The way you let the customer finish before answering is why they calmed down."',
     ],
     minimumViableMove:
-      'Name one specific thing the person did and the effect it had, in a single plain sentence: "I appreciated X because it helped Y."',
+      "Name one specific thing they did and the difference it made, in one plain line.",
     impact: "High",
     difficulty: "Easy-Medium",
     misuse:
@@ -160,7 +172,7 @@ export const TC018: CardData = {
       phrases: [
         "Just want to name it: the way you framed that message was spot on.",
         "That reply was clear and kind. Good balance.",
-        "Thanks for the tidy handover notes. I picked it up in minutes.",
+        "Thanks for dropping off the spare keys earlier. Saved me a whole trip.",
         "Your one-line summary at the top saved me scrolling. Appreciated.",
         "Quick note: the checklist you added is going to help everyone.",
       ],
@@ -185,7 +197,7 @@ export const TC018: CardData = {
       tone: "Repair",
       phrases: [
         "I may have read that wrong. What actually helped from your side?",
-        "Sorry, that was a lot for a small thing. Short version: thank you.",
+        "Sorry, I overdid that. Really, I just wanted to say thank you.",
         "That came out more polished than I meant. I just wanted to say thanks.",
         "No need to make anything of it if it isn't useful.",
         "I jumped ahead there. What I meant was the specific bit that helped.",
@@ -307,7 +319,7 @@ export const TC018: CardData = {
     {
       day: "Day 2",
       title: "Name action and effect",
-      task: 'Take those five moments and write each as "I appreciated X because it helped Y." Cut anything vague, and make sure each names a real behaviour and a real effect.',
+      task: 'Take those five moments and write one plain sentence each naming what they did and the difference it made, like "Thanks for chasing the quote twice, it saved us a week."',
     },
     {
       day: "Day 3",
@@ -503,7 +515,7 @@ export const TC018: CardData = {
   ],
   recoveryPhrases: [
     "I may have read that wrong.",
-    "Sorry, that was a lot for a small thing. Short version: thank you.",
+    "Sorry, I overdid that. Really, I just wanted to say thank you.",
     "What was the part you were actually proudest of?",
     "That came out more polished than I meant. I just wanted to say thanks.",
   ],

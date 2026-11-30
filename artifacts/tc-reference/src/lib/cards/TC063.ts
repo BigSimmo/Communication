@@ -55,8 +55,19 @@ export const TC063: CardData = {
     },
   ],
   id: "TC063",
+  sources: [
+    {
+      label: "Heritage (2012), Epistemics in Action (Res Lang Soc Interact)",
+      url: "https://doi.org/10.1080/08351813.2012.646684",
+    },
+    {
+      label:
+        "Brooks, Gino & Schweitzer (2015), Smart people ask for (my) advice (Manag Sci)",
+      url: "https://doi.org/10.1287/mnsc.2014.2054",
+    },
+  ],
   whyItWorks:
-    "Make them the expert is a status-giving rapport move. You notice that the other person has genuinely useful knowledge, experience or proximity to the facts, position them as the better source for that part of the conversation, and ask one narrow question that lets them teach. Instead of competing for status, you lend it to them. That builds warmth faster than praise because they are invited to contribute, not merely admired.",
+    "Make them the expert is a status-giving rapport move. You notice that the other person has genuinely useful knowledge, experience or proximity to the facts, position them as the better source for that part of the conversation, and ask one narrow question that lets them teach. Instead of competing for status, you lend it to them. Genuine curiosity builds warmth faster than fake flattery, which backfires quickly when they sense you are buttering them up or dumping homework on them.",
   whatItIsNot: [
     "It is not fake flattery: calling someone brilliant when you do not mean it.",
     "It is not ego bait: making someone feel important so they will comply.",
@@ -66,7 +77,7 @@ export const TC063: CardData = {
   ],
   overview: {
     coreFormula: [
-      "You have [real basis]. What [small, concrete question] should I check first?",
+      "Name the real basis they have, then ask one small, concrete question.",
       "You know this better than I do. What should I notice first?",
       "You've worked with these customers. What usually matters most?",
       "I have a tentative view, but you're closer to it. What would you challenge in my read?",
@@ -140,7 +151,7 @@ export const TC063: CardData = {
         "What's the one distinction beginners usually miss?",
         "I have a tentative view, but you're closer to it. What would you challenge in it?",
         "What's the risk I might be underweighting?",
-        "You're closest to the handoff. What's the practical snag I may miss?",
+        "You're closest to the daily work. What's the practical snag I might miss?",
         "What constraint should shape this decision?",
       ],
     },
@@ -279,7 +290,7 @@ export const TC063: CardData = {
       situation: "A junior teammate is close to execution",
       move: "Name their proximity privately, in a way that does not expose them politically.",
       phrase:
-        "You're closest to the handoff. What's the practical snag I may miss?",
+        "You're closest to the daily work. What's the practical snag I might miss?",
     },
     {
       situation: "Cultural or identity context",
@@ -327,7 +338,7 @@ export const TC063: CardData = {
     {
       day: "Day 2",
       title: "Basis plus narrow question",
-      task: 'Write five lines in the form "You have [basis]. What [small question]?" using different bases: experience, proximity, taste, technical knowledge, and local context.',
+      task: 'Write five lines pairing a real basis with one small question (e.g. "You\'ve run this race before. What catches people out at the start?") across experience, proximity, taste, technical know-how, and local context.',
     },
     {
       day: "Day 3",
@@ -467,6 +478,27 @@ export const TC063: CardData = {
       ],
     },
   ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen:
+        "Casual social or hobby chat where someone clearly knows the scene",
+      phrase: "You've got a good eye for this. What makes that spot stand out?",
+    },
+    {
+      depth: "Medium",
+      useWhen: "Asking a teammate or friend for local context before deciding",
+      phrase:
+        "You've worked with this setup longer than I have. What's the first thing I should check?",
+    },
+    {
+      depth: "Deep",
+      useWhen:
+        "Higher stakes or sensitive context where an easy opt-out matters",
+      phrase:
+        "Only if you're comfortable sharing, I'd value your read on what outsiders usually miss here. No pressure either way.",
+    },
+  ],
   liveThreadClues: [
     '"I have dealt with this before..."',
     '"When I was on that team..."',
@@ -545,7 +577,7 @@ export const TC063: CardData = {
       example: [
         "I can see why that risk matters.",
         "You've seen the vendor side more than I have. What usually causes the delay?",
-        "So on one side speed matters, and on the other the hidden dependency is approval time.",
+        "So on one side speed matters, and on the other the hidden catch is approval time.",
       ],
     },
     {

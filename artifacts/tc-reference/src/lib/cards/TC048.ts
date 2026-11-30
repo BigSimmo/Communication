@@ -60,9 +60,14 @@ export const TC048: CardData = {
       label: "Barbara Minto, the Pyramid Principle (SCQ framework)",
       url: "https://barbaraminto.com/",
     },
+    {
+      label:
+        "Chaudron & Richards (1986), Effect of discourse markers on comprehension (Appl Linguist)",
+      url: "https://doi.org/10.1093/applin/7.2.113",
+    },
   ],
   whyItWorks:
-    "SCQA is a way of organising what you say so the listener can follow it without effort: you frame the Situation, name the Complication that makes it matter, make the Question explicit, then give your Answer. It works because it hands the listener the shape of your point before asking them to judge it. They know where things stand, what has changed, what decision is on the table, and what you recommend, in the order the mind naturally wants them. Clarity, not pressure, is what makes it persuasive.",
+    "SCQA is a consultancy narrative framework (Situation, Complication, Question, Answer) supported by discourse-structuring research showing listeners follow and retain points better when macro-cues set the shape early. Handing someone where things stand, what has changed, the decision it forces, and your recommendation in that natural order removes guesswork without sounding pushy.",
   whatItIsNot: [
     "It is not a script to recite mechanically or announce out loud.",
     "It is not a way to avoid listening, compress emotion into a template, or force the other person into your structure.",
@@ -71,13 +76,13 @@ export const TC048: CardData = {
   ],
   overview: {
     coreFormula: [
-      "Situation, complication, question, then answer",
+      "Situation, complication, question, then answer.",
       "Situation: where things stand. Complication: what has changed or gone wrong. Question: the decision it forces. Answer: what you recommend.",
-      "Minimum viable move: Situation X. Complication Y. Question: what should we do? Answer: Z.",
-      'Worked example: "We shipped on time (S). But support tickets have doubled (C). Do we pause new features to fix it (Q)? I\'d pause for two weeks (A)."',
+      'Everyday example: "The venue is booked. They just cut our hours by two. Do we start earlier? Let\'s start at six."',
+      'Work example: "We shipped on time. Support tickets have doubled. Do we pause new features to fix it? I\'d pause for two weeks."',
     ],
     minimumViableMove:
-      "Say it in four short beats (the situation, the one complication that actually matters, the question it forces, and your answer) then speak it like a person, not a template.",
+      "Set the scene, name what changed and the question it raises, then give your answer.",
     impact: "Medium",
     difficulty: "Easy-Medium",
     misuse:
@@ -107,7 +112,7 @@ export const TC048: CardData = {
       tone: "Quick",
       phrases: [
         "Here's where we are, here's the snag, here's what I'd do.",
-        "Short version: the setup, the catch, then my answer.",
+        "Here's the setup, the catch, and my recommendation.",
         "One situation, one problem, one recommendation. Quickly.",
         "Let me give you the frame first, then the detail.",
         "Give me thirty seconds to lay it out cleanly.",
@@ -121,7 +126,7 @@ export const TC048: CardData = {
       tag: "Work / meetings / email",
       tone: "Professional",
       phrases: [
-        "Where we are: [situation]. What's changed: [complication]. The question this raises: [question]. My recommendation: [answer].",
+        "The site is ready, though the plumber pushed to Monday. So do we hold paint? I'd hold paint till Tuesday.",
         "The situation's stable. The complication is the deadline. So the question is whether we cut scope. I think we should.",
         "Two lines of background, then the decision we actually need to make.",
         "I'll set the scene, flag the risk, and put my recommendation at the end.",
@@ -138,10 +143,10 @@ export const TC048: CardData = {
       tone: "Direct",
       phrases: [
         "The real question here is this one, not the ten smaller ones around it.",
-        "So the decision in front of us is whether we [do X].",
+        "So the decision in front of us is whether we push the trip to Sunday.",
         "Given all that, here's what I'd do.",
-        "My answer is [X]. Happy to walk back through the reasoning if it helps.",
-        "The one thing I need from you is a yes or no on [X].",
+        "My answer is pushing to Sunday. Happy to walk back through the reasoning if it helps.",
+        "The one thing I need from you is a yes or no on starting at six.",
         "Let me name the actual question before we go any further.",
         "That's the situation and the snag. So what should we do about it?",
       ],
@@ -167,9 +172,9 @@ export const TC048: CardData = {
       tag: "Softening / recovery",
       tone: "Repair",
       phrases: [
-        "Let me skip the background. The question is X, and my answer is Y.",
+        "Let me skip the background. The question is whether we hold the date, and my answer is yes.",
         "You know the context already. Here's my recommendation.",
-        "Let me get to the point: we need to decide X.",
+        "Let me get to the point: we need to decide whether to pause new work.",
         "Is the question I'm answering the one you care about?",
         "That came out like a presentation. Here's what I actually mean.",
         "Forget the framework for a second. The honest version is this.",
@@ -253,29 +258,29 @@ export const TC048: CardData = {
     {
       depth: "Answer only",
       useWhen: "They need speed and already know the context",
-      phrase: '"Short answer: we pause for two weeks."',
+      phrase: "Short answer: we pause for two weeks.",
     },
     {
       depth: "Question + Answer",
       useWhen: "The situation is shared but the decision isn't named",
-      phrase: '"The question is whether we pause. I\'d pause."',
+      phrase: "The question is whether we pause. I'd pause.",
     },
     {
       depth: "Complication + Question + Answer",
       useWhen: "They know where things stand but not what's changed",
-      phrase: '"Tickets have doubled. Do we pause? I think yes."',
+      phrase: "Tickets have doubled. Do we pause? I think yes.",
     },
     {
       depth: "Full SCQA",
       useWhen: "The listener is new to the problem",
       phrase:
-        "\"Here's the situation, here's what changed, here's the call, here's my answer.\"",
+        "The launch held steady, though support tickets doubled. So do we pause features? I'd pause for two weeks.",
     },
     {
       depth: "Situation only, then stop",
       useWhen: "Emotion is high and you need to check in first",
       phrase:
-        '"Here\'s where things stand. How are you feeling about it before I go on?"',
+        "Here's where things stand. How are you feeling about it before I go on?",
     },
   ],
   decisionTree: [
@@ -284,41 +289,41 @@ export const TC048: CardData = {
       action:
         "Use the shortest version: answer first, structure only if they ask for it.",
       phrase:
-        '"Short answer: pause for two weeks. I can give you the why if you want it."',
+        "Short answer: pause for two weeks. I can give you the why if you want it.",
     },
     {
       condition: "The listener needs support",
       action:
         "Validate first and delay the framework until the emotion settles.",
       phrase:
-        '"That\'s a lot to carry. Tell me what you need before I get into the detail."',
+        "That's a lot to carry. Tell me what you need before I get into the detail.",
     },
     {
       condition: "The listener needs a story or example",
       action: "Switch to an example-led neighbour such as STAR or CARL.",
-      phrase: '"Let me give you a concrete example of how this played out."',
+      phrase: "Let me give you a concrete example of how this played out.",
     },
     {
       condition: "The listener needs to act",
       action: "End with one clean, specific next step.",
-      phrase: '"So the one thing I need is a yes or no on cutting reporting."',
+      phrase: "So the one thing I need is a yes or no on cutting reporting.",
     },
     {
       condition: "You notice you're inflating the problem",
       action: "Drop the drama and name the issue at its true size.",
-      phrase: '"Honestly it\'s a small thing, but worth a heads-up."',
+      phrase: "Honestly it's a small thing, but worth a heads-up.",
     },
     {
       condition: "The listener is already clear",
       action: "Stop structuring: don't force the remaining steps.",
-      phrase: "\"Sounds like you've got it. I'll leave it there.\"",
+      phrase: "Sounds like you've got it. I'll leave it there.",
     },
   ],
   ladder: [
     {
       weak: "Using SCQA as a visible script and sounding rehearsed.",
       better: "Using SCQA silently to organise a concise response.",
-      best: "Using SCQA flexibly, then checking whether the listener is clearer, more heard, or better able to respond.",
+      best: '"Our bookings grew fast this year, though double-ups jumped twenty percent last month. How do we cut errors without hiring? Put one person on final sign-off."',
     },
   ],
   scenarios: [
@@ -326,13 +331,13 @@ export const TC048: CardData = {
       situation: "Work meeting",
       move: "Make a scattered contribution concise and memorable: one line per step.",
       phrase:
-        "\"Here's where we are, here's the snag, here's the call, here's what I'd do.\"",
+        "Here's where we are, here's the snag, here's the call, here's what I'd do.",
     },
     {
       situation: "Email or written update",
       move: "Put each step in a short labelled paragraph or bullet so the reader can scan it.",
       phrase:
-        '"Background: ... / What\'s changed: ... / Decision needed: ... / My recommendation: ..."',
+        "Background: venue booked. What changed: hours cut. Decision: start at six. Recommendation: move start to six.",
     },
     {
       situation: "Giving feedback",
@@ -381,12 +386,13 @@ export const TC048: CardData = {
     {
       mistake: "Announcing the framework",
       soundsLike: '"I\'m going to use SCQA here. Situation, colon..."',
-      better: '"Here\'s the short version..." Use the structure silently.',
+      better:
+        '"Here\'s the short version: start at six." Use the structure silently.',
     },
     {
       mistake: "Manufacturing a complication",
       soundsLike: '"This is a huge problem" (about a minor issue)',
-      better: '"It\'s a small snag, but worth flagging: ..."',
+      better: '"It\'s a small snag, but worth flagging: the room opens late."',
     },
     {
       mistake: "Over-structuring",
@@ -411,16 +417,16 @@ export const TC048: CardData = {
     },
   ],
   recoveryPhrases: [
-    "Let me skip the background. The question is X, and my answer is Y.",
+    "Let me skip the background. The question is whether we hold the date, and my answer is yes.",
     "You know the context already. Here's my recommendation.",
-    "Let me get to the point: we need to decide X.",
+    "Let me get to the point: we need to decide whether to pause new work.",
     "Is the question I'm answering the one you care about?",
     "That came out like a presentation. Here's what I actually mean.",
     "Forget the framework for a second. The real problem is this.",
     "I think I over-organised that. What did you actually need from me?",
   ],
   bestRecoveryLine:
-    "Let me skip the background. The question is X, and my answer is Y.",
+    "Let me skip the background. The question is whether we hold the date, and my answer is yes.",
   chains: [
     {
       label: "Structure then confirm",

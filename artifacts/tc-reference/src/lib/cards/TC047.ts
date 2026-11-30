@@ -55,6 +55,13 @@ export const TC047: CardData = {
     },
   ],
   id: "TC047",
+  sources: [
+    {
+      label:
+        "Campion, Palmer & Campion (1997), Structure in the selection interview (Pers Psychol)",
+      url: "https://doi.org/10.1111/j.1744-6570.1997.tb00709.x",
+    },
+  ],
   whyItWorks:
     "STAR organises an example into four quick beats (Situation, Task, Action, Result) so a listener can follow what happened, what you were responsible for, what you did and what changed, without having to reassemble it themselves. Told in that order, a concrete example lands as clear, credible and memorable. The structure does the sequencing in the background so you can sound like a person telling a real story rather than someone reciting a template.",
   whatItIsNot: [
@@ -71,7 +78,7 @@ export const TC047: CardData = {
       'Result: what changed. "We shipped on time and the client renewed."',
     ],
     minimumViableMove:
-      "Silently order your example as Situation, Task, Action, Result, then say it in plain language. Keep the scene to a sentence and never name the framework out loud.",
+      "Order your example as situation, task, action, result, then say it plainly.",
     impact: "Medium",
     difficulty: "Easy-Medium",
     misuse:
@@ -103,7 +110,7 @@ export const TC047: CardData = {
       tone: "Quick",
       phrases: [
         "Let me give you a quick example.",
-        "Short version: here's what happened and how it turned out.",
+        "In short, here's what happened and how it turned out.",
         "Can I walk you through one specific case?",
         "Let me make this concrete.",
         "Give me thirty seconds and I'll show you what I mean.",
@@ -117,12 +124,12 @@ export const TC047: CardData = {
       tag: "Step signposts",
       tone: "Direct",
       phrases: [
-        "The situation was...",
-        "What I had to do was...",
-        "So what I did was...",
-        "And the result was...",
-        "Where this started...",
-        "The upshot was...",
+        "The situation was our main supplier pulled out two weeks before launch.",
+        "What I had to do was hold the launch date.",
+        "So what I did was call three backup vendors that afternoon.",
+        "And the result was we shipped on time and kept the client.",
+        "Where this started was a last-minute delivery gap.",
+        "The upshot was the whole run finished ahead of Friday.",
         "Context first, then what I did, then how it landed.",
       ],
     },
@@ -133,9 +140,9 @@ export const TC047: CardData = {
       tone: "Professional",
       phrases: [
         "You asked for a time I handled that. Here's one.",
-        "In my last role I owned a problem end to end.",
-        "The measurable result was...",
-        "What I took from that was...",
+        "In my last role I handled a tricky delivery problem end to end.",
+        "The measurable result was cutting turnaround by two days.",
+        "What I took from that was keeping a backup vendor on file.",
         "That's the clearest example I can give of that skill.",
         "Happy to go deeper on any part of that.",
         "When I say I improved that, here's the specific case.",
@@ -150,7 +157,7 @@ export const TC047: CardData = {
         "I'll keep this human, not a case study.",
         "Bear with me. There's a little context first.",
         "The part I'm proud of is what came out of it.",
-        "It mattered to me because...",
+        "It mattered to me because the team had worked for months on it.",
         "Stop me once you've heard enough detail.",
         "Here's the short version if you're pressed for time.",
       ],
@@ -201,7 +208,7 @@ export const TC047: CardData = {
       condition: "The listener needs speed",
       action: "Use the shortest one-line version and drop the detail.",
       phrase:
-        '"Short version: the supplier fell through, I found three alternatives, we shipped on time."',
+        '"The supplier fell through, I found three alternatives, and we shipped on time."',
     },
     {
       condition: "The listener is upset or needs support",
@@ -230,17 +237,17 @@ export const TC047: CardData = {
     {
       weak: "Recites STAR as a visible script and sounds rehearsed.",
       better: "Uses STAR silently to organise a concise answer.",
-      best: "Uses STAR flexibly, then checks the listener is clearer, more heard and better able to respond.",
+      best: '"Two weeks before launch, our supplier pulled out. I rang three backups that morning, locked one in by noon, and we delivered on Friday."',
     },
     {
       weak: "Front-loads endless situation and background.",
       better: "Trims the scene to a sentence or two.",
-      best: "Spends most of the airtime on action and result, where the value is.",
+      best: '"Once the supplier dropped out, I split the order across two local teams, checked every box myself, and saved the client deadline."',
     },
     {
       weak: "Forces a structured story into an emotional moment.",
       better: "Notices the emotion and pauses the framework.",
-      best: "Validates first, then offers structure only if it still helps.",
+      best: '"That sounds stressful. Before I walk through what worked for us last time, how are you feeling about Friday?"',
     },
   ],
   scenarios: [
@@ -430,11 +437,11 @@ export const TC047: CardData = {
     },
   ],
   liveThreadClues: [
-    "Tell me about a time...",
-    "Give me an example...",
-    "Walk me through how you...",
-    "How did you handle...?",
-    "What did you do when...?",
+    "Tell me about a time you handled a tricky call.",
+    "Give me an example of how that went.",
+    "Walk me through how you handled the snag.",
+    "How did you handle that deadline?",
+    "What did you do when the plan changed?",
     "Have you dealt with this kind of thing before?",
     "Can you show me where you've done this?",
   ],
@@ -443,25 +450,24 @@ export const TC047: CardData = {
       depth: "One-line",
       useWhen: "They need speed or it's a passing point",
       phrase:
-        '"Supplier pulled out. I found three alternatives. We shipped on time."',
+        "Supplier pulled out. I found three alternatives. We shipped on time.",
     },
     {
       depth: "30-second",
       useWhen: "A meeting contribution or a quick interview answer",
       phrase:
-        '"Two weeks out our supplier pulled out. I owned delivery, lined up three vendors, negotiated a rush order, and we hit the date."',
+        "Two weeks out our supplier pulled out. I was in charge of delivery, lined up three vendors, negotiated a rush order, and we hit the date.",
     },
     {
       depth: "Two-minute",
       useWhen: "They want the full example and your judgement",
       phrase:
-        '"Let me walk you through what happened, what I decided, and how it turned out."',
+        "Let me walk you through what happened, what I decided, and how it turned out.",
     },
     {
       depth: "Written",
       useWhen: "Email or a document they'll scan",
-      phrase:
-        '"Context, action and outcome in three short labelled paragraphs."',
+      phrase: "Context, action and outcome in three short labelled paragraphs.",
     },
   ],
   commonMistakes: [
@@ -478,7 +484,7 @@ export const TC047: CardData = {
     {
       mistake: "Losing the result",
       soundsLike: '"...and that\'s basically what I did."',
-      better: '"...and the result was we shipped on time and kept the client."',
+      better: '"And the result was we shipped on time and kept the client."',
     },
     {
       mistake: "Vague action",
@@ -526,7 +532,7 @@ export const TC047: CardData = {
       label: "Action chain",
       sequence: "STAR, then clean request",
       example: [
-        '"...and that\'s how we shipped on time."',
+        '"We lined up a backup vendor that afternoon and shipped on time."',
         '"So my ask is simple: can we keep one backup supplier on the books?"',
       ],
     },

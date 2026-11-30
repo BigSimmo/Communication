@@ -60,9 +60,14 @@ export const TC095: CardData = {
       label: "DBT interpersonal effectiveness: DEAR MAN",
       url: "https://dbt.tools/interpersonal_effectiveness/dear-man.php",
     },
+    {
+      label:
+        "Lee et al. (2022), Contribution of skills to the effectiveness of DBT (J Clin Psychol)",
+      url: "https://doi.org/10.1002/jclp.23349",
+    },
   ],
   whyItWorks:
-    "DEAR MAN is an assertive framework for getting a clear request, refusal or boundary into a hard conversation without making the other person guess, sliding into blame or collapsing into apology. Describe what happened, Express how it affects you, Assert what you want or won't do, and Reinforce the constructive reason. Then stay Mindful, Appear confident and Negotiate the workable details. It gives you a short sequence you can remember under pressure, and separating the non-negotiable core from the flexible details lets the other person cooperate without feeling cornered. DEAR MAN comes from Marsha Linehan and her DBT interpersonal effectiveness skills. Reinforce means saying how meeting the request will help, ideally before you need it.",
+    "DEAR MAN is an assertive framework for getting a clear request, refusal or boundary into a hard conversation without making the other person guess, sliding into blame or collapsing into apology. Describe what happened, Express how it affects you, Assert what you want or won't do, and Reinforce the constructive reason. Then stay Mindful, Appear confident and Negotiate the workable details. It gives you a short sequence you can remember under pressure, and separating the non-negotiable core from the flexible details lets the other person cooperate without feeling cornered. DEAR MAN comes from Marsha Linehan's DBT interpersonal effectiveness skills, supported by research on DBT skill components (Lee et al. 2022).",
   whatItIsNot: [
     "Not an ultimatum dressed up as respectful communication.",
     "Not a way to win an argument by sounding structured, or to force someone to accept your preferred outcome.",
@@ -74,12 +79,12 @@ export const TC095: CardData = {
     coreFormula: [
       "Full sequence: Describe, express, assert, then reinforce, then stay Mindful, Appear confident, Negotiate.",
       "Minimum viable move: facts, impact, ask or no, then why it helps.",
-      'Four-sentence form: "When X happened, Y was the effect. I need Z. That would help because A. I can flex on B, but the main ask is Z."',
-      "Boundary form: \"When X happens, it creates Y. I can't do Z. What I can do is A. If that doesn't work, we need another plan.\"",
+      'Request example: "When the roster came out Thursday night, I only had a day to swap my shifts. I need it by Tuesday noon so I can organise school pickup. I don\'t mind which weekend day I take, though I do need the notice earlier."',
+      'Boundary example: "When weekend jobs land on Friday afternoon, my Saturday disappears. I can\'t cover this weekend. I can tackle it first thing Monday, or we can find someone else today."',
       "Field rule: be precise about the request and flexible about the route.",
     ],
     minimumViableMove:
-      "Here's what happened, here's how it affects me, here's what I need, and here's why it helps. I can flex on the details, not on the core ask.",
+      "Say what happened and how it affects you, then what you need and why it helps.",
     impact: "Medium",
     difficulty: "Hard",
     misuse:
@@ -90,7 +95,7 @@ export const TC095: CardData = {
       "Renegotiating workload, timing, boundaries or recurring friction.",
       "Raising a concern when you're tempted to hint, resent, withdraw or over-escalate.",
       "Preparing for a conversation where you tend to lose the point under pressure.",
-      "Turning a vague grievance into an actionable request.",
+      "Turning a vague grievance into a clear, doable request.",
     ],
   },
   notFor: [
@@ -111,7 +116,7 @@ export const TC095: CardData = {
         "Here's what happened, and here's what I need.",
         "The main ask is this. I can flex on the rest.",
         "Can we settle this one thing before we leave the meeting?",
-        "Short version: I need it by noon tomorrow.",
+        "I need the roster sorted by noon tomorrow.",
         "I can't do the whole thing, but I can do part of it.",
         "I'd like to sort one thing before we move on.",
       ],
@@ -123,8 +128,8 @@ export const TC095: CardData = {
       tone: "Professional",
       phrases: [
         "The last two meetings started about fifteen minutes late.",
-        "The agreement was that I'd handle the slides and you'd send the figures.",
-        "I got the change request after the final version had already gone out.",
+        "We agreed I'd cover Tuesday school pickup and you'd take Thursday.",
+        "The guest list changed the morning of the dinner after I'd already shopped.",
         "You asked me to cover Saturday with one day's notice.",
         "The figures came in Thursday afternoon. The deadline was Friday morning.",
       ],
@@ -138,7 +143,7 @@ export const TC095: CardData = {
         "That leaves me rushed and more likely to miss something.",
         "I felt put on the spot.",
         "I'm concerned the current setup isn't sustainable.",
-        "I want to help, but I'm already at capacity.",
+        "I want to help, though my week's already full.",
         "That gave me very little time to review it properly.",
       ],
     },
@@ -150,9 +155,9 @@ export const TC095: CardData = {
       phrases: [
         "Please send the figures by 2 pm today.",
         "I'm not available for Saturday.",
-        "I need us to agree the handoff before we leave this meeting.",
-        "Please raise changes before final approval, not after.",
-        "I can discuss options, but I can't take on the whole task.",
+        "I need us to agree who's doing what before we finish up.",
+        "Please flag guest changes by Thursday night rather than on the morning.",
+        "I can discuss options, though I can't take on the whole job.",
         "This is the boundary I can keep.",
         "I need the draft by noon the day before submission.",
       ],
@@ -164,10 +169,10 @@ export const TC095: CardData = {
       tone: "Professional",
       phrases: [
         "That gives me enough time to do the work properly.",
-        "That keeps the workload predictable for both of us.",
-        "That helps us avoid a rushed correction later.",
+        "That keeps the week predictable for both of us.",
+        "That helps us avoid a rushed fix later.",
         "That makes it easier for me to say yes when I actually can help.",
-        "That gives us both time to catch problems before the client sees it.",
+        "That gives us both time to catch snags before Saturday.",
       ],
     },
     {
@@ -176,8 +181,8 @@ export const TC095: CardData = {
       tag: "Returning under deflection",
       tone: "High-stakes",
       phrases: [
-        "I hear there are other issues. I'm happy to discuss those after this. Right now I need to settle the deadline.",
-        "I'm not debating intent. I'm asking for the handoff to happen by 2 pm.",
+        "I hear there are other issues. I'm happy to discuss those after this. Right now I need to settle the weekend plan.",
+        "I'm not debating intent. I'm asking for your part by 2 pm.",
         "We can come back to the wider history. The decision in front of us is the timing.",
         "We can discuss that separately. Right now I'm talking about this one thing.",
         "I'm staying with the request: the draft by noon.",
@@ -191,13 +196,13 @@ export const TC095: CardData = {
       tag: "Workable alternatives",
       tone: "Repair",
       phrases: [
-        "I can't do Saturday, but I can help find someone else today.",
+        "I can't do Saturday, though I can help find someone else today.",
         "I need the draft by noon. If it's not all ready, send the sections that are done.",
-        "I can't say yes to that scope, but I can do a smaller version by Friday.",
+        "I can't say yes to all of that, though I can do a smaller piece by Friday.",
         "What option would meet your need without putting this back on me?",
-        "Core figures by noon works. The appendix by 4 pm is fine if you flag what's unfinished.",
-        "I can review one section by 4 pm, or help find who else has capacity.",
-        "Let me put this in writing: here's what happened, here's the effect, and here's what I need by when. If that timing doesn't work, propose an alternative first.",
+        "Main figures by noon works. The extras by 4 pm are fine if you flag what's unfinished.",
+        "I can review one section by 4 pm, or help find someone else who's free.",
+        "Let me put this in writing: here's what happened, here's the effect, and here's what I need by when. If that timing doesn't work, suggest another slot.",
       ],
     },
   ],
@@ -211,7 +216,7 @@ export const TC095: CardData = {
     {
       condition: "You don't yet know your objective",
       action: "Pause and write one sentence before you speak.",
-      phrase: "I want X. / I'm not willing to do Y.",
+      phrase: "I need Saturday free, and I can cover Sunday instead.",
     },
     {
       condition: "The main need is validation or repair, not a request",
@@ -252,8 +257,8 @@ export const TC095: CardData = {
     {
       weak: "It's fine, don't worry about it. (withdraws while resentment builds)",
       better:
-        "Can we talk about how the handoffs are going? (opens it, but there's no actual ask)",
-      best: "When changes come in after final approval, the published version can end up inconsistent. Please route changes through the review thread from now on. That keeps us all working from the same version.",
+        "Can we talk about how the weekend chores are going? (opens it, but there's no actual ask)",
+      best: "When changes come in after we lock the plan, half of us end up double-booked. Please drop any swaps in the group chat by Thursday night. That keeps everyone on the same page.",
     },
   ],
   scenarios: [
@@ -261,7 +266,7 @@ export const TC095: CardData = {
       situation: "Workplace deadline: repeated late inputs",
       move: "Run the full sequence, then negotiate one flexible detail while the deadline itself holds.",
       phrase:
-        "The last two inputs arrived under a day before deadline, which leaves me rushing. I need them by noon the day before. If the appendix is late, send the core figures first.",
+        "The last two inputs arrived under a day before deadline, which leaves me rushing. I need them by noon the day before. If the extra notes are late, send the core figures first.",
     },
     {
       situation: "A friend asks for repeated favours",
@@ -279,13 +284,13 @@ export const TC095: CardData = {
       situation: "A written or digital message",
       move: "Put the facts, impact and ask in one clear message and route future changes cleanly.",
       phrase:
-        "To keep this clear: the file was changed after approval, so the published version may be inconsistent. Please route any further changes through the review thread. That keeps everyone on the same version.",
+        "To keep this clear: the file was changed after approval, so the shared version is out of date. Please drop any further edits in the document comments. That keeps everyone on the same page.",
     },
     {
-      situation: "Saying no to extra work when you're at capacity",
+      situation: "Saying no when your week is already full",
       move: "Acknowledge the urgency, state the limit, offer a smaller concrete alternative.",
       phrase:
-        "I know this is urgent. I'm already committed to two things today, so I can't take the whole task. I can review one section by 4 pm or help find who else has capacity.",
+        "I know this is urgent. I'm already committed to two things today, so I can't take the whole job. I can check one section by 4 pm or help find someone else who's free.",
     },
     {
       situation: "High-emotion conflict",
@@ -369,9 +374,9 @@ export const TC095: CardData = {
     with: [
       "You: The last two figure sets came in less than a day before the deadline. That leaves me rushing the final review, and I'm concerned it raises the error risk. For the next report, I need the figures by noon the day before. That gives us both time to catch problems.",
       "Colleague: You don't understand how long the figures take.",
-      "You: I hear that they take time, and I'm not questioning the effort. I'm staying with the handoff point: I need them by noon the day before, or I need to know earlier that the deadline has to move.",
-      "Colleague: Could I send the core figures by noon and the appendix later?",
-      "You: Yes, core figures by noon works. Appendix by 4 pm is fine if you flag anything unfinished.",
+      "You: I hear that they take time, and I'm not questioning the effort. I'm staying with the cutoff: I need them by noon the day before, or I need to know earlier that the deadline has to move.",
+      "Colleague: Could I send the core figures by noon and the extra notes later?",
+      "You: Yes, core figures by noon works. Extra notes by 4 pm is fine if you flag anything unfinished.",
       "Why it works: facts, owned impact and a direct ask. No argument about intent. One calm restatement. Then a negotiated detail that leaves the core deadline intact.",
     ],
     note: "The advanced version never argues about intent. It repeats the core ask once, stays factual, and negotiates only the flexible detail: the deadline itself holds.",
@@ -455,7 +460,7 @@ export const TC095: CardData = {
       examples: [
         {
           label: "Return",
-          text: "I'm not debating intent. I'm asking for the handoff by 2 pm.",
+          text: "I'm not debating intent. I'm asking for the figures by 2 pm.",
         },
         { label: "Exit", text: "I'll pause here and come back to this later." },
       ],
@@ -484,19 +489,19 @@ export const TC095: CardData = {
       depth: "Full DEAR MAN",
       useWhen: "Emotion, pushback or negotiation is likely.",
       phrase:
-        "When X happened, Y was the effect. I need Z, because A. I can flex on B, but the main ask is Z.",
+        "When the roster came out Thursday night, I only had a day to swap shifts. I need it by Tuesday noon so I can sort school pickup. I can flex on which day I take, though I need notice earlier.",
     },
     {
       depth: "Boundary form",
       useWhen: "You're refusing, not requesting.",
       phrase:
-        "I can't do Z. What I can do is A. If that doesn't work, we need another plan.",
+        "I can't cover Saturday. I can tackle it first thing Monday, or we can find someone else today.",
     },
     {
       depth: "Hold + exit",
       useWhen: "They keep deflecting after two restatements.",
       phrase:
-        "I'm staying with the request: X by Y. If we can't stay on it, I'll pause and come back later.",
+        "I'm staying with the request: the figures by noon. If we can't settle that now, I'll pause and come back later.",
     },
   ],
   commonMistakes: [
@@ -538,13 +543,13 @@ export const TC095: CardData = {
       soundsLike:
         "Launching the script while furious, or asserting when you caused the problem.",
       better:
-        "I got that wrong. Let me own it first, then we can sort the handoff.",
+        "I got that wrong. Let me own it first, then we can sort the plan.",
     },
   ],
   recoveryPhrases: [
     "I started too sharply. Let me restate that with the facts first.",
-    "I'm not trying to accuse you. I'm trying to make the handoff workable.",
-    "I made that sound like a demand. The core request is the noon handoff, and I'm open on the rest.",
+    "I'm not trying to accuse you. I'm trying to make our Saturday plan workable.",
+    "I made that sound like a demand. The core request is Thursday's deadline, and I'm open on the rest.",
     "I hear there's more context. Let me understand that before I repeat the ask.",
     "I don't want to pressure you. You can say no. I still need to be clear about what I can and can't do.",
     "We're getting off track. The issue I'm trying to resolve is the deadline.",
@@ -552,14 +557,14 @@ export const TC095: CardData = {
     "I can see that landed badly. What I meant was: here's the impact, and here's the request.",
   ],
   bestRecoveryLine:
-    "I made that sound like a demand. The core request is the noon handoff, and I'm open on the rest.",
+    "I made that sound like a demand. The core request is Thursday's deadline, and I'm open on the rest.",
   chains: [
     {
       label: "Feedback, then ask",
       sequence: "SBI, then DEAR MAN",
       example: [
-        "SBI: In the last two reports, the figures arrived under a day before deadline, which left the review rushed.",
-        "DEAR MAN: So for the next one I need them by noon the day before. That cuts the error risk.",
+        "In the last two reports, the figures arrived under a day before deadline, which left the review rushed.",
+        "For the next one I need them by noon the day before, because that cuts the error risk.",
       ],
     },
     {
@@ -575,7 +580,7 @@ export const TC095: CardData = {
       sequence: "Clean request, then DEAR MAN",
       example: [
         "Please send the figures earlier next time.",
-        "If it's brushed off: The last two came in under a day before deadline, which leaves me rushing. I need them by noon the day before. If the appendix is late, send the core figures first.",
+        "The last two came in under a day before deadline, which leaves me rushing. I need them by noon the day before. If the extra notes are late, send the core figures first.",
       ],
     },
     {

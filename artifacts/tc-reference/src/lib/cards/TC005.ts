@@ -55,6 +55,17 @@ export const TC005: CardData = {
     },
   ],
   id: "TC005",
+  sources: [
+    {
+      label:
+        "Shenk & Fruzzetti (2011), Validating and invalidating responses on emotional reactivity (J Soc Clin Psychol)",
+      url: "https://doi.org/10.1521/jscp.2011.30.2.163",
+    },
+    {
+      label: "Yeomans et al. (2020), Conversational receptiveness (OBHDP)",
+      url: "https://doi.org/10.1016/j.obhdp.2020.03.011",
+    },
+  ],
   whyItWorks:
     "Validation without agreement is the habit of acknowledging the understandable feeling, context or concern behind someone's view, without agreeing with the conclusion they have drawn from it. You separate the person's experience, which usually does make sense, from the claim, interpretation or request you may not accept. It works because it lowers defensiveness while keeping the truth, the boundary and the decision intact: people can feel understood without you having to surrender accuracy or cave in to keep the peace.",
   whatItIsNot: [
@@ -65,7 +76,6 @@ export const TC005: CardData = {
   overview: {
     coreFormula: [
       "Name what makes sense, avoid endorsing the claim, state your boundary or view separately, then invite the next step.",
-      "Short form: notice, name or respond, invite, calibrate, then release.",
       '"I can see why that landed that way, even though I read the decision differently."',
       "\"That's a reasonable concern to raise. The frustration makes sense. I don't see it the same way.\"",
       '"I can see why it felt dismissive. I don\'t think that was the intent, but the impact is worth talking through."',
@@ -104,7 +114,7 @@ export const TC005: CardData = {
         "That's fair to raise.",
         "I can see why that landed that way.",
         "Yeah, that would land badly.",
-        "I hear the frustration.",
+        "I can see why that's frustrating.",
       ],
     },
     {
@@ -149,7 +159,7 @@ export const TC005: CardData = {
         "That's a fair thing to be annoyed about. I still need to hold the line here.",
         "I get why you'd want that. My answer is no, and it's not about you.",
         "Two things are true: your frustration makes sense, and I don't agree with the conclusion.",
-        "I hear you, and I'm not going to change the decision. Let me explain it, though.",
+        "I get why you're frustrated, and I'm not changing the decision. Let me explain it, though.",
       ],
     },
     {
@@ -176,7 +186,7 @@ export const TC005: CardData = {
         "I'm not going to pretend I agree, but I do understand why you're angry.",
         "Your frustration is real. I still can't sign off on this, and I'll tell you why.",
         "I can see how much this matters. That doesn't move the limit, but it does change how we talk about it.",
-        "I'm hearing that you feel ignored. I don't accept that I ignored you. Let's look at it together.",
+        "I can see you felt ignored. I don't think I ignored you, so let's look at it together.",
         "This clearly landed hard. I want to understand it before I defend anything.",
         "I get that you're upset with me. I'd still make the same call, and I won't dress that up.",
       ],
@@ -191,7 +201,7 @@ export const TC005: CardData = {
         "That concern makes sense. I do see the facts a bit differently.",
         "Fair to ask about that. Here's where I'm coming from.",
         "Totally get the frustration. My read on the decision is a bit different, though.",
-        "Makes sense you'd flag it. Short version: I don't think it was ignored, and here's why.",
+        "Makes sense you'd flag it. From my end, I don't think it was ignored, and here's why.",
       ],
     },
   ],
@@ -233,20 +243,20 @@ export const TC005: CardData = {
     {
       weak: '"You\'re right." May falsely agree and store up conflict for later.',
       better:
-        '"I understand why you\'re upset, but..." Validates, then the "but" quietly erases it.',
-      best: '"I can see why that felt dismissive. I don\'t think that was the intent, but the impact is worth talking through." Validates the impact while keeping the distinction.',
+        '"I understand why you\'re upset, but we had no choice." Validates, then the "but" quietly erases it.',
+      best: '"I can see why that felt dismissive. I don\'t think that was the intent, but the impact is worth talking through."',
     },
     {
       weak: '"Fine, we\'ll do it your way." Caves to keep the peace.',
       better:
         '"I hear you, but the answer\'s no." Holds the line but skips the understanding.',
-      best: "\"I can see why you'd want this, and it's reasonable to ask. My answer is still no. Here's the reason.\" Understanding and boundary, kept apart.",
+      best: "\"I can see why you'd want this, and it's reasonable to ask. My answer is still no. Here's the reason.\"",
     },
     {
       weak: '"That\'s just how it is." Dismisses the concern outright.',
       better:
         '"I get it, these things happen." Vague, and sounds like a brush-off.',
-      best: '"That\'s a reasonable thing to raise, and I can see the impact on you. Let me walk you through the decision." Names the concern, then explains without denying it.',
+      best: '"That\'s a reasonable thing to raise, and I can see the impact on you. Let me walk you through the decision."',
     },
   ],
   scenarios: [
@@ -399,7 +409,7 @@ export const TC005: CardData = {
     example:
       "\"I can see why that felt dismissive. I don't think that was the intent, and I'd like to show you where your point actually went.\"",
     dont: '"I hear you, but you\'re wrong about what happened."',
-    do: '"I hear you. Here\'s what happened from my side."',
+    do: '"I see why that felt off. Here\'s what happened from my side."',
   },
   method: [
     {
@@ -437,7 +447,7 @@ export const TC005: CardData = {
       title: "Keep your view separate",
       body: 'If you hold a different read or a boundary, give it its own sentence. Avoid the cancelling "but". Use a full stop, or "and", so the validation isn\'t erased.',
       examples: [
-        { label: "Weak", text: '"I understand, but..."' },
+        { label: "Weak", text: '"I understand, but it had to happen."' },
         {
           label: "Better",
           text: '"I understand why it felt that way. I read what happened differently."',
@@ -478,17 +488,19 @@ export const TC005: CardData = {
     {
       depth: "Acknowledge + view",
       useWhen: "You hold a different read of the facts",
-      phrase: '"...and I don\'t think that was the intent."',
+      phrase:
+        '"I can see why that felt dismissive, and I don\'t think that was the intent."',
     },
     {
       depth: "Acknowledge + boundary",
       useWhen: "A limit needs to hold",
-      phrase: '"...and the answer is still no."',
+      phrase: '"That makes sense as a concern, and the answer is still no."',
     },
     {
       depth: "Acknowledge + explain",
       useWhen: "The relationship or decision needs the reasoning",
-      phrase: '"...let me show you where your point actually went."',
+      phrase:
+        '"I get why that felt rushed. Let me show you where your point actually went."',
     },
   ],
   commonMistakes: [
@@ -500,7 +512,7 @@ export const TC005: CardData = {
     },
     {
       mistake: 'The cancelling "but"',
-      soundsLike: '"I understand you\'re upset, but..."',
+      soundsLike: "\"I understand you're upset, but that's just the rule.\"",
       better: "\"I understand you're upset. Here's how I saw it.\"",
     },
     {

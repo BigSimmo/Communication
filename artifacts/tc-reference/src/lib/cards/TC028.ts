@@ -55,8 +55,30 @@ export const TC028: CardData = {
     },
   ],
   id: "TC028",
+  sources: [
+    {
+      label:
+        "Schroeder & Epley (2015), The Sound of Intellect (Psychol Sci)",
+      url: "https://doi.org/10.1177/0956797615572906",
+    },
+    {
+      label:
+        "McAleer, Todorov & Belin (2014), Personality impressions from brief novel voices (PLOS ONE)",
+      url: "https://doi.org/10.1371/journal.pone.0090779",
+    },
+    {
+      label:
+        "Ponsot et al. (2018), Cracking the social code of speech prosody (PNAS)",
+      url: "https://doi.org/10.1073/pnas.1716090115",
+    },
+    {
+      label:
+        "Mehrabian & Wiener (1967), Decoding of inconsistent communications (JPSP — scope limits of 7-38-55%)",
+      url: "https://doi.org/10.1037/h0024532",
+    },
+  ],
   whyItWorks:
-    "Warm vocal baseline is your default speaking tone when you want to be approachable: relaxed, clear, interested, unhurried and emotionally congruent. The warmth is not mainly in the words. It is in how the first few seconds of your voice make the other person feel: safe, respected and not pressured. That felt-safety registers before they have analysed a single word, which is why a warm baseline makes almost everything else you say easier to receive.",
+    "Warm vocal baseline is your default speaking tone when you want to be approachable: relaxed, clear, interested, unhurried, and matching the mood of the room. Vocal prosody and pace shape quick impressions of warmth and trustworthiness within the first few words (McAleer et al., 2014; Ponsot et al., 2018), and spoken delivery strongly influences whether listeners hear someone as thoughtful and engaging (Schroeder & Epley, 2015). That does not mean the old '93% nonverbal / 7% words' myth is true: Mehrabian and Wiener (1967) only tested liking when single words clashed with an incongruent tone. In real conversation, warmth works alongside clear words so the other person feels at ease and unpressured.",
   whatItIsNot: [
     "It is not a customer-service voice or forced cheerfulness.",
     "It is not a flirting tone, a therapy voice or a stage whisper.",
@@ -69,10 +91,10 @@ export const TC028: CardData = {
       'Greeting: "Hey, good to see you." (slower, relaxed, genuine)',
       'Question: "How has your week actually been?" (curious, not interrogating)',
       'Request: "Quick ask. Could you look at this by Thursday?" (warm but clear)',
-      'Disagreement: "I see the concern. The part I see differently is..." (calm, not sharp)',
+      'Disagreement: "I see the concern. The bit I read differently is the timing." (calm, not sharp)',
     ],
     minimumViableMove:
-      "Lower the tension, slow slightly, and add warmth to your first sentence before you respond.",
+      "Lower the tension, slow slightly, and warm up your first sentence before you respond.",
     impact: "High",
     difficulty: "Easy-Medium",
     misuse:
@@ -121,7 +143,7 @@ export const TC028: CardData = {
         "That sounds interesting. How did that come about?",
         "What stood out most?",
         "What's the part people might miss?",
-        "Tell me the bit you keep thinking about.",
+        "What's the main bit sticking with you?",
       ],
     },
     {
@@ -147,7 +169,7 @@ export const TC028: CardData = {
         "Quick ask. Could you send that by Friday?",
         "Would you be open to one small thing?",
         "Could I get your view on this? Two minutes is enough.",
-        "No issue if not, but would you be willing to...",
+        "No stress if not, though would you be up for looking at this by Friday?",
         "The useful version would be a yes or no by tomorrow.",
         "Small favour, and genuinely fine to say no.",
       ],
@@ -159,11 +181,11 @@ export const TC028: CardData = {
       tone: "Professional",
       phrases: [
         "I'll keep this brief.",
-        "Bottom line first...",
+        "Bottom line first: I'd hold off until Friday.",
         "I've got one concise question.",
         "Would thirty seconds be enough for your read?",
         "I can send the short version after this.",
-        "One decision, then I'll let you go.",
+        "Just need one quick call on this, then I'll leave you to it.",
       ],
     },
     {
@@ -173,7 +195,7 @@ export const TC028: CardData = {
       tone: "High-stakes",
       phrases: [
         "I see why that's the concern.",
-        "The part I see differently is...",
+        "The bit I read differently is the timing.",
         "Small correction, because it matters.",
         "I don't want this to sound adversarial.",
         "Can I offer a different read?",
@@ -186,10 +208,10 @@ export const TC028: CardData = {
       tag: "When tone has to carry it",
       tone: "Quick",
       phrases: [
-        "Keeping this short...",
+        "Keeping this quick so I don't clog your inbox.",
         "Quick voice note, because tone matters here.",
         "No urgency on this.",
-        "My short version is...",
+        "Short version from me: I'm happy with plan B.",
         "Happy to clarify if this lands oddly in audio.",
         "Easier to say this out loud than type it.",
       ],
@@ -204,8 +226,8 @@ export const TC028: CardData = {
         "Let me say that more plainly.",
         "I came in a bit rushed. Let me reset.",
         "That was sharper than intended.",
-        "I mean this warmly, not as pressure.",
-        "I'm trying not to overdo the tone: the simple version is...",
+        "No rush on this at all, just wanted to flag it.",
+        "Sorry, that came out brisker than I meant. Here's the simple version.",
       ],
     },
   ],
@@ -272,7 +294,7 @@ export const TC028: CardData = {
     {
       depth: "Light lift",
       useWhen: "Casual, social, upbeat moments.",
-      phrase: '"Hey, good to see you." (a little warmth in the lift)',
+      phrase: '"Hey, good to see you."',
     },
     {
       depth: "Everyday warm",
@@ -305,7 +327,7 @@ export const TC028: CardData = {
     {
       condition: "They seem patronised",
       action: "Drop the warmth down a notch and speak plainly.",
-      phrase: '"The simple version is..."',
+      phrase: '"The simple version is we need another two days."',
     },
     {
       condition: "They seem rushed",
@@ -333,12 +355,12 @@ export const TC028: CardData = {
     {
       weak: '"Hey." (flat, distracted)',
       better: '"Hey, good to see you."',
-      best: '"Hey, good to see you." (small pause, relaxed tone)',
+      best: '"Hey, good to see you. How\'s your week been?"',
     },
     {
       weak: '"What?"',
       better: '"Yeah, what\'s up?"',
-      best: '"Yeah, of course. What\'s up?" (full attention, no rush)',
+      best: '"Yeah, of course. What\'s up?"',
     },
     {
       weak: '"Can you do this?"',
@@ -348,7 +370,7 @@ export const TC028: CardData = {
     {
       weak: '"No, I disagree."',
       better: '"I see the concern. I read it differently."',
-      best: '"I see why that\'s the concern. The part I see differently is..."',
+      best: '"I see why that\'s the concern. The bit I read differently is the timing."',
     },
     {
       weak: 'Overly sweet: "No worries at all!!!"',
@@ -389,10 +411,10 @@ export const TC028: CardData = {
   influencePayoff: {
     feeling: '"That was easy to hear. I didn\'t feel judged or pushed."',
     principle:
-      "People become more receptive to your message when your voice signals safety before your words have to make their case.",
+      "People become more receptive to your message when your voice signals ease before your words have to make their case.",
     gains: [
       "Makes your message easier to receive before the person has analysed the content.",
-      "Signals social safety, interest and non-threat without needing extra words.",
+      "Signals social ease, interest and non-threat without needing extra words.",
       "Reduces the risk that clear requests, disagreement or feedback sound sharp.",
       "Increases perceived likability because people feel less evaluated and more welcomed.",
       "Buys goodwill early, so a blunt point later is read as honest rather than hostile.",
@@ -429,7 +451,7 @@ export const TC028: CardData = {
     {
       mistake: "Trailing off",
       soundsLike: "Sentence endings disappear or rise into uncertainty.",
-      better: "Finish the sentence cleanly.",
+      better: "Finish the sentence cleanly with downward inflection.",
     },
     {
       mistake: "Warmth as pressure",
@@ -458,16 +480,17 @@ export const TC028: CardData = {
       "They pull away from too much friendliness.",
       "Fix: make the tone plainer, slow less, and increase clarity.",
       "Fix: lower the cheerfulness, use sober warmth, and use fewer words.",
-      'Fix: name and repair, "That sounded more performative than I meant."',
+      'Fix: name and repair, "That came out stiffer than I meant."',
     ],
   },
   recoveryPhrases: [
     "That sounded colder than I meant.",
     "Let me say that more simply.",
+    "Let me say that more plainly.",
     "I came in a bit rushed. Let me reset.",
     "That was sharper than intended.",
-    "I mean this warmly, not as pressure.",
-    "I'm trying not to overdo the tone: the simple version is...",
+    "No rush on this at all, just wanted to flag it.",
+    "Sorry, that came out brisker than I meant. Here's the simple version.",
   ],
   bestRecoveryLine: "That sounded colder than I meant.",
   scenarios: [
@@ -549,36 +572,41 @@ export const TC028: CardData = {
         "Warm vocal baseline, name the awkwardness, clarify intent, then reset",
       example: [
         '"That came out sharper than I meant."',
-        '"What I was actually trying to say is..."',
+        '"What I actually meant is we can move the handover to Friday."',
         '"Let me start that again, properly."',
       ],
     },
   ],
   relatedTechniques: [
     {
+      id: "TC118",
+      reason:
+        "TC118 Warm vocal resonance is the physical jaw, throat and breath ease that produces a warm timbre. TC028 is the social tone and pacing you carry through the conversation.",
+    },
+    {
+      id: "TC110",
+      reason:
+        "TC110 Downward inflection keeps your warm baseline from trailing upward into uncertainty on decisions or boundaries.",
+    },
+    {
+      id: "TC122",
+      reason:
+        "TC122 Steady voice projection adds breath-supported room reach without losing warmth when the room gets noisy.",
+    },
+    {
       id: "TC010",
       reason:
-        "Both create felt safety. TC028 is your default vocal tone, how the first few seconds sound. TC010 Warm presence is the fuller package (face, body, attention and manner), and voice is one part of it. Reach for TC028 when the fix is purely how you sound.",
-    },
-    {
-      id: "TC024",
-      reason:
-        "TC024 Warm opening is a one-off warm way to start a specific conversation. TC028 is the steady tone you carry through all of it. Use TC024 for the first line. Keep TC028 running underneath the whole exchange.",
-    },
-    {
-      id: "TC012",
-      reason:
-        "TC012 Full-attention signal shows you are fully attending: eyes, stillness, no phone. TC028 shapes how your voice lands. Use TC012 when the gap is that they don't feel listened to. Use TC028 when the gap is that you sound rushed or cold.",
+        "Both ease social tension. TC028 is your vocal tone, how the first few seconds sound. TC010 Warm presence is the fuller package (face, body, attention and manner).",
     },
     {
       id: "TC031",
       reason:
-        "TC031 Slow down under pressure is the emergency brake when you're activated. It drops your pace mid-heat. TC028 is the calm default you keep when nothing has gone wrong. Use TC031 to recover. Use TC028 to set the baseline.",
+        "TC031 Slow down under pressure is the emergency brake when you're activated. TC028 is the calm default you keep when nothing has gone wrong.",
     },
     {
       id: "TC035",
       reason:
-        "TC035 Strategic pause is a deliberate silence placed for effect or to let something land. TC028 uses small pauses only to keep warmth grounded. Use TC035 when the pause itself is the move. Use TC028 when tone is.",
+        "TC035 Strategic pause is a deliberate silence placed around a key line. TC028 uses small pauses only to keep warmth grounded.",
     },
   ],
   drill: [
@@ -600,7 +628,7 @@ export const TC028: CardData = {
     {
       day: "Day 4",
       title: "Warm a request",
-      task: 'Take three asks you\'d normally fire off and deliver each with a warm opener and a clean ending: e.g. "Quick ask. Could you...? No issue if not."',
+      task: 'Take three asks you\'d normally fire off and deliver each with a warm opener and a clean ending: e.g. "Quick ask. Could you look at this by Friday? No stress if not."',
     },
     {
       day: "Day 5",
@@ -610,7 +638,7 @@ export const TC028: CardData = {
     {
       day: "Day 6",
       title: "Soften a hard message",
-      task: 'Deliver one piece of disagreement or feedback with low-intensity clarity: "I see why that\'s the concern. The part I see differently is..." Keep the point clear, the tone unhurried.',
+      task: 'Deliver one piece of disagreement or feedback with low-intensity clarity: "I see why that\'s the concern. The bit I read differently is the timing." Keep the point clear, the tone unhurried.',
     },
     {
       day: "Day 7",

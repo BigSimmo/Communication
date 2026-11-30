@@ -55,8 +55,19 @@ export const TC089: CardData = {
     },
   ],
   id: "TC089",
+  sources: [
+    {
+      label:
+        "Carpenter (2013), But You Are Free meta-analysis (Communication Studies)",
+      url: "https://doi.org/10.1080/10510974.2012.727941",
+    },
+    {
+      label: "Miron & Brehm (2006), Reactance Theory: 40 Years Later",
+      url: "https://doi.org/10.1024/0044-3514.37.1.9",
+    },
+  ],
   whyItWorks:
-    "Risk reduction means making the next step feel safer before you ask someone to engage, decide, disagree, give feedback or tell you the truth. You lower the perceived downside by naming what is low-stakes, optional, reversible, private, time-bounded or easy to decline, then invite one small next move. It does not remove real risk. People often resist not the idea but the hidden cost of commitment, embarrassment or being locked in, so capping that downside honestly lets them engage accurately instead of defensively.",
+    "Risk reduction means making the next step feel safer before you ask someone to engage, decide, disagree, give feedback or tell you the truth. You lower the perceived downside by naming what is low-stakes, optional, reversible, private, time-bounded or easy to decline, then invite one small next move. Carpenter's (2013) meta-analysis of 42 studies found that freedom-preserving phrasing roughly doubles compliance, but only when refusal is genuinely safe; fake 'no pressure' triggers psychological reactance (Miron & Brehm, 2006).",
   whatItIsNot: [
     'It is not false reassurance: saying "no risk" when there is real risk.',
     'It is not pressure in soft language: saying "no pressure" while implying a social cost for saying no.',
@@ -121,7 +132,7 @@ export const TC089: CardData = {
       tone: "Professional",
       phrases: [
         "I'm not asking for a full commitment yet. Could we treat this as a one-week test and review it after?",
-        "This can be a 15-minute triage, not a new workstream. If there's no value, we stop there.",
+        "This can be a quick 15-minute chat, not a new project. If there's no value, we stop there.",
         "This doesn't have to become a standing meeting. Could we try it once and review whether it helped?",
         "Could we treat this as a two-week test with a stop point, not a permanent process change?",
         "One-week test. Rollback if it adds friction.",
@@ -138,7 +149,7 @@ export const TC089: CardData = {
         "Could you spend five minutes on the first page only and tell me what feels unclear or risky? A quick no is fine.",
         "You don't have to solve this. I'm asking for your read.",
         "Let's separate trying it from committing to it.",
-        "The lowest-risk version would be...",
+        "The lowest-risk version is testing it on one page first.",
         "What downside should we protect against?",
         "What would make this feel safer or more workable?",
       ],
@@ -237,7 +248,7 @@ export const TC089: CardData = {
       title: "Cap the next step honestly",
       body: "Shrink the real downside along whichever axis is in play (time, reversibility, exposure, scope, or decision authority. The cap has to be true: a trial that secretly locks them in is not a cap. Match the cap to the risk) time or effort, limit the duration or workload. Commitment, make it a test, draft, or reversible trial. Blame or status, protect face and privacy. Ambiguity, state the exact ask and the non-ask.",
       examples: [
-        { label: "Time", text: '"A 15-minute triage, not a new workstream."' },
+        { label: "Time", text: '"A 15-minute chat, not a new project."' },
         {
           label: "Commitment",
           text: '"A one-cycle test with a stop point on Friday."',
@@ -292,6 +303,31 @@ export const TC089: CardData = {
     "Over-explaining or justifying",
     "A defensive or guarded tone",
     "Silence after your ask",
+  ],
+  depthDial: [
+    {
+      depth: "Quick exit",
+      useWhen: "social invite or small favour where they might feel obliged",
+      phrase: "Zero stress if you're flat out this week. A no is totally fine.",
+    },
+    {
+      depth: "Time cap",
+      useWhen: "they look worried an ask will balloon",
+      phrase:
+        "Just ten minutes for a quick sanity check, no full review needed.",
+    },
+    {
+      depth: "Trial run",
+      useWhen: "they hesitate to lock into a new habit or process",
+      phrase:
+        "Let's try it once this week and bin it on Friday if it feels clunky.",
+    },
+    {
+      depth: "Safe repair",
+      useWhen: "a conversation got tense and they brace for another round",
+      phrase:
+        "I don't want a fight over this. Five minutes to hear how it landed, and we can pause anytime.",
+    },
   ],
   influencePayoff: {
     feeling:
@@ -377,7 +413,7 @@ export const TC089: CardData = {
     {
       condition: "You do not actually need a next step from them",
       action:
-        "Do not reduce risk, just listen, validate, or hold off on fixing.",
+        "Do not reduce risk, just listen, acknowledge, or hold off on fixing.",
       phrase:
         "I don't need anything from you here. I just wanted to understand it.",
     },
@@ -391,7 +427,7 @@ export const TC089: CardData = {
     {
       condition: "The main risk is time or effort",
       action: "Cap the duration or the workload.",
-      phrase: "Could we make this a 10-minute triage, not a new workstream?",
+      phrase: "Could we make this a quick 10-minute look, not a big meeting?",
     },
     {
       condition: "The main risk is commitment or being locked in",
@@ -500,8 +536,9 @@ export const TC089: CardData = {
     },
   ],
   recoveryPhrases: [
+    "Actually, zero pressure on this. If it's a no, say no and I won't take it personally.",
     "I may have made that sound lower-risk than it is. Let me restate the real trade-off.",
-    'I don\'t want "no pressure" to become pressure. A no is completely acceptable.',
+    'I don\'t want "no pressure" to become pressure. A no is completely fine.',
     "I think I guessed the wrong risk. What concern should I be paying attention to?",
     "Let me slow down. I'm asking for a small read, not a decision.",
     "You're right. There's more consequence here than I named.",
@@ -510,7 +547,7 @@ export const TC089: CardData = {
     "We can leave this here. Thanks for being direct.",
   ],
   bestRecoveryLine:
-    "I don't want \"no pressure\" to become pressure. A no is completely acceptable, and if the cleanest answer is no, I'll respect it.",
+    "Actually, zero pressure on this. If it's a no, say no and I won't take it personally.",
   chains: [
     {
       label: "Validate then bound",

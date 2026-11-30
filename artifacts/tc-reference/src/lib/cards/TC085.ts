@@ -55,8 +55,19 @@ export const TC085: CardData = {
     },
   ],
   id: "TC085",
+  sources: [
+    {
+      label:
+        "Encyclopedia of Survey Research Methods (2008), Double-Barreled Question",
+      url: "https://doi.org/10.4135/9781412963947.n145",
+    },
+    {
+      label: "Huang et al. (2017), Question-asking increases liking (PubMed)",
+      url: "https://pubmed.ncbi.nlm.nih.gov/28447835/",
+    },
+  ],
   whyItWorks:
-    "Question-stacking restraint means asking one real question at a time. When you notice yourself piling up questions in a single turn, stop, choose the one anchor question that best opens the next useful answer, and let the person answer before you add a follow-up. A single question tells them exactly where to put their attention, so they answer more fully and feel less examined. A stack makes people triage: they answer the last or easiest question, get defensive or shut down.",
+    "Question-stacking restraint means asking one real question at a time. When you notice yourself piling up questions in a single turn, stop, choose the one anchor question that best opens the next useful answer, and let the person answer before you add a follow-up. A single question tells them exactly where to put their attention, so they answer more fully and feel less examined. A stack forces people to guess which one to answer: they pick the last or easiest question, get defensive or shut down.",
   whatItIsNot: [
     "It is not avoiding questions or becoming passive, withholding useful curiosity, or making the other person do all the work.",
     "It is not controlling the conversation by asking only the question that serves you: the aim is clarity and ease, not extraction.",
@@ -74,7 +85,7 @@ export const TC085: CardData = {
       'In one sentence: "I have a few questions, but one first: what happened first?"',
     ],
     minimumViableMove:
-      "I asked too many things at once. One question: what is the main part?",
+      "Catch a question stack mid-flight, drop the extras, and ask the one that matters.",
     impact: "Low",
     difficulty: "Easy-Medium",
     misuse:
@@ -83,13 +94,13 @@ export const TC085: CardData = {
       "Emotionally loaded conversations where the other person needs space.",
       "Manager check-ins, coaching, mentoring and feedback conversations.",
       "Conflict repair, disagreement, complaints and debriefs.",
-      "Interviews, discovery calls and stakeholder conversations.",
+      "Interviews, discovery calls and team check-ins.",
       "Digital messages where several asks would overload the recipient.",
       "Any moment where you notice three question marks forming in one turn.",
     ],
   },
   notFor: [
-    "A formal checklist, safety protocol, emergency triage or compliance script requires a specific sequence.",
+    "A formal checklist, safety protocol, emergency response or compliance script requires a specific sequence.",
     "The other person has clearly asked for a list of questions in advance.",
     'You are using "one question" as a way to corner someone with a loaded prompt.',
     "The issue is not question count but poor listening, premature advice, or agenda pressure.",
@@ -448,6 +459,30 @@ export const TC085: CardData = {
     "Reaching for the next question before the first is answered",
     "A mental checklist you are trying to get through",
   ],
+  depthDial: [
+    {
+      depth: "Quick trim",
+      useWhen: "you catch a second question forming mid-sentence",
+      phrase: "Actually, ignore the extra questions. What happened first?",
+    },
+    {
+      depth: "Text clean-up",
+      useWhen: "you're about to send a long message with multiple asks",
+      phrase: "Only one question for now: does Tuesday afternoon suit?",
+    },
+    {
+      depth: "Choice narrow",
+      useWhen: "they look stuck between two angles",
+      phrase:
+        "Would it be easier to start with what happened, or what you need now?",
+    },
+    {
+      depth: "Soft reset",
+      useWhen: "you already fired a pile of questions at once",
+      phrase:
+        "I just fired four questions at you. Start wherever feels easiest.",
+    },
+  ],
   commonMistakes: [
     {
       mistake:
@@ -466,7 +501,7 @@ export const TC085: CardData = {
         "Last-question bias: assuming the answer to the last question covers all of them.",
       soundsLike:
         'Four questions, and only "...what are you going to do?" gets answered.',
-      better: "Ask one question so there's nothing to triage.",
+      better: "Ask one question so there's nothing to guess between.",
     },
     {
       mistake:
@@ -532,7 +567,7 @@ export const TC085: CardData = {
       sequence:
         "Validation without agreement (TC005), question-stacking restraint (TC085), then double-sided reflection (TC037)",
       example: [
-        "Validate the concern first.",
+        "Acknowledge the concern first.",
         "Ask one non-loaded question.",
         "Hold both sides without flattening either.",
       ],

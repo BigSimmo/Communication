@@ -55,6 +55,18 @@ export const TC090: CardData = {
     },
   ],
   id: "TC090",
+  sources: [
+    {
+      label:
+        "Feng & MacGeorge (2006), Predicting receptiveness to advice (South Commun J)",
+      url: "https://doi.org/10.1080/10417940500503548",
+    },
+    {
+      label:
+        "Goldsmith & Fitch (1997), Normative context of advice as social support (Hum Commun Res)",
+      url: "https://doi.org/10.1111/j.1468-2958.1997.tb00406.x",
+    },
+  ],
   whyItWorks:
     "Do-not-fix-yet discipline means holding back solution mode while someone is still expressing, processing or trying to feel understood. You notice the fixing impulse (advice, reassurance, a bright-side reframe, a plan, a comparison) and visibly hold it, staying present and reflecting before you move to practical help. People who bring a problem often fear being judged, rushed or turned into an improvement project. When you can tolerate their reality first, support feels safe rather than managerial, and any advice you give later lands better because the real need is clear.",
   whatItIsNot: [
@@ -67,13 +79,13 @@ export const TC090: CardData = {
   overview: {
     coreFormula: [
       "Notice, pause, name the non-fix, reflect, mode check, then continue or shift.",
-      'Ultra-short: "Not fixing yet. Listening first."',
-      "Field line: I hear the problem, I won't fix it yet, I'll stay with the person, and I'll ask what kind of help is wanted before advising.",
+      '"Not fixing yet. Listening first."',
+      "Hear the problem, do not fix it yet, listen properly first, and ask what kind of help is wanted before advising.",
       '"I can see why this is heavy. I won\'t jump into fixing it yet. Do you want me to just listen for a minute, or help you sort options?"',
       '"I\'m not going to silver-line it. What part is sitting heaviest?"',
     ],
     minimumViableMove:
-      'Say one non-fixing line ("I won\'t try to fix this yet. I can just stay with you in it for a minute.") then listen and reflect before offering any solution.',
+      "Promise not to jump straight to fixes, then listen and reflect before advising.",
     impact: "Medium",
     difficulty: "Hard",
     misuse:
@@ -105,7 +117,7 @@ export const TC090: CardData = {
         "Not fixing yet. Listening first.",
         "That sounds like a lot. I'm here.",
         "That sucks. I can just listen.",
-        "I won't try to fix this yet. I can just stay with you in it for a minute.",
+        "I won't jump in with fixes yet. Just tell me what happened.",
         "I can feel myself wanting to solve it. Let me not rush you.",
         "No fixing unless you want it.",
         "I'm here. Take your time.",
@@ -119,7 +131,7 @@ export const TC090: CardData = {
       phrases: [
         "I'm not going to hit you with advice unless you ask. Tell me the part that's weighing on you.",
         "Want me to stay in friend mode, or help you make a plan?",
-        "I'm hearing you. I don't want to turn this into me managing you.",
+        "I follow you. I don't want to turn this into me managing you.",
         "Let me not fix. What do you need from me right now?",
         "I can hold this with you before we decide anything.",
         "I know I jump into solutions. I'm going to slow down.",
@@ -191,7 +203,7 @@ export const TC090: CardData = {
       tone: "Quick",
       phrases: [
         "I'm sorry. I won't advice-dump. Want to vent, or do you want help sorting it?",
-        "That's a lot. I can read and stay with you first.",
+        "That's a lot. I'm listening properly before any ideas.",
         "No fixing unless you want it. What part is hitting hardest?",
         "Want a listening reply or a practical reply?",
         "I'm here. Want me to listen, distract you, or help think through next steps?",
@@ -365,7 +377,7 @@ export const TC090: CardData = {
       'Person: "I\'m so done. I worked all weekend on that proposal and they dismissed it in five minutes."',
       "You: \"That's brutal. I'm not going to jump straight into fixing it. You put in real effort, and it sounds like they barely treated it as real work.\"",
       'Person: "Exactly. It made me feel stupid for caring."',
-      'You: "That\'s the painful part, not just the proposal, but feeling like caring cost you dignity. Want me to just stay with you in that for a minute, or help you think through what to do next?"',
+      'You: "That\'s the painful part, not just the proposal, but feeling like caring cost you dignity. Want me to just listen for a minute, or help you think through what to do next?"',
       'Person: "Just stay for a second. Then I might want help drafting a reply."',
       "Why it works: you hold the fix, reflect the meaning, ask for the mode, and make the later practical help genuinely welcome.",
     ],
@@ -396,7 +408,7 @@ export const TC090: CardData = {
     body: "The discipline isn't never fixing. It's not fixing yet. Hold the solution long enough for the person to feel met, and the fix, when it comes, will actually be wanted.",
     example: "\"I won't fix first. I'll understand first.\"",
     dont: "Open with \"Here's what you should do...\" while they're still in the feeling.",
-    do: 'Open with "I won\'t try to fix this yet. I can just stay with you in it for a minute."',
+    do: 'Open with "I won\'t jump in with fixes yet. Just tell me what happened."',
   },
   method: [
     {
@@ -530,7 +542,9 @@ export const TC090: CardData = {
         "TC012 Full-attention signal, TC090 Do-Not-Fix-Yet, TC004 Reflective listening, TC040 Meaning reflection, then TC027 Permission-based advice",
       example: [
         "Use when someone brings a vulnerable problem and later wants help.",
-        "\"You've got my full attention. I won't try to fix it yet. Tell me what happened. ...So it's less the task, more feeling unseen. ...Want a couple of options now?\"",
+        "\"You've got my full attention. I won't try to fix it yet. Tell me what happened.\"",
+        '"So it\'s less the task, more feeling unseen."',
+        '"Want a couple of options now?"',
       ],
     },
     {
@@ -548,7 +562,8 @@ export const TC090: CardData = {
         "TC011 Summary check, TC090 Do-Not-Fix-Yet, TC043 OARS, TC027 Permission-based advice, then TC019 Small ask",
       example: [
         "Use when a team member is overloaded and you need to move from support to action without rushing them.",
-        "\"So the load's been relentless for weeks. Have I got that right? I won't leap to fixes. ...Ready to pick one small thing to take off your plate?\"",
+        "\"So the load's been relentless for weeks. Have I got that right? I won't leap to fixes.\"",
+        '"Ready to pick one small thing to take off your plate?"',
       ],
     },
     {
@@ -557,7 +572,8 @@ export const TC090: CardData = {
         "TC024 Warm opening, TC090 Do-Not-Fix-Yet, TC030 Echo plus question, TC041 Topic energy tracking, then TC027 Permission-based advice",
       example: [
         "Use when replying by text and you want to avoid the coldness of instant problem-solving.",
-        "\"Really glad you told me. I won't advice-dump. 'Dismissed in five minutes'. What stung most about that? ...Want ideas now or later?\"",
+        "\"Really glad you told me. I won't advice-dump. 'Dismissed in five minutes'. What stung most about that?\"",
+        '"Want ideas now or later?"',
       ],
     },
   ],

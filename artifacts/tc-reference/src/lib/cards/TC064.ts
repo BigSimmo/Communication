@@ -55,6 +55,16 @@ export const TC064: CardData = {
     },
   ],
   id: "TC064",
+  sources: [
+    {
+      label: "Clark & Brennan (1991), Grounding in communication (APA)",
+      url: "https://doi.org/10.1037/10096-006",
+    },
+    {
+      label: "Yeomans et al. (2020), Conversational receptiveness (OBHDP)",
+      url: "https://doi.org/10.1016/j.obhdp.2020.03.011",
+    },
+  ],
   whyItWorks:
     "Check before interpreting is a listening move for moments when you have a plausible read but not enough evidence to state it as fact. Before you say what someone meant, felt, wanted or intended, you turn your interpretation into a low-pressure question and let them confirm, correct or reject it. It works because people defend themselves when they feel interpreted without permission, even when you are partly right, but they relax and clarify when they are invited to correct your read. You get a more accurate picture, and they stay the authority on their own meaning.",
   whatItIsNot: [
@@ -67,13 +77,14 @@ export const TC064: CardData = {
   overview: {
     coreFormula: [
       "Tentative marker + specific interpretation + correction invitation.",
-      "I may be reading this wrong: is the main concern [X], or is it more [Y]?",
-      "Before I assume, do you mean [specific read]?",
-      "Can I check whether this is about [topic], or something else?",
-      "Tell me if I'm off: are you looking for [support], [clarity], or [a decision]?",
-      "Can I check my read, is it [A], [B], or neither?",
+      "I may be reading this wrong: is the main concern the cost, or is it more the timing?",
+      "Before I assume, do you mean you'd rather wait until next week?",
+      "Can I check whether this is about the roster change, or something else?",
+      "Tell me if I'm off: are you looking for a sounding board, clear facts, or a decision?",
+      "Can I check my read, is it the budget, the deadline, or neither?",
     ],
-    minimumViableMove: "Can I check my read before I respond?",
+    minimumViableMove:
+      "Ask to test your read of what they meant before reacting or jumping to conclusions.",
     impact: "High",
     difficulty: "Medium",
     misuse:
@@ -208,7 +219,7 @@ export const TC064: CardData = {
     {
       condition: "They have already stated the meaning clearly",
       action:
-        "Do not re-interpret: reflect, validate, summarise or act on what they actually said.",
+        "Do not re-interpret: reflect, acknowledge, summarise or act on what they actually said.",
       phrase: "So the main thing is the timeline. Have I got that right?",
     },
     {
@@ -231,8 +242,9 @@ export const TC064: CardData = {
     {
       condition: "The meaning is now clear. Pick the next move",
       action:
-        "For a feeling, label the emotion. For a concern, validate it. For ambivalence, reflect both sides. For a deeper value, reflect the meaning. For a next action, make a clean request.",
-      phrase: "Okay, so what would actually help here is...",
+        "For a feeling, label the emotion. For a concern, acknowledge it. For mixed feelings, reflect both sides. For a deeper value, reflect the meaning. For a next action, make a clean request.",
+      phrase:
+        "Okay, so what would actually help here is sorting out Friday's deadline first.",
     },
   ],
   ladder: [
@@ -244,7 +256,7 @@ export const TC064: CardData = {
     {
       weak: 'Colleague says "This process isn\'t working." You reply: "You just don\'t like the new system."',
       better: '"Is this about the system?"',
-      best: '"Before I assume, is the issue the system itself, the handoff, or the decision rights around it?"',
+      best: '"Before I assume, is the issue the booking tool itself, how tasks get passed on, or who signs off?"',
     },
     {
       weak: 'Partner says "You always do this." You reply: "That\'s unfair."',
@@ -348,7 +360,7 @@ export const TC064: CardData = {
     {
       day: "Day 7",
       title: "Two-option and chain",
-      task: 'Use a two-option check ("Is it more A or B?"), accept the answer, then chain into the right next move: label the feeling, validate the concern, or make a clean request.',
+      task: 'Use a two-option check ("Is it more A or B?"), accept the answer, then chain into the right next move: label the feeling, acknowledge the concern, or make a clean request.',
     },
   ],
   checklist: [
@@ -391,7 +403,7 @@ export const TC064: CardData = {
       'They disguise a conclusion as a question, so the "check" is really an accusation.',
       "They make the read too big or too clever, so it lands as a diagnosis.",
       "They defend their first guess instead of accepting the correction.",
-      "They overuse it until an ordinary conversation starts to feel clinical.",
+      "They overuse it until an ordinary chat starts to feel stiff and nosey.",
     ],
   },
   fieldTip: {
@@ -438,7 +450,7 @@ export const TC064: CardData = {
     {
       step: "6",
       title: "Respond to the clarified meaning",
-      body: "Now reflect, validate, ask, advise or decide based on the corrected version, not your first guess. This is where the check pays off. You are responding to what is actually there.",
+      body: "Now reflect, acknowledge, ask, advise or decide based on the corrected version, not your first guess. This is where the check pays off. You are responding to what is actually there.",
       examples: [
         {
           label: "Minimum viable move",
@@ -449,6 +461,25 @@ export const TC064: CardData = {
           text: "I might be reading this wrong. Is the concern mainly the timeline, or the fact that you weren't consulted?",
         },
       ],
+    },
+  ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "Everyday small ambiguity or brisk text message",
+      phrase: "Can I check my read before I respond?",
+    },
+    {
+      depth: "Medium",
+      useWhen: "Two plausible interpretations in a work or friend catch-up",
+      phrase:
+        "I might be misreading this. Is the issue the deadline, or how the change was flagged?",
+    },
+    {
+      depth: "Deep",
+      useWhen: "Emotionally charged moment where guessing wrong could sting",
+      phrase:
+        "Is it okay if I test a read, and you can correct it? I'm wondering if that felt dismissive rather than just rushed.",
     },
   ],
   liveThreadClues: [
@@ -484,7 +515,7 @@ export const TC064: CardData = {
       better: '"Okay, so it\'s the numbers, not the team. Got it."',
     },
     {
-      mistake: "Overusing the move until it feels clinical",
+      mistake: "Overusing the move until it feels stiff",
       soundsLike: "Checking the meaning of every ordinary sentence",
       better: "Save it for moments where a wrong read would actually cost you",
     },

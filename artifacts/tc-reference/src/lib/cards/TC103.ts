@@ -42,13 +42,17 @@ export const TC103: CardData = {
   sources: [
     {
       label:
-        "Stone & Heen, Find the Coaching in Criticism (Harvard Business Review, 2014)",
+        "Stone & Heen (2014), Find the Coaching in Criticism (Harvard Business Review)",
+      url: "https://hbr.org/2014/01/find-the-coaching-in-criticism",
+    },
+    {
+      label: "Stone & Heen (2014), Find the Coaching in Criticism (PDF)",
       url: "https://mindful-leaders.com/wp-content/uploads/2019/10/Finding-the-Coaching-in-Criticism.pdf",
     },
     {
       label:
-        "Harvard Medical School, Receiving Feedback: What Do We Really Hear? (summary of Stone & Heen)",
-      url: "https://learn.hms.harvard.edu/insights/all-insights/receiving-feedback-what-do-we-really-hear",
+        "London & Smither (2002), Feedback orientation and feedback culture (Hum Resour Manag Rev)",
+      url: "https://doi.org/10.1016/S1053-4822(01)00043-2",
     },
   ],
   whyItWorks:
@@ -127,7 +131,7 @@ export const TC103: CardData = {
       phrases: [
         "I want to think about that properly. Can we talk again tomorrow?",
         "That's hard to hear, but I'm glad you said it.",
-        "Let me sit with that and come back to you.",
+        "Let me mull that over and come back to you.",
         "I'm feeling a bit defensive, so give me a minute.",
         "I'd like to hear this properly. Can we find a quieter spot in ten minutes?",
         "I'm going to write that down so I don't lose it.",
@@ -171,7 +175,7 @@ export const TC103: CardData = {
         "You were right about the emails. I've changed how I do them.",
         "Thanks for being honest with me. It made a difference.",
         "I've made the change you suggested. Let me know if it's working from your side.",
-        "Thanks again for raising it. It's made the handover better.",
+        "Thanks again for raising it. It's made the team updates cleaner.",
         "I tried it your way this week. Can I tell you what I noticed?",
       ],
     },
@@ -255,7 +259,7 @@ export const TC103: CardData = {
     {
       weak: '"I was flat out, what did you expect?"',
       better: '"Sorry, it was a busy shift."',
-      best: '"Thanks for telling me. Which part of the handover was missing, so I can fix it next time?"',
+      best: '"Thanks for telling me. Which part of the notes was missing, so I can fix it next time?"',
     },
   ],
   scenarios: [
@@ -499,7 +503,7 @@ export const TC103: CardData = {
     {
       mistake: "Over-apologising",
       soundsLike: "\"I'm so sorry, I'm hopeless, I always get this wrong.\"",
-      better: '"Thanks for telling me. I\'ll fix the handover notes."',
+      better: '"Thanks for telling me. I\'ll fix the update notes."',
     },
     {
       mistake: "Explaining before understanding",

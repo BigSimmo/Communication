@@ -55,6 +55,13 @@ export const TC054: CardData = {
     },
   ],
   id: "TC054",
+  sources: [
+    {
+      label:
+        "Montoya, Horton & Kirchner (2008), Actual vs perceived similarity meta-analysis (JSPR)",
+      url: "https://doi.org/10.1177/0265407508096700",
+    },
+  ],
   whyItWorks:
     "Similarity signalling means naming one real, modest overlap (a shared experience, preference, concern, value or constraint) so the other person feels less socially distant, then handing the focus straight back to them or to the shared task. It is not a claim that you are the same, just a signal that there is one real point of contact. People relax when they sense genuine common ground, which lowers defensiveness and makes a new or transactional exchange feel more human, as long as the overlap is true and small.",
   whatItIsNot: [
@@ -66,14 +73,14 @@ export const TC054: CardData = {
   ],
   overview: {
     coreFormula: [
-      "Shared point + modest signal + evidence + return of focus.",
-      '"I recognise that part too, at least the timeline piece. How has that been showing up for you?"',
-      "Professional: \"We're dealing with the same constraint, unclear priorities. The clean next step would be one owner per task. Does that match what you're seeing?\"",
-      'High-pressure: "We may not agree on every detail, but I think we share the concern about rework. Can we anchor there for the next five minutes?"',
-      'Minimum: "I recognise that part. What has it been like on your side?"',
+      "Shared point + modest signal + concrete detail + return of focus.",
+      '"I recognise that part too, at least the waiting-on-news bit. How has it been for you?"',
+      "\"We're stuck on the same snag, nobody knows who's doing what. Shall we split the list?\"",
+      '"We may not agree on every detail, though neither of us wants to redo this twice. Can we start there?"',
+      "\"I've been through that same first-week fog. What's been the trickiest part?\"",
     ],
     minimumViableMove:
-      "I recognise that part. What has it been like on your side?",
+      "Share one brief, real overlap from your own life, then hand the focus back to them.",
     impact: "Low",
     difficulty: "Easy-Medium",
     misuse:
@@ -120,7 +127,7 @@ export const TC054: CardData = {
         "I have a small version of that too. What was yours like?",
         "Same here on the preference for clear plans.",
         "That makes sense to me. I've run into the same thing.",
-        "I've had a version of that new-city recalibration. What has been the easiest part so far?",
+        "Oh, I've been through that same new-city fog. What's been the easiest part so far?",
         "Different situation, but I recognise the uncertainty piece. What has been weighing on you most?",
       ],
     },
@@ -130,13 +137,13 @@ export const TC054: CardData = {
       tag: "Shared constraints and goals",
       tone: "Professional",
       phrases: [
-        "We're probably facing the same constraint: unclear priorities.",
-        "I think we're aligned on the underlying goal: reduce rework.",
-        "Same concern on my side. I want the output clear without slowing the team down.",
+        "We're probably facing the same snag: too many competing jobs at once.",
+        "I think we want the same thing here: not doing the work twice.",
+        "Same worry on my side. I want this clear without slowing everyone down.",
         "I recognise the trade-off you're naming. I'm balancing that too.",
-        "We may have different roles, but the pressure point looks similar.",
-        "Same constraint here: too many priority labels. What would make the next step clearer for you?",
-        "We share the goal of keeping the process predictable. I'll keep the next steps explicit.",
+        "We may have different roles, though the pinch point looks similar.",
+        "Same issue here: everything marked urgent at once. What would make the next step clearer for you?",
+        "We both want this to stay predictable. I'll spell out the next steps.",
       ],
     },
     {
@@ -145,12 +152,12 @@ export const TC054: CardData = {
       tag: "Warming up a written thread",
       tone: "Quick",
       phrases: [
-        "Same concern here: unclear ownership.",
-        "I'm aligned on keeping this simple and visible.",
+        "Same concern here: nobody knows who's picking this up.",
+        "I'm with you on keeping this simple and easy to check.",
         "I recognise that pattern. Here's my read, though I may be missing context.",
         "Similar preference on my end: keep it simple and visible.",
-        "Same preference here: clear, simple, no hidden steps. I suggest we list the owner and the deadline.",
-        "I'm aligned on the goal. The open question for me is the timing.",
+        "Same preference here: clear, simple, no hidden steps. Let's list who's doing what and by when.",
+        "I'm on the same page about the goal. The open question for me is the timing.",
       ],
     },
     {
@@ -159,7 +166,7 @@ export const TC054: CardData = {
       tag: "One shared anchor amid conflict",
       tone: "High-stakes",
       phrases: [
-        "We disagree on the route, but I think we share the concern about avoiding rework.",
+        "We disagree on the route, though I think we both want to avoid redoing this twice.",
         "I don't want to overstate agreement. The similarity I do see is the deadline pressure.",
         "There's at least one shared constraint here: the deadline. Can we start there?",
         "I hear the same risk from a different angle.",
@@ -175,7 +182,7 @@ export const TC054: CardData = {
       phrases: [
         "Different situations, clearly. I only meant the small uncertainty piece.",
         "We seem to share a preference for clear expectations.",
-        "Let me not overclaim it: the part I recognise is the moving brief.",
+        "Let me not overclaim it: the part I recognise is the goalposts shifting.",
         "Different situations, but I recognise that one constraint.",
         "We share the deadline pressure. Let's anchor on the one decision that reduces it.",
         "I recognise one part of that, not the whole thing.",
@@ -257,19 +264,19 @@ export const TC054: CardData = {
         "Professional collaboration: a teammate is frustrated by unclear priorities",
       move: "Signal the shared constraint, then return to action.",
       phrase:
-        "Same constraint here: too many priority labels. What would make the next step clearer for you?",
+        "Same issue here: everything marked urgent at once. What would make the next step clearer for you?",
     },
     {
       situation: "New social setting: someone mentions being new to the city",
       move: "Signal a small, non-possessive overlap and hand it back.",
       phrase:
-        "I've had a version of that new-city recalibration. What has been the easiest part so far?",
+        "Oh, I've been through that same new-city fog. What's been the easiest part so far?",
     },
     {
       situation: "Disagreement: you differ on the route but share a concern",
       move: "Preserve the disagreement while naming the one overlap.",
       phrase:
-        "We don't agree on the method, but I think we share the concern about avoiding rework. Can we anchor there?",
+        "We don't agree on the method, though I think we both want to avoid redoing this twice. Can we start there?",
     },
     {
       situation:
@@ -282,7 +289,7 @@ export const TC054: CardData = {
       situation: "Digital message: a written exchange is turning stiff",
       move: "Add a concise similarity signal to reduce distance, then propose one step.",
       phrase:
-        "Same preference here: clear, simple, no hidden steps. I suggest we list the owner and the deadline.",
+        "Same preference here: clear, simple, no hidden steps. Let's list who's doing what and by when.",
     },
     {
       situation: "Boundary-sensitive context: a formal client or colleague",
@@ -330,7 +337,7 @@ export const TC054: CardData = {
     {
       day: "Day 4",
       title: "Return the focus",
-      task: 'Take each signal from Day 2 and add a return question or shared next step, so attention lands back on them: "...What has been the main friction for you?"',
+      task: 'Take each signal from Day 2 and add a return question or shared next step, so attention lands back on them: "Same on the last-minute shifts. What has been the main friction for you?"',
     },
     {
       day: "Day 5",
@@ -367,14 +374,14 @@ export const TC054: CardData = {
       "leaves them nothing to respond to",
     ],
     with: [
-      'Colleague: "I\'m finding this project hard because the brief keeps shifting."',
-      'You: "I\'ve had a version of that with moving briefs. The uncertainty makes planning harder. What keeps changing most?"',
-      'Colleague: "The timeline and the audience."',
+      'Colleague: "I\'m finding this project hard because the plan keeps shifting."',
+      'You: "I\'ve had a version of that when the goalposts keep moving. It makes planning harder. What keeps changing most?"',
+      'Colleague: "The timeline and who it\'s for."',
       "Why the better version works: it signals the similarity briefly, then returns to their specifics.",
-      'Colleague: "I\'m finding this project hard because the brief keeps shifting."',
-      "You: \"I don't want to overclaim the similarity, because you're closer to this than I am. But I recognise the moving-brief problem: it makes every decision feel provisional. What would stabilise it most: audience, timeline or approval path?\"",
-      'Colleague: "Approval path. If that were clear, the rest would be manageable."',
-      'You: "That tracks. We share the same concern there: fewer invisible approvals. Let\'s make that the next ask."',
+      'Colleague: "I\'m finding this project hard because the plan keeps shifting."',
+      "You: \"I don't want to overclaim the similarity, because you're closer to this than I am. I do recognise the shifting-goalposts problem, though: it makes every call feel temporary. What would steady it most: the scope, the timing, or who signs off?\"",
+      'Colleague: "Who signs off. If that were clear, the rest would be manageable."',
+      'You: "That tracks. Neither of us wants surprise veto rounds. Let\'s make locking that in the next ask."',
       "Why the advanced version works: it preserves the difference, signals one real overlap, narrows the problem, and chains into a clean next step.",
     ],
     note: "The advanced version names the difference first, then one overlap, then hands the conversation back: a small bridge, not a spotlight.",
@@ -415,7 +422,7 @@ export const TC054: CardData = {
       examples: [
         {
           label: "Listen for",
-          text: '"the uncertainty", "the first month", "the vague brief", "the deadline"',
+          text: '"the uncertainty", "the first month", "the shifting plan", "the deadline"',
         },
       ],
     },
@@ -435,7 +442,7 @@ export const TC054: CardData = {
       examples: [
         {
           label: "Anchor words",
-          text: "deadline, first month, moving brief, small team, direct feedback, quiet mornings",
+          text: "deadline, first month, shifting plan, small team, direct feedback, quiet mornings",
         },
       ],
     },
@@ -446,7 +453,7 @@ export const TC054: CardData = {
       examples: [
         {
           label: "Phrasing",
-          text: '"I recognise that part", "I\'ve had a version of that", "Same constraint here", "We may be aligned on the goal"',
+          text: '"I recognise that part", "I\'ve had a version of that", "Same constraint here", "We may both want the same end result"',
         },
       ],
     },
@@ -476,10 +483,34 @@ export const TC054: CardData = {
   liveThreadClues: [
     'A shared context ("the first week", "a small team")',
     'A preference you both hold ("clear plans", "keep it simple")',
-    'The same friction or constraint ("the deadline", "the moving brief")',
-    'A value or goal you both want ("fewer surprises", "less rework")',
+    'The same friction or constraint ("the deadline", "the shifting plan")',
+    'A value or goal you both want ("fewer surprises", "not redoing it")',
     'Matching emotional texture ("the uncertainty", "the overwhelm")',
     "A concrete anchor word they used you can echo honestly",
+  ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "quick everyday overlap",
+      phrase: "I've run into that same snag. What happened on your end?",
+    },
+    {
+      depth: "Warm",
+      useWhen: "sharing a brief real experience, then handing focus back",
+      phrase:
+        "Oh, I went through that same new-job fog last year. What's been the hardest bit?",
+    },
+    {
+      depth: "Difference-protecting",
+      useWhen: "you want to connect without minimising their situation",
+      phrase:
+        "Different situations, clearly, though I recognise that uncertainty piece. What's weighing most?",
+    },
+    {
+      depth: "Repair",
+      useWhen: "your overlap starts sounding about you",
+      phrase: "I'm making this too much about my version. Back to yours.",
+    },
   ],
   commonMistakes: [
     {
@@ -491,7 +522,7 @@ export const TC054: CardData = {
       mistake: "Turning the conversation into your story",
       soundsLike: '"That happened to me too, and it was a nightmare..."',
       better:
-        'One sentence of evidence, then return: "...what keeps changing most for you?"',
+        'One sentence of evidence, then return: "My week was chaotic too, though what keeps shifting most for you?"',
     },
     {
       mistake: "Grabbing identity too quickly",
@@ -503,7 +534,7 @@ export const TC054: CardData = {
       mistake: "Using similarity to force agreement",
       soundsLike: '"We both want this, so let\'s just do it my way."',
       better:
-        '"We\'re not aligned on the method, but we do share the concern about quality."',
+        '"We don\'t agree on the method, though we do share the concern about quality."',
     },
     {
       mistake: "Mirroring superficial details too eagerly",
@@ -569,7 +600,7 @@ export const TC054: CardData = {
       example: [
         "Name the shared point.",
         "Reflect both sides of the tension.",
-        '"We both care about speed. At the same time, you don\'t want speed to create rework."',
+        '"We both care about speed. At the same time, you don\'t want speed to cause silly mistakes."',
       ],
     },
   ],

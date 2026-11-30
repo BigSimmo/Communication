@@ -57,13 +57,21 @@ export const TC083: CardData = {
   id: "TC083",
   sources: [
     {
-      label:
-        'Black Swan Group (Chris Voss), Timing your calibrated question: "How am I supposed to do that?"',
+      label: "Black Swan Group, Timing your calibrated question",
       url: "https://www.blackswanltd.com/newsletter/timing-your-calibrated-question-how-to-use-how-am-i-supposed-to-do-that-effectively",
+    },
+    {
+      label: "Harvard PON: Getting to Yes",
+      url: "https://www.pon.harvard.edu/tag/getting-to-yes/",
+    },
+    {
+      label:
+        "Van Quaquebeke & Felps (2018), Respectful Inquiry (Acad Manag Rev)",
+      url: "https://doi.org/10.5465/amr.2014.0537",
     },
   ],
   whyItWorks:
-    'Asking what would make it workable is a collaborative feasibility question for moments when a request, plan, feedback point or boundary meets friction. Instead of arguing for your version, you invite the other person to name the conditions, limits or supports that would make the next step viable. It treats resistance as information about real constraints (timing, risk, workload, fairness, trust, authority) rather than obstruction, so vague pushback becomes concrete conditions, and they keep the freedom to say "nothing" or "not now". When the request itself is unrealistic, Chris Voss\'s calibrated question "How am I supposed to do that?" does the same job: asked warmly, after you have acknowledged their side, it invites them to solve the constraint with you instead of hearing a flat no.',
+    'Asking what would make it workable is a collaborative feasibility question for moments when a request, plan, feedback point or boundary meets friction. Instead of arguing for your version, you invite the other person to name the conditions, limits or supports that would make the next step viable. It treats resistance as information about real constraints (timing, risk, workload, fairness, trust, authority) rather than obstruction, so vague pushback becomes concrete conditions, and they keep the freedom to say "nothing" or "not now". Lines like "How am I supposed to do that?" come from Chris Voss\'s hostage-negotiation coaching rather than controlled trials, so keep the tone genuinely warm and curious; asked sharply, it lands as sarcasm.',
   whatItIsNot: [
     'Not a disguised way to ask, "How can I make you say yes?"',
     "Not a replacement for accepting a clear boundary or a final no.",
@@ -79,7 +87,7 @@ export const TC083: CardData = {
       'Agree the next small step: "Let\'s use that as the constraint and adjust from there."',
     ],
     minimumViableMove:
-      'Validate the friction, then ask one question: "Got it. What would make this workable, if anything?", and stay quiet while they think.',
+      'Acknowledge the friction, then ask one question: "Got it. What would make this workable, if anything?", and stay quiet while they think.',
     impact: "Medium",
     difficulty: "Medium",
     misuse:
@@ -96,7 +104,7 @@ export const TC083: CardData = {
     "The person has given a clear final no or asked to stop discussing it.",
     "Safety, legal, consent, privacy, or ethical boundaries are at stake.",
     "You hold power over the person and the question could land as pressure.",
-    "They are emotionally flooded and need validation, time, or repair first.",
+    "They are emotionally flooded and need acknowledgement, time, or repair first.",
     "You are not actually willing to adapt and only want them to concede.",
   ],
   phraseBank: [
@@ -224,7 +232,7 @@ export const TC083: CardData = {
     },
     {
       condition: "They're emotionally activated",
-      action: "Validate first. Don't ask for conditions yet.",
+      action: "Acknowledge first. Don't ask for conditions yet.",
       phrase: "I may be moving too fast. Let me understand the concern first.",
     },
     {
@@ -372,7 +380,7 @@ export const TC083: CardData = {
     {
       day: "Day 7",
       title: "Run it live",
-      task: "Use the move once in a real professional, social, or family situation. Afterwards score it: Did I validate? Ask one clear question? Allow no? Avoid defending?",
+      task: "Use the move once in a real professional, social, or family situation. Afterwards score it: Did I acknowledge the friction? Ask one clear question? Allow no? Avoid defending?",
     },
   ],
   checklist: [
@@ -482,7 +490,7 @@ export const TC083: CardData = {
     {
       step: "7",
       title: "Respond to the bucket, then confirm the next step",
-      body: "Adapt the plan for a workable condition, clarify for missing information, validate further for an emotional concern, and release the ask for a hard boundary. Only lock in the next step once the conditions are genuinely understood.",
+      body: "Adapt the plan for a workable condition, clarify for missing information, acknowledge further for an emotional concern, and release the ask for a hard boundary. Only lock in the next step once the conditions are genuinely understood.",
     },
   ],
   liveThreadClues: [
@@ -494,6 +502,30 @@ export const TC083: CardData = {
     '"Maybe later..."',
     '"We\'ll see..."',
     'Repeated delay or "I\'ll get to it"',
+  ],
+  depthDial: [
+    {
+      depth: "Light check",
+      useWhen: "everyday plans hit a mild snag",
+      phrase: "Fair enough. What would make Saturday easier on your end?",
+    },
+    {
+      depth: "Constraint map",
+      useWhen: "someone hesitates on a work request",
+      phrase: "Got it. What would make this workable, if anything?",
+    },
+    {
+      depth: "Calibrated how",
+      useWhen: "someone asks you for something unrealistic right now",
+      phrase:
+        "I see why Friday matters. How would you like me to fit that in alongside the audit?",
+    },
+    {
+      depth: "Clean exit",
+      useWhen: "there might genuinely be no viable option",
+      phrase:
+        "If no version works this week, totally fine. Just let me know either way.",
+    },
   ],
   commonMistakes: [
     {

@@ -45,9 +45,13 @@ export const TC106: CardData = {
         "Crucial Learning, Crucial Conversations Skill Summary: Make It Safe (contrasting)",
       url: "https://cruciallearning.com/blog/crucial-conversations-skill-summary-make-it-safe/",
     },
+    {
+      label: "Gibb (1961), Defensive Communication (Journal of Communication)",
+      url: "https://doi.org/10.1111/j.1460-2466.1961.tb00344.x",
+    },
   ],
   whyItWorks:
-    "Crucial Learning, the team behind Crucial Conversations, points out that people get defensive not because of what you say but because of why they think you're saying it. Contrasting fixes a misread intent with a don't/do statement: first say what you don't mean (\"I'm not saying you did a bad job\"), then say what you do mean (\"I want to make the next one easier\"). Stepping briefly out of the topic to restore safety lets the real conversation continue. It isn't an apology. Use it when your intent has been misunderstood, or just before saying something that could easily be misread.",
+    "As Gibb's (1961) classic work on defensive communication and Crucial Learning's Crucial Conversations framework show, people get defensive not only because of what you say, but because of the hostile or controlling intent they hear behind it. Contrasting fixes a misread intent with a clear don't/do statement: first name what you don't mean ('I'm not saying you did a bad job'), then state what you do mean ('I want to make the next one easier'). Stepping briefly out of the topic to restore safety lets the real conversation continue. It isn't an apology—use it when your intent has been misunderstood, or right before saying something that could easily be misread.",
   whatItIsNot: [
     'Not "no offence, but..." followed by an insult.',
     "Not taking back a fair point.",
@@ -58,8 +62,8 @@ export const TC106: CardData = {
   overview: {
     coreFormula: [
       "Notice the misread: they look hurt, defensive or go quiet.",
-      "Don't: say what you're not intending. \"I'm not saying...\"",
-      'Do: say what you are intending. "What I do want is..."',
+      "Don't: say what you're not intending. \"I'm not blaming you.\"",
+      'Do: say what you actually want. "I want us to sort the timing."',
       "Return to the topic.",
     ],
     minimumViableMove:
@@ -73,8 +77,8 @@ export const TC106: CardData = {
       "Your partner thinks you're blaming them.",
       "A colleague bristles at feedback.",
       "Before raising something that could be misread.",
-      "A patient or family member hears an explanation as dismissive.",
-      "Raising a concern with a colleague without it sounding like an accusation.",
+      "A neighbour, family member or customer thinks you're brushing them off.",
+      "Bringing up a snag with a housemate or coworker without it sounding like a dig.",
     ],
   },
   notFor: [
@@ -124,7 +128,7 @@ export const TC106: CardData = {
         "This isn't a judgement on the team. It's a process gap.",
         "I'm not taking this off you. I'd like to share the load.",
         "I'm not saying the plan is wrong. I want to check we've covered the risks.",
-        "This isn't about who dropped it. I want the handover to work for everyone.",
+        "This isn't about who dropped it. I want the switch-over to work smoothly for everyone.",
       ],
     },
     {
@@ -135,7 +139,7 @@ export const TC106: CardData = {
       phrases: [
         "I don't want this to sound like a complaint, because I love working with you. I do want to raise the late changes.",
         "I'm not asking you to give up the gym. I'd love one evening a week together.",
-        "I don't want you to hear this as criticism, because you've carried a lot this week. I do want to talk about the handover notes.",
+        "I don't want you to hear this as criticism, because you've carried a lot this week. I do want to talk about the roster notes.",
         "I'm not trying to take over. I'd like to suggest one change to the plan.",
         "This isn't me doubting you. I want to check one detail before we send it.",
         "I'm not raising this to blame anyone. I want us to fix the gap before Friday.",
@@ -155,15 +159,15 @@ export const TC106: CardData = {
       ],
     },
     {
-      id: "care-settings",
-      label: "Patients, clients and families",
-      tag: "When an explanation lands as dismissive",
+      id: "everyday-care",
+      label: "Customers, family and guests",
+      tag: "When an explanation lands as brushing someone off",
       tone: "Warm",
       phrases: [
-        "I'm not saying your concern isn't real. I want to explain what happens next.",
-        "I'm not trying to rush you. I want to make sure we cover what matters most to you today.",
-        "This isn't me brushing you off. I want to find the right person to answer that.",
-        "I'm not saying you did anything wrong. I want to understand what happened.",
+        "I'm not saying your worry isn't real. I just want to explain what happens next.",
+        "I'm not trying to rush you out the door. I want to make sure we sort the main thing today.",
+        "I'm not brushing you off. I want to find the person who can actually fix this for you.",
+        "I'm not blaming you at all. I just want to piece together what happened.",
       ],
     },
     {
@@ -245,7 +249,7 @@ export const TC106: CardData = {
       situation: "Colleague defensive about feedback",
       move: "Restore safety.",
       phrase:
-        '"This isn\'t about your ability. I want the handover to be smoother."',
+        '"This isn\'t about your ability. I want the switch-over to be smoother."',
     },
     {
       situation: "Raising a sensitive topic",
@@ -254,16 +258,16 @@ export const TC106: CardData = {
         "\"I don't want to tell you how to parent. I did notice something I'd like to mention.\"",
     },
     {
-      situation: "A family member hears an explanation as brushing them off",
+      situation: "A relative or customer thinks you are brushing them off",
       move: "Clarify intent, then return to the explanation.",
       phrase:
-        "\"I'm not saying your worry isn't real. I want to explain what happens next, and then answer your questions.\"",
+        '"I\'m not brushing you off. I want to explain what happens next and hear your questions."',
     },
     {
-      situation: "Raising a handover gap with a colleague",
+      situation: "Raising a missed detail with a coworker",
       move: "Pre-empt the blame reading.",
       phrase:
-        '"This isn\'t about who dropped it. I want the handover to work for everyone. Could we use the checklist?"',
+        '"This isn\'t about who dropped it. I want our shared list to work for everyone. Could we use the checklist?"',
     },
   ],
   calibration: {
@@ -303,7 +307,7 @@ export const TC106: CardData = {
     {
       day: "Day 4",
       title: "Combine",
-      task: 'Join them: "I\'m not... I do want..."',
+      task: 'Join them cleanly: "I\'m not blaming you. I just want to sort the schedule."',
     },
     {
       day: "Day 5",
@@ -331,16 +335,16 @@ export const TC106: CardData = {
   ],
   example: {
     without: [
-      "A: Could you maybe send the slides earlier next time?",
-      "B: So I'm useless now?",
-      "A: I didn't say that.",
-      "B: You basically did.",
+      "You: Could you maybe send the slides earlier next time?",
+      "Colleague: So I'm useless now?",
+      "You: I didn't say that.",
+      "Colleague: You basically did.",
     ],
     with: [
-      "A: Could you send the slides a day earlier next time?",
-      "B: So I'm useless now?",
-      "A: Not at all. I'm not criticising your work. I want time to add my bit properly.",
-      "B: Oh, okay. Tuesday then?",
+      "You: Could you send the slides a day earlier next time?",
+      "Colleague: So I'm useless now?",
+      "You: Not at all. I'm not criticising your work. I want time to add my bit properly.",
+      "Colleague: Oh, okay. Tuesday then?",
     ],
     note: "In the second version the contrast is one honest sentence about intent, then a return to the request, so the slides get sorted without an argument.",
   },
@@ -461,7 +465,7 @@ export const TC106: CardData = {
     {
       mistake: '"But" after the don\'t',
       soundsLike: '"I\'m not criticising, but..."',
-      better: '"I\'m not criticising. I do want to..."',
+      better: '"I\'m not criticising. I do want to fix the timing."',
     },
     {
       mistake: "Making it about you",
@@ -481,14 +485,15 @@ export const TC106: CardData = {
   ],
   recoveryPhrases: [
     "Let me say that better. I'm not having a go. I'd like to help.",
-    "That came out wrong. What I meant was...",
+    "That came out wrong. I'm not having a go at you, I just want to sort the timing.",
     "I think I worried you. That wasn't my intent.",
     'I said "no offence, but", and that wasn\'t fair. Let me say it properly.',
     "I don't think that came out how I meant. Can I try again?",
     "I'm not trying to defend myself. I want to understand why that hurt.",
     "I explained my intent, but I didn't listen. Tell me what you heard.",
   ],
-  bestRecoveryLine: "That came out wrong. What I meant was...",
+  bestRecoveryLine:
+    "That came out wrong. I'm not having a go at you, I just want to sort the timing.",
   chains: [
     {
       label: "Contrasting, then soft start-up",
@@ -524,6 +529,16 @@ export const TC106: CardData = {
     },
   ],
   relatedTechniques: [
+    {
+      id: "TC125",
+      reason:
+        "TC125 Pre-emptive self-critique names the real flaw in your own idea upfront, whereas TC106 clears up misread personal intent.",
+    },
+    {
+      id: "TC129",
+      reason:
+        "TC129 Side-by-side problem framing puts the external snag on the table together once intent is safe.",
+    },
     {
       id: "TC104",
       reason:

@@ -55,8 +55,19 @@ export const TC094: CardData = {
     },
   ],
   id: "TC094",
+  sources: [
+    {
+      label:
+        "Carpenter (2013), But You Are Free meta-analysis (Communication Studies)",
+      url: "https://doi.org/10.1080/10510974.2012.727941",
+    },
+    {
+      label: "Flynn & Lake (2008), If you need help, just ask (JPSP)",
+      url: "https://doi.org/10.1037/0022-3514.95.1.128",
+    },
+  ],
   whyItWorks:
-    'A bounded request asks for one specific thing inside a visible limit (scope, time, effort, decision range or an exit condition) so the other person can size up the ask quickly and answer freely. The real move is not politeness but making the cost of the request clear before they reply. Most people do not resist helping. They resist undefined obligation, and a clear limit lets them estimate the effort and say yes, no or "a smaller version" honestly.',
+    'A bounded request asks for one specific thing inside a visible limit (scope, time, effort, decision range or an exit condition) so the other person can size up the ask quickly and answer freely. The real move is not politeness but making the cost of the request clear before they reply. Most people do not resist helping. They resist undefined obligation, and a clear limit lets them estimate the effort and say yes, no or "a smaller version" honestly. Carpenter\'s (2013) meta-analysis found that freedom-preserving phrasing roughly doubles compliance when refusal is genuinely safe, with stronger effects face-to-face than in writing.',
   whatItIsNot: [
     'A vague soft ask such as "Could you help with this sometime?"',
     "A pressure tactic disguised as a small ask.",
@@ -66,14 +77,14 @@ export const TC094: CardData = {
   ],
   overview: {
     coreFormula: [
-      "Could you [specific action] within [scope / time / effort] by [when]? If not, [release or smaller alternative].",
+      'Name the exact action, a clear limit on scope, time, or effort, and a real way out: "Could you check the first two pages by Thursday? No edits needed, and no worries if this week\'s packed."',
       "Could you review just the final paragraph by noon? No full edit needed.",
       "Could you reply with a yes or no by tomorrow? No explanation needed.",
       "Could you decide A or B today? We don't need to reopen the whole plan.",
       "Could I have ten minutes tonight where you just listen, not solve?",
     ],
     minimumViableMove:
-      "Ask for one specific action, add one honest boundary, and leave an honest no-or-adjust route.",
+      "Ask for one specific action, add one honest boundary, and leave room to say no.",
     impact: "Medium",
     difficulty: "Easy-Medium",
     misuse:
@@ -93,7 +104,7 @@ export const TC094: CardData = {
     "The actual ask is large and should be discussed openly rather than shrunk",
     "The person has already said no",
     "The request needs collaboration to define the scope",
-    "A yes/no is not enough because values, trade-offs, or decision rights must be worked out first",
+    "A yes/no is not enough because values, trade-offs, or who decides must be worked out first",
   ],
   phraseBank: [
     {
@@ -155,7 +166,7 @@ export const TC094: CardData = {
         "Could you listen without fixing for a few minutes?",
         "Could you tell me one thing you need from me this week?",
         "Could we spend five minutes on the plan tonight? If you're done for the day, tomorrow is fine.",
-        "Could I ask for one kind of help: just sit with me for a bit, no advice needed?",
+        "Could I ask for one kind of help: just keep me company for a bit, no advice needed?",
         "Could you take the school run on Thursday only? The other days are covered.",
         "Ten minutes where you just listen, not solve. Would that be okay tonight?",
         "Could you text me when you land? Nothing else, I just want to know you're safe.",
@@ -219,7 +230,8 @@ export const TC094: CardData = {
     },
     {
       condition: "Is there pressure, power imbalance or emotional load?",
-      action: "Add an autonomy release and check capacity before they answer.",
+      action:
+        "Add an autonomy release and check their workload before they answer.",
       phrase:
         "This is optional. Could you look at one paragraph, or should I route it elsewhere?",
     },
@@ -235,18 +247,18 @@ export const TC094: CardData = {
       weak: '"Can you help me with this?" The action, effort and time cost are all undefined.',
       better:
         '"Can you look over this report by Friday?" Task and deadline are clearer, but the depth is still vague.',
-      best: '"Could you review only the two-page summary by Friday and flag factual errors? No wording edit needed." Action, scope, deadline and effort are all explicit.',
+      best: '"Could you review only the two-page summary by Friday and flag factual errors? No wording edit needed."',
     },
     {
       weak: '"Can we talk later?" Open-ended and potentially heavy.',
       better:
         '"Can we talk for a bit tonight?" Adds timing, but size and purpose are unclear.',
-      best: '"Could I have ten minutes tonight to talk through one decision? I\'m not asking you to solve it." Bounded by time, topic and role.',
+      best: '"Could I have ten minutes tonight to talk through one decision? I\'m not asking you to solve it."',
     },
     {
       weak: '"Can you do this for me?" The cost is hidden, so it can trigger resistance.',
       better: '"Can you handle the slides?" Names the task but not the scope.',
-      best: '"Could you update slides four to six with the new numbers only? I can handle design and wording." Separates requested from non-requested effort.',
+      best: '"Could you update slides four to six with the new numbers only? I can handle design and wording."',
     },
   ],
   scenarios: [
@@ -263,7 +275,7 @@ export const TC094: CardData = {
     },
     {
       situation: "Delegating work",
-      move: "Bound by deliverable and ownership split.",
+      move: "Bound by output and ownership split.",
       phrase:
         "Could you update the numbers on slides four to six? I'll handle wording and design.",
     },
@@ -299,7 +311,7 @@ export const TC094: CardData = {
       'They ask "What exactly do you need?" Narrow one more dimension.',
       "They say they are busy but do not fully decline: offer a smaller version.",
       "They hesitate after hearing the request: tighten scope, time or effort.",
-      "They agree but sound uncertain: check capacity and reconfirm the limit.",
+      "They agree but sound uncertain: check their workload and reconfirm the limit.",
       "They look cornered or obligated: release the ask, do not narrow again.",
       "They say yes with visible resentment: hand the choice back to them.",
       "They have already said no. Thank them and stop. Do not re-argue.",
@@ -377,7 +389,7 @@ export const TC094: CardData = {
       "Cleaner yes / no / maybe answers",
       "Less resentment after agreement",
       "Easier renegotiation when the original ask is too large",
-      "Stronger trust, because the ask respects autonomy and capacity",
+      "Stronger trust, because the ask respects their time and energy",
     ],
     whyMostFail: [
       "They leave the ask open-ended, so the other person has to guess the size and braces for the worst.",
@@ -490,7 +502,7 @@ export const TC094: CardData = {
       depth: "High-care",
       useWhen: "someone under real strain",
       phrase:
-        "Could I ask for one specific kind of help: just sit with me for a few minutes, no advice needed?",
+        "Could I ask for one specific kind of help: just keep me company for a few minutes, no advice needed?",
     },
   ],
   commonMistakes: [

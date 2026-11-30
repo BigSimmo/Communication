@@ -55,6 +55,17 @@ export const TC041: CardData = {
     },
   ],
   id: "TC041",
+  sources: [
+    {
+      label:
+        "Yeomans, Schweitzer & Brooks (2022), The Conversational Circumplex (Curr Opin Psychol)",
+      url: "https://doi.org/10.1016/j.copsyc.2021.10.001",
+    },
+    {
+      label: "Brooks & John (2018), The Surprising Power of Questions (HBR)",
+      url: "https://hbr.org/2018/05/the-surprising-power-of-questions",
+    },
+  ],
   whyItWorks:
     "Topic energy tracking means noticing where another person's conversational energy rises, drops, or shifts, then following the more alive thread with one light, low-pressure move. You listen not only to what they say but to how they respond as different topics appear: extra detail, a faster answer, specific examples, questions back, a warmer tone, humour, or returning to the same topic without being pushed. It works because you are not trying to make a topic interesting. You are following what is already more alive for them, so the conversation feels relevant, less forced, and easier to continue.",
   whatItIsNot: [
@@ -243,17 +254,17 @@ export const TC041: CardData = {
       weak: '"You lit up when you said that." Naming a hidden feeling can sound intrusive or performative, especially if repeated.',
       better:
         '"You had more to say about that part." This anchors the read in observable detail, not their inner state.',
-      best: '"You had more to say about that part. Want to stay with it, or go another direction?" Observation, invitation, and an easy exit.',
+      best: '"You had more to say about that part. Want to stay with it, or go another direction?"',
     },
     {
       weak: '"What team? Why? What happened?" A stack of questions aimed at whichever detail you noticed first.',
       better: "One follow-up about the topic that actually gained detail.",
-      best: 'One follow-up about the livelier topic, with room to decline: "...or we can leave it there."',
+      best: "You had more to say about the new team. Want to stay with it, or we can leave it there.",
     },
     {
       weak: "Keep pulling them back to the topic you find interesting.",
       better: "Notice they answered briefly and stop pushing.",
-      best: 'Offer the choice openly: "Stay with this, or is there somewhere more useful to go?"',
+      best: '"Stay with this, or is there somewhere more useful to go?"',
     },
   ],
   scenarios: [

@@ -55,6 +55,13 @@ export const TC093: CardData = {
     },
   ],
   id: "TC093",
+  sources: [
+    {
+      label:
+        "Yeomans et al. (2019), Cumulative benefits of follow-up questions (JPSP)",
+      url: "https://doi.org/10.1037/pspi0000220",
+    },
+  ],
   whyItWorks:
     'The How-so prompt is a compact elaboration question: when someone gives a claim, reaction, preference or vague conclusion, you ask a short, warm "How so?" that invites the mechanism, example or reasoning behind it. It works because it lets the speaker define their own meaning instead of you guessing or debating: a single short prompt often surfaces the real criterion faster than a long explanation or a stack of detailed questions, and the person feels understood rather than cross-examined.',
   whatItIsNot: [
@@ -70,7 +77,7 @@ export const TC093: CardData = {
       "You're worried the launch will slip. How do you see that happening?",
       "You said the tone felt different. How did it come across?",
       "You think the client isn't ready. How are you reading that?",
-      "You said this matters more than speed. How does that show up in the decision?",
+      "You said this matters more than speed. How does that play out in the decision?",
     ],
     minimumViableMove:
       'When a person says something compressed, ask one warm, neutral "How so?" and then stop talking.',
@@ -106,9 +113,9 @@ export const TC093: CardData = {
         "How so?",
         "How do you mean?",
         "How did that land for you?",
-        "How is it showing up?",
+        "How is that playing out?",
         "How are you seeing it?",
-        "How does that show up?",
+        "What does that look like?",
         "How are you reading it?",
         "How would that play out?",
       ],
@@ -136,11 +143,11 @@ export const TC093: CardData = {
       tone: "Direct",
       phrases: [
         "Can you say how you're reading that?",
-        "What makes it feel that way? How is it showing up?",
+        "What makes it feel that way? Where are you noticing it?",
         "Could you give one example of how that happens?",
         "How would that change the decision from your view?",
         "Can you say how you're seeing the issue, is it audience fit, timing, or execution risk?",
-        "How does that pain show up day to day?",
+        "Where does that pain hit day to day?",
         "What's the main thing pointing you there?",
       ],
     },
@@ -155,7 +162,7 @@ export const TC093: CardData = {
         "How did it shift things?",
         "How does it feel different this time?",
         "How are you making sense of it?",
-        "How has that been showing up?",
+        "What's been the hardest part of it?",
         "How has that been affecting you day to day?",
       ],
     },
@@ -181,19 +188,19 @@ export const TC093: CardData = {
       tone: "Repair",
       phrases: [
         "I may not have the full picture. How so?",
-        "Help me understand the shape of it. How is it showing up?",
+        "Help me understand the shape of it. What's it looking like from your side?",
         "I'm not challenging it. I'm trying to understand how it works.",
-        "That sounds important. How is it showing up?",
+        "That sounds important. How is it affecting things?",
         "I want to understand before responding. How do you mean?",
-        "No pressure to go into everything. How is that showing up?",
+        "No pressure to go into everything. What part stands out most?",
       ],
     },
   ],
   decisionTree: [
     {
       condition: "The statement is emotionally loaded",
-      action: "Reflect or validate first, then ask softly.",
-      phrase: "That sounds important. How is that showing up?",
+      action: "Reflect or acknowledge first, then ask softly.",
+      phrase: "That sounds important. How is it affecting things?",
     },
     {
       condition: "One word is doing the main work",
@@ -246,22 +253,22 @@ export const TC093: CardData = {
   scenarios: [
     {
       situation: 'Team disagreement: "This timeline is unrealistic."',
-      move: "Ask how it breaks down. Listen for dependency, capacity or stakeholder timing, then reflect the real blocker.",
+      move: "Ask how it breaks down. Listen for real bottlenecks, time limits, or who else is waiting, then reflect the real blocker.",
       phrase: "How do you see it breaking down?",
     },
     {
       situation: 'Customer discovery: "The old tool is painful."',
-      move: "Ask how the pain shows up day to day. Listen for frequency, cost and workarounds.",
-      phrase: "How does that pain show up day to day?",
+      move: "Ask where the pain hits day to day. Listen for frequency, cost and workarounds.",
+      phrase: "Where does that pain hit day to day?",
     },
     {
       situation: 'Personal support: "I just feel disconnected lately."',
-      move: "Soften, then ask how it has been showing up. Listen for routine, mood and energy before naming it.",
-      phrase: "How has that been showing up?",
+      move: "Soften, then ask what's been hardest lately. Listen for routine, mood and energy before naming it.",
+      phrase: "What's been the hardest part of it?",
     },
     {
       situation: 'Leadership decision: "The team isn\'t ready."',
-      move: "Ask how they are reading readiness. Listen for skill, confidence and alignment, then look for a small signal.",
+      move: "Ask how they are reading readiness. Listen for skills, confidence, and whether people agree, then look for a small signal.",
       phrase: "How are you reading readiness?",
     },
     {
@@ -324,7 +331,7 @@ export const TC093: CardData = {
     {
       day: "Day 6",
       title: "Catch the mechanism",
-      task: 'Use the prompt once and, instead of asking again, reflect the real criterion back: "So the issue is X, not Y." Check whether they say "exactly."',
+      task: 'Use the prompt once and, instead of asking again, reflect the real criterion back: "So the issue is the timing, not the budget." Check whether they say "exactly."',
     },
     {
       day: "Day 7",
@@ -485,12 +492,12 @@ export const TC093: CardData = {
       mistake: "Overusing the same phrase",
       soundsLike: '"How so?" ... "How so?" ... "How so?"',
       better:
-        'Vary it: "How does that show up?" then "What\'s the main thing pointing you there?"',
+        'Vary it: "How does that play out?" then "What\'s the main thing pointing you there?"',
     },
     {
       mistake: "Asking too broadly when the issue is specific",
       soundsLike: '"How so?"',
-      better: '"How did that show up in the meeting?"',
+      better: '"How did that play out in the meeting?"',
     },
     {
       mistake: "Stacking questions",
@@ -510,7 +517,8 @@ export const TC093: CardData = {
     {
       mistake: "Ignoring emotional content",
       soundsLike: '"How so?" straight after something painful.',
-      better: 'Reflect first: "That sounds hard. How has it been showing up?"',
+      better:
+        'Reflect first: "That sounds hard. What\'s been the hardest part of it?"',
     },
     {
       mistake: "Turning every claim into a debate",
@@ -520,7 +528,7 @@ export const TC093: CardData = {
   ],
   recoveryPhrases: [
     "I'm not challenging it. I'm trying to understand the shape of it.",
-    "That came out sharper than I meant. How is it showing up from your side?",
+    "That came out sharper than I meant. How is it looking from your side?",
     "You don't need to justify it. I'm just trying to understand what you're noticing.",
     "Let me soften that. What's the main thing pointing you that way?",
     "I might be missing context. What part should I understand first?",
@@ -567,9 +575,9 @@ export const TC093: CardData = {
   ],
   relatedTechniques: [
     {
-      id: "TC003",
+      id: "TC001",
       reason:
-        'Add a short observation before the how-question when trust is low, so "How so?" does not feel cold or abrupt. Use How-so alone once rapport is there.',
+        "Acknowledge the core feeling or point before asking how it plays out, so How-so never feels abrupt.",
     },
     {
       id: "TC023",
@@ -582,9 +590,14 @@ export const TC093: CardData = {
         "Mirror the exact wording when the phrase itself matters. Ask How-so when it is the reasoning behind the words, not the words, that you need.",
     },
     {
-      id: "TC034",
+      id: "TC026",
       reason:
-        "If the person is stuck, offer two bounded options to reduce choice load. Use How-so when they can elaborate openly.",
+        "Pair How-so with one clean fact check or grounded question when you need specifics alongside their reasoning.",
+    },
+    {
+      id: "TC030",
+      reason:
+        "Use How-so to explore their reasoning, then give a concise reflect-back to verify you understood before moving on.",
     },
     {
       id: "TC087",

@@ -54,24 +54,39 @@ export const TC027: CardData = {
       group: "Practice Tools",
     },
   ],
+  sources: [
+    {
+      label:
+        "Goldsmith & Fitch (1997), Normative context of advice as social support (Hum Commun Res)",
+      url: "https://doi.org/10.1111/j.1468-2958.1997.tb00406.x",
+    },
+    {
+      label: "Feng (2009), Integrated Model of Advice Giving (Hum Commun Res)",
+      url: "https://doi.org/10.1111/j.1468-2958.2008.01340.x",
+    },
+    {
+      label: "SAMHSA TIP 35 (NCBI Bookshelf), Enhancing Motivation for Change",
+      url: "https://www.ncbi.nlm.nih.gov/books/NBK64964/",
+    },
+  ],
   id: "TC027",
   whyItWorks:
-    "Permission-based advice is a transition move between listening and offering input: before you start solving, you check whether the person wants advice, what kind would help, and how much. It turns advice from an unsolicited correction into an invited contribution. People resist input that arrives as a verdict on them, but they take the same input readily when they were asked first and keep the final say. Asking preserves their sense of choice, so your idea lands as help rather than pressure.",
+    "Permission-based advice bridges listening and offering input: before you start solving, you check whether the person wants ideas, what kind would help, and how much. Advice research (Goldsmith & Fitch, 1997; Feng, 2009) shows that unsolicited advice often fails or triggers pushback because it arrives before the person feels understood or threatens their judgement. Asking first—similar to the elicit-provide-elicit pattern in motivational interviewing (SAMHSA TIP 35)—preserves their sense of choice so your idea lands as help rather than a lecture.",
   whatItIsNot: [
     "Not silently withholding a useful view forever.",
     "Not asking 'Can I give you some advice?' while already sounding determined to give it.",
     "Not a licence to monologue once they say yes.",
-    "Not advice disguised as a question, like 'Have you thought about just...?'",
+    "Not advice disguised as a question, like 'Have you thought about just sorting it tonight?'",
     "Not a replacement for urgent action, a clear boundary, or a safety decision.",
   ],
   overview: {
     coreFormula: [
-      "Understand, ask their mode, ask permission, give one concise idea, hand back the choice, then check how it landed.",
-      "That sounds exhausting. Do you want me to just listen, or would it help if I offered one possible way to approach it?",
-      "I have one thought, but I don't want to jump into fixing mode. Would it be useful?",
+      "Understand, ask what would help, ask permission, give one concise idea, hand back the choice, then check how it landed.",
+      "That sounds exhausting. Do you want me to just listen, or would one quick idea help?",
+      "I have one thought, and I don't want to jump into fixing mode. Would it be useful?",
       "Would you like my honest take, or are you mainly wanting to vent right now?",
-      "One option, if useful, would be X. But you know the situation better than I do.",
-      "Take this or leave it. I wonder whether the easiest first step is X.",
+      "One option, if useful, is talking to them one-on-one first. Though you know them better than I do.",
+      "Take this or leave it, I wonder if sleeping on the reply until tomorrow takes the heat out of it.",
     ],
     minimumViableMove:
       "Ask before you advise: 'Would it help if I offered one thought?'",
@@ -86,7 +101,7 @@ export const TC027: CardData = {
       "When you want to help without becoming patronising.",
       "Coaching, friendship, leadership, mentoring, dating and social support, and conflict repair.",
       "Digital or text situations, where unsolicited advice can sound harsher than intended.",
-      "After validation, reflection or a summary check, when the person seems ready for input.",
+      "After reflection or a summary check, when the person seems ready for input.",
     ],
   },
   notFor: [
@@ -96,7 +111,7 @@ export const TC027: CardData = {
     "The issue is really your boundary or request, not their problem to solve.",
     "A power imbalance means their 'no' would not be truly safe to say.",
     "You are asking permission only to satisfy yourself before lecturing.",
-    "They are emotionally flooded and need containment or validation first.",
+    "They are emotionally flooded and need containment or care first.",
   ],
   phraseBank: [
     {
@@ -112,7 +127,7 @@ export const TC027: CardData = {
         "Do you want my take or just a sympathetic ear?",
         "I have one thought if useful. No need if you're just venting.",
         "Would practical ideas help right now?",
-        "Happy to just listen, but I can also suggest a next step.",
+        "Happy to just listen, or I can also suggest a next step.",
       ],
     },
     {
@@ -123,9 +138,9 @@ export const TC027: CardData = {
       phrases: [
         "That sounds like a lot. Would it be useful if I helped you think through options?",
         "I can see why this has been weighing on you. Do you want my perspective, or just company with it for a minute?",
-        "I have a thought, but I don't want to steamroll what you need right now.",
-        "Do you want comfort, thinking-it-through, or practical next steps?",
-        "I can stay in listening mode, or we can problem-solve together. What would help?",
+        "I have a thought, and I don't want to steamroll what you need right now.",
+        "Do you just want me on your side, to talk it out, or actual ideas?",
+        "I can just listen, or we can problem-solve together. What would help?",
       ],
     },
     {
@@ -151,7 +166,7 @@ export const TC027: CardData = {
         "Would it be useful if I suggested a way to make this less frustrating?",
         "I don't want to talk over the concern. Are you open to one idea?",
         "If you're not looking for suggestions yet, that's fine. I can stay with understanding it.",
-        "I have a possible path, but I want to check whether you want that now.",
+        "I have a possible path, and I want to check whether you want that now.",
       ],
     },
     {
@@ -162,7 +177,7 @@ export const TC027: CardData = {
       phrases: [
         "Would a quick outside read help?",
         "I can offer a concise view if useful.",
-        "One possible lens, if welcome, is the cost of doing nothing.",
+        "One angle, if useful, is what happens if you leave it as is.",
         "Would you like a recommendation, or just the key trade-off?",
         "I can keep this to one suggestion.",
       ],
@@ -173,7 +188,7 @@ export const TC027: CardData = {
       tag: "Low pressure, easy to decline",
       tone: "Warm",
       phrases: [
-        "No pressure, but would it help to hear one possible option?",
+        "No pressure, would it help to hear one possible option?",
         "I won't push advice. I can just listen if that's better.",
         "Would ideas be useful, or would that feel like too much right now?",
         "Take this only if it fits, and ignore it if it doesn't.",
@@ -186,11 +201,11 @@ export const TC027: CardData = {
       tag: "Friends, light and playful",
       tone: "Quick",
       phrases: [
-        "Do you want my sensible answer or my supportive-friend answer?",
+        "Do you want my honest take or my backup-mate take?",
         "Do you want me to be helpful, or just outraged on your behalf for a second?",
-        "I have a thought, but I don't want to ruin a good vent.",
-        "Would a suggestion help, or are we in emotional-support mode?",
-        "One gentle take, if you're open to it...",
+        "I have a thought, and I don't want to ruin a good vent.",
+        "Want a practical idea, or are we purely having a whinge right now?",
+        "One quick thought, if you're open to hearing it.",
       ],
     },
     {
@@ -212,7 +227,8 @@ export const TC027: CardData = {
       condition: "They say yes",
       action:
         "Give one concise suggestion, tie it to their situation, then check fit.",
-      phrase: "One option, if useful, is X. What do you make of that?",
+      phrase:
+        "One option, if useful, is holding off till Monday. How does that sound?",
     },
     {
       condition: "They say no",
@@ -227,7 +243,7 @@ export const TC027: CardData = {
     },
     {
       condition: "They become defensive",
-      action: "Stop advising and validate the concern first.",
+      action: "Stop advising and acknowledge the concern first.",
       phrase: "Fair enough. Let me make sure I've actually understood it.",
     },
     {
@@ -237,8 +253,9 @@ export const TC027: CardData = {
     },
     {
       condition: "They ask you directly what to do",
-      action: "Answer clearly, but keep the decision and the context theirs.",
-      phrase: "If it were me, I'd do X, but you know the full picture.",
+      action: "Answer clearly, keeping the decision and the context theirs.",
+      phrase:
+        "If it were me, I'd ask for a clear deadline first, though you know the full picture.",
     },
   ],
   ladder: [
@@ -250,17 +267,17 @@ export const TC027: CardData = {
     {
       weak: "Have you tried setting boundaries?",
       better: "Can I offer one idea?",
-      best: "One option, if useful, is to define the single boundary you most want before the conversation.",
+      best: "One option, if useful, is deciding the single line you want to hold before the chat.",
     },
     {
       weak: "You're overthinking it.",
       better: "Maybe think about the timing.",
-      best: "The part that seems most actionable is the timing. But you know the dynamics better than I do.",
+      best: "The part that seems easiest to shift is the timing. Though you know the dynamics better than I do.",
     },
     {
       weak: "Let me tell you what to do.",
       better: "Want my honest take?",
-      best: "I can give a concise read if you want it, but I don't want to push advice if you're still processing.",
+      best: "I can give a quick read if you want it, and I don't want to push advice if you're still sorting through it.",
     },
   ],
   scenarios: [
@@ -278,9 +295,9 @@ export const TC027: CardData = {
     },
     {
       situation: "Leadership: a team member brings a problem",
-      move: "Name the modes on offer and let them pick.",
+      move: "Name the options on offer and let them pick.",
       phrase:
-        "Do you want coaching, a recommendation, or just a sounding board first?",
+        "Do you want to bounce ideas around, hear a recommendation, or just talk it out first?",
     },
     {
       situation: "Conflict: they are frustrated with you",
@@ -297,7 +314,7 @@ export const TC027: CardData = {
     {
       situation: "Shy / guarded: they seem uncertain",
       move: "Keep it low-pressure and genuinely optional.",
-      phrase: "No pressure, but would one possible option help?",
+      phrase: "No pressure, would one possible option help?",
     },
   ],
   calibration: {
@@ -322,7 +339,7 @@ export const TC027: CardData = {
     {
       day: "Day 1",
       title: "Notice the urge",
-      task: "Through the day, catch three moments where you wanted to give advice. Write down what you nearly said, but don't say it.",
+      task: "Through the day, catch three moments where you wanted to give advice. Write down what you nearly said, and don't say it.",
     },
     {
       day: "Day 2",
@@ -331,8 +348,8 @@ export const TC027: CardData = {
     },
     {
       day: "Day 3",
-      title: "Learn the three modes",
-      task: "Practise offering the choice between listening, thinking-it-through, and suggestions. Draft one line that names all three and say it aloud until it sounds natural.",
+      title: "Learn the three options",
+      task: "Practise offering the choice between listening, talking it out, and practical ideas. Draft one line that names all three and say it aloud until it sounds natural.",
     },
     {
       day: "Day 4",
@@ -365,7 +382,7 @@ export const TC027: CardData = {
   example: {
     without: [
       "Person: 'I'm so tired of this situation at work.'",
-      "You: 'You just need to talk to your manager and set boundaries.'",
+      "You: 'You just need to talk to your manager and speak up more.'",
       "Person: 'It's not that simple.'",
       "You: 'It actually is. You're overthinking it.'",
       "Why it's weak:",
@@ -376,23 +393,23 @@ export const TC027: CardData = {
     ],
     with: [
       "Person: 'I'm so tired of this situation at work.'",
-      "You: 'That sounds draining. Do you want me to just listen, or would it help if I offered one possible next step?'",
+      "You: 'That sounds draining. Do you want me to just listen, or would one possible next step help?'",
       "Person: 'Maybe one idea would help.'",
-      "You: 'One option could be to write down the two specific things you want changed before you speak to them, so the conversation isn't everything at once. But you know the dynamics better than I do.'",
+      "You: 'One option is writing down the two specific things you want changed before you speak to them, so the chat isn't everything at once. Though you know the dynamics better than I do.'",
       "Why this works:",
       "reflects the feeling before offering anything",
-      "checks their mode and lets 'no' be a real answer",
+      "checks what they want and lets 'no' be a real answer",
       "gives one concise idea tied to their goal",
       "hands the decision back at the end",
       "Advanced version:",
       "Person: 'I'm so tired of this situation at work.'",
-      "You: 'It sounds like you're exhausted and a bit trapped by it.'",
+      "You: 'It sounds like you're exhausted and a bit stuck with it.'",
       "Person: 'Exactly.'",
-      "You: 'Do you want support, or are you at the point where you want to think through options?'",
+      "You: 'Do you just want backup, or are you at the point where you want to think through options?'",
       "Person: 'Options, I think.'",
-      "You: 'Then I'd separate the emotional part from the tactical part. Emotionally, it makes sense you're fed up. Tactically, the first move might be one small conversation about a single concrete change, not the whole situation.'",
+      "You: 'Then I'd split the frustration from the practical step. It makes complete sense you're fed up. Practically, the first move might be one short chat about a single concrete change, not the whole mess.'",
     ],
-    note: "The advanced version reflects first, checks the mode, offers one idea, and keeps the decision with them. The permission is real: a 'no' would have been fine.",
+    note: "The advanced version reflects first, checks what they want, offers one idea, and keeps the decision with them. The permission is real: a 'no' would have been fine.",
   },
   influencePayoff: {
     feeling:
@@ -403,7 +420,7 @@ export const TC027: CardData = {
       "Reduces resistance, because the other person feels choice rather than pressure.",
       "Makes your advice feel respectful rather than corrective.",
       "Avoids the common likability failure of solving before understanding.",
-      "Makes advice more relevant, because you first learn whether they want listening, thinking or suggestions.",
+      "Makes advice more relevant, because you first learn whether they want listening, talking it out, or suggestions.",
       "Preserves autonomy, dignity and trust even when you hold a strong view.",
       "Creates a clean transition from empathy into practical help.",
     ],
@@ -411,14 +428,14 @@ export const TC027: CardData = {
       "They ask permission, get a yes, then deliver a long, generic lecture.",
       "The permission is fake: asked in a tone where 'no' never felt safe.",
       "They advise before the person feels understood, so it lands as correction.",
-      "They disguise advice as a question ('Have you thought about just...?') instead of owning it.",
+      "They disguise advice as a question ('Have you thought about just sorting it?') instead of owning it.",
     ],
   },
   fieldTip: {
     headline: "One piece, then hand it back.",
     body: "Ask permission, give one useful thing, then return the choice. If your advice needs a second paragraph, it probably needs another permission check.",
     dont: "'Can I give you some advice?' followed by ten minutes of it.",
-    do: "'One option, if useful, is X. But you know the situation better than I do.'",
+    do: "'One option, if useful, is keeping the reply to two lines. Though you know the situation better than I do.'",
   },
   method: [
     {
@@ -428,18 +445,18 @@ export const TC027: CardData = {
       examples: [
         {
           label: "Reflect",
-          text: "It sounds like you're exhausted and a bit trapped by it.",
+          text: "It sounds like you're exhausted and a bit stuck with it.",
         },
       ],
     },
     {
       step: "2",
-      title: "Check their mode",
-      body: "Ask whether they want listening, help thinking it through, or practical suggestions. People need different things at different moments, and guessing wrong is how good advice gets rejected.",
+      title: "Check what would help",
+      body: "Ask whether they want listening, help talking it out, or practical suggestions. People need different things at different moments, and guessing wrong is how good advice gets rejected.",
       examples: [
         {
-          label: "Ask mode",
-          text: "Do you want comfort, thinking-it-through, or a next step?",
+          label: "Ask what helps",
+          text: "Do you want me to just listen, talk it through together, or throw out an idea?",
         },
       ],
     },
@@ -458,14 +475,14 @@ export const TC027: CardData = {
       examples: [
         {
           label: "Tie to goal",
-          text: "If your goal is less stress, the simplest first step might be X.",
+          text: "If you just want a calmer week, the simplest start might be saying no to the Saturday shift.",
         },
       ],
     },
     {
       step: "5",
       title: "Return ownership",
-      body: "Hand the decision back with autonomy language: 'It's your call', 'you know the situation best', 'take what fits and leave the rest'. This is what stops advice tipping into pressure.",
+      body: "Hand the decision back with everyday freedom words: 'It's your call', 'you know the situation best', 'take what fits and leave the rest'. This is what stops advice tipping into pressure.",
       examples: [
         {
           label: "Hand back",
@@ -476,7 +493,7 @@ export const TC027: CardData = {
     {
       step: "6",
       title: "Check how it lands",
-      body: "Ask what they make of it. If they resist, get curious rather than pushing harder: resistance usually means the wrong mode, the wrong timing, or too much at once.",
+      body: "Ask what they make of it. If they resist, get curious rather than pushing harder: resistance usually means the wrong timing, the wrong kind of help, or too much at once.",
       examples: [
         {
           label: "Check fit",
@@ -486,7 +503,7 @@ export const TC027: CardData = {
     },
   ],
   liveThreadClues: [
-    "'I'm so tired of this...'",
+    "'I'm so tired of dealing with this'",
     "'I don't know what to do.'",
     "'It's so frustrating.'",
     "'What would you do?'",
@@ -502,17 +519,19 @@ export const TC027: CardData = {
     {
       depth: "Think together",
       useWhen: "They're sorting it out and want a thinking partner.",
-      phrase: "Want to think it through together?",
+      phrase: "Want to talk it through together?",
     },
     {
       depth: "One option",
       useWhen: "They're open to input but still deciding.",
-      phrase: "One option, if useful, is X.",
+      phrase:
+        "One option, if it helps, is starting with a quick text rather than a big chat.",
     },
     {
       depth: "Recommendation",
       useWhen: "They've directly asked what you would do.",
-      phrase: "If you want my recommendation, it'd be X.",
+      phrase:
+        "If you want my honest pick, I'd take the quiet week and reply on Monday.",
     },
   ],
   commonMistakes: [
@@ -543,9 +562,9 @@ export const TC027: CardData = {
       better: "Tie the advice to their actual constraint.",
     },
     {
-      mistake: "Solving the wrong mode",
+      mistake: "Offering the wrong kind of help",
       soundsLike: "Offering strategy when they wanted empathy.",
-      better: "Check whether they want listening, thinking, or suggestions.",
+      better: "Check whether they want listening, talking it out, or ideas.",
     },
     {
       mistake: "Using advice to control",
@@ -577,14 +596,14 @@ export const TC027: CardData = {
       example: [
         "That sounds exhausting.",
         "Do you want ideas, or just to be heard for a minute?",
-        "One option, if useful, is to change one thing rather than everything.",
+        "One option, if useful, is changing one thing rather than everything.",
         "But it's your call.",
       ],
     },
     {
       label: "Conflict chain",
       sequence:
-        "Validate the concern, ask permission, suggest one workable path, then check the response",
+        "Acknowledge the concern, ask permission, suggest one workable path, then check the response",
       example: [
         "I can see why that landed badly.",
         "Are you open to one possible way forward?",
@@ -606,15 +625,20 @@ export const TC027: CardData = {
     {
       label: "Friendship chain",
       sequence:
-        "Listen, validate, ask comfort-or-advice, then respond in the chosen mode",
+        "Listen, empathise, ask comfort-or-advice, then respond in the way they chose",
       example: [
         "That's a lot to carry.",
-        "Do you want comfort, or do you want to problem-solve?",
+        "Do you just want backup, or do you want to problem-solve?",
         "Then I'll just be on your side for a bit.",
       ],
     },
   ],
   relatedTechniques: [
+    {
+      id: "TC046",
+      reason:
+        "Elicit-provide-elicit is the structured three-step cousin of TC027: check what they want, offer one neutral option, and ask what they make of it.",
+    },
     {
       id: "TC015",
       reason:
@@ -628,7 +652,7 @@ export const TC027: CardData = {
     {
       id: "TC034",
       reason:
-        "Two-option questions offer a choice between two clear options. TC027 often uses one to check mode ('listen, or suggest?'). Use TC034 wherever a clean binary makes any question easier to answer.",
+        "Two-option questions offer a choice between two clear options. TC027 often uses one to check what helps ('listen, or suggest?'). Use TC034 wherever a clean binary makes any question easier to answer.",
     },
     {
       id: "TC020",

@@ -55,19 +55,25 @@ export const TC084: CardData = {
     },
   ],
   id: "TC084",
+  sources: [
+    {
+      label: "Schwartz (2012), Overview of the Schwartz Theory of Basic Values",
+      url: "https://doi.org/10.9707/2307-0919.1116",
+    },
+  ],
   whyItWorks:
     "Listening for values means hearing what a person is protecting, pursuing, missing or proud of beneath the surface content (the fairness, reliability, respect, craft, safety or belonging under their facts, complaint or excitement) and reflecting it back tentatively in ordinary language. It works because people usually speak in events and logistics while feeling the issue at the level of what they care about. When they hear that stake named without being forced, they stop having to prove why it matters and the conversation becomes cleaner and less repetitive.",
   whatItIsNot: [
     "It is not values-based persuasion, or framing a request around a value to move someone.",
     "It is not telling someone what they should value, or handing them a moral label.",
     "It is not a personality read, a therapy move, or a shortcut to intimacy.",
-    'It is not saying "you\'re a person who values X" unless the person has said so themselves. Safer is "it sounds like X mattered there."',
+    'It is not saying "you\'re a person who values honesty" unless the person has said so themselves. Safer is "it sounds like honesty mattered there."',
   ],
   overview: {
     coreFormula: [
       "Surface content: what actually happened?",
       "Value clue: what mattered in it, fairness, reliability, respect, craft, safety, belonging?",
-      'Tentative phrase: "It sounds like..." / "Part of this may be..." / "I may be off, but..."',
+      'Tentative phrase: "It sounds like fairness mattered there. Tell me if that\'s off."',
       "Calibration: do they soften, add detail, clarify or correct?",
       'Recovery: "I might have the value wrong. Use your wording, not mine."',
     ],
@@ -147,7 +153,7 @@ export const TC084: CardData = {
         "It sounds like having room to choose was important there.",
         "It sounds like doing it properly mattered, not just finishing it.",
         "It sounds like you wanted the work to mean something.",
-        "The thread I'm hearing is reliability. Correct me if that's off.",
+        "The main thread sounds like reliability. Correct me if that's off.",
         "I may be off, but it sounds like reliability was the real issue.",
       ],
     },
@@ -414,7 +420,7 @@ export const TC084: CardData = {
   scenarios: [
     {
       situation:
-        'Casual conversation: a friend keeps returning to someone "not showing up."',
+        'Casual conversation: a friend keeps returning to someone "not turning up."',
       move: "Reflect the value gently and stay with their wording if they nod.",
       phrase: "Sounds like loyalty is the part that hurt.",
     },
@@ -524,10 +530,32 @@ export const TC084: CardData = {
     headline: "Name the value lightly, then hand it back.",
     body: "Values are heard best when they are offered, not declared. Say one possible value, tie it to what the person actually said, then let them own it, edit it or drop it. One small reflection is enough: the other person decides whether it fits.",
     example:
-      "It sounds like [value] was the piece that mattered there. Tell me if that's off.",
+      "It sounds like fairness was the piece that mattered there. Tell me if that's off.",
     dont: "You're someone who values fairness above everything.",
     do: "It sounds like the fairness piece mattered here. Is that right?",
   },
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "Everyday catch-up where one priority stands out",
+      phrase:
+        "Sounds like doing it properly mattered, not just getting it done.",
+    },
+    {
+      depth: "Medium",
+      useWhen:
+        "Someone repeats a complaint because the underlying stake hasn't been named",
+      phrase:
+        "It sounds like reliability was the real issue, not just the timing change. Tell me if that's off.",
+    },
+    {
+      depth: "Deep",
+      useWhen:
+        "High-stakes or hurt where you need full room for them to correct you",
+      phrase:
+        "I might be reading this wrong, though it sounds like respect and being kept in the loop mattered most there. Use your words, not mine.",
+    },
+  ],
   relatedTechniques: [
     {
       id: "TC004",

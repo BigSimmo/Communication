@@ -55,6 +55,17 @@ export const TC044: CardData = {
     },
   ],
   id: "TC044",
+  sources: [
+    {
+      label: "Digital.gov / PlainLanguage.gov, Plain language guide",
+      url: "https://digital.gov/guides/plain-language",
+    },
+    {
+      label:
+        "Lasky-Fink & Rogers (2022), Signals of value drive engagement (PLOS ONE)",
+      url: "https://doi.org/10.1371/journal.pone.0276072",
+    },
+  ],
   whyItWorks:
     "BLUF, Bottom Line Up Front, means leading with the answer, recommendation or ask, then giving only the support that is actually needed. Its shape is Bottom line, key reason, implication, then optional detail. Putting the conclusion first reduces the listener's cognitive load, sequences the information so the most important part lands first, and lets a busy person understand, decide or act without wading through your reasoning to find the point.",
   whatItIsNot: [
@@ -66,12 +77,12 @@ export const TC044: CardData = {
   ],
   overview: {
     coreFormula: [
-      "Bottom line, key reason, implication, then optional detail",
-      "Bottom line: I recommend X. The reason is Y. The next step is Z.",
-      "The main point is X. The rest is only support.",
+      "Bottom line, key reason, implication, then optional detail.",
+      'Example: "Bottom line: I recommend Friday. Testing finishes Thursday, so Friday lets us book the room safely."',
+      "Say the answer or ask in the first sentence, then treat the rest as support.",
     ],
     minimumViableMove:
-      'Say the answer, recommendation or ask in your first sentence, add one reason, then the next step: "I recommend X. The reason is Y. The next step is Z."',
+      "Lead with the answer or ask, add one reason, then the next step.",
     impact: "High",
     difficulty: "Easy-Medium",
     misuse:
@@ -101,12 +112,12 @@ export const TC044: CardData = {
       tag: "Bottom-line one-liners",
       tone: "Quick",
       phrases: [
-        "Bottom line: we should go with X.",
-        "Short version: yes, with one condition.",
+        "Bottom line: we should go with the second quote.",
+        "In short, yes, with one condition.",
         "Headline first: I recommend we ship on Friday.",
         "The answer is no, and here's the one reason.",
         "Quick one: I need a decision by three.",
-        "In a sentence: option B is the safer bet.",
+        "In a sentence: Tuesday's option is the safer bet.",
         "Short answer now, detail whenever you want it.",
       ],
     },
@@ -116,7 +127,7 @@ export const TC044: CardData = {
       tag: "Work / recommendation",
       tone: "Professional",
       phrases: [
-        "My recommendation is X. The main reason is Y. The next step would be Z.",
+        "My recommendation is moving the date a week. The main reason is testing isn't ready. The next step is letting the client know today.",
         "Bottom line up front: the launch is on track, with one risk to flag.",
         "Where we've landed: we go with the second supplier.",
         "Status in one line: green on scope, amber on timeline.",
@@ -136,7 +147,7 @@ export const TC044: CardData = {
         "Next step is yours. Approve, or tell me what's missing.",
         "I recommend we stop the project. Here's why.",
         "One decision today: in or out.",
-        "The main point is X. Everything else is just support.",
+        "The main point is holding the launch till Friday. Everything else is just support.",
         "Let me lead with the ask, then explain.",
       ],
     },
@@ -229,17 +240,17 @@ export const TC044: CardData = {
     {
       weak: 'Announces the framework ("I\'ll BLUF this") and forces every sentence into it.',
       better: "Uses BLUF silently to organise a concise response.",
-      best: "Uses BLUF flexibly, then checks whether the listener is clearer and better able to respond.",
+      best: '"Short version: we should hold the launch until Thursday because the payment check is still failing. Happy to walk through the details."',
     },
     {
       weak: "Buries the bottom line under two minutes of background.",
       better: "Leads with the recommendation, then gives the reason.",
-      best: "Leads with the recommendation and reads whether more or less detail is wanted.",
+      best: '"I\'d pick option B. It saves four hours a week straight away, and we can review it in a fortnight. Want the numbers?"',
     },
     {
       weak: "Cuts context so hard it sounds abrupt or cold.",
       better: "Keeps it brief but adds one line of context.",
-      best: "Stays brief and human. Clear without sounding clipped.",
+      best: "\"I'm sorry to share this plainly: we can't fund the extra shift this month because the roster budget is capped. Let's look at swaps for next week.\"",
     },
   ],
   scenarios: [
@@ -272,10 +283,10 @@ export const TC044: CardData = {
       phrase: "Go with the backup supplier. Ours can't hit the date.",
     },
     {
-      situation: "Handover",
-      move: "State the current status, the open risk, and the single next action.",
+      situation: "Quick logistics update",
+      move: "State the plan, the one snag, and the single next step.",
       phrase:
-        "Status: on track. Risk: the API key expires Tuesday. Next: renew it.",
+        "Dinner's booked for seven. Snag: parking's tight on that street. Next: take the train?",
     },
   ],
   calibration: {
@@ -349,7 +360,7 @@ export const TC044: CardData = {
       'Manager: "Where are we on the migration?"',
       'You: "So, back in March we scoped three options, then the vendor changed their pricing, the team had a couple of holidays, there was the security review..."',
       'Manager: "...and?"',
-      'You: "Right (bottom line, key reason, implication, optional detail) the bottom line is it\'s delayed, the key reason is capacity, the implication is the date moves, the optional detail is..."',
+      'You: "Right (bottom line, key reason, implication, optional detail) the bottom line is it\'s delayed, the key reason is we are stretched, the implication is the date moves, the optional detail is..."',
       "Why it's weak:",
       "makes the manager dig for the answer they actually asked for",
       "then names the framework out loud and sounds rehearsed",
@@ -362,7 +373,7 @@ export const TC044: CardData = {
       'Manager: "How firm is the two weeks?"',
       'You: "Firm if nothing else changes. I can walk you through the risks, or just flag them if something moves."',
       'Manager: "Give me the short list."',
-      'You: "Three things could push it further..."',
+      'You: "Three things could push it further: vendor delays, testing bugs, or missing sign-off."',
       "Why this works:",
       "leads with the bottom line the manager actually asked for",
       "one clear reason, not the whole history",
@@ -397,7 +408,7 @@ export const TC044: CardData = {
     headline: "Answer first, detail on request.",
     body: "Use BLUF to organise your thinking before you speak, then let the scaffolding disappear. The other person should feel clarity, not watch you climb through a framework.",
     example:
-      'Instead of "Bottom line, key reason, implication...", just say: "Short version: we should delay, mainly because of capacity. Happy to explain."',
+      'Instead of "Bottom line, key reason, implication...", just say: "Short version: we should delay, mainly because we lost a developer. Happy to explain."',
     dont: "Announce the framework or force every sentence into it.",
     do: "Lead with the answer, give one reason, and leave the detail optional.",
   },
@@ -420,7 +431,7 @@ export const TC044: CardData = {
     {
       step: "4",
       title: "State the implication or next step",
-      body: 'Say what it means or what happens next, so the point is actionable.\nExamples:\n"That means the date moves two weeks."\n"So the next step is yours: approve or flag it by Thursday."',
+      body: 'Say what it means or what happens next, so the other person can act on it.\nExamples:\n"That means the date moves two weeks."\n"So the next step is yours: approve or flag it by Thursday."',
     },
     {
       step: "5",
@@ -445,22 +456,23 @@ export const TC044: CardData = {
     {
       depth: "Bottom line only",
       useWhen: "very time-poor, or a text / DM",
-      phrase: "Recommend X.",
+      phrase: "Recommend Friday.",
     },
     {
       depth: "Bottom line + reason",
       useWhen: "a quick verbal update",
-      phrase: "I recommend X, because Y.",
+      phrase: "I recommend Friday, because the room is free then.",
     },
     {
       depth: "+ implication",
       useWhen: "a decision is needed",
-      phrase: "I recommend X, because Y. That means Z.",
+      phrase:
+        "I recommend Friday, because the room is free then. That means we send invites today.",
     },
     {
       depth: "+ optional detail",
       useWhen: "they want the background",
-      phrase: "...and I'm happy to walk through the detail if it's useful.",
+      phrase: "And I'm happy to walk through the detail if it's useful.",
     },
   ],
   commonMistakes: [
@@ -469,7 +481,8 @@ export const TC044: CardData = {
         "Over-structuring: making the framework more important than the point.",
       soundsLike:
         '"Bottom line, key reason, implication, optional detail. So, bottom line..."',
-      better: '"Short version: we should delay. Main reason is capacity."',
+      better:
+        '"Short version: we should delay. Main reason is we lost a developer."',
     },
     {
       mistake: "Over-explaining once the structure has done its job.",
@@ -507,7 +520,7 @@ export const TC044: CardData = {
     },
   ],
   recoveryPhrases: [
-    "Let me lead with the answer: it's X.",
+    "Let me lead with the answer: it's a no for this Friday.",
     "Too abrupt? Here's the one line of context.",
     "Short version first, then detail only if you want it.",
     "Is that enough, or do you want the reasoning?",
@@ -515,7 +528,7 @@ export const TC044: CardData = {
     "Let me give you the context I skipped.",
     "I jumped to the bottom line. Do you want the reasoning behind it?",
   ],
-  bestRecoveryLine: "Let me lead with the answer: it's X.",
+  bestRecoveryLine: "Let me lead with the answer: it's a no for this Friday.",
   chains: [
     {
       label: "Clarity chain",

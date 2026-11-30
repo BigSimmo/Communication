@@ -55,6 +55,13 @@ export const TC059: CardData = {
     },
   ],
   id: "TC059",
+  sources: [
+    {
+      label:
+        "Yeomans, Schweitzer & Brooks (2022), The Conversational Circumplex (Curr Opin Psychol)",
+      url: "https://doi.org/10.1016/j.copsyc.2021.10.001",
+    },
+  ],
   whyItWorks:
     "Energy-based topic switching means reading visible cues (pace, detail, warmth, attention, repetition, relief, curiosity) to decide when a topic has done its job or gone stale, then moving on in a way that keeps dignity and flow. It is not just changing the subject: it has a respectful close, a bridge and a calibration check. It works because you respond to the conversation's live signal rather than your own agenda, so a flat thread is closed cleanly instead of dragged.",
   whatItIsNot: [
@@ -67,12 +74,12 @@ export const TC059: CardData = {
   overview: {
     coreFormula: [
       "Notice energy, close respectfully, bridge to a live thread, offer choice, then calibrate after the switch.",
-      'Compact: "This topic may be complete for now. The more useful thread seems to be X. Want to move there?"',
-      'Soft: "I might be wrong, but the energy seems to be more around X than Y. Should we follow X for a bit?"',
-      'Meeting: "We seem to have enough on this point. Unless there\'s a live concern, I suggest we move to the next decision."',
+      '"This topic may be done for now. The livelier thread seems to be the weekend plan. Want to move there?"',
+      '"I might be wrong, though there seems to be more life in the design idea than the budget. Should we follow that for a bit?"',
+      "\"We seem to have enough on this point. Unless there's a live concern, let's move to the next decision.\"",
     ],
     minimumViableMove:
-      "That may be enough on this for now. Want to switch gears?",
+      "Notice when energy drops on a topic and offer a clean, low-pressure switch.",
     impact: "Low",
     difficulty: "Medium",
     misuse:
@@ -218,7 +225,8 @@ export const TC059: CardData = {
     {
       condition: "There is a more alive adjacent thread.",
       action: "Bridge to it rather than jumping to a random topic.",
-      phrase: "That connects to something I was curious about...",
+      phrase:
+        "That connects to something I was curious about. How did you first get into it?",
     },
     {
       condition: "There is no obvious next thread.",
@@ -385,7 +393,7 @@ export const TC059: CardData = {
     feeling:
       '"They closed that cleanly instead of dragging it, and I didn\'t feel dismissed."',
     principle:
-      "People often feel more respected when a flat thread is closed cleanly instead of dragged. Responding to the conversation's live signal reads as attunement, not agenda.",
+      "People often feel more respected when a flat thread is closed cleanly instead of dragged. Responding to the conversation's live signal reads as being tuned in, not pushing an agenda.",
     gains: [
       "Ease",
       "Momentum",
@@ -407,7 +415,7 @@ export const TC059: CardData = {
       'Do not "change the subject." Close one door, point to the next, and let the other person help decide whether to walk through it.',
     body: "The cleanest switch is usually one sentence of respect plus one sentence of direction. You are not overriding the conversation. You are naming what it seems ready for and offering the next step as a choice.",
     example:
-      '"That may be enough on this for now. The live question seems to be X. Want to go there?"',
+      '"That may be enough on this for now. The live question seems to be timing. Want to go there?"',
     dont: '"Anyway, moving on." / "This is going nowhere."',
     do: '"I think this has done its job. Shall we follow the livelier thread?"',
   },
@@ -447,7 +455,7 @@ export const TC059: CardData = {
       examples: [
         {
           label: "Say",
-          text: "That connects to something I was curious about...",
+          text: "That connects to something I was curious about. How did you get into it?",
         },
       ],
     },
@@ -472,6 +480,27 @@ export const TC059: CardData = {
           text: "I may have moved on too quickly. Do you want to stay with the previous point?",
         },
       ],
+    },
+  ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen:
+        "Casual chat has run its course and both sides are repeating themselves",
+      phrase: "That may be enough on this for now. Want to switch gears?",
+    },
+    {
+      depth: "Medium",
+      useWhen: "Bridging from a flat thread to a more alive topic or decision",
+      phrase:
+        "I think this point's settled. The livelier thread seems to be the weekend plan, want to go there?",
+    },
+    {
+      depth: "Deep",
+      useWhen:
+        "The topic went quiet and might still carry weight, so consent is vital",
+      phrase:
+        "I don't want to move on just because this went quiet. Is this something you want to stay with, or switch gears?",
     },
   ],
   liveThreadClues: [
@@ -506,7 +535,7 @@ export const TC059: CardData = {
     {
       mistake: "Over-explaining the transition",
       soundsLike: "A thirty-second speech about why you're changing topics.",
-      better: '"That\'s covered, I think. Shall we move to X?"',
+      better: '"That\'s covered, I think. Shall we move to timing?"',
     },
     {
       mistake: "Forcing the new topic",
@@ -537,7 +566,8 @@ export const TC059: CardData = {
         "TC041 Topic energy tracking, TC059 Energy-based topic switching, then TC038 Conversation threading",
       example: [
         "Notice where energy is rising and falling, switch to the better thread, then keep continuity as it develops.",
-        '"The energy picked up around delivery. Shall we follow that? ... Good, so the real question there\'s timing."',
+        '"The energy picked up around delivery. Shall we follow that?"',
+        '"Good, so the real question there\'s timing."',
       ],
     },
     {
@@ -546,7 +576,8 @@ export const TC059: CardData = {
         "TC056 Topic preference detection, TC059 Energy-based topic switching, then TC054 Similarity signalling",
       example: [
         "Detect what interests them, move toward it, then build rapport through shared ground.",
-        "\"You lit up on the design side. Let's go there. ... I'm the same. That's the part I actually enjoy.\"",
+        '"You lit up on the design side. Let\'s go there."',
+        "\"I'm the same. That's the part I actually enjoy.\"",
       ],
     },
     {
@@ -555,7 +586,8 @@ export const TC059: CardData = {
         "TC058 Feeling-plus-need reflection, then TC059 Energy-based topic switching",
       example: [
         "Reflect the emotion first. Switch only after the person signals enoughness or relief.",
-        '"Sounds like that was heavy and you needed it heard. ... Ready to move to what happens next, or stay a bit longer?"',
+        '"Sounds like that was heavy and you needed it heard."',
+        '"Ready to move to what happens next, or stay a bit longer?"',
       ],
     },
     {

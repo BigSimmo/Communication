@@ -55,6 +55,16 @@ export const TC068: CardData = {
     },
   ],
   id: "TC068",
+  sources: [
+    {
+      label: "Flynn & Lake (2008), If you need help, just ask (JPSP)",
+      url: "https://doi.org/10.1037/0022-3514.95.1.128",
+    },
+    {
+      label: "Brown & Levinson (1987), Politeness (Cambridge UP)",
+      url: "https://doi.org/10.1017/CBO9780511813085",
+    },
+  ],
   whyItWorks:
     'Specific ask is the discipline of making a request answerable. Instead of a foggy word like "help", "thoughts" or "a quick look", you name the exact action, what it applies to, the output you need back and the timing. Vague requests stall because the other person cannot tell what you mean, so they guess at the largest version or give a hollow yes that turns into delay. The smallest clear action becomes a manageable decision they are still free to decline.',
   whatItIsNot: [
@@ -67,9 +77,9 @@ export const TC068: CardData = {
   overview: {
     coreFormula: [
       "Context in one line, specific action, specific object, specific output, then boundary or opt-out.",
-      'Full: "Because [context], could you [action] [object] and send me [output] by [time]? No problem if that\'s not feasible."',
-      'Minimum: "Could you [action] [object] and tell me [output]?"',
-      'Pressure-safe: "Would it be reasonable to ask you to [action] [object] by [time]? If not, I can adjust the ask."',
+      "With context and an exit: \"Because I'm sending the newsletter Friday, could you check the event dates on page one and send me any fixes by Thursday noon? No problem if that's not feasible.\"",
+      'Quick version: "Could you check the event dates on page one and tell me if anything looks wrong?"',
+      'Pressure-safe: "Would it be reasonable to ask you to check the event dates by Thursday? If not, I can adjust the ask."',
     ],
     minimumViableMove:
       "Ask for one specific action on one specific object, with one clear output.",
@@ -79,10 +89,10 @@ export const TC068: CardData = {
       "A precise ask can sound like an order when it drops context, choice or an easy refusal path, or when it stays specific about the outcome you want while leaving the effort, timing and ownership vague.",
     bestFor: [
       "Asking for feedback, a review, a decision or an approval",
-      "Requesting help, an introduction or the right owner for something",
+      "Requesting help, an introduction or the right person for something",
       "Booking meeting time with a clear purpose",
       "Digital replies where a yes/no or one detail is all you need",
-      "Stakeholder or client input on a specific point",
+      "Team or client input on a specific point",
       "Small behaviour changes stated plainly",
       "Any moment where 'can you help?' would create too much interpretation work",
     ],
@@ -106,7 +116,7 @@ export const TC068: CardData = {
         "Could you answer just this part?",
         "Could you reply with a yes or no?",
         "Which of these two dates works better?",
-        "Could you point me to the right owner?",
+        "Could you point me to the person handling this?",
         "One quick thing: which option do you prefer?",
         "Could you send me the one number I'm missing?",
         "Just the headline is fine for now.",
@@ -149,10 +159,10 @@ export const TC068: CardData = {
       tone: "Professional",
       phrases: [
         "Could you review the two highlighted risks and tell me whether either blocks approval?",
-        "Could we spend ten minutes deciding the next owner and the due date?",
+        "Could we spend ten minutes deciding who is doing what and by when?",
         "Could you sanity-check the numbers in rows 12 to 20 only?",
         "Could you confirm whether the blocker is budget, timing or scope?",
-        "Could you send me the three blockers by noon, with an owner for each?",
+        "Could you send me the three blockers by noon, with who's handling each?",
         "Could you mark the one slide where the story breaks, rather than reworking the deck?",
         "Could you tell me the biggest risk you see in option A, in one or two lines?",
       ],
@@ -182,7 +192,7 @@ export const TC068: CardData = {
         "Would it be reasonable to ask for a five-minute read of the first page only?",
         "If that timing doesn't work, just tell me what does.",
         "If this isn't realistic, I can ask someone else.",
-        "Only if you have the capacity. Otherwise ignore this.",
+        "Only if you've got room this week. Otherwise ignore this.",
         "I'd rather you were honest than say yes and resent it.",
         "Say the word and I'll take this off your list.",
       ],
@@ -264,7 +274,7 @@ export const TC068: CardData = {
       situation: "Manager to direct report",
       move: "Name the output, the count and the time box, then offer a fallback time.",
       phrase:
-        "Could you send me the three blockers by noon, with an owner for each? If noon is unrealistic, tell me the earliest time.",
+        "Could you send me the three blockers by noon, with who's handling each? If noon is unrealistic, tell me the earliest time.",
     },
     {
       situation: "Peer request",
@@ -272,7 +282,7 @@ export const TC068: CardData = {
       phrase: "Could you sanity-check the numbers in rows 12 to 20 only?",
     },
     {
-      situation: "Client or stakeholder",
+      situation: "Client or teammate",
       move: "Turn a vague blocker into a single either/or question.",
       phrase:
         "Could you confirm whether the approval blocker is budget, timing or scope?",
@@ -306,7 +316,7 @@ export const TC068: CardData = {
       "They give a vague yes or quietly delay.",
       "They start solving far more than you asked for.",
       "They show discomfort. Release the pressure or shrink the ask.",
-      "The ask has become about your urgency rather than their capacity. Stop and repair.",
+      "The ask has become about your urgency rather than their workload. Stop and repair.",
     ],
   },
   drill: [
@@ -424,7 +434,7 @@ export const TC068: CardData = {
       examples: [
         {
           label: "Object + output",
-          text: '"the pricing section ... the one objection a client would raise"',
+          text: '"check the pricing section and send me the one objection a client would raise"',
         },
       ],
     },

@@ -60,6 +60,11 @@ export const TC066: CardData = {
       label: "High Conflict Institute: the BIFF method",
       url: "https://www.highconflictinstitute.com/biff/",
     },
+    {
+      label:
+        "Eddy (2024), Working With Clients With High-Conflict Personalities (Oxford UP)",
+      url: "https://doi.org/10.1093/oso/9780197545904.003.0014",
+    },
   ],
   whyItWorks:
     "BIFF stands for Brief, Informative, Friendly, Firm. It is a response structure for messages where the emotional heat is higher than the useful information: hostile emails, baiting texts, sprawling complaints and inaccurate claims. Often the best reply is none: if the message is only between the two of you, you can let it go, and reply when other people will read it or an inaccurate claim could matter later. When you do reply, instead of matching the tone or correcting every point, you answer only what needs a reply, civilly, and close with a clear next step. A BIFF reply is harder to attack, easier to understand and easier for a third party to trust, and it removes the handles that keep the conflict going.",
@@ -89,7 +94,7 @@ export const TC066: CardData = {
       "Inaccurate claims that need one factual correction",
       "Logistics inside a tense or high-conflict relationship",
       "Workplace misunderstandings where a calm written record matters",
-      "Customer or stakeholder complaints that mix facts with accusations",
+      "Customer or committee complaints that mix facts with accusations",
       "Co-parenting, committee, neighbourhood, or admin threads",
       "Public or semi-public comments where your tone will be judged",
       "Repeated bait, where longer explanation has already failed",
@@ -335,7 +340,8 @@ export const TC066: CardData = {
       condition:
         "Your draft runs long, defends your motives, or ends with no next step.",
       action: "Cut it back to civil opener + fact + firm close before sending.",
-      phrase: "Thanks for the update. [Fact.] [Next step.]",
+      phrase:
+        "Thanks for the update. The meeting is Thursday at 10 am. Please send any agenda items by Wednesday.",
     },
   ],
   ladder: [
@@ -354,7 +360,7 @@ export const TC066: CardData = {
     {
       weak: "Matches the heat and opens three new argument threads.",
       better: "States the relevant facts and drops the insult.",
-      best: "Brief, informative, friendly, and firm: one civil line, one fact, one clear next step.",
+      best: "Thanks for flagging that. The invoice went out on Tuesday at 2 pm, and I'll resend the receipt now so it's handy.",
     },
   ],
   example: {
@@ -482,17 +488,17 @@ export const TC066: CardData = {
     },
   ],
   recoveryPhrases: [
-    "I added more detail than was needed. The practical point is ___, and I'll keep this thread focused there.",
-    "Let me restate that more calmly: ___.",
-    "My aim is clarity, not criticism. The agreed action is ___.",
-    "I'm going to step back from the personal claims and return to the practical issue: ___.",
-    "I won't debate motives by message. The next logistical step is ___.",
+    "I added more detail than was needed. The practical point is Friday's pickup time, and I'll keep this thread focused there.",
+    "Let me restate that more calmly: the handover stays at 5 pm on Friday.",
+    "My aim is clarity, not criticism. The agreed action is to send the final numbers by Thursday.",
+    "I'm going to step back from the personal claims and return to the practical issue: the revised date is Thursday at 4 pm.",
+    "I won't debate motives by message. The next logistical step is confirming the pickup time by noon.",
     "I've answered the practical point. I'll respond again when there's new information.",
     "I'll review this and reply tomorrow.",
     "I'm not going to respond while the tone is heated. I'll come back to the logistics later.",
   ],
   bestRecoveryLine:
-    "I'm going to step back from the personal claims and return to the practical issue: the next step is ___.",
+    "I'm going to step back from the personal claims and return to the practical issue: the revised date is Thursday at 4 pm.",
   chains: [
     {
       label: "BIFF + Strategic pause",
@@ -507,7 +513,7 @@ export const TC066: CardData = {
       label: "BIFF + BLUF",
       sequence: "Lead with the bottom line inside the BIFF reply.",
       example: [
-        '"Decision: the deadline remains Friday."',
+        '"The deadline remains Friday."',
         '"The file is in the shared folder."',
         '"I\'ll respond to implementation questions only."',
       ],
