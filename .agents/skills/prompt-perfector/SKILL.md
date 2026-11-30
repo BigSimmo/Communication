@@ -1,6 +1,6 @@
 ---
 name: prompt-perfector
-description: Review, optimise, and expand incoming prompts into a master AI-ready brief before executing.
+description: Optimise incoming prompts into an AI brief before acting.
 ---
 
 # Prompt Perfector
@@ -16,7 +16,7 @@ Before acting on any substantive prompt from Josh, automatically upgrade it into
 - Spot contradictions or vague targets (`etc`, `make it good`, `optimise`, `fix it`) and convert them into concrete, testable criteria.
 
 ## 3. Optimise for How AI Works Best
-Mentally structure the request using the `prompt-library` rubric (`references/perfection-rubric.md`):
+Mentally structure the request using the `prompt-library` rubric:
 - **Objective**: One clear outcome.
 - **Inputs & Context**: Verified paths, schemas, and constraints.
 - **Rules & Hard Lines**: Privacy, secrets, clinical/Ward Flow boundaries, and tool limits.
