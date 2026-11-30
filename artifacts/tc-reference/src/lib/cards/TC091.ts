@@ -55,20 +55,32 @@ export const TC091: CardData = {
     },
   ],
   id: "TC091",
+  sources: [
+    {
+      label:
+        "Bitterly, Brooks & Schweitzer (2017), Risky business: When humor increases and decreases status (JPSP)",
+      url: "https://doi.org/10.1037/pspi0000079",
+    },
+    {
+      label:
+        "Martin et al. (2003), Individual differences in uses of humor (J Res Pers)",
+      url: "https://doi.org/10.1016/S0092-6566(02)00534-2",
+    },
+  ],
   whyItWorks:
-    "Forced-humour restraint is noticing the urge to make a joke and deliberately choosing care, clarity, or quiet instead when the moment is not ready for humour. It works because forced humour usually tries to buy quick comfort but spends relational trust: withholding it keeps a tender or tense moment available for real connection, protects the other person's dignity, and makes you seem more attuned and less hungry for a laugh.",
+    "Forced-humour restraint is noticing the urge to make a joke and deliberately choosing care, clarity, or quiet instead when the moment is not ready for humour. Bitterly, Brooks and Schweitzer (2017) showed that failed or poorly timed jokes reduce perceived competence and status, while aggressive or self-defeating humour erodes trust (Martin et al., 2003). Withholding forced humour keeps a tender or tense moment open for real connection and shows calm social poise.",
   whatItIsNot: [
     "It is not banning jokes, personality, warmth, teasing, or playfulness: a gentle, shared joke can bond people when they have clearly signalled they are open to it.",
     "It is not moralising humour or making a conversation sterile and humourless.",
     "It is not dead seriousness in every difficult moment.",
-    "It is not passive silence. If a joke is wrong, you replace it with acknowledgement, curiosity, validation, a slower question, or a brief practical next step.",
+    "It is not passive silence. If a joke is wrong, you replace it with acknowledgement, curiosity, a slower question, or a brief practical next step.",
     'It is not using "I was just joking" as a shield. If a joke lands badly, the task is repair, not defence.',
   ],
   overview: {
     coreFormula: [
       "Care before clever: notice the joke impulse, check kindness, timing, and consent, choose the lowest-risk warm move, then repair fast if it misses.",
       "One-line rule: if the joke protects you more than it supports them, don't say it.",
-      'Replacement line: "That sounds [hard / big / a lot]. I\'m with you. What would help right now?"',
+      'Replacement line: "That sounds rough. I\'m with you. What would help right now?"',
       'Humour-permission (only where trust already exists): "I have a lighter thought, but I don\'t want to undercut this. Want it, or should we stay here?"',
       "Default when unsure: acknowledge first, joke later.",
     ],
@@ -167,7 +179,7 @@ export const TC091: CardData = {
         "You're right. That wasn't the moment for humour.",
         "I don't want you to have to explain why that was off. I get it, and I'm sorry.",
         "Let me drop the joke and answer you properly.",
-        "Starting again. What I should have said is...",
+        "Starting again. What I should have said is that sounds genuinely tough.",
       ],
     },
     {
@@ -225,7 +237,7 @@ export const TC091: CardData = {
       condition: "Humour is genuinely welcome and low-risk",
       action:
         "Keep it light, inclusive, and easy to drop: never the other person as the punchline.",
-      phrase: "",
+      phrase: "Honestly, glad we can laugh about that now.",
     },
     {
       condition: "You already joked and it missed",
@@ -412,7 +424,7 @@ export const TC091: CardData = {
     {
       step: "4",
       title: "Replace the joke",
-      body: "Choose the lowest-risk warm move: acknowledgement, validation, a curious question, an apology, quiet presence, or one concise practical line.",
+      body: "Choose the lowest-risk warm move: acknowledgement, a curious question, an apology, quiet presence, or one concise practical line.",
       examples: [
         {
           label: "Acknowledge",
@@ -511,7 +523,7 @@ export const TC091: CardData = {
     "Let me drop the joke and answer you properly.",
     "You're right. That wasn't the moment for humour.",
     "I don't want you to have to explain why that was off. I get it, and I'm sorry.",
-    "Starting again. What I should have said is...",
+    "Starting again. What I should have said is that sounds genuinely tough.",
     "I can see that felt dismissive. I'll take the point seriously.",
   ],
   bestRecoveryLine:

@@ -55,6 +55,16 @@ export const TC069: CardData = {
     },
   ],
   id: "TC069",
+  sources: [
+    {
+      label: "Yeomans et al. (2020), Conversational receptiveness (OBHDP)",
+      url: "https://doi.org/10.1016/j.obhdp.2020.03.011",
+    },
+    {
+      label: "Harvard PON: Getting to Yes",
+      url: "https://www.pon.harvard.edu/tag/getting-to-yes/",
+    },
+  ],
   whyItWorks:
     "Clarify objection is the deliberate move of slowing down when resistance appears and asking what the objection is really about before you answer it. When someone pushes back, you don't answer the objection you assume they mean. You ask one small, neutral question that locates the real concern: risk, cost, timing, trust, fairness, workload, or a missing detail. It works because most objections are compressed signals, not finished arguments, and naming the actual concern lets you respond accurately instead of arguing with a guess.",
   whatItIsNot: [
@@ -137,10 +147,10 @@ export const TC069: CardData = {
       phrases: [
         "Is your concern mainly about risk, timing, cost, or something else?",
         "Before I respond, is the blocker the plan itself or the deadline?",
-        "Is this a scope worry, a resourcing worry, or confidence in delivery?",
+        "Is this a scope worry, a workload worry, or confidence in delivery?",
         "When you say it feels risky, is that the timeline, the budget, or delivery?",
         "Is the hesitation about the change itself, or how the rollout will land?",
-        "When you say this isn't workable, is the blocker scope, timing, or resourcing?",
+        "When you say this isn't workable, is the blocker scope, timing, or workload?",
         "Is the obstacle the number, the risk attached to it, or the terms?",
       ],
     },
@@ -209,11 +219,12 @@ export const TC069: CardData = {
     {
       condition: "The concern comes from missing information",
       action: "Answer that specific gap, headline first.",
-      phrase: "Here's the part you didn't have yet...",
+      phrase:
+        "Here's the update you didn't have yet: the supplier confirmed Friday.",
     },
     {
       condition: "The concern is about trust, fairness, or past harm",
-      action: "Slow down. Validate or repair before problem-solving.",
+      action: "Slow down. Acknowledge or repair before problem-solving.",
       phrase: "That makes sense given what happened last time.",
     },
     {
@@ -318,7 +329,7 @@ export const TC069: CardData = {
     {
       day: "Day 3",
       title: "Tone calibration",
-      task: 'Say "What part of that\'s the main concern?" out loud in three tones: defensive, clinical, and warm. Record yourself if you can. Keep only the warm version.',
+      task: 'Say "What part of that\'s the main concern?" out loud in three tones: defensive, robotic, and warm. Record yourself if you can. Keep only the warm version.',
     },
     {
       day: "Day 4",
@@ -368,8 +379,8 @@ export const TC069: CardData = {
       "B locates the category before solving anything",
       "the real concern (the deadline) is now on the table",
       'A: "I\'m not comfortable approving this."',
-      'B: "Before I answer, can I separate the concerns? Is the main issue evidence, risk ownership, stakeholder trust, or the precedent it sets?"',
-      'A: "Stakeholder trust. Last time we changed direction, people felt blindsided."',
+      'B: "Before I answer, can I separate the concerns? Is the main issue evidence, risk ownership, team trust, or the precedent it sets?"',
+      'A: "Team trust. Last time we changed direction, people felt blindsided."',
       "B: \"That's useful. So the objection isn't only the decision. It's the rollout risk. Would a consultation step before approval help, or is the concern stronger than that?\"",
       "Why this is advanced:",
       "B clarifies, reflects it back, and checks before responding",
@@ -429,7 +440,7 @@ export const TC069: CardData = {
     {
       step: "3",
       title: "Ask about the concern, not the person",
-      body: 'Aim the question at the issue, never at their character. Useful openers: "What part...", "Is the main concern...", or "When you say X, do you mean Y or Z?" A two-option question lowers the effort of answering.',
+      body: 'Aim the question at the issue, never at their character. Useful openers are "What part feels off?", "Is the main concern timing?", or "When you say it feels risky, do you mean the timeline or the cost?" A two-option question lowers the effort of answering.',
       examples: [
         { label: "Open", text: '"What\'s the sticking point?"' },
         { label: "Two-option", text: '"Is it the cost, or the timing?"' },
@@ -460,7 +471,7 @@ export const TC069: CardData = {
     {
       step: "6",
       title: "Recover or chain",
-      body: 'If the question felt too pointed, give them room: "No need to justify it. I\'m just trying to understand what matters most." Once the concern is clear, chain into the right next move: validate it, answer headline-first, make a specific ask, or release the pressure.',
+      body: 'If the question felt too pointed, give them room: "No need to justify it. I\'m just trying to understand what matters most." Once the concern is clear, chain into the right next move: acknowledge it, answer headline-first, make a specific ask, or release the pressure.',
       examples: [
         {
           label: "Recover",

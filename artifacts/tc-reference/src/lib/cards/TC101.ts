@@ -42,13 +42,12 @@ export const TC101: CardData = {
   sources: [
     {
       label:
-        "Lewicki, Polin & Lount (2016), six elements of an effective apology (Ohio State summary)",
-      url: "https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/",
+        "Lewicki, Polin & Lount (2016), An exploration of the structure of effective apologies (NCMR)",
+      url: "https://doi.org/10.1111/ncmr.12073",
     },
     {
-      label:
-        "Lewicki et al. (2016), Negotiation and Conflict Management Research",
-      url: "https://doi.org/10.1111/ncmr.12073",
+      label: "Lewicki, Polin & Lount (2016), Ohio State summary",
+      url: "https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/",
     },
   ],
   whyItWorks:
@@ -63,9 +62,9 @@ export const TC101: CardData = {
   overview: {
     coreFormula: [
       'Regret: "I\'m sorry."',
-      'Own it, specifically: "I [did the thing]. That\'s on me."',
-      'Show you get the impact: "It meant you [impact]."',
-      "Offer repair: \"Here's what I'll do: [fix].\"",
+      'Own it, specifically: "I forgot to send the invite. That\'s on me."',
+      'Show you get the impact: "It meant you missed the start."',
+      "Offer repair: \"Here's what I'll do: I'll add a calendar reminder now.\"",
       "Commit going forward, then stop talking and let them respond.",
     ],
     minimumViableMove:
@@ -81,7 +80,7 @@ export const TC101: CardData = {
       "You made a mistake at work that affected someone else.",
       "Any time you can name what you did and fix some of it.",
       "Repairing with a patient, client or family member after a delay or miscommunication.",
-      "Owning a handover slip or missed message with a colleague.",
+      "Owning a missed message or scheduling slip with a colleague.",
     ],
   },
   notFor: [
@@ -161,7 +160,7 @@ export const TC101: CardData = {
         "I'm sorry for the delay on my side. You'll have it by 3pm.",
         "I should have flagged this earlier. Here's the plan to catch up.",
         "I'm sorry I spoke over you. I'd like to hear the rest of your point.",
-        "I didn't pass that on at handover. That's on me, and I've updated the notes now.",
+        "I didn't pass that on in the team update. That's on me, and I've updated the notes now.",
         "I'm sorry you were kept waiting without an update. That shouldn't have happened.",
       ],
     },
@@ -314,10 +313,10 @@ export const TC101: CardData = {
         "\"I gave you the wrong time, and I'm sorry you came in for nothing. The right time is 3pm, and I've written it on the card for you.\"",
     },
     {
-      situation: "You missed something at handover",
+      situation: "You missed something in a team update",
       move: "Own your part, fix it, and change the habit.",
       phrase:
-        "\"I didn't mention the change at handover. That's on me. I've updated the notes, and I'll work from the checklist from now on.\"",
+        "\"I didn't mention the change in the update. That's on me. I've updated the notes, and I'll work from the checklist from now on.\"",
     },
   ],
   calibration: {

@@ -55,14 +55,24 @@ export const TC076: CardData = {
     },
   ],
   id: "TC076",
+  sources: [
+    {
+      label: "Huang et al. (2017), Question-asking increases liking (PubMed)",
+      url: "https://pubmed.ncbi.nlm.nih.gov/28447835/",
+    },
+    {
+      label: "Huang et al. (2017), Question-asking increases liking (DOI)",
+      url: "https://doi.org/10.1037/pspi0000097",
+    },
+  ],
   whyItWorks:
-    "Interrogation avoidance means asking in a way that feels like an invitation, not a cross-examination. People rarely shut down over one bad question. They shut down when the sequence feels like a test: why, who, when, how much, and why again. Slow the exchange down, show your reason for asking, ask one soft question at a time, and make it legitimate to answer lightly or pass, so they can answer honestly without defending themselves.",
+    "Interrogation avoidance means asking in a way that feels like an invitation, not a cross-examination. Huang et al. (2017) found that follow-up questions boost liking when they show responsiveness, whereas rapid-fire, unempathetic questioning flips into perceived interrogation. People rarely shut down over one bad question; they shut down when the sequence feels like a test. Slow the exchange down, show your reason for asking, ask one soft question at a time, and make it safe to answer lightly or pass.",
   whatItIsNot: [
     "Avoiding necessary clarity. Some situations genuinely need direct, factual questions.",
     "Letting harmful ambiguity stand. Safety, consent, legal, medical, and compliance contexts may require precise questioning.",
     "Hiding your intent behind softness. The goal is transparency, not manipulation.",
     "Performing friendliness while still quietly extracting private information.",
-    "Turning every conversation into therapy. This applies to ordinary social, professional, and difficult conversations alike.",
+    "Turning an ordinary chat into a stiff interview. This applies to everyday social, workplace, and sensitive conversations alike.",
   ],
   overview: {
     coreFormula: [
@@ -89,7 +99,7 @@ export const TC076: CardData = {
   },
   notFor: [
     "Safety-critical facts that must be established quickly. Ask clearly and directly.",
-    "Formal investigations, audits, safeguarding, medical triage, or legal procedures that need a documented sequence. Frame the process openly: 'I need to ask these in order for safety.'",
+    "Formal investigations, audits, safeguarding, clinical checks, or legal procedures that need a documented sequence. Frame the process openly: 'I need to ask these in order for safety.'",
     "Structured questioning the person has already consented to, such as an interview or intake. Stay warm, but don't obscure the process.",
     "Any moment you would be using softness to prise out information the person doesn't want to share. Stop.",
     "After the person has set a boundary. Respect it rather than rephrasing the same ask.",
@@ -168,7 +178,7 @@ export const TC076: CardData = {
       tone: "Repair",
       phrases: [
         "That came out like an interrogation. Let me slow down.",
-        "You don't have to answer all that. The only thing I really need to understand is...",
+        "You don't have to answer all that. The only thing I really need to know is whether Thursday still works.",
         "I asked that too sharply. Let me reframe it.",
         "We can leave this if it feels like too much.",
         "That sounded accusatory. What I meant was: what were you working with?",
@@ -197,7 +207,7 @@ export const TC076: CardData = {
     {
       condition: "Do I actually need this information?",
       action:
-        "If no, don't ask. Offer presence, validation, or silence. If yes, continue.",
+        "If no, don't ask. Offer presence, acknowledgement, or silence. If yes, continue.",
       phrase: "You don't have to explain anything. I'm just here.",
     },
     {
@@ -460,6 +470,30 @@ export const TC076: CardData = {
     "Narrow, leading, either/or options",
     "A serious or suspicious tone creeping in",
     "Questions that quietly demand justification",
+  ],
+  depthDial: [
+    {
+      depth: "Light comment",
+      useWhen: "they look tired or guarded before any question",
+      phrase: "That sounds like a huge week. I'm glad you made it out tonight.",
+    },
+    {
+      depth: "Soft single ask",
+      useWhen: "everyday catch-up where you want to invite, not grill",
+      phrase: "How did that end up going, if you feel like getting into it?",
+    },
+    {
+      depth: "Context + option",
+      useWhen: "work or sensitive check-in where motive might feel unclear",
+      phrase:
+        "Just so I don't guess wrong, was the hold-up timing or workload?",
+    },
+    {
+      depth: "Skip-friendly exit",
+      useWhen: "a topic touches privacy or past hurt",
+      phrase:
+        "Only if you want to share it, what helped most? Totally fine to skip.",
+    },
   ],
   commonMistakes: [
     {

@@ -42,12 +42,13 @@ export const TC107: CardData = {
   sources: [
     {
       label:
-        "Revolution Learning, The Fogging Technique (from Manuel J. Smith, When I Say No, I Feel Guilty)",
-      url: "https://www.revolutionlearning.co.uk/article/the-fogging-technique/",
+        "Speed, Goldstein & Goldfried (2018), Assertiveness training: A forgotten evidence-based treatment (Clin Psychol Sci Pract)",
+      url: "https://doi.org/10.1111/cpsp.12216",
     },
     {
-      label: "Revolution Learning, The Broken Record Technique",
-      url: "https://www.revolutionlearning.co.uk/article/the-broken-record-technique/",
+      label:
+        "Omura et al. (2017), Effectiveness of assertiveness communication training (Int J Nurs Stud)",
+      url: "https://doi.org/10.1016/j.ijnurstu.2017.09.001",
     },
   ],
   whyItWorks:
