@@ -160,7 +160,7 @@ export const TC065: CardData = {
         "Let's park the budget concern for a moment because it may change the call. For now, keep going with what happened next.",
         "I'm parking this deliberately: we finish scope first, then come back to it before any decision.",
         "Let's name it now and answer it properly later, rather than half-answer it now.",
-        "I'm hearing two threads. Can we finish this one, then take that one as the next item?",
+        "Two threads came up there. Can we finish this one, then take that one as the next item?",
       ],
     },
     {

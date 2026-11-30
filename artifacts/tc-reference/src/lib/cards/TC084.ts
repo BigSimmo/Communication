@@ -153,7 +153,7 @@ export const TC084: CardData = {
         "It sounds like having room to choose was important there.",
         "It sounds like doing it properly mattered, not just finishing it.",
         "It sounds like you wanted the work to mean something.",
-        "The thread I'm hearing is reliability. Correct me if that's off.",
+        "The main thread sounds like reliability. Correct me if that's off.",
         "I may be off, but it sounds like reliability was the real issue.",
       ],
     },

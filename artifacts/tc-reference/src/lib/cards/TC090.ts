@@ -131,7 +131,7 @@ export const TC090: CardData = {
       phrases: [
         "I'm not going to hit you with advice unless you ask. Tell me the part that's weighing on you.",
         "Want me to stay in friend mode, or help you make a plan?",
-        "I'm hearing you. I don't want to turn this into me managing you.",
+        "I follow you. I don't want to turn this into me managing you.",
         "Let me not fix. What do you need from me right now?",
         "I can hold this with you before we decide anything.",
         "I know I jump into solutions. I'm going to slow down.",

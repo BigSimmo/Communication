@@ -95,12 +95,12 @@ export const TC155: CardData = {
       tag: "Short and steady",
       tone: "Quick",
       phrases: [
-        "To be honest, I am still figuring out this part myself.",
-        "Honestly, I am a bit nervous about giving this talk. Glad to see a friendly face.",
+        "To be honest, I'm still figuring out this part myself.",
+        "Honestly, I'm a bit nervous about giving this talk. Glad to see a friendly face.",
         "I actually bombed my first go at that. Took me two tries to get the hang of it.",
-        "First time I have been to one of these where I do not know anyone. How did you hear about it?",
-        "I am still getting used to how early mornings work in this house.",
-        "I am winging the cooking tonight, so wish me luck.",
+        "First time I've been to one of these where I don't know anyone. How did you hear about it?",
+        "I'm still getting used to how early mornings work in this house.",
+        "I'm winging the cooking tonight, so wish me luck.",
       ],
     },
     {
@@ -109,12 +109,12 @@ export const TC155: CardData = {
       tag: "Lower stiffness cleanly",
       tone: "Warm",
       phrases: [
-        "Truthfully, I nearly stayed on the couch tonight, and I am really glad I came.",
+        "Truthfully, I nearly stayed on the couch tonight, and I'm really glad I came.",
         "I always feel slightly awkward for the first five minutes at big dinners.",
         "I thought everyone else already knew each other here, which makes me feel much better.",
         "I used to overthink this stuff way too much until a friend called me out on it.",
         "I had a bumpy start to the week, so a quiet coffee is exactly what I needed.",
-        "I am terrible with faces at first, so give me one pass if I double-check names tonight.",
+        "I'm terrible with faces at first, so give me one pass if I double-check names tonight.",
       ],
     },
     {
@@ -123,11 +123,11 @@ export const TC155: CardData = {
       tag: "Competent and human",
       tone: "Professional",
       phrases: [
-        "I am a bit out of my depth on the numbers here, so tell me if I miss something obvious.",
+        "I'm a bit out of my depth on the numbers here, so tell me if I miss something obvious.",
         "Looking back, I overcomplicated my first draft and had to strip half of it out.",
-        "I have done the prep on the main section, though I am still testing whether the timing holds up.",
+        "I've done the prep on the main section, though I'm still testing whether the timing holds up.",
         "This bit took me longer than I expected to wrap my head around.",
-        "I am much stronger on the layout than the budget side, so I would love a second pair of eyes.",
+        "I'm much stronger on the layout than the budget side, so I'd love a second pair of eyes.",
         "I was nervous before presenting that to the wider group, even though we had good data.",
       ],
     },
@@ -137,11 +137,11 @@ export const TC155: CardData = {
       tag: "Zero drama, zero spin",
       tone: "Direct",
       phrases: [
-        "I am still learning my way around this, so bear with me if a question is basic.",
+        "I'm still learning my way around this, so bear with me if a question is basic.",
         "I got that wrong last time and adjusted how I check it now.",
-        "That conversation threw me a bit earlier, though I am clear on next steps now.",
-        "I have never actually tried that before, so show me how you start.",
-        "I am not naturally brilliant at small talk, so I usually ask about food first.",
+        "That conversation threw me a bit earlier, though I'm clear on next steps now.",
+        "I've never actually tried that before, so show me how you start.",
+        "I'm not naturally brilliant at small talk, so I usually ask about food first.",
       ],
     },
     {
@@ -150,11 +150,11 @@ export const TC155: CardData = {
       tag: "Careful calibration",
       tone: "High-stakes",
       phrases: [
-        "I want to be straight with you. That part caught me off guard too, and here is how I want to handle it.",
+        "I want to be straight with you. That part caught me off guard too, and here's how I want to handle it.",
         "I felt a bit tense walking into this because I care about getting it right between us.",
         "I know I sounded guarded earlier. I was worried about dropping the ball.",
-        "I do not have all the answers yet, and I would rather tell you plainly than bluff.",
-        "To be candid, I found that feedback tough to hear at first, though it helped once I sat with it.",
+        "I don't have all the answers yet, and I'd rather tell you plainly than bluff.",
+        "To be candid, I found that feedback tough to hear at first, though it helped once I slept on it.",
       ],
     },
     {
@@ -163,10 +163,10 @@ export const TC155: CardData = {
       tag: "Take the weight back lightly",
       tone: "Repair",
       phrases: [
-        "That sounded heavier than I meant. Anyway, I am sorting it out and wanted to hear how your week went.",
-        "Sorry, do not feel like you have to fix that. I was just thinking out loud.",
-        "Let me back up. The main thing is I am curious what you think of this plan.",
-        "No need to reassure me, genuinely. I just wanted to be upfront about where I am at.",
+        "That sounded heavier than I meant. Anyway, I'm sorting it out and wanted to hear how your week went.",
+        "Sorry, don't feel like you have to fix that. I was just thinking out loud.",
+        "Let me back up. The main thing is I'm curious what you think of this plan.",
+        "No need to reassure me, genuinely. I just wanted to be upfront about where I'm at.",
         "Anyway, enough about my learning curve. How has the new project been treating you?",
       ],
     },
@@ -176,7 +176,7 @@ export const TC155: CardData = {
       condition: "Everyone is trying too hard to look effortless and stiff",
       action: "Offer one light, true admission, then pivot straight on.",
       phrase:
-        "Honestly, I am a bit nervous about giving this talk. Glad to see a friendly face.",
+        "Honestly, I'm a bit nervous about giving this talk. Glad to see a friendly face.",
     },
     {
       condition:
@@ -190,7 +190,7 @@ export const TC155: CardData = {
       condition: "You are outside your core expertise in a meeting",
       action: "Name the boundary cleanly while staying engaged and prepared.",
       phrase:
-        "I am a bit out of my depth on the numbers here, so tell me if I miss something obvious.",
+        "I'm a bit out of my depth on the numbers here, so tell me if I miss something obvious.",
     },
     {
       condition: "You feel tempted to keep talking about a deep personal worry",
@@ -202,24 +202,24 @@ export const TC155: CardData = {
       condition: "They rush in with heavy reassurance you did not want",
       action: "Take the weight back lightly so the chat stays equal.",
       phrase:
-        "No need to reassure me, genuinely. I just wanted to be upfront about where I am at.",
+        "No need to reassure me, genuinely. I just wanted to be upfront about where I'm at.",
     },
   ],
   ladder: [
     {
       weak: '"I am literally the worst public speaker alive and I am going to fail today."',
       better: '"I hate speaking in front of groups."',
-      best: '"Honestly, I am a bit nervous about giving this talk. Glad to see a friendly face."',
+      best: '"Honestly, I\'m a bit nervous about giving this talk. Glad to see a friendly face."',
     },
     {
       weak: "Pretending you know every acronym and nodding along silently.",
       better: '"Sorry, I am stupid with finance stuff."',
-      best: '"I am a bit out of my depth on the numbers here, so tell me if I miss something obvious."',
+      best: '"I\'m a bit out of my depth on the numbers here, so tell me if I miss something obvious."',
     },
     {
       weak: "Listing three deep childhood stories within five minutes of meeting someone.",
       better: '"I do not really like parties."',
-      best: '"First time I have been to one of these where I do not know anyone. How did you hear about it?"',
+      best: "\"First time I've been to one of these where I don't know anyone. How did you hear about it?\"",
     },
   ],
   scenarios: [
@@ -227,19 +227,19 @@ export const TC155: CardData = {
       situation: "Standing near the table before you give a short talk",
       move: "Acknowledge a mild nerve warmly without fishing for comfort.",
       phrase:
-        "Honestly, I am a bit nervous about giving this talk. Glad to see a friendly face.",
+        "Honestly, I'm a bit nervous about giving this talk. Glad to see a friendly face.",
     },
     {
       situation: "Arriving alone at a neighbourhood dinner or meetup",
       move: "Name the shared human awkwardness and hand them an easy question.",
       phrase:
-        "First time I have been to one of these where I do not know anyone. How did you hear about it?",
+        "First time I've been to one of these where I don't know anyone. How did you hear about it?",
     },
     {
       situation: "Reviewing a spreadsheet with a finance colleague",
       move: "Own your blind spot calmly without putting yourself down.",
       phrase:
-        "I am a bit out of my depth on the numbers here, so tell me if I miss something obvious.",
+        "I'm a bit out of my depth on the numbers here, so tell me if I miss something obvious.",
     },
     {
       situation: "A junior colleague looks embarrassed after a messy draft",
@@ -326,9 +326,9 @@ export const TC155: CardData = {
     ],
     with: [
       'Colleague: "Are you ready for the talk?"',
-      'You: "Honestly, I am a bit nervous about giving this talk. Glad to see a friendly face."',
+      'You: "Honestly, I\'m a bit nervous about giving this talk. Glad to see a friendly face."',
       'Colleague: "Ha, you will be great. I always get butterflies right before the intro too."',
-      'You: "Good to know it is not just me. How has your morning been?"',
+      'You: "Good to know it isn\'t just me. How has your morning been?"',
     ],
     note: "One calm, honest sentence lowers the polite wall immediately and lets both people relax.",
   },
@@ -354,7 +354,7 @@ export const TC155: CardData = {
     headline: "Share the scar, not the open wound.",
     body: "Calibrated vulnerability works best when you already feel steady enough to carry it yourself. Say one plain truth lightly and keep moving.",
     example:
-      "First time I have been to one of these where I do not know anyone. How did you hear about it?",
+      "First time I've been to one of these where I don't know anyone. How did you hear about it?",
     dont: "Offload raw panic or beg for reassurance.",
     do: "Name one modest human truth steadily and ask an easy next question.",
   },
@@ -390,7 +390,7 @@ export const TC155: CardData = {
       depth: "Light",
       useWhen: "Small social awkwardness or casual everyday learning curve",
       phrase:
-        "First time I have been to one of these where I do not know anyone. How did you hear about it?",
+        "First time I've been to one of these where I don't know anyone. How did you hear about it?",
     },
     {
       depth: "Medium",
@@ -422,13 +422,13 @@ export const TC155: CardData = {
     },
     {
       mistake: "Fishing for rescue",
-      soundsLike: '"I am such an idiot, I bet you think I did badly."',
-      better: '"To be honest, I am still figuring out this part myself."',
+      soundsLike: '"I\'m such an idiot, I bet you think I did badly."',
+      better: '"To be honest, I\'m still figuring out this part myself."',
     },
     {
       mistake: "Humblebrag in disguise",
       soundsLike:
-        '"Ugh, I am so terrible at saying no when people keep promoting me."',
+        '"Ugh, I\'m so terrible at saying no when people keep promoting me."',
       better:
         '"I overcomplicated my first draft and had to strip half of it out."',
     },
@@ -436,7 +436,7 @@ export const TC155: CardData = {
       mistake: "Undermining real duties",
       soundsLike: '"Haha, I have zero idea what our project is even about!"',
       better:
-        '"I am a bit out of my depth on the numbers here, so tell me if I miss something obvious."',
+        '"I\'m a bit out of my depth on the numbers here, so tell me if I miss something obvious."',
     },
     {
       mistake: "Stealing someone else's tough moment",
@@ -446,23 +446,23 @@ export const TC155: CardData = {
     },
   ],
   recoveryPhrases: [
-    "That sounded heavier than I meant. Anyway, I am sorting it out and wanted to hear how your week went.",
-    "Sorry, do not feel like you have to fix that. I was just thinking out loud.",
-    "No need to reassure me, genuinely. I just wanted to be upfront about where I am at.",
+    "That sounded heavier than I meant. Anyway, I'm sorting it out and wanted to hear how your week went.",
+    "Sorry, don't feel like you have to fix that. I was just thinking out loud.",
+    "No need to reassure me, genuinely. I just wanted to be upfront about where I'm at.",
     "Anyway, enough about my learning curve. How has the new project been treating you?",
-    "Let me back up. The main thing is I am curious what you think of this plan.",
-    "I put that too bluntly. I just meant I am still getting used to this part.",
+    "Let me back up. The main thing is I'm curious what you think of this plan.",
+    "I put that too bluntly. I just meant I'm still getting used to this part.",
   ],
   bestRecoveryLine:
-    "Sorry, do not feel like you have to fix that. I was just thinking out loud.",
+    "Sorry, don't feel like you have to fix that. I was just thinking out loud.",
   chains: [
     {
       label: "Own nerves, then connect",
       sequence:
         "TC121 Owning nerves lightly, then TC155 Calibrated vulnerability, then TC158 Lively everyday openers",
       example: [
-        '"Honestly, I am a bit nervous about giving this talk."',
-        '"First time I have been to one of these where I do not know anyone. How did you hear about it?"',
+        '"Honestly, I\'m a bit nervous about giving this talk."',
+        "\"First time I've been to one of these where I don't know anyone. How did you hear about it?\"",
       ],
     },
     {
@@ -470,8 +470,8 @@ export const TC155: CardData = {
       sequence:
         "TC145 Confident I don't know, then TC155 Calibrated vulnerability",
       example: [
-        '"I do not know the full numbers yet."',
-        '"I am much stronger on the layout side, so I would love a second pair of eyes."',
+        '"I don\'t know the full numbers yet."',
+        "\"I'm much stronger on the layout side, so I'd love a second pair of eyes.\"",
       ],
     },
     {
@@ -488,7 +488,7 @@ export const TC155: CardData = {
         "TC155 Calibrated vulnerability, then TC109 Looping for understanding",
       example: [
         '"I felt a bit tense walking into this because I care about getting it right between us."',
-        '"Let me check I have got your side before I say mine."',
+        '"Let me check I\'ve got your side before I say mine."',
       ],
     },
   ],

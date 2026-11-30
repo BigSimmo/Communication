@@ -95,11 +95,11 @@ export const TC154: CardData = {
       tag: "Two-line everyday warmth",
       tone: "Quick",
       phrases: [
-        "Sam, meet Priya. Priya just got back from hiking in Tassie, and Sam is planning the same trip.",
-        "Mia, this is Dan. Dan is the one who found that Vietnamese spot we were raving about.",
+        "Sam, meet Priya. Priya just got back from hiking in Tassie, and Sam's planning the same trip.",
+        "Mia, this is Dan. Dan's the one who found that Vietnamese spot we were raving about.",
         "Alex, meet Jess. You both work in allied health, though Jess is over in Fremantle.",
         "Tom, have you met Chloe? She grew up near your old town in Victoria.",
-        "Ben, this is Sarah. Sarah is the friend who runs the Sunday morning swim group.",
+        "Ben, this is Sarah. Sarah's the friend who runs the Sunday morning swim group.",
         "Maya, meet Lucas. You two have the exact same taste in terrible reality TV.",
       ],
     },
@@ -111,7 +111,7 @@ export const TC154: CardData = {
       phrases: [
         "Come join us for a second. Everyone, this is Jordan. He just moved over from Adelaide last month.",
         "Let me grab you two together. Hannah was just saying she wants to learn sourdough, and Leo bakes every weekend.",
-        "I am so glad you two are finally meeting. I have heard you both tell versions of the same dog story.",
+        "I'm so glad you two are finally meeting. I've heard you both tell versions of the same dog story.",
         "Pull up a chair. Nina, this is Callum. Callum knows every quiet beach south of Margaret River.",
         "You two should definitely swap notes. Claire just renovated an old weatherboard too.",
         "Before I run for more ice, meet Owen. He makes the best flat whites in this street.",
@@ -126,8 +126,8 @@ export const TC154: CardData = {
         "Priya, this is Marcus from design. Marcus put together the layout you liked yesterday.",
         "Dan, meet Nadia. Nadia led the Newcastle rollout last year, so she knows every pitfall.",
         "Have you two met properly? Liam looks after client onboarding, and Tessa runs the workshops.",
-        "Quick intro in person. Rachel, this is Sam. Sam is taking over the Tuesday roster from next week.",
-        "Keira, meet Devon. Devon is our newest joiner on the Melbourne side and used to work in events.",
+        "Quick intro in person. Rachel, this is Sam. Sam's taking over the Tuesday roster from next week.",
+        "Keira, meet Devon. Devon's our newest joiner on the Melbourne side and used to work in events.",
         "Let me connect you two before the meeting starts. Jonah owns the timeline, and Maya runs the budget.",
       ],
     },
@@ -137,12 +137,12 @@ export const TC154: CardData = {
       tag: "Hand them the floor",
       tone: "Direct",
       phrases: [
-        "I will leave you two to swap notes. Catch you in a minute.",
-        "I am going to grab a drink, so I will let you two compare notes on Tassie.",
+        "I'll leave you two to swap notes. Catch you in a minute.",
+        "I'm going to grab a drink, so I'll let you two compare notes on Tassie.",
         "You two clearly have plenty to talk about. Sing out if you need another round.",
-        "I have to duck over to the kitchen, so I will hand the floor over to you two.",
-        "I will let you two take it from here. Speak soon.",
-        "Great, you two are off and running. I will catch up with you both later.",
+        "I've to duck over to the kitchen, so I'll hand the floor over to you two.",
+        "I'll let you two take it from here. Speak soon.",
+        "Great, you two are off and running. I'll catch up with you both later.",
       ],
     },
     {
@@ -151,12 +151,12 @@ export const TC154: CardData = {
       tag: "Ask first, introduce cleanly",
       tone: "Professional",
       phrases: [
-        "Quick intro: Priya is looking at shifting to Melbourne, and Ben moved down there last year. I will let you two take it from here.",
-        "Before I connect you, would you be open to a quick chat with Sam? He is looking at the same kind of career move.",
+        "Quick intro: Priya's looking at shifting to Melbourne, and Ben moved down there last year. I'll let you two take it from here.",
+        "Before I connect you, would you be open to a quick chat with Sam? He's looking at the same kind of career move.",
         "Connecting you two as promised. Maya, meet Tariq. Tariq, Maya is the photographer I mentioned. Over to you both.",
         "Hey Jess, hope the week is treating you well. Would you mind if I pass on your details to Alex about the book club?",
         "Linking you two here so you can sort a coffee directly. No need to keep me on the thread.",
-        "Putting you two in the same chat because you are both going to the Sydney conference next Friday.",
+        "Putting you two in the same chat because you're both going to the Sydney conference next Friday.",
       ],
     },
     {
@@ -169,8 +169,8 @@ export const TC154: CardData = {
         "Actually, you two might already know each other from last summer. Have you met before?",
         "Wait, I skipped the best bit. Priya also lived in Hobart for two years.",
         "Let me backtrack and actually introduce you properly. Sam, this is Jordan.",
-        "Sorry, I gave zero context there. Tom is the friend who rebuilt that old caravan.",
-        "No pressure to talk shop tonight if you are both off the clock, by the way.",
+        "Sorry, I gave zero context there. Tom's the friend who rebuilt that old caravan.",
+        "No pressure to talk shop tonight if you're both off the clock, by the way.",
       ],
     },
   ],
@@ -180,7 +180,7 @@ export const TC154: CardData = {
       action:
         "Give names, one true shared hook, and one easy question to start.",
       phrase:
-        "Sam, meet Priya. Priya just got back from hiking in Tassie, and Sam is planning the same trip.",
+        "Sam, meet Priya. Priya just got back from hiking in Tassie, and Sam's planning the same trip.",
     },
     {
       condition: "Someone new walks up to a tight circle",
@@ -193,12 +193,12 @@ export const TC154: CardData = {
       action:
         "Check privately with the person being asked before connecting them.",
       phrase:
-        "Before I connect you, would you be open to a quick chat with Sam? He is looking at the same kind of career move.",
+        "Before I connect you, would you be open to a quick chat with Sam? He's looking at the same kind of career move.",
     },
     {
       condition: "They catch the thread and start talking smoothly",
       action: "Step back after one beat so they do not feel chaperoned.",
-      phrase: "I will leave you two to swap notes. Catch you in a minute.",
+      phrase: "I'll leave you two to swap notes. Catch you in a minute.",
     },
     {
       condition: "You realise you blanked on a name mid-intro",
@@ -211,17 +211,17 @@ export const TC154: CardData = {
     {
       weak: '"Sam, this is Priya. Priya, Sam." (Then awkward silence.)',
       better: '"Sam, meet Priya. She works in finance too."',
-      best: '"Sam, meet Priya. Priya just got back from hiking in Tassie, and Sam is planning the same trip."',
+      best: '"Sam, meet Priya. Priya just got back from hiking in Tassie, and Sam\'s planning the same trip."',
     },
     {
       weak: "Forwarding someone's number or email without asking first.",
       better: '"Hey, I gave Sam your email so he can ask about Melbourne."',
-      best: '"Before I connect you, would you be open to a quick chat with Sam? He is looking at the same kind of career move."',
+      best: '"Before I connect you, would you be open to a quick chat with Sam? He\'s looking at the same kind of career move."',
     },
     {
       weak: '"This is Dan, he is an absolute genius, literally the smartest person here."',
       better: '"This is Dan, he helps us out with food recommendations."',
-      best: '"Mia, this is Dan. Dan is the one who found that Vietnamese spot we were raving about."',
+      best: '"Mia, this is Dan. Dan\'s the one who found that Vietnamese spot we were raving about."',
     },
   ],
   scenarios: [
@@ -235,13 +235,13 @@ export const TC154: CardData = {
       situation: "A new teammate starts on Monday",
       move: "Give practical, warm context so both sides know why they matter.",
       phrase:
-        "Keira, meet Devon. Devon is our newest joiner on the Melbourne side and used to work in events.",
+        "Keira, meet Devon. Devon's our newest joiner on the Melbourne side and used to work in events.",
     },
     {
       situation: "Connecting two friends by message about moving cities",
       move: "Keep the note crisp and take yourself off the thread.",
       phrase:
-        "Quick intro: Priya is looking at shifting to Melbourne, and Ben moved down there last year. I will let you two take it from here.",
+        "Quick intro: Priya's looking at shifting to Melbourne, and Ben moved down there last year. I'll let you two take it from here.",
     },
     {
       situation: "Two guests actually already met once before",
@@ -253,13 +253,13 @@ export const TC154: CardData = {
       situation: "They immediately hit it off about a topic",
       move: "Exit lightly so they can enjoy the chat without you hovering.",
       phrase:
-        "I am going to grab a drink, so I will let you two compare notes on Tassie.",
+        "I'm going to grab a drink, so I'll let you two compare notes on Tassie.",
     },
     {
       situation: "A friend wants a work favour from one of your contacts",
       move: "Get a clear yes from the busy contact before making the intro.",
       phrase:
-        "Before I connect you, would you be open to a quick chat with Sam? He is looking at the same kind of career move.",
+        "Before I connect you, would you be open to a quick chat with Sam? He's looking at the same kind of career move.",
     },
   ],
   calibration: {
@@ -327,10 +327,10 @@ export const TC154: CardData = {
       'Mia: "So... how do you know everyone?"',
     ],
     with: [
-      'You: "Mia, this is Dan. Dan is the one who found that Vietnamese spot we were raving about."',
+      'You: "Mia, this is Dan. Dan\'s the one who found that Vietnamese spot we were raving about."',
       'Mia: "No way, the place with the crispy pancakes? We went last Friday."',
       'Dan: "Yes! Did you try the iced coffee?"',
-      'You: "I will leave you two to swap notes. Catch you in a minute."',
+      'You: "I\'ll leave you two to swap notes. Catch you in a minute."',
     ],
     note: "One concrete, everyday hook gives both people something fun to pick up immediately and lets you step away smoothly.",
   },
@@ -355,7 +355,7 @@ export const TC154: CardData = {
     headline: "Name, name, hook, then step back.",
     body: "A great intro gives two people a shared ball they actually want to pick up. Skip titles and grand claims. Give one true human detail and let them run with it.",
     example:
-      "Sam, meet Priya. Priya just got back from hiking in Tassie, and Sam is planning the same trip.",
+      "Sam, meet Priya. Priya just got back from hiking in Tassie, and Sam's planning the same trip.",
     dont: '"Sam, Priya. Priya, Sam." followed by silence.',
     do: "Give both names, one true shared detail, wait one beat, and step back once they engage.",
   },
@@ -391,20 +391,20 @@ export const TC154: CardData = {
       depth: "Light",
       useWhen: "Passing doorway or drinks-table intro at a casual gathering",
       phrase:
-        "Mia, this is Dan. Dan is the one who found that Vietnamese spot we were raving about.",
+        "Mia, this is Dan. Dan's the one who found that Vietnamese spot we were raving about.",
     },
     {
       depth: "Medium",
       useWhen: "Helping two friends or teammates actually spark a conversation",
       phrase:
-        "Sam, meet Priya. Priya just got back from hiking in Tassie, and Sam is planning the same trip.",
+        "Sam, meet Priya. Priya just got back from hiking in Tassie, and Sam's planning the same trip.",
     },
     {
       depth: "Deep",
       useWhen:
         "Digital or favour-based introduction where time and boundaries matter",
       phrase:
-        "Before I connect you, would you be open to a quick chat with Sam? He is looking at the same kind of career move.",
+        "Before I connect you, would you be open to a quick chat with Sam? He's looking at the same kind of career move.",
     },
   ],
   liveThreadClues: [
@@ -422,9 +422,9 @@ export const TC154: CardData = {
     },
     {
       mistake: "Over-hyping the resume",
-      soundsLike: '"You have to meet Priya, she is basically a superstar."',
+      soundsLike: '"You have to meet Priya, she\'s basically a superstar."',
       better:
-        '"Priya just got back from hiking in Tassie, and Sam is planning the same trip."',
+        '"Priya just got back from hiking in Tassie, and Sam\'s planning the same trip."',
     },
     {
       mistake: "Ambush email intro",
@@ -435,7 +435,7 @@ export const TC154: CardData = {
     {
       mistake: "Hovering too long",
       soundsLike: "Finishing the story for them after you introduced them.",
-      better: '"I will leave you two to swap notes. Catch you in a minute."',
+      better: '"I\'ll leave you two to swap notes. Catch you in a minute."',
     },
     {
       mistake: "Skipping an intro to hide a forgotten name",
@@ -447,8 +447,8 @@ export const TC154: CardData = {
   recoveryPhrases: [
     "Forgive me, my brain just blanked for half a second. Can you remind me of your name so I introduce you properly?",
     "Let me backtrack and actually introduce you properly. Sam, this is Jordan.",
-    "Sorry, I gave zero context there. Tom is the friend who rebuilt that old caravan.",
-    "No pressure to talk shop tonight if you are both off the clock, by the way.",
+    "Sorry, I gave zero context there. Tom's the friend who rebuilt that old caravan.",
+    "No pressure to talk shop tonight if you're both off the clock, by the way.",
     "Actually, you two might already know each other from last summer. Have you met before?",
     "No need to keep me on this email thread once you two sort a time.",
   ],
@@ -469,7 +469,7 @@ export const TC154: CardData = {
       sequence: "TC154 Warm introductions, then TC108 Graceful exit",
       example: [
         '"Mia, this is Dan. Dan found that Vietnamese spot we were raving about."',
-        '"I will leave you two to swap notes. Catch you in a minute."',
+        '"I\'ll leave you two to swap notes. Catch you in a minute."',
       ],
     },
     {

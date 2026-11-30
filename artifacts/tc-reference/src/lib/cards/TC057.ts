@@ -289,7 +289,7 @@ export const TC057: CardData = {
     {
       situation: "Online discussion",
       move: "Separate agreement on the problem from disagreement on the fix.",
-      phrase: "I think we're aligned on the problem and split on the fix.",
+      phrase: "I think we agree on the problem and are split on the fix.",
     },
     {
       situation: "Family logistics",

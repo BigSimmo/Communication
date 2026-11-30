@@ -238,13 +238,13 @@ export const TC070: CardData = {
       weak: '"That\'s normal." Too generic. It can sound like dismissal or a cue to stop feeling it.',
       better:
         '"A lot of people would feel that way." Warmer, but still broad and not anchored to their situation.',
-      best: '"Given how sudden the change was, it makes sense you feel thrown. That doesn\'t make the change okay. It just means your reaction has a reason." Specific, respectful, and careful not to normalise the problem.',
+      best: '"Given how sudden the change was, it makes sense you feel thrown. That doesn\'t make the change okay. It just means your reaction has a reason."',
     },
     {
       weak: '"It\'s just how projects go." Normalises the churn itself, so it excuses the process.',
       better:
         '"A lot of teams get frustrated by changes." Kinder, but generic and unanchored.',
-      best: '"Given the repeated scope changes, it makes sense trust took a hit. That doesn\'t make the churn acceptable. It means the reaction has a reason." Anchored, and it keeps the problem in view.',
+      best: '"Given the repeated scope changes, it makes sense trust took a hit. That doesn\'t make the churn acceptable. It means the reaction has a reason."',
     },
   ],
   scenarios: [

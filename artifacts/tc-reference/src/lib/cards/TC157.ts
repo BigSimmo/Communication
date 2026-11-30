@@ -95,12 +95,12 @@ export const TC157: CardData = {
       tag: "Casual and natural",
       tone: "Quick",
       phrases: [
-        "Honestly, Liam is the reason that dinner even came together. He sorted half the prep quietly.",
-        "You would like working with Priya. She keeps her head when things get noisy.",
+        "Honestly, Liam's the reason that dinner even came together. He sorted half the prep quietly.",
+        "You'd like working with Priya. She keeps her head when things get noisy.",
         "To be fair, Maya handled that tricky client call brilliantly yesterday.",
-        "Dan is really thorough on the detail. Worth asking him before you lock it in.",
+        "Dan's really thorough on the detail. Worth asking him before you lock it in.",
         "Chloe always remembers everyone's birthdays without making a song and dance about it.",
-        "Sam is quietly one of the easiest people to travel with.",
+        "Sam's quietly one of the easiest people to travel with.",
       ],
     },
     {
@@ -128,7 +128,7 @@ export const TC157: CardData = {
         "Leo has a great knack for keeping quiet people included in workshops.",
         "Rachel wrote the clearest summary I have read all month on that issue.",
         "If anyone knows the messy history cleanly without blaming people, it is Tessa.",
-        "Devon picked up the new system faster than anyone else I have seen join this year.",
+        "Devon picked up the new system faster than anyone else I've seen join this year.",
       ],
     },
     {
@@ -164,10 +164,10 @@ export const TC157: CardData = {
       tone: "Repair",
       phrases: [
         "That bit was frustrating, though to his credit he did flag the delay early.",
-        "Fair enough on the timing, and I will say she usually turns things round fast.",
-        "Maybe that email came out blunt, though in person she is always generous with her time.",
+        "Fair enough on the timing, and I'll say she usually turns things round fast.",
+        "Maybe that email came out blunt, though in person she's always generous with her time.",
         "That decision was messy, though Dan genuinely stayed late trying to fix the roster.",
-        "Let us be fair, Priya carried most of the boring admin nobody else wanted.",
+        "Let's be fair, Priya carried most of the boring admin nobody else wanted.",
       ],
     },
   ],
@@ -176,7 +176,7 @@ export const TC157: CardData = {
       condition: "Someone brings up a mutual friend or absent colleague",
       action: "Add one specific, true good detail in plain words.",
       phrase:
-        "You would like working with Priya. She keeps her head when things get noisy.",
+        "You'd like working with Priya. She keeps her head when things get noisy.",
     },
     {
       condition: "You heard someone praise the person sitting across from you",
@@ -197,7 +197,7 @@ export const TC157: CardData = {
       condition: "Someone asks who is trustworthy or good at a specific task",
       action: "Give one grounded concrete strength instead of vague hype.",
       phrase:
-        "Dan is really thorough on the detail. Worth asking him before you lock it in.",
+        "Dan's really thorough on the detail. Worth asking him before you lock it in.",
     },
     {
       condition:
@@ -212,12 +212,12 @@ export const TC157: CardData = {
     {
       weak: '"Priya is amazing, literally an angel, everyone loves her so much!"',
       better: '"Priya is really nice."',
-      best: '"You would like working with Priya. She keeps her head when things get noisy."',
+      best: '"You\'d like working with Priya. She keeps her head when things get noisy."',
     },
     {
       weak: "Letting an absent friend get unfairly trashed when you know they did the hard work.",
       better: '"Yeah, well, he is okay I guess."',
-      best: '"Let us be fair, Priya carried most of the boring admin nobody else wanted."',
+      best: '"Let\'s be fair, Priya carried most of the boring admin nobody else wanted."',
     },
     {
       weak: "Forgetting to pass along nice feedback someone shared about your friend.",
@@ -231,13 +231,13 @@ export const TC157: CardData = {
         "Grabbing lunch with a new colleague who has not met the whole team",
       move: "Give a real, useful preview of an absent teammate's strength.",
       phrase:
-        "You would like working with Priya. She keeps her head when things get noisy.",
+        "You'd like working with Priya. She keeps her head when things get noisy.",
     },
     {
       situation: "Dinner party guests praising the smooth evening",
       move: "Credit the absent or quiet helper specifically.",
       phrase:
-        "Honestly, Liam is the reason that dinner even came together. He sorted half the prep quietly.",
+        "Honestly, Liam's the reason that dinner even came together. He sorted half the prep quietly.",
     },
     {
       situation: "Catching up with a friend after an exhausting week at work",
@@ -249,7 +249,7 @@ export const TC157: CardData = {
       situation: "A teammate asks who should review a tricky plan",
       move: "Vouch clearly based on concrete habits you have seen.",
       phrase:
-        "Dan is really thorough on the detail. Worth asking him before you lock it in.",
+        "Dan's really thorough on the detail. Worth asking him before you lock it in.",
     },
     {
       situation: "Group chat starts piling onto someone over one late reply",
@@ -324,12 +324,12 @@ export const TC157: CardData = {
   ],
   example: {
     without: [
-      'Colleague: "I have not worked with Priya yet."',
-      'You: "Oh yeah, she is great, super nice." (Vague, forgettable.)',
+      'Colleague: "I haven\'t worked with Priya yet."',
+      'You: "Oh yeah, she\'s great, super nice." (Vague, forgettable.)',
     ],
     with: [
-      'Colleague: "I have not worked with Priya yet."',
-      'You: "You would like working with Priya. She keeps her head when things get noisy."',
+      'Colleague: "I haven\'t worked with Priya yet."',
+      'You: "You\'d like working with Priya. She keeps her head when things get noisy."',
       'Colleague: "Good to know, especially before Friday."',
     ],
     note: "One concrete, honest detail gives the listener confidence in both Priya and your fairness.",
@@ -356,8 +356,8 @@ export const TC157: CardData = {
     headline: "Say one specific true thing when they cannot hear you.",
     body: "Generic gushing sounds fake, while one concrete fact sounds fair. Say what someone actually did well in one plain sentence and let the conversation continue.",
     example:
-      "You would like working with Priya. She keeps her head when things get noisy.",
-    dont: '"She is literally the best human alive!"',
+      "You'd like working with Priya. She keeps her head when things get noisy.",
+    dont: '"She\'s literally the best human alive!"',
     do: "Name one specific habit or contribution plainly when their name comes up.",
   },
   method: [
@@ -392,7 +392,7 @@ export const TC157: CardData = {
       depth: "Light",
       useWhen: "Passing mention of an absent friend or colleague",
       phrase:
-        "You would like working with Priya. She keeps her head when things get noisy.",
+        "You'd like working with Priya. She keeps her head when things get noisy.",
     },
     {
       depth: "Medium",
@@ -425,7 +425,7 @@ export const TC157: CardData = {
       mistake: "Praise as a disguised dig",
       soundsLike: '"Unlike some people, Dan actually reads his emails."',
       better:
-        '"Dan is really thorough on the detail. Worth asking him before you lock it in."',
+        '"Dan\'s really thorough on the detail. Worth asking him before you lock it in."',
     },
     {
       mistake: "Sitting on good relayed feedback",
@@ -435,7 +435,7 @@ export const TC157: CardData = {
     },
     {
       mistake: "Forcing praise over a live mistake",
-      soundsLike: '"Never mind the missed deadline, he is a great guy!"',
+      soundsLike: '"Never mind the missed deadline, he\'s a great guy!"',
       better:
         '"That bit was frustrating, though to his credit he did flag the delay early."',
     },
@@ -448,10 +448,10 @@ export const TC157: CardData = {
   ],
   recoveryPhrases: [
     "To be fair, I sounded more critical than I meant there. She genuinely put huge care into the setup.",
-    "Let me not overstate it either, it is mostly that he keeps calm under pressure.",
+    "Let me not overstate it either, it's mostly that he keeps calm under pressure.",
     "Anyway, Tom specifically wanted me to pass on how helpful those notes were.",
     "Wait, I should also say Liam sorted half of that before any of us arrived.",
-    "I do not mean to compare anyone, I just meant Priya's checklist made life easier.",
+    "I don't mean to compare anyone, I just meant Priya's checklist made life easier.",
   ],
   bestRecoveryLine:
     "To be fair, I sounded more critical than I meant there. She genuinely put huge care into the setup.",
@@ -460,7 +460,7 @@ export const TC157: CardData = {
       label: "Behind-the-back praise, then warm intro",
       sequence: "TC157 Behind-the-back praise, then TC154 Warm introductions",
       example: [
-        '"You would like working with Priya. She keeps her head when things get noisy."',
+        '"You\'d like working with Priya. She keeps her head when things get noisy."',
         '"Priya, this is Marcus. I was just telling him about how you steadied that call."',
       ],
     },
@@ -487,7 +487,7 @@ export const TC157: CardData = {
       sequence:
         "TC157 Behind-the-back praise, then TC060 Generous interpretation",
       example: [
-        '"Maybe that email came out blunt, though in person she is always generous with her time."',
+        '"Maybe that email came out blunt, though in person she\'s always generous with her time."',
         '"She might have just sent it between two messy tasks."',
       ],
     },

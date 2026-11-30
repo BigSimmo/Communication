@@ -249,13 +249,13 @@ export const TC078: CardData = {
       weak: '"Anyway, you said you were angry before. Why?" Abrupt return, no bridge. Sounds like cross-examination.',
       better:
         '"Can I go back to what you said about being angry?" A soft marker, but still no reason or invitation.',
-      best: '"Can I go back to what you said about being angry? I don\'t want to overdo it, but it sounded important. What part is still live for you?" Marker, thread, reason, invitation, and an easy exit.',
+      best: '"Can I go back to what you said about being angry? I don\'t want to overdo it, but it sounded important. What part is still live for you?"',
     },
     {
       weak: '"You never answered my question about the risk." Returns as an accusation and makes them feel caught out.',
       better:
         '"Can we come back to the risk point?" Clean, but bare and reasonless.',
-      best: "\"Before we close, can I loop back to the risk you named? I didn't want it to vanish under the timeline. What's the cleanest next step?\" Acknowledges the present, returns with a reason, stays practical.",
+      best: "\"Before we close, can I loop back to the risk you named? I didn't want it to vanish under the timeline. What's the cleanest next step?\"",
     },
   ],
   scenarios: [

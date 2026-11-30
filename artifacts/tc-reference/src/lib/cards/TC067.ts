@@ -251,19 +251,19 @@ export const TC067: CardData = {
       weak: '"Can I pick your brain?" Vague, extractive and open-ended, so the person can\'t tell the size of the request.',
       better:
         '"Could I ask your advice on this client email?" Clearer, but still doesn\'t specify the kind of advice or the effort needed.',
-      best: '"Could I ask your advice on the opening line of this client email? You know this client well, and a quick instinct is enough." Specific scope, real relevance, low effort and an easy out.',
+      best: '"Could I ask your advice on the opening line of this client email? You know this client well, and a quick instinct is enough."',
     },
     {
       weak: '"What should I do?" Dumps ownership of the decision onto them.',
       better:
         '"What would you do in my situation?" More personal, but still broad.',
-      best: "\"What's one factor you'd weigh before deciding?\" Asks for judgement without outsourcing the decision.",
+      best: "\"What's one factor you'd weigh before deciding?\"",
     },
     {
       weak: '"You\'re a genius at this, so please tell me exactly how to handle it." Over-flattery plus a heavy burden.',
       better:
         '"You have good judgement here. What do you think?" Respectful, but still broad.',
-      best: '"You have a good read on this audience. What tone would you avoid in the first paragraph?" Specific, respectful and answerable.',
+      best: '"You have a good read on this audience. What tone would you avoid in the first paragraph?"',
     },
   ],
   scenarios: [
@@ -542,7 +542,7 @@ export const TC067: CardData = {
       mistake: "Debating the answer",
       soundsLike:
         '"Yeah, but that won\'t work because..." after every suggestion.',
-      better: '"I hadn\'t thought of that. Let me sit with it."',
+      better: '"I hadn\'t thought of that. Let me think it over."',
     },
     {
       mistake: "No uptake",
@@ -565,7 +565,7 @@ export const TC067: CardData = {
     "You don't need to solve it for me. I'm only asking for a pointer.",
     "I can see this is more than a quick question. I should narrow it or book proper time.",
     "I'm noticing I'm defending instead of listening. Let me take in what you said.",
-    "I asked for your view and I appreciate it. I'll sit with it before reacting.",
+    "I asked for your view and I appreciate it. I'll think it over before reacting.",
     "Completely fine. Thanks for considering it, and I won't keep pressing.",
   ],
   bestRecoveryLine:

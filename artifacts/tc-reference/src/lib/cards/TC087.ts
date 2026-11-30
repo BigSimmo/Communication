@@ -248,18 +248,18 @@ export const TC087: CardData = {
     {
       weak: '"Why did you do that?" Sounds like a challenge and invites defence.',
       better: '"What happened?" Open, but can sound abrupt or investigative.',
-      best: '"That sounds like it had a bit of a path behind it. What led up to it?" Marks the cue, lowers pressure, invites a sequence.',
+      best: '"That sounds like it had a bit of a path behind it. What led up to it?"',
     },
     {
       weak: '"Tell me the whole story." Makes the person perform and assumes access.',
       better:
         '"What\'s the backstory?" Conversational, but can still feel nosy.',
-      best: '"Only if you want to go into it, what\'s the backstory there?" Preserves choice and offers a clean exit.',
+      best: '"Only if you want to go into it, what\'s the backstory there?"',
     },
     {
       weak: '"When exactly did that happen?" Jumps to facts before narrative.',
       better: '"How did it start?" Invites the sequence.',
-      best: '"What was the first thing that shifted?" Narrows gently to the beginning without interrogating.',
+      best: '"What was the first thing that shifted?"',
     },
   ],
   scenarios: [

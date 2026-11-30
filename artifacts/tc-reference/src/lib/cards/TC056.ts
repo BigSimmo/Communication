@@ -139,7 +139,7 @@ export const TC056: CardData = {
       phrases: [
         "The training part seems to have more substance. Should we focus there?",
         "You gave more detail on the roster. Is that where the real issue is?",
-        "I'm hearing more energy around client support than the rollout date. Which should we prioritise?",
+        "You lit up more around client support than the rollout date. Which should we prioritise?",
         "Would it be useful to pause on the budget, or keep the agenda moving?",
         "The onboarding thread seems to have more signal than the timeline. Should we spend five minutes there?",
         "The rollout snag seems to be the more important thread. Should we cover that before budget?",
@@ -342,7 +342,7 @@ export const TC056: CardData = {
     {
       day: "Day 7",
       title: "Compare and choose",
-      task: 'In a conversation with two live threads, name both and hand over the choice ("I\'m hearing more around the venue than the menu. Which is more useful?") then follow their answer, not your preference.',
+      task: 'In a conversation with two live threads, name both and hand over the choice ("You lit up more around the venue than the menu. Which is more useful?") then follow their answer, not your preference.',
     },
   ],
   checklist: [

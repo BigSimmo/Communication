@@ -95,11 +95,11 @@ export const TC159: CardData = {
       tag: "Two lines next morning",
       tone: "Quick",
       phrases: [
-        "Great meeting you last night. Hope the early flight was not brutal. Here is that podcast I mentioned, no need to reply.",
+        "Great meeting you last night. Hope the early flight wasn't brutal. Here's that podcast I mentioned, no need to reply.",
         "Really good catching up yesterday. Loved hearing how the new place is coming together. Chat soon.",
         "Thanks for last night, it was great to finally meet. No reply needed, hope the weekend is restful.",
-        "Hey, nice running into you at the workshop. Here is the cafe name I could not remember: Little Sisto in Doubleview.",
-        "Still laughing about the dog story from yesterday. Let us grab a coffee properly next month.",
+        "Hey, nice running into you at the workshop. Here's the cafe name I couldn't remember: Little Sisto in Doubleview.",
+        "Still laughing about the dog story from yesterday. Let's grab a coffee properly next month.",
         "Lovely meeting you at Sam's dinner. Enjoy the rest of your week.",
       ],
     },
@@ -112,7 +112,7 @@ export const TC159: CardData = {
         "Was so good finally having a proper catch-up yesterday. Hope the kids survive Sunday sport in the rain.",
         "Still thinking about that sourdough tip you gave me, definitely trying it this weekend. Good seeing you!",
         "Thanks again for introducing me around last night. Made walking in solo so much easier.",
-        "Here is the link to that trail near Pemberton we talked about. Zero rush, just wanted to drop it while I remembered.",
+        "Here's the link to that trail near Pemberton we talked about. Zero rush, just wanted to drop it while I remembered.",
         "You made that whole table much more fun last night. Next coffee is on me.",
         "Good luck with the house inspection today. No need to text back, just sending good vibes.",
       ],
@@ -124,9 +124,9 @@ export const TC159: CardData = {
       tone: "Professional",
       phrases: [
         "Great chatting after the session yesterday. Thanks for sharing how your team handles intake, really helpful perspective.",
-        "As promised, here is the article we spoke about after the meeting. No reply needed, hope the Friday goes smoothly.",
+        "As promised, here's the article we spoke about after the meeting. No reply needed, hope the Friday goes smoothly.",
         "Really appreciated our coffee catch-up yesterday. Good luck with Monday's rollout.",
-        "Nice meeting you in person at last after months on video calls. Let us grab another lunch next quarter.",
+        "Nice meeting you in person at last after months on video calls. Let's grab another lunch next quarter.",
         "Dropped the checklist link here while it was fresh. Thanks again for the honest chat yesterday.",
       ],
     },
@@ -136,9 +136,9 @@ export const TC159: CardData = {
       tag: "Simple and thoughtful",
       tone: "Direct",
       phrases: [
-        "Here is that playlist from last night. Hope the drive back goes fast.",
+        "Here's that playlist from last night. Hope the drive back goes fast.",
         "Found the book author I blanked on yesterday: Tim Winton, Cloudstreet. Good chatting with you!",
-        "Here is the plumber's number I mentioned at dinner. Hope it saves you a headache.",
+        "Here's the plumber's number I mentioned at dinner. Hope it saves you a headache.",
         "Sending the photo from the walk as promised. Thanks for a great morning.",
         "Tracked down that dumpling spot name: Juicy Bao on William Street. Speak soon.",
       ],
@@ -149,9 +149,9 @@ export const TC159: CardData = {
       tag: "Zero guilt for busy people",
       tone: "Warm",
       phrases: [
-        "Just wanted to say I really enjoyed chatting last night. Whenever life calms down in May, let us grab a walk.",
+        "Just wanted to say I really enjoyed chatting last night. Whenever life calms down in May, let's grab a walk.",
         "No need to reply to this at all, just wanted to say how good it was seeing you yesterday.",
-        "Good luck with the big move this week. Ping me once the boxes are unpacked and I will bring coffee.",
+        "Good luck with the big move this week. Ping me once the boxes are unpacked and I'll bring coffee.",
         "Thank you for yesterday's lunch, I left feeling way lighter. Speak soon.",
         "Hope the Sunday recovery went well. Good meeting you properly.",
       ],
@@ -162,7 +162,7 @@ export const TC159: CardData = {
       tag: "Late is still fine, keep it light",
       tone: "Repair",
       phrases: [
-        "Meant to message this a few days ago! Here is that recipe from Saturday, hope the week has been kind.",
+        "Meant to message this a few days ago! Here's that recipe from Saturday, hope the week has been kind.",
         "A few days late with this, though really loved catching up at the barbecue.",
         "Realised I never sent that link I promised last week. Better late than never, no reply needed.",
         "Sorry, completely flat out since Thursday, just wanted to say thanks again for a great chat.",
@@ -175,7 +175,7 @@ export const TC159: CardData = {
         "You promised a podcast, cafe name, or link during yesterday's chat",
       action: "Send it within 24 hours with one warm line and no reply demand.",
       phrase:
-        "Hey, nice running into you at the workshop. Here is the cafe name I could not remember: Little Sisto in Doubleview.",
+        "Hey, nice running into you at the workshop. Here's the cafe name I couldn't remember: Little Sisto in Doubleview.",
     },
     {
       condition: "You had a lovely chat with someone new and exchanged numbers",
@@ -196,20 +196,20 @@ export const TC159: CardData = {
         "You want to invite a future catch-up without boxing their calendar in",
       action: "Keep the horizon gentle and broad.",
       phrase:
-        "Still laughing about the dog story from yesterday. Let us grab a coffee properly next month.",
+        "Still laughing about the dog story from yesterday. Let's grab a coffee properly next month.",
     },
     {
       condition: "A few days slipped past before you remembered to send it",
       action: "Acknowledge it in four light words with zero heavy apology.",
       phrase:
-        "Meant to message this a few days ago! Here is that recipe from Saturday, hope the week has been kind.",
+        "Meant to message this a few days ago! Here's that recipe from Saturday, hope the week has been kind.",
     },
   ],
   ladder: [
     {
       weak: "Never messaging, assuming they would reach out if they actually liked you.",
       better: '"Hey, nice meeting you yesterday."',
-      best: '"Great meeting you last night. Hope the early flight was not brutal. Here is that podcast I mentioned, no need to reply."',
+      best: "\"Great meeting you last night. Hope the early flight wasn't brutal. Here's that podcast I mentioned, no need to reply.\"",
     },
     {
       weak: '"Great to connect! Let us definitely find synergy soon!" (Zero memory of the chat.)',
@@ -219,7 +219,7 @@ export const TC159: CardData = {
     {
       weak: "Writing three long paragraphs analysing the conversation and asking for five coffee dates.",
       better: '"Want to get coffee Tuesday at 10?"',
-      best: '"Still laughing about the dog story from yesterday. Let us grab a coffee properly next month."',
+      best: '"Still laughing about the dog story from yesterday. Let\'s grab a coffee properly next month."',
     },
   ],
   scenarios: [
@@ -234,7 +234,7 @@ export const TC159: CardData = {
       situation: "Dropping the podcast or cafe name you promised yesterday",
       move: "Deliver the exact detail plus one light personal nod.",
       phrase:
-        "Hey, nice running into you at the workshop. Here is the cafe name I could not remember: Little Sisto in Doubleview.",
+        "Hey, nice running into you at the workshop. Here's the cafe name I couldn't remember: Little Sisto in Doubleview.",
     },
     {
       situation: "After a long-overdue catch-up with an old mate",
@@ -259,7 +259,7 @@ export const TC159: CardData = {
       situation: "Four days passed and you forgot to text that recipe",
       move: "Send it casually without turning lateness into a big confession.",
       phrase:
-        "Meant to message this a few days ago! Here is that recipe from Saturday, hope the week has been kind.",
+        "Meant to message this a few days ago! Here's that recipe from Saturday, hope the week has been kind.",
     },
   ],
   calibration: {
@@ -326,8 +326,8 @@ export const TC159: CardData = {
       "(Saturday morning: you wonder if messaging feels keen, so you say nothing. Six months pass.)",
     ],
     with: [
-      'Saturday 10am, You: "Great meeting you last night. Hope the early flight was not brutal. Here is that podcast I mentioned, no need to reply."',
-      'Saturday 2pm, Priya: "Thank you!! Already queued it for the cab home. Let us grab a coffee once I am back next week."',
+      "Saturday 10am, You: \"Great meeting you last night. Hope the early flight wasn't brutal. Here's that podcast I mentioned, no need to reply.\"",
+      "Saturday 2pm, Priya: \"Thank you!! Already queued it for the cab home. Let's grab a coffee once I'm back next week.\"",
     ],
     note: "Thirty seconds of warmth plus a 'no need to reply' gives the other person an effortless bridge back to you.",
   },
@@ -396,7 +396,7 @@ export const TC159: CardData = {
       useWhen:
         "Sending a promised recommendation or naming a real moment from yesterday",
       phrase:
-        "Hey, nice running into you at the workshop. Here is the cafe name I could not remember: Little Sisto in Doubleview.",
+        "Hey, nice running into you at the workshop. Here's the cafe name I couldn't remember: Little Sisto in Doubleview.",
     },
     {
       depth: "Deep",
@@ -424,30 +424,30 @@ export const TC159: CardData = {
       soundsLike:
         '"Loved meeting you! Anyway, want to jump on a 30-minute demo call?"',
       better:
-        '"Great meeting you last night. Hope the early flight was not brutal. Here is that podcast I mentioned, no need to reply."',
+        "\"Great meeting you last night. Hope the early flight wasn't brutal. Here's that podcast I mentioned, no need to reply.\"",
     },
     {
       mistake: "Writing an essay",
       soundsLike:
         "Four dense paragraphs recapping the evening and asking five questions.",
       better:
-        '"Still laughing about the dog story from yesterday. Let us grab a coffee properly next month."',
+        '"Still laughing about the dog story from yesterday. Let\'s grab a coffee properly next month."',
     },
     {
       mistake: "Waiting three weeks until it feels odd",
       soundsLike:
         "Drafting a text, hesitating, and eventually never sending anything.",
       better:
-        '"Meant to message this a few days ago! Here is that recipe from Saturday, hope the week has been kind."',
+        '"Meant to message this a few days ago! Here\'s that recipe from Saturday, hope the week has been kind."',
     },
     {
       mistake: "Pressuring for an instant calendar lock-in",
       soundsLike: '"When are you free? Monday? Wednesday? Friday?"',
-      better: '"Whenever life calms down in May, let us grab a walk."',
+      better: '"Whenever life calms down in May, let\'s grab a walk."',
     },
   ],
   recoveryPhrases: [
-    "Meant to message this a few days ago! Here is that recipe from Saturday, hope the week has been kind.",
+    "Meant to message this a few days ago! Here's that recipe from Saturday, hope the week has been kind.",
     "A few days late with this, though really loved catching up at the barbecue.",
     "Realised I never sent that link I promised last week. Better late than never, no reply needed.",
     "Sorry, completely flat out since Thursday, just wanted to say thanks again for a great chat.",
@@ -461,8 +461,8 @@ export const TC159: CardData = {
       sequence:
         "TC108 Graceful exit, then TC159 The effortless next-day follow-up",
       example: [
-        '"I am going to head off, though send me a wave tomorrow and I will flick you that podcast."',
-        '"Great meeting you last night. Here is that podcast I mentioned, no need to reply."',
+        "\"I'm going to head off, though send me a wave tomorrow and I'll flick you that podcast.\"",
+        '"Great meeting you last night. Here\'s that podcast I mentioned, no need to reply."',
       ],
     },
     {
@@ -480,7 +480,7 @@ export const TC159: CardData = {
         "TC156 Light inside-joke callbacks, then TC159 The effortless next-day follow-up",
       example: [
         '"Still laughing about the dog story from yesterday."',
-        '"Let us grab a coffee properly next month."',
+        '"Let\'s grab a coffee properly next month."',
       ],
     },
     {
@@ -488,7 +488,7 @@ export const TC159: CardData = {
       sequence:
         "TC158 Lively everyday openers, then TC159 The effortless next-day follow-up",
       example: [
-        '"Have you read or watched anything decent lately? I am out of ideas."',
+        '"Have you read or watched anything decent lately? I\'m out of ideas."',
         '"Found the book author I blanked on yesterday: Tim Winton, Cloudstreet. Good chatting with you!"',
       ],
     },

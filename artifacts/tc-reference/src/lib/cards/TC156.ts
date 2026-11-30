@@ -95,12 +95,12 @@ export const TC156: CardData = {
       tag: "Two-second warmth",
       tone: "Quick",
       phrases: [
-        "Careful, or we will be back on the sourdough debate.",
+        "Careful, or we'll be back on the sourdough debate.",
         "No promises it beats the airport coffee, though.",
         "Look at us, actually arriving on time for once.",
         "I still think about your rule on never trusting a quiet Tuesday.",
         "At least nobody brought an unlabelled salad this time.",
-        "Wait, do not tell me you parked in the mystery loading zone again.",
+        "Wait, don't tell me you parked in the mystery loading zone again.",
       ],
     },
     {
@@ -112,7 +112,7 @@ export const TC156: CardData = {
         "Every time I pass that bakery I think of your great croissant standoff.",
         "I saw a tiny greyhound in a puffer jacket today and immediately thought of you.",
         "Should we order properly, or are we doing the 'one dish each' lie again?",
-        "Notice I did not even try to give directions this time. Growth.",
+        "Notice I didn't even try to give directions this time. Growth.",
         "Honestly, after the flat-pack saga, this looks easy.",
         "You have officially earned a gold star for remembering the umbrella today.",
       ],
@@ -125,10 +125,10 @@ export const TC156: CardData = {
       phrases: [
         "Long story: Sam survived a three-hour flat-pack last week and now has strong feelings about Allen keys.",
         "Quick context for everyone else: Liam once brought a slow cooker on a camping trip.",
-        "I have to translate that look. Priya and I lost a whole afternoon to one faulty printer.",
-        "Fair warning for the table, Tom is banned from picking the shortcut after last summer.",
+        "I've to translate that look. Priya and I lost a whole afternoon to one faulty printer.",
+        "Fair warning for the table, Tom's banned from picking the shortcut after last summer.",
         "For context, Maya's version of a 'quick five-kilometre stroll' usually involves a mountain.",
-        "Let us just say Dan has history with self-assembly bookshelves.",
+        "Let's just say Dan has history with self-assembly bookshelves.",
       ],
     },
     {
@@ -164,10 +164,10 @@ export const TC156: CardData = {
       tone: "Repair",
       phrases: [
         "Wait, let me fill everyone else in so that actually makes sense.",
-        "Fair point, let me retire that joke while I am ahead.",
+        "Fair point, let me retire that joke while I'm ahead.",
         "Sorry, bad timing for a joke there. Tell me properly what happened.",
         "Okay, too niche, my fault. Moving right along.",
-        "I teased you about that earlier, though honestly you handled it better than I would have.",
+        "I teased you about that earlier, though honestly you handled it better than I'd have.",
       ],
     },
   ],
@@ -175,7 +175,7 @@ export const TC156: CardData = {
     {
       condition: "Something happens that echoes a funny moment from earlier",
       action: "Drop a short two-second nod and keep rolling.",
-      phrase: "Careful, or we will be back on the sourdough debate.",
+      phrase: "Careful, or we'll be back on the sourdough debate.",
     },
     {
       condition: "Newcomers or onlookers do not know the backstory",
@@ -197,7 +197,7 @@ export const TC156: CardData = {
     {
       condition: "You already used the same joke twice today",
       action: "Let it rest so it stays fresh next month.",
-      phrase: "Fair point, let me retire that joke while I am ahead.",
+      phrase: "Fair point, let me retire that joke while I'm ahead.",
     },
   ],
   ladder: [
@@ -242,7 +242,7 @@ export const TC156: CardData = {
     {
       situation: "Self-deprecating nod to your own earlier slip",
       move: "Aim the playful jab gently at yourself, never at someone sore.",
-      phrase: "Notice I did not even try to give directions this time. Growth.",
+      phrase: "Notice I didn't even try to give directions this time. Growth.",
     },
     {
       situation: "Realising a light joke missed the mood",
@@ -390,7 +390,7 @@ export const TC156: CardData = {
       useWhen:
         "Resetting warmly if a playful callback accidentally landed flat",
       phrase:
-        "I teased you about that earlier, though honestly you handled it better than I would have.",
+        "I teased you about that earlier, though honestly you handled it better than I'd have.",
     },
   ],
   liveThreadClues: [
@@ -437,8 +437,8 @@ export const TC156: CardData = {
     "Wait, let me fill everyone else in so that actually makes sense.",
     "Sorry, bad timing for a joke there. Tell me properly what happened.",
     "Okay, too niche, my fault. Moving right along.",
-    "Fair point, let me retire that joke while I am ahead.",
-    "I teased you about that earlier, though honestly you handled it better than I would have.",
+    "Fair point, let me retire that joke while I'm ahead.",
+    "I teased you about that earlier, though honestly you handled it better than I'd have.",
     "Didn't mean to make anyone feel out of the loop there. Long story short, we got lost on foot.",
   ],
   bestRecoveryLine:
@@ -468,7 +468,7 @@ export const TC156: CardData = {
         "TC156 Light inside-joke callbacks, then TC159 The effortless next-day follow-up",
       example: [
         '"Still laughing about the dog story from yesterday."',
-        '"Let us grab a coffee properly next month."',
+        '"Let\'s grab a coffee properly next month."',
       ],
     },
     {

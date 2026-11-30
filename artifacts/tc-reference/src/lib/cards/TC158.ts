@@ -97,8 +97,8 @@ export const TC158: CardData = {
       phrases: [
         "What has been the highlight of your week so far?",
         "How do you know the hosts, or did you just follow the food?",
-        "What is keeping you busy outside of work at the moment?",
-        "Have you read or watched anything decent lately? I am out of ideas.",
+        "What's keeping you busy outside of work at the moment?",
+        "Have you read or watched anything decent lately? I'm out of ideas.",
         "Long week, or actually a decent one?",
         "Any fun plans coming up this weekend, or pure couch time?",
       ],
@@ -112,7 +112,7 @@ export const TC158: CardData = {
         "What has been the best bit of your month so far?",
         "Are you local around here, or did you have to battle traffic to get in?",
         "Have you stumbled across any great cafes near here lately?",
-        "What is something small that made your week unexpectedly better?",
+        "What's something small that made your week unexpectedly better?",
         "If you had a totally free Saturday tomorrow, where would you head?",
         "What brought a smile to your face this week, work or otherwise?",
       ],
@@ -124,7 +124,7 @@ export const TC158: CardData = {
       tone: "Professional",
       phrases: [
         "Before we dive into the agenda, did anyone get up to anything fun on the weekend?",
-        "What is the most interesting thing sitting on your desk this week?",
+        "What's the most interesting thing sitting on your desk this week?",
         "How did that trip to Hobart go in the end?",
         "What are you looking forward to once Friday rolls around?",
         "Is this your quiet morning or straight into back-to-back calls?",
@@ -139,9 +139,9 @@ export const TC158: CardData = {
       phrases: [
         "Give me one high point from the week, big or tiny.",
         "Are you here for the people or mostly the cheese board?",
-        "What is everyone obsessed with at the moment that I completely missed?",
+        "What's everyone obsessed with at the moment that I completely missed?",
         "Did anything genuinely surprise you this week?",
-        "What is your current go-to coffee or tea order when you need a reset?",
+        "What's your current go-to coffee or tea order when you need a reset?",
       ],
     },
     {
@@ -151,9 +151,9 @@ export const TC158: CardData = {
       tone: "High-stakes",
       phrases: [
         "What made you decide to come along to tonight's session?",
-        "I am trying to skip the usual 'what do you do' loop. What have you enjoyed working on lately?",
+        "I'm trying to skip the usual 'what do you do' loop. What have you enjoyed working on lately?",
         "Have you met many people here yet, or are you scoping out the room like me?",
-        "What is the best thing you have heard from someone here tonight?",
+        "What's the best thing you have heard from someone here tonight?",
         "How did you first get into this area in the first place?",
       ],
     },
@@ -188,7 +188,7 @@ export const TC158: CardData = {
       condition:
         "You want to ask about their life without making it a job interview",
       action: "Ask about non-work energy or hobbies warmly.",
-      phrase: "What is keeping you busy outside of work at the moment?",
+      phrase: "What's keeping you busy outside of work at the moment?",
     },
     {
       condition:
@@ -196,7 +196,7 @@ export const TC158: CardData = {
       action:
         "Soften to an even simpler choice or share one small recommendation first.",
       phrase:
-        "Have you read or watched anything decent lately? I am out of ideas.",
+        "Have you read or watched anything decent lately? I'm out of ideas.",
     },
     {
       condition: "Your opener accidentally sounded a bit contrived",
@@ -209,7 +209,7 @@ export const TC158: CardData = {
     {
       weak: '"So... what do you do?"',
       better: '"How is work going?"',
-      best: '"What is keeping you busy outside of work at the moment?"',
+      best: '"What\'s keeping you busy outside of work at the moment?"',
     },
     {
       weak: '"Hey, busy week?"',
@@ -244,13 +244,13 @@ export const TC158: CardData = {
       situation: "At a mixer where everyone is reciting job titles",
       move: "Invite genuine enthusiasm instead of an elevator pitch.",
       phrase:
-        "I am trying to skip the usual 'what do you do' loop. What have you enjoyed working on lately?",
+        "I'm trying to skip the usual 'what do you do' loop. What have you enjoyed working on lately?",
     },
     {
       situation: "Running out of natural topics with a friendly neighbour",
       move: "Trade practical everyday discoveries.",
       phrase:
-        "Have you read or watched anything decent lately? I am out of ideas.",
+        "Have you read or watched anything decent lately? I'm out of ideas.",
     },
     {
       situation: "Friday afternoon catch-up with a tired friend",
@@ -390,14 +390,14 @@ export const TC158: CardData = {
       depth: "Medium",
       useWhen:
         "Party drinks, casual lunch, or breaking out of polite small talk",
-      phrase: "What is keeping you busy outside of work at the moment?",
+      phrase: "What's keeping you busy outside of work at the moment?",
     },
     {
       depth: "Deep",
       useWhen:
         "Unfamiliar networking or relaxed one-on-one where they have time",
       phrase:
-        "I am trying to skip the usual 'what do you do' loop. What have you enjoyed working on lately?",
+        "I'm trying to skip the usual 'what do you do' loop. What have you enjoyed working on lately?",
     },
   ],
   liveThreadClues: [
@@ -426,7 +426,7 @@ export const TC158: CardData = {
     },
     {
       mistake: "Asking too deep too fast",
-      soundsLike: '"What is your biggest fear right now?" at a drinks table.',
+      soundsLike: '"What\'s your biggest fear right now?" at a drinks table.',
       better: '"How do you know the hosts, or did you just follow the food?"',
     },
     {
@@ -459,8 +459,8 @@ export const TC158: CardData = {
       sequence:
         "TC158 Lively everyday openers, then TC159 The effortless next-day follow-up",
       example: [
-        '"Have you read or watched anything decent lately? I am out of ideas."',
-        '"Great meeting you last night. Here is that book title I mentioned, no need to reply."',
+        '"Have you read or watched anything decent lately? I\'m out of ideas."',
+        '"Great meeting you last night. Here\'s that book title I mentioned, no need to reply."',
       ],
     },
     {

@@ -277,7 +277,7 @@ export const TC098: CardData = {
     {
       weak: 'They say "You never listen." You: "That\'s not true. I listened yesterday."',
       better: '"It sounds like you felt unheard."',
-      best: '"It sounds like you felt unheard, and I want to take that seriously before defending myself. Can I reflect what I\'m hearing, then talk about the specific moments?"',
+      best: '"It sounds like you felt unheard, and I want to take that seriously before defending myself. Can I check I\'ve got your side first, then talk about the specific moments?"',
     },
   ],
   scenarios: [
