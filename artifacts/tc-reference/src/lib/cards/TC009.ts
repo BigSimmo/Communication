@@ -57,8 +57,9 @@ export const TC009: CardData = {
   id: "TC009",
   sources: [
     {
-      label: "Brooks and Yeomans 2025, Boomerasking (J Exp Psychol Gen)",
-      url: "https://www.hbs.edu/faculty/Pages/item.aspx?num=66867",
+      label:
+        "Brooks & Yeomans (2025), Boomerasking: Answering your own questions (J Exp Psychol Gen)",
+      url: "https://doi.org/10.1037/xge0001693",
     },
   ],
   whyItWorks:
@@ -255,12 +256,12 @@ export const TC009: CardData = {
       weak: '"Have you been to Japan? I went last year and..." (asks only to tell their own story)',
       better:
         '"Have you been to Japan?" (listens briefly, then pivots to their own trip)',
-      best: '"Have you been to Japan?" Then one follow-up about their answer before sharing anything.',
+      best: '"Have you been to Japan? What part stood out most?"',
     },
     {
       weak: '"How was your weekend? Mine was huge..."',
       better: '"How was your weekend?" (then listens)',
-      best: '"How was your weekend?" Then "What was the best bit?" before mentioning yours.',
+      best: '"How was your weekend? What was the best bit?"',
     },
   ],
   scenarios: [
@@ -476,6 +477,30 @@ export const TC009: CardData = {
     "You already know what you'll say before they answer.",
     "You feel the urge to talk building while they're still speaking.",
     "The question is really a doorway to a story you want to tell.",
+  ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "you just asked a broad question",
+      phrase: "What happened after that?",
+    },
+    {
+      depth: "Warm",
+      useWhen: "catching yourself about to pivot to your own story",
+      phrase:
+        "Before I make this about me, what was the best part of it for you?",
+    },
+    {
+      depth: "Bridge-and-return",
+      useWhen: "your own example genuinely adds something",
+      phrase:
+        "I'll give the two-sentence version, then I want to hear what happened next.",
+    },
+    {
+      depth: "Repair",
+      useWhen: "you already swung the spotlight back to yourself",
+      phrase: "I just turned that back to me. Sorry, go on.",
+    },
   ],
   commonMistakes: [
     {

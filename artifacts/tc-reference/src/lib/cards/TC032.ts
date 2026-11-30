@@ -55,6 +55,18 @@ export const TC032: CardData = {
     },
   ],
   id: "TC032",
+  sources: [
+    {
+      label:
+        "Stafford & Canary (1991), Maintenance strategies and relationship type (JSPR)",
+      url: "https://doi.org/10.1177/0265407591082004",
+    },
+    {
+      label:
+        "Sandstrom & Dunn (2014), Minimal social interactions lead to belonging (SPPS)",
+      url: "https://doi.org/10.1177/1948550613502990",
+    },
+  ],
   whyItWorks:
     "Name and detail memory is recalling one accurate thing about someone (their name, or a specific detail they shared earlier) and reusing it at the right moment so they feel recognised rather than processed. It is a specific, observable conversation move, not a general good memory. It works because being remembered is a quiet signal that someone mattered enough to be held in mind: it tells the other person you were actually listening, and that the relationship has continuity beyond this single exchange.",
   whatItIsNot: [
@@ -250,7 +262,7 @@ export const TC032: CardData = {
     },
     {
       situation: "Conflict or objection",
-      move: "Pair the remembered detail with validation or an autonomy release.",
+      move: "Pair the remembered detail with warmth or an easy out.",
       phrase:
         "I know this matters to you. You've said so before. It's still your call.",
     },

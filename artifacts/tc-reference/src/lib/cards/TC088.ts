@@ -55,8 +55,20 @@ export const TC088: CardData = {
     },
   ],
   id: "TC088",
+  sources: [
+    {
+      label:
+        "Lasky-Fink & Rogers (2022), Signals of value drive engagement (PLOS ONE)",
+      url: "https://doi.org/10.1371/journal.pone.0276072",
+    },
+    {
+      label:
+        "Shulman, Markowitz & Rogers (2024), Reading dies in complexity (Science Advances)",
+      url: "https://doi.org/10.1126/sciadv.adn2555",
+    },
+  ],
   whyItWorks:
-    "A one-screen message is a design discipline for email, chat, comments and light handovers. Instead of merely shortening, you build the message so the reader can see in a single view what this is, why it matters, what you need and how to answer: purpose, context, ask, reply path, then deadline or next step. It works by reducing cognitive load, because the reader no longer has to assemble your intention from a long preface or a buried ask. That matters most when they are busy, on mobile or deciding whether to open anything longer.",
+    "A one-screen message is a design discipline for email, texts, group chats and quick updates. Instead of merely shortening, you build the message so the reader can see in a single view what this is, why it matters, what you need and how to answer: purpose, context, ask, reply path, then deadline or next step. It works by reducing cognitive load, because the reader no longer has to assemble your intention from a long preface or a buried ask. Research by Lasky-Fink and Rogers (2022) and Shulman, Markowitz and Rogers (2024) shows that simpler, concise writing with early value signals lifts reading and response rates, especially when people are busy or reading on a phone.",
   whatItIsNot: [
     "It is not blunt minimalism: a one-screen message can still be warm, respectful and context-aware.",
     "It is not a licence to omit material the reader genuinely needs to make a safe or informed decision.",
@@ -67,8 +79,8 @@ export const TC088: CardData = {
   overview: {
     coreFormula: [
       "Purpose, context, ask, reply path, then deadline or next step.",
-      'Minimum viable move: "Quick ask: can you approve the revised copy? Only the headline changed. Reply approve or edit by Thursday noon. I\'ll handle the update."',
-      'Full field version: "Decision needed. We have two workable options. Choose A or B. A/B is enough. By 3 pm so I can brief the team."',
+      '"Quick ask: can you approve the revised copy? Only the headline changed. Reply approve or edit by Thursday noon. I\'ll handle the update."',
+      '"Need your call on Saturday. We have two spots left at the camping site. Reply yes or no by 3 pm so I can book."',
       "Field rule: if the reader can grasp the job of the message, why it matters, and how to respond without scrolling, you're close.",
     ],
     minimumViableMove:
@@ -78,11 +90,11 @@ export const TC088: CardData = {
     misuse:
       "Using concision to rush a decision, hide trade-offs, or make refusal harder. Or compressing sensitive content so tightly that it reads as cold.",
     bestFor: [
+      "Group chats, weekend plans, and quick check-ins with friends or family",
       "Email requests, Slack or Teams updates, and calendar follow-ups",
-      "Networking messages, introductions and reminders",
+      "Messaging tradespeople, schools, clubs, or committees",
       "Lightweight decisions and manager updates",
-      "Customer-service replies and team handoffs",
-      "Messages the recipient will read on a phone, between meetings, or inside a crowded thread",
+      "Messages the recipient will read on a phone, between errands, or inside a crowded thread",
       "Making a response easier, not hiding complexity",
     ],
   },
@@ -105,25 +117,25 @@ export const TC088: CardData = {
         "Quick question on timing: hold for your review, or move ahead with version B?",
         "Quick check: is the $8k-$10k range still right?",
         "Simple version: I can do Saturday at 10 or Sunday at 3.",
-        "Bottom line up top: we're on track. One approval needed.",
-        "One screen: what changed, what I need, and by when.",
-        "Short version first, detail below if it's useful.",
+        "Quick check: still good for Saturday dinner at 7? A thumbs up is enough.",
+        "Two slots for the plumber: Tuesday 9 am or Thursday 1 pm. Which suits?",
+        "Everything you need in one text: what changed, what I need, and by when.",
       ],
     },
     {
       id: "work-requests",
-      label: "Work requests & updates",
-      tag: "Professional / meeting / client",
+      label: "Everyday plans & updates",
+      tag: "Weekend plans, tradies, club, work",
       tone: "Professional",
       phrases: [
-        "Quick ask: can you confirm whether option A is acceptable? It keeps the launch date unchanged. A yes/no by 2 pm is enough.",
-        "Update in one screen: the vendor confirmed Friday delivery. No action needed from you unless the timing creates a problem.",
-        "Status: on track. Action needed: approve the supplier change by Friday 2 pm.",
+        "Quick ask: can you confirm whether option A works for you? It keeps our Friday departure unchanged. A yes or no by 2 pm is enough.",
+        "Update with no action needed: the mechanic confirmed the car will be ready Friday at four.",
+        "House update: roof quote is in and within budget. Need your yes or no on booking Tuesday by 5 pm.",
         "Can you confirm whether the draft can ship today? Reply yes, hold, or edit.",
-        "Bottom line: we're on track, but the budget change needs your call. Approve the extra $900, or reduce scope.",
-        "Following up on the proposal: is the budget range still right? I'll adjust from your reply.",
-        "Two workable options, one decision: choose A or B and I'll run with it.",
-        "Handover in one screen: here's the state, the open item, and who owns it next.",
+        "Good news on the house quote, though the deck extras add $900. Happy to pay the extra, or trim the extras?",
+        "Following up on the quote: is the $8k to $10k range still right? I'll adjust from your reply.",
+        "Two workable options for the trip: cabin A near the beach or cabin B near town. Reply A or B and I'll book.",
+        "Quick summary for Saturday's stall: tables arrive at eight, float is in the green tin, and Sam's locking up at two.",
       ],
     },
     {
@@ -164,8 +176,8 @@ export const TC088: CardData = {
       phrases: [
         "No pressure if this isn't the right week. A quick no is helpful too.",
         "No is a fine answer.",
-        "I made that too dense: the actual ask is this...",
-        "I compressed that too much. The missing context is...",
+        "I made that too dense. What I actually need is a yes or no on Saturday.",
+        "I cut too much context there. The catch is the hall closes at 8 pm.",
         "Let me separate the decision from the detail.",
         "I buried the ask. What I need is your approval on the revised copy.",
         "That came across abrupt. I was aiming for clarity, not pressure.",
@@ -227,49 +239,50 @@ export const TC088: CardData = {
       weak: '"Hi, I had a few thoughts after our call and wanted to run them by you. There are a number of moving parts..." The ask is buried and the reader has to infer the action.',
       better:
         '"I have one decision for you: keep the launch date, or reduce scope? Context below." The job is visible, but the reply path could be easier.',
-      best: '"Decision by 3 pm: A keep Friday launch with reduced scope, or B move to Tuesday with full scope. Reply A or B. I\'ll update the plan." The reader can act from one screen.',
+      best: '"Decision by 3 pm: A keep Friday launch with reduced scope, or B move to Tuesday with full scope. Reply A or B. I\'ll update the plan."',
     },
     {
       weak: '"Following up on the attached." The reader has no idea what response is wanted.',
       better:
         '"Following up on the attached proposal. Can you confirm the budget range is still right?" The ask is present but the effort is open-ended.',
-      best: '"Quick check: is the $8k-$10k range still right? A yes/no is enough. I\'ll adjust the proposal." One screen, one easy reply.',
+      best: '"Quick check: is the $8k-$10k range still right? A yes/no is enough. I\'ll adjust the proposal."',
     },
   ],
   scenarios: [
     {
-      situation: "Manager update",
-      move: "Lead with status and whether action is needed, then the deadline.",
+      situation: "Weekend trip with friends",
+      move: "Lead with the choice, two clear options, and when you need to book.",
       phrase:
-        "Status: on track. Action needed: approve the supplier change by Friday 2 pm.",
+        "Two cabin options for next weekend: A by the beach for $180 each, or B near town for $140. Reply A or B by Thursday 5 pm so I can book.",
     },
     {
-      situation: "Client email",
-      move: "Lead with the useful answer, keep context minimal, park fuller rationale below a divider.",
-      phrase: "Short answer: yes, we can hit Friday. Detail below if useful.",
+      situation: "Messaging a tradie or builder",
+      move: "Lead with the job, the timing constraint, and an easy reply.",
+      phrase:
+        "Quick check on the bathroom quote: can we still start Tuesday the 14th? A quick yes or new date is plenty.",
     },
     {
-      situation: "Networking follow-up",
+      situation: "Networking or catch-up follow-up",
       move: "Make the purpose and the no-pressure tone visible up front.",
       phrase:
-        "Good to meet you. Sending the article I mentioned. No reply needed.",
+        "Good to meet you yesterday. Sending the article I mentioned. No reply needed.",
     },
     {
-      situation: "Slack or Teams request",
+      situation: "Quick work or club chat",
       move: "Use a compact ask plus a ready-made reply option.",
-      phrase: "Can the draft ship today? Reply yes, hold, or edit.",
+      phrase: "Can the roster go out today? Reply yes, hold, or edit.",
     },
     {
-      situation: "Scheduling",
+      situation: "Scheduling coffee or dinner",
       move: "Offer two clear choices and an exit ramp.",
       phrase:
-        "Tuesday 10 or Thursday 2? If neither works, I can send notes instead.",
+        "Tuesday 10 or Thursday 2? If neither works, we can try next week instead.",
     },
     {
-      situation: "Escalation or delicate issue",
+      situation: "Delicate family or work message",
       move: "Separate the decision from the detail. Add warmth before you compress.",
       phrase:
-        "I know this is sensitive, so I'll keep the ask clear: pause, or proceed with known risk. My recommendation is pause.",
+        "I know this is a big call, so I'll keep the ask clear: pause the move until spring, or lock in the lease this week? Happy to talk it through tonight.",
     },
   ],
   calibration: {
@@ -277,8 +290,8 @@ export const TC088: CardData = {
       "The reader answers the intended question without asking for clarification.",
       "Replies come back faster, and people use the options you offered.",
       "They forward or action the message without asking you for a summary first.",
-      "Handoffs land: the next person acts without opening three links or re-reading the thread.",
-      "A busy recipient can say yes, no, pick an option, delegate, or ask an informed follow-up straight from the first screen.",
+      "Updates land: the next person acts without opening three links or re-reading the thread.",
+      "A busy recipient can say yes, no, pick an option, pass it on, or ask a clear follow-up straight from the first screen.",
       "The tone still feels considered, not clipped.",
     ],
     adjust: [
@@ -337,10 +350,10 @@ export const TC088: CardData = {
   ],
   example: {
     without: [
-      'Poor message: "Hey, I know things have been busy and I wanted to circle back on the design thing. I was thinking about what we talked about last week and there are some implications for timing. The team had a few views, and I\'m not sure if you saw the second doc..."',
+      'Poor message: "Hey, I know things have been busy and I wanted to check in on the roster thing. I was thinking about what we talked about last week and there are some knock-on effects for Saturday. A few people had views, and I\'m not sure if you saw the second note..."',
       "Why it fails: the recipient can't see the message job, the ask, or the reply path from the first screen.",
       "They have to read to the end and still guess what you need.",
-      "On a phone, between meetings, it gets marked unread and forgotten.",
+      "On a phone, between errands, it gets left unread and forgotten.",
     ],
     with: [
       'Better message: "Quick question on design timing: do you want us to hold for your review, or move ahead with version B? Context below."',
@@ -395,11 +408,11 @@ export const TC088: CardData = {
         },
         {
           label: "Inform",
-          text: "Update, no action needed: the vendor confirmed Friday delivery.",
+          text: "Update with no action needed: the mechanic confirmed Friday pick-up.",
         },
         {
           label: "Decide",
-          text: "Decision needed today: version B, or hold for review?",
+          text: "Decision needed today: cabin A, or cabin B?",
         },
       ],
     },
@@ -432,6 +445,38 @@ export const TC088: CardData = {
       step: "6",
       title: "Park the detail and read it as the recipient",
       body: 'Move supporting detail below a divider, into bullets, or into a link: "Detail below if useful." Then read the first screen once from their side and remove anything that doesn\'t help them understand or act.',
+    },
+  ],
+  liveThreadClues: [
+    "They reply with one line and a clear choice: the message landed.",
+    "They ask a clarifying question you thought you answered: move that detail to line one next time.",
+    "No reply after a day: check whether the ask or the reply path was buried.",
+    "Their reply sounds tense or curt: switch from compression to a quick phone call or warm opener.",
+    "You catch yourself typing 'hope you're well, sorry to bother you' before the actual point.",
+  ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "a casual, low-stakes check-in with a friend or colleague",
+      phrase: "Coffee Thursday 10 am at the corner cafe? Yes or no is plenty.",
+    },
+    {
+      depth: "Medium",
+      useWhen: "a practical decision with two clear options and a deadline",
+      phrase:
+        "Need your call on the builder quote by 3 pm tomorrow so we keep the slot. Option A keeps the deck, Option B trims $4k. Reply A or B.",
+    },
+    {
+      depth: "Full",
+      useWhen: "a work or committee decision with extra context below",
+      phrase:
+        "Decision needed today: move ahead with version B, or hold for your review? I recommend B so we hit Friday. Reply B or hold by 4 pm. Detail below if useful.",
+    },
+    {
+      depth: "Warmth-first",
+      useWhen: "declining a commitment or handling a sensitive topic briefly",
+      phrase:
+        "Keeping this brief so it's easy to read: I can't take the weekend shift this month. Happy to swap one mid-week evening instead. Let me know by Wednesday, or we can chat for five minutes.",
     },
   ],
   commonMistakes: [
@@ -480,9 +525,9 @@ export const TC088: CardData = {
     },
   ],
   recoveryPhrases: [
-    "I made that too dense. The short version is...",
+    "I made that too dense. What I actually need is a yes or no on Saturday.",
     "I buried the ask. What I need is your approval on the revised copy.",
-    "I compressed that too much. The missing context is...",
+    "I cut too much context there. The catch is the hall closes at 8 pm.",
     "Let me separate the decision from the detail.",
     "No pressure to decide from this message alone. The one-screen version is just the orientation.",
     "This may need more detail. I can send the full rationale or talk it through.",

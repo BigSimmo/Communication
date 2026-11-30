@@ -55,6 +55,13 @@ export const TC070: CardData = {
     },
   ],
   id: "TC070",
+  sources: [
+    {
+      label:
+        "Shenk & Fruzzetti (2011), Validating and invalidating responses (J Soc Clin Psychol)",
+      url: "https://doi.org/10.1521/jscp.2011.30.2.163",
+    },
+  ],
   whyItWorks:
     'Careful normalising makes a person\'s reaction feel understandable without making the problem smaller. You link their response to a specific context, pressure, history or need, then separate "understandable" from "acceptable". It works because people think and listen more clearly once they no longer have to defend the legitimacy of their own reaction: showing why a feeling makes sense removes unnecessary shame and isolation while leaving their autonomy, the accuracy of the situation, and the next step fully intact.',
   whatItIsNot: [
@@ -66,13 +73,13 @@ export const TC070: CardData = {
   ],
   overview: {
     coreFormula: [
-      "Long form: Given [specific context], it makes sense that [reaction] would show up. That doesn't mean [the problem] is okay. It means your response has a reason. What would help now?",
-      "Short form: context, reaction, dignity, distinction, then next step.",
-      'Pocket formula: "Given X, Y makes sense. That doesn\'t make X okay."',
-      "Safety line: use it to increase clarity, ease and respect, never to pressure, corner or talk someone out of a reasonable standard.",
+      "\"With the week you've had, no wonder you're knackered, though it doesn't make the roster fair. What would help right now?\"",
+      "Context, reaction, dignity, distinction, then next step.",
+      '"With zero warning like that, of course you were rattled. Doesn\'t make the call okay."',
+      "Use it to increase clarity, ease and respect, never to pressure, corner or talk someone out of a reasonable standard.",
     ],
     minimumViableMove:
-      "Given [specific context], it makes sense that [reaction] would show up.",
+      "Normalise a tough reaction in plain words without excusing what went wrong.",
     impact: "Medium",
     difficulty: "Medium",
     misuse:
@@ -128,12 +135,12 @@ export const TC070: CardData = {
       tag: "Team, meeting, leadership",
       tone: "Professional",
       phrases: [
-        "Given the unclear handoff, it makes sense the team felt exposed.",
-        "That concern is understandable in a process where expectations kept changing.",
-        "A strong reaction here is not automatically overreaction. The conditions created real pressure.",
-        "It makes sense that trust would be dented after repeated scope changes.",
-        "Given the repeated changes, it makes sense people are frustrated.",
-        "A strong reaction is understandable under that much ambiguity.",
+        "With how messy that changeover was, no wonder the team felt exposed.",
+        "That concern makes complete sense when expectations kept shifting.",
+        "A strong reaction here isn't overreacting. The conditions created real pressure.",
+        "No wonder trust took a hit after three scope changes in a week.",
+        "With the constant changes, it makes sense people are frustrated.",
+        "Anyone would be frustrated under that much ambiguity.",
       ],
     },
     {
@@ -231,13 +238,13 @@ export const TC070: CardData = {
       weak: '"That\'s normal." Too generic. It can sound like dismissal or a cue to stop feeling it.',
       better:
         '"A lot of people would feel that way." Warmer, but still broad and not anchored to their situation.',
-      best: '"Given how sudden the change was, it makes sense you feel thrown. That doesn\'t make the change okay. It just means your reaction has a reason." Specific, respectful, and careful not to normalise the problem.',
+      best: '"Given how sudden the change was, it makes sense you feel thrown. That doesn\'t make the change okay. It just means your reaction has a reason."',
     },
     {
       weak: '"It\'s just how projects go." Normalises the churn itself, so it excuses the process.',
       better:
         '"A lot of teams get frustrated by changes." Kinder, but generic and unanchored.',
-      best: '"Given the repeated scope changes, it makes sense trust took a hit. That doesn\'t make the churn acceptable. It means the reaction has a reason." Anchored, and it keeps the problem in view.',
+      best: '"Given the repeated scope changes, it makes sense trust took a hit. That doesn\'t make the churn acceptable. It means the reaction has a reason."',
     },
   ],
   scenarios: [
@@ -273,7 +280,7 @@ export const TC070: CardData = {
     },
     {
       situation: "Digital repair after an abrupt message.",
-      move: "Validate the misread, then clarify intent and repair the tone.",
+      move: "Acknowledge the misread, then clarify intent and repair the tone.",
       phrase:
         "I can see why that message felt abrupt. I don't mean to make that sound small.",
     },
@@ -309,7 +316,7 @@ export const TC070: CardData = {
     {
       day: "Day 3",
       title: "Build the three-line ladder",
-      task: 'For each situation write a weak, a better and a careful (best) normaliser using: "Given [context], [reaction] makes sense. That doesn\'t mean [problem] is okay."',
+      task: "For each situation write a weak, a better and a careful normaliser in plain words, e.g. \"With the week you've had, no wonder you're knackered. Doesn't mean the roster's fair though.\"",
     },
     {
       day: "Day 4",
@@ -439,6 +446,26 @@ export const TC070: CardData = {
       title: "Reconnect to the next step",
       body: "Once the shame drops, move on. Ask what would help, whether they want support, or what they want to do with the information.",
       examples: [{ label: "Next step", text: '"What would help right now?"' }],
+    },
+  ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "Someone downplays a small everyday frustration",
+      phrase: "With that timing, no wonder you were annoyed.",
+    },
+    {
+      depth: "Medium",
+      useWhen: "Someone feels embarrassed or worries they are overreacting",
+      phrase:
+        "With the week you've had, no wonder you're knackered, though it doesn't make the roster fair.",
+    },
+    {
+      depth: "Deep",
+      useWhen:
+        "Trust or harm is on the line and you must avoid sounding like you are excusing it",
+      phrase:
+        "Of course that stung after what happened last month. Saying your reaction makes sense doesn't mean the behaviour was okay.",
     },
   ],
   liveThreadClues: [

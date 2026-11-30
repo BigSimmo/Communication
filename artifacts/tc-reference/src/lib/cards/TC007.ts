@@ -55,6 +55,17 @@ export const TC007: CardData = {
     },
   ],
   id: "TC007",
+  sources: [
+    {
+      label:
+        "Vangelisti, Knapp & Daly (1990), Conversational narcissism (Communication Monographs)",
+      url: "https://doi.org/10.1080/03637759009376202",
+    },
+    {
+      label: "Derber, The Pursuit of Attention",
+      url: "https://www.goodreads.com/book/show/273223.The_Pursuit_of_Attention",
+    },
+  ],
   whyItWorks:
     "No one-upping discipline is the practice of resisting the impulse to top, match, correct, or redirect someone's story with your own bigger, worse, better, more dramatic, or more impressive version. It works because it changes who the moment belongs to: when you let their story land before adding yours, they feel respected rather than outshone, and people become more receptive to you once they sense you are not competing with them. Derber calls the topping story a shift response. It often hides behind a brief supportive comment before the turn back to yourself.",
   whatItIsNot: [
@@ -66,7 +77,7 @@ export const TC007: CardData = {
   overview: {
     coreFormula: [
       "Their moment, acknowledge, follow-up, optional brief bridge, then return",
-      '"That sounds [specific quality]. What was [the alive part]?"',
+      '"That sounds intense. What hit you hardest?"',
       '"I have a version of that too, but I want to stay with yours first. What happened next?"',
       '"That reminds me of something similar, but your part is the interesting bit here: what did you do after that?"',
     ],
@@ -200,7 +211,7 @@ export const TC007: CardData = {
       phrases: [
         "I just made that about me. Sorry, go back.",
         "That came out as a one-up. Not what I meant.",
-        "I jumped in too fast. What I should have asked is...",
+        "I jumped in too fast. What I should have asked is how you went with it.",
         "Let me rewind. Your point was the important one.",
         "I think I hijacked the thread. Continue from where you were.",
         "I answered with my story before I understood yours. My bad.",
@@ -276,7 +287,7 @@ export const TC007: CardData = {
     },
     {
       situation: "Conflict or objection",
-      move: "Add validation and reduce speed. Do not weaponise the technique.",
+      move: "Acknowledge their side and slow down. Do not weaponise the technique.",
       phrase: "I want to understand your version before I add mine.",
     },
     {
@@ -337,12 +348,12 @@ export const TC007: CardData = {
     {
       day: "Day 5",
       title: "Hardship practice",
-      task: "When someone shares something hard, validate and ask what made it hardest, resisting any urge to match it with your own difficulty.",
+      task: "When someone shares something hard, acknowledge the difficulty and ask what made it hardest, resisting any urge to match it with your own story.",
     },
     {
       day: "Day 6",
       title: "Group amplify",
-      task: "In a group, credit or amplify one person's point before you add your own: \"That point matters. I'd add...\".",
+      task: "In a group, credit or amplify one person's point before you add your own: \"That point matters, and I'd build on it like this.\"",
     },
     {
       day: "Day 7",
@@ -451,7 +462,10 @@ export const TC007: CardData = {
       title: "If you relate, bridge briefly",
       body: "A short bridge keeps you human without taking over. Keep it to one or two sentences, not a full retelling.",
       examples: [
-        { label: "Bridge", text: '"I\'ve had a smaller version of that..."' },
+        {
+          label: "Bridge",
+          text: '"I\'ve had a smaller version of that too, though tell me how yours ended."',
+        },
         {
           label: "Bridge",
           text: '"That resonates." Then straight back: "What did you do next?"',
@@ -477,6 +491,29 @@ export const TC007: CardData = {
     '"Same."',
     '"I did that as well..."',
     "Feeling the urge to top, match, or correct their story.",
+  ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "casual story or quick catch-up",
+      phrase: "What happened next?",
+    },
+    {
+      depth: "Warm",
+      useWhen: "they share a real win or setback",
+      phrase: "That's a proper win. What part took the most work?",
+    },
+    {
+      depth: "Named reciprocity",
+      useWhen: "after hearing them out first",
+      phrase:
+        "I've had a smaller version of that too, though yours sounds bigger. How did it end?",
+    },
+    {
+      depth: "Group amplify",
+      useWhen: "someone else's point risks getting talked over",
+      phrase: "Before I add my view, I think Priya's point deserves a second.",
+    },
   ],
   commonMistakes: [
     {
@@ -524,7 +561,7 @@ export const TC007: CardData = {
   recoveryPhrases: [
     "I just made that about me. Sorry, go back.",
     "That came out as a one-up. Not what I meant.",
-    "I jumped in too fast. What I should have asked is...",
+    "I jumped in too fast. What I should have asked is how that landed for you.",
     "Let me rewind. Your point was the important one.",
     "I think I hijacked the thread. Continue from where you were.",
     "I answered with my story before I understood yours. My bad.",

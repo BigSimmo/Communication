@@ -60,6 +60,11 @@ export const TC002: CardData = {
       label: "Derber, The Pursuit of Attention (shift vs support response)",
       url: "https://www.goodreads.com/book/show/273223.The_Pursuit_of_Attention",
     },
+    {
+      label:
+        "Vangelisti, Knapp & Daly (1990), Conversational narcissism (Communication Monographs)",
+      url: "https://doi.org/10.1080/03637759009376202",
+    },
   ],
   whyItWorks:
     "Support response over shift response is the habit of responding to the other person's experience before shifting to your own related story or idea. When a self-reference comes to mind, you first support their thread with acknowledgement, curiosity or appreciation, and only then decide whether your own point still adds anything. It works because people become receptive to you once they feel heard: a support response keeps their moment intact, while a shift response quietly tells them the floor was never really theirs. Sociologist Charles Derber named the two moves: a shift response turns the talk to you (me too), while a support response keeps it on them, usually with a curious question.",
@@ -71,7 +76,6 @@ export const TC002: CardData = {
   overview: {
     coreFormula: [
       "Notice the shift impulse, support their thread, invite one more detail, share only if it adds value, then return to them.",
-      "Short form: notice, respond, invite, calibrate, then release.",
       '"That sounds rough. What part went wrong?" then actually listen before you relate.',
       '"I\'ve been there too, but yours sounds like the bigger story. What happened?"',
       '"That\'s a big one. What was the best bit?" Support the win before you match it.',
@@ -121,7 +125,7 @@ export const TC002: CardData = {
     {
       id: "warm",
       label: "Warmth and acknowledgement",
-      tag: "Social / support / validation",
+      tag: "Social and warm support",
       tone: "Warm",
       phrases: [
         "That sounds intense. What was that like?",
@@ -232,19 +236,19 @@ export const TC002: CardData = {
       weak: "Same thing happened to me. (Shifts straight to yourself and can feel like a hijack.)",
       better:
         "That sounds familiar. What happened next? (Acknowledges the link but keeps their thread alive.)",
-      best: "I've got a related story, but yours sounds like the important bit. What was the turning point? (Names the reciprocity while protecting their moment.)",
+      best: "I've got a related story, but yours sounds like the important bit. What was the turning point?",
     },
     {
       weak: "Oh, I did that last year. (Turns their win into your anecdote.)",
       better:
         "That's a great result. How did you pull it off? (Celebrates before relating.)",
-      best: "That's brilliant. What was the best part for you? I've done something similar, but I want to hear yours first. (Support, invite, then reciprocity.)",
+      best: "That's brilliant. What was the best part for you? I've done something similar, but I want to hear yours first.",
     },
     {
       weak: "You think that's bad, let me tell you about my week. (Competes with their stress.)",
       better:
         "That sounds draining. What was the worst of it? (Stays on their thread.)",
-      best: "That sounds genuinely hard. Talk me through it. I won't turn it into my own saga. (Support with a light, honest reassurance.)",
+      best: "That sounds genuinely hard. Talk me through it. I won't turn it into my own saga.",
     },
   ],
   scenarios: [
@@ -394,7 +398,7 @@ export const TC002: CardData = {
     headline: "Support first, relate second, return the floor.",
     body: "The order is the whole technique. Almost anyone can produce a warm line and a good story. The skill is putting them in the right sequence so the other person's moment survives contact with yours.",
     example:
-      '"That sounds rough. What part went wrong?" ... then, later, "I\'ve had one like that too."',
+      '"That sounds rough. What part went wrong?" Then, later: "I\'ve had one like that too."',
     dont: 'Don\'t open with "the same thing happened to me". That is the shift response wearing a friendly voice.',
     do: "Do let one support line and one honest question land before you reach for anything of your own.",
   },
@@ -487,7 +491,8 @@ export const TC002: CardData = {
     {
       depth: "Full exchange",
       useWhen: "they ask, or clearly want your take",
-      phrase: '"Here\'s what worked for me..." then hand the floor back.',
+      phrase:
+        "Here's what worked for me last time, though how did yours turn out?",
     },
   ],
   commonMistakes: [
@@ -570,7 +575,7 @@ export const TC002: CardData = {
       sequence: "TC002, then TC030",
       example: [
         'Them: "It was fine, just weirdly tense."',
-        'You (echo): "Weirdly tense..."',
+        'You (echo): "Weirdly tense."',
         'You (question): "What made it tense?"',
       ],
     },

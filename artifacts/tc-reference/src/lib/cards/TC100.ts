@@ -55,6 +55,13 @@ export const TC100: CardData = {
     },
   ],
   id: "TC100",
+  sources: [
+    {
+      label:
+        "Pasupathi (2001), Social construction of the personal past (Psychol Bull)",
+      url: "https://doi.org/10.1037/0033-2909.127.5.651",
+    },
+  ],
   whyItWorks:
     'The what-did-you-make-of-it question invites the other person\'s interpretation, conclusion or takeaway from something they have already described. It sits between a fact question ("What happened?") and a feeling question ("How did you feel?"), giving them room to say what the event meant, what surprised them or what they are still unsure about. It moves the exchange from event-reporting to meaning-sharing while leaving them in charge of the meaning, and people feel respected when you ask for their judgement before supplying your own.',
   whatItIsNot: [
@@ -67,8 +74,8 @@ export const TC100: CardData = {
   overview: {
     coreFormula: [
       "Event cue, light acknowledgement, interpretation question, silence, then follow their read.",
-      "That was [brief neutral acknowledgement]. What did you make of it?",
-      "When [event] happened, what was your read on it?",
+      "That was a big turn. What did you make of it?",
+      "When the plan changed at the last minute, what was your read on it?",
       "No need to have a neat answer. What's your read so far?",
       "What's your interpretation of what happened there?",
     ],
@@ -213,11 +220,13 @@ export const TC100: CardData = {
       condition: "You already know their interpretation",
       action:
         "Skip to a summary check, meaning reflection, or next-step question instead.",
-      phrase: "So your read is... have I got that right?",
+      phrase:
+        "So your read is it was more about timing than trust. Have I got that right?",
     },
     {
       condition: "The moment is unsafe, distressed, or high-pressure",
-      action: "Support, validate, or ask what they need before any analysis.",
+      action:
+        "Support, acknowledge, or ask what they need before any analysis.",
       phrase: "What would help most right now?",
     },
     {
@@ -266,7 +275,7 @@ export const TC100: CardData = {
     },
     {
       situation: "A partner says a comment bothered them",
-      move: "They may need interpretation and care. Listen, validate impact, repair.",
+      move: "They may need interpretation and care. Listen, acknowledge impact, repair.",
       phrase: "When I said that, what did you make of it?",
     },
     {
@@ -360,7 +369,7 @@ export const TC100: CardData = {
     ],
     with: [
       'You: "That sounds like a mixed signal, positive on the output, cautious about the process. What did you make of it, or is it too early to tell?"',
-      'Colleague: "I think they liked the work but are worried no one owns the handoff."',
+      'Colleague: "I think they liked the work but are worried no one owns the next step."',
       'You: "So the concern is less about quality, more about accountability."',
       'Colleague: "That\'s my read too: a warning before it becomes a problem."',
       'You: "So it\'s not a rejection, more a prompt to clarify ownership before next time. Want help turning that into a next step?"',
@@ -427,7 +436,7 @@ export const TC100: CardData = {
     {
       step: "5",
       title: "Soften and release",
-      body: 'If it lands too heavy, too analytical, or too soon, soften and release straight away. "I didn\'t mean [pressure]. I meant [curiosity]. We can [return to the facts / change topic]."',
+      body: 'If it lands too heavy, too analytical, or too soon, soften and release straight away: "I didn\'t mean to put you on the spot. I was just curious. We can leave it there or go back to what happened."',
       examples: [
         {
           label: "Release",
@@ -438,7 +447,26 @@ export const TC100: CardData = {
     {
       step: "6",
       title: "Follow their answer",
-      body: 'Follow their answer with a summary check, reflection, support, or a permission-based next step. Practical sequence: anchor ("That sounds like an interesting moment"), ask ("What did you make of it?"), listen (do not fill the silence), reflect ("So your read is it was less about the deadline, more about trust"), then follow ("Do you want help thinking through what to do next, or mostly to unpack it?").',
+      body: 'Follow their answer with a summary check, reflection, support, or a permission-based next step. Practical sequence: anchor ("That sounds like an interesting moment"), ask ("What did you make of it?"), listen (do not fill the silence), reflect ("So your read is it was less about the deadline, more about trust"), then follow ("Do you want help thinking through what to do next, or mostly to talk it through?").',
+    },
+  ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "Casual story or passing update with an odd detail",
+      phrase: "What did you make of it?",
+    },
+    {
+      depth: "Medium",
+      useWhen: "Ambiguous meeting, mixed signal, or uncertain social cue",
+      phrase:
+        "That sounds like a mixed signal. What did you make of it, or is it too early to tell?",
+    },
+    {
+      depth: "Deep",
+      useWhen:
+        "Loaded moment or personal tension where meaning matters before action",
+      phrase: "No need for a neat answer. What's your read so far?",
     },
   ],
   liveThreadClues: [
@@ -466,7 +494,7 @@ export const TC100: CardData = {
       better: 'Same words, genuine curiosity: "What was your read?"',
     },
     {
-      mistake: "Making it too formal or clinical",
+      mistake: "Making it too formal or academic",
       soundsLike: '"What interpretive schema did you apply?"',
       better: '"What did you take from it?"',
     },
@@ -510,7 +538,7 @@ export const TC100: CardData = {
       example: [
         'TC003 Comment-before-question: "That sounds like a mixed signal."',
         'TC100: "What did you make of it?"',
-        'TC011 Summary check: "So your read is they back the idea but don\'t trust the handoff yet. Right?"',
+        'TC011 Summary check: "So your read is they back the idea but aren\'t sure who owns the next step yet. Right?"',
       ],
     },
     {

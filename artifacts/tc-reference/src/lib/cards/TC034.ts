@@ -55,24 +55,35 @@ export const TC034: CardData = {
     },
   ],
   id: "TC034",
+  sources: [
+    {
+      label: "Iyengar & Lepper (2000), When choice is demotivating (JPSP)",
+      url: "https://doi.org/10.1037/0022-3514.79.6.995",
+    },
+    {
+      label:
+        "Chernev, Böckenholt & Goodman (2015), Choice overload meta-analysis (J Consum Psychol)",
+      url: "https://doi.org/10.1016/j.jcps.2014.08.002",
+    },
+  ],
   whyItWorks:
     'A two-option question turns a broad or heavy question into two clear paths (with an escape hatch such as "or something else") so the other person can answer easily without feeling trapped in a false choice. It works because an open question can be paralysing when someone is tired, unsure or overwhelmed: naming two plausible directions lowers the effort of replying and gives their thinking something to push against, while the escape hatch protects their autonomy and keeps the move a genuine offer rather than a nudge.',
   whatItIsNot: [
-    "It is not a trick, a dominance move, or a way to push someone past their boundary.",
-    "It is not a rigid script: the two options are a starting offer, not the only answers allowed.",
+    "It is not a trick, a false dichotomy, or a way to push someone past their boundary.",
+    "It is not a rigid script: always leave an 'or neither' exit so the two options are a starting offer, not a trap.",
     "It is not a way to disguise your preferred answer as a free choice.",
     "It is a specific, observable conversation move, not a general personality trait.",
   ],
   overview: {
     coreFormula: [
       "Cue, small move, pause, observe, then follow or release.",
-      "Is it more X, or more Y, or something else?",
+      "Is Tuesday at ten or Thursday at two easier, or neither?",
       "Is it more timing or workload?",
       "Short version or the detailed one, or neither right now?",
       "Would email or a quick call be easier?",
     ],
     minimumViableMove:
-      'Offer two clear paths with a way out: "Is it more X, or more Y, or something else?"',
+      "Offer two clear options plus an easy out so they are not stuck with a blank page.",
     impact: "Medium",
     difficulty: "Easy-Medium",
     misuse:
@@ -101,7 +112,7 @@ export const TC034: CardData = {
       tag: "Quick two-option openers",
       tone: "Quick",
       phrases: [
-        "Is it more X, or more Y?",
+        "Is it more the timing, or the cost?",
         "Now problem or later problem?",
         "Short version or the long one?",
         "Big deal or small deal?",
@@ -134,13 +145,13 @@ export const TC034: CardData = {
       tag: "Professional options",
       tone: "Professional",
       phrases: [
-        "Is the blocker mainly clarity, or capacity?",
+        "Is the hold-up knowing what to do, or finding the hours this week?",
         "Do you want to decide today, or revisit tomorrow?",
         "Would email or a quick call be easier?",
         "Is this a scope question, or a timeline one?",
-        "Should we ship the smaller version now, or hold for the full one?",
+        "Should we launch the simpler version now, or hold for the full one?",
         "Is the concern the cost, or the risk, or something else?",
-        "Are we aligned on the what, and just sorting the when?",
+        "Are we agreed on the plan, and just sorting the timing?",
         "Is this a 'decide now' moment, or a 'gather more' one?",
       ],
     },
@@ -152,7 +163,7 @@ export const TC034: CardData = {
       phrases: [
         "Is it more timing or workload?",
         "Short version or detailed version?",
-        "Mainly clarity or capacity?",
+        "Mainly knowing what's needed, or finding the time?",
         "Is that a yes, a no, or a 'not yet'?",
         "Do you want the decision from me, or just my read on it?",
         "Is the problem the plan, or the people?",
@@ -223,13 +234,13 @@ export const TC034: CardData = {
   ladder: [
     {
       weak: 'Too broad, too fast: "Tell me everything."',
-      better: "Is it more X, or more Y?",
-      best: "Is it more X, or more Y, or something else? Then stop and watch the response.",
+      better: "Is it more the timing, or the cost?",
+      best: "Is it more the timing, the cost, or something else?",
     },
     {
       weak: "Tell me everything.",
       better: "Is it more timing or workload?",
-      best: "Is it more timing or workload? (only if that framing fits)",
+      best: "Is it more timing or workload, or something different?",
     },
     {
       weak: "That's wrong.",
@@ -424,11 +435,29 @@ export const TC034: CardData = {
     '"It could be a few things."',
     '"Honestly, I can\'t tell."',
   ],
+  depthDial: [
+    {
+      depth: "Quick",
+      useWhen: "everyday sorting with zero heaviness",
+      phrase: "Text or call, or leave it till tomorrow?",
+    },
+    {
+      depth: "Standard",
+      useWhen: "narrowing a stuck practical question with an exit",
+      phrase: "Is Tuesday at ten or Thursday at two easier, or neither?",
+    },
+    {
+      depth: "Gentle",
+      useWhen: "someone is overwhelmed or reluctant to pick",
+      phrase:
+        "Do you want me to just listen right now, or help think through next steps, or neither?",
+    },
+  ],
   commonMistakes: [
     {
       mistake: "Building a false choice",
       soundsLike: '"Do you want to do it my way, or the wrong way?"',
-      better: '"Is it more X, or more Y, or something else?"',
+      better: '"Is it more the timing, the workload, or something else?"',
     },
     {
       mistake: "Overusing the move",
@@ -453,12 +482,12 @@ export const TC034: CardData = {
     {
       mistake: "Dropping the escape hatch",
       soundsLike: '"So is it A or B?"',
-      better: '"Is it A, or B, or neither?"',
+      better: '"Is it Tuesday, Thursday, or neither?"',
     },
     {
       mistake: "Stacking the options too high",
       soundsLike: '"Is it A, B, C, D or E?"',
-      better: '"Roughly A or B?"',
+      better: '"Roughly Tuesday or Thursday?"',
     },
   ],
   recoveryPhrases: [

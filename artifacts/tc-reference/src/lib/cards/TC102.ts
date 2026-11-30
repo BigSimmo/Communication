@@ -77,8 +77,8 @@ export const TC102: CardData = {
       "Social plans you don't want to commit to.",
       "Family requests that clash with your own plans.",
       "Saying no to someone you want to stay close to.",
-      "Being asked to pick up an extra shift or cover a colleague when you're already stretched.",
-      "A patient, client or family member asks for something outside what you can offer.",
+      "Being asked to pick up an extra shift or weekend job when you're already stretched.",
+      "A friend, neighbour, or relative asks for something you can't offer.",
     ],
   },
   notFor: [
@@ -141,9 +141,9 @@ export const TC102: CardData = {
         "To hit the Friday deadline, I can't take this as well. Which should I drop?",
         "I want to give this proper attention, so I can start it Monday.",
         "I can't join that meeting, but I'll read the notes and reply by noon.",
-        "I'm at capacity. Can we look at priorities together?",
+        "My week is already full. Can we look at priorities together?",
         "I can't cover Saturday. I could do the Thursday late if that helps the roster.",
-        "I can't take another referral this week without dropping something. Which one should wait?",
+        "I can't take on another job this week without dropping something. Which one should wait?",
       ],
     },
     {
@@ -175,14 +175,14 @@ export const TC102: CardData = {
     },
     {
       id: "care-settings",
-      label: "Patients, clients and families",
-      tag: "Outside what you can offer",
+      label: "Services, clubs & favours",
+      tag: "When someone asks outside what you can offer",
       tone: "Professional",
       phrases: [
-        "I can't change the appointment time myself, but I can ask the front desk to look at other times with you.",
-        "I'm not able to give out my personal number. You can reach the team on the main line any time we're open.",
-        "I can't stay longer right now because someone else is waiting for me. I'll come back at three.",
-        "That's not something I'm able to do, but I'll find out who can and let you know today.",
+        "I can't change the booking myself, though I can ask the front desk to look at other times with you.",
+        "I'm not able to give out my personal number, though you can reach the club inbox any time.",
+        "I can't stay longer right now because I've promised to pick up the kids. I can drop by at three.",
+        "That's not something I'm able to take on, though I'll find out who can and let you know today.",
       ],
     },
     {
@@ -282,10 +282,10 @@ export const TC102: CardData = {
         '"I need my days off this week, so I can\'t do Saturday. I could do the Tuesday late if that helps."',
     },
     {
-      situation: "A family member asks you to stay longer than you can",
+      situation: "Someone asks you to stay longer than you can",
       move: "Decline kindly and give a time you'll be back.",
       phrase:
-        "\"I can't stay right now, because someone else is waiting for me. I'll be back to see you at three.\"",
+        "\"I can't stay right now, because I've promised to get home for dinner. I'll drop back tomorrow at three.\"",
     },
   ],
   calibration: {
@@ -544,7 +544,7 @@ export const TC102: CardData = {
       sequence: "Buy time instead of giving a reflex yes.",
       example: [
         '"Let me check and get back to you by three."',
-        "\"I've looked, and I can't take it on. I could help with the handover notes though.\"",
+        "\"I've looked, and I can't take it on. I could help set up the room beforehand though.\"",
       ],
     },
   ],

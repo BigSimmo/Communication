@@ -55,6 +55,17 @@ export const TC038: CardData = {
     },
   ],
   id: "TC038",
+  sources: [
+    {
+      label:
+        "Yeomans, Schweitzer & Brooks (2022), The Conversational Circumplex (Curr Opin Psychol)",
+      url: "https://doi.org/10.1016/j.copsyc.2021.10.001",
+    },
+    {
+      label: "Clark & Brennan (1991), Grounding in communication (APA)",
+      url: "https://doi.org/10.1037/10096-006",
+    },
+  ],
   whyItWorks:
     "Conversation threading is the practice of noticing a thread someone opened earlier (a topic, a feeling, or an unfinished point) and reopening it cleanly, without derailing the conversation you are currently in. It works because the other person feels genuinely heard, the exchange stays on the thread that actually matters, and nothing important gets quietly dropped.",
   whatItIsNot: [
@@ -71,7 +82,7 @@ export const TC038: CardData = {
       "There were two threads there: the workload and the uncertainty. Which one matters more?",
     ],
     minimumViableMove:
-      "Can I come back to something you said earlier about that part?",
+      "Pick up an open thread from earlier in the chat and ask if they want to explore it.",
     impact: "Low",
     difficulty: "Medium",
     misuse:
@@ -101,7 +112,7 @@ export const TC038: CardData = {
       tone: "Quick",
       phrases: [
         "Can we go back to something for a second?",
-        "One thing from earlier...",
+        "Can I jump back to one thing from earlier?",
         "Before we move on, can I pick up something?",
         "Quick loop-back to what you said.",
         "Can I come back to that bit?",
@@ -136,9 +147,9 @@ export const TC038: CardData = {
         "Earlier you mentioned the budget. Can we return to that?",
         "Before we close, I want to pick up the point on timing.",
         "Is the main thread the decision itself, or the way it was handled?",
-        "There were two threads there: scope and resourcing. Which matters most?",
+        "There were two threads there: the scope and how stretched the week is. Which matters most?",
         "We covered a lot. Can we go back to the risk you raised?",
-        "One item got skipped: the handover. Can we return to it?",
+        "One item got skipped: who is handling Friday. Can we return to it?",
         "Parking that for now. I'd like to reopen the earlier question.",
       ],
     },
@@ -249,7 +260,7 @@ export const TC038: CardData = {
     {
       situation: "Workplace or meeting",
       move: "Use concise, non-performative wording. Name the thread and avoid emotional overreach.",
-      phrase: "Before we close, can we return to the resourcing point?",
+      phrase: "Before we close, can we return to the staffing point?",
     },
     {
       situation: "Conflict or repair",
@@ -363,7 +374,7 @@ export const TC038: CardData = {
       "People open up more when they trust you will hold the thread rather than drop it. Continuity signals real attention, and it protects dignity because they can still accept, redirect, or decline without being cornered.",
     gains: [
       "Nothing important gets quietly dropped",
-      "Trust and a felt sense of being heard",
+      "Trust and feeling genuinely heard",
       "Less friction and less overtalking",
       "The conversation stays on the thread that matters",
       "The other person keeps their autonomy and dignity",
@@ -400,8 +411,11 @@ export const TC038: CardData = {
       title: "Name the thread as you return",
       body: "Signal that you are coming back to something specific, so it lands as continuity rather than a jump. Naming it tells them exactly where you are going and why.",
       examples: [
-        { label: "Vague", text: "So, anyway..." },
-        { label: "Named", text: "Earlier you mentioned the timing..." },
+        { label: "Vague", text: "So, anyway, about that." },
+        {
+          label: "Named",
+          text: "Earlier you mentioned the timing. Is that still the key bit?",
+        },
       ],
     },
     {
@@ -435,6 +449,31 @@ export const TC038: CardData = {
     "A topic raised once, then dropped as they moved on.",
     "A feeling mentioned in passing but never unpacked.",
     "The first point they made and never returned to.",
+  ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "returning to a casual mention from earlier",
+      phrase: "Can I come back to that thing about your trip?",
+    },
+    {
+      depth: "Warm",
+      useWhen: "picking up something that carried feeling",
+      phrase:
+        "You said something earlier that stayed with me. Can we come back to it?",
+    },
+    {
+      depth: "Choosing threads",
+      useWhen: "several topics came up at once",
+      phrase:
+        "There were two threads there: the workload and the uncertainty. Which one matters more?",
+    },
+    {
+      depth: "Release",
+      useWhen: "energy drops or they would rather skip it",
+      phrase:
+        "We don't have to stay with that. What would be more useful right now?",
+    },
   ],
   commonMistakes: [
     {
@@ -492,7 +531,7 @@ export const TC038: CardData = {
       example: [
         "They mention several things. You follow the live one in the moment (TC001).",
         "Later you reopen the thread that still matters (TC038).",
-        'You close by checking you have it right: "So the main issue is the handover?" (TC011).',
+        'You close by checking you have it right: "So the main issue is who picks it up next?" (TC011).',
       ],
     },
     {
@@ -520,32 +559,32 @@ export const TC038: CardData = {
     {
       id: "TC001",
       reason:
-        "Live thread follow-ups follow the immediate, current thread. Conversation threading reopens or organises threads across time.",
+        "Live thread follow-ups follow the most alive part right now. Conversation threading is your macro radar across the whole chat, picking which open branch to revisit.",
+    },
+    {
+      id: "TC065",
+      reason:
+        "Conversation bookmarking parks a side-point deliberately with a set return time. TC038 tracks multiple open threads and chooses which one to follow next.",
+    },
+    {
+      id: "TC062",
+      reason:
+        "Thread return is the soft mid-flow bridge back to a single earlier unparked thread. TC038 is the wider habit of tracking several branches at once.",
+    },
+    {
+      id: "TC071",
+      reason:
+        "Conversation re-entry after interruption rescues someone else after a cut-off or break. TC038 chooses among threads that drifted naturally.",
+    },
+    {
+      id: "TC078",
+      reason:
+        "Callback bridge makes a deliberate practical callback to an earlier detail when timing fits. TC038 decides which unfinished branch deserves space.",
     },
     {
       id: "TC041",
       reason:
-        "Topic energy tracking notices which thread has energy. Conversation threading chooses and reopens a thread deliberately.",
-    },
-    {
-      id: "TC030",
-      reason:
-        "Echo plus question deepens the current phrase. Conversation threading returns to a prior topic.",
-    },
-    {
-      id: "TC011",
-      reason:
-        "Summary check confirms understanding. Conversation threading manages which topic line to continue.",
-    },
-    {
-      id: "TC025",
-      reason:
-        "Exact word pickup reuses their precise word in the moment. Conversation threading returns to the topic that word belonged to.",
-    },
-    {
-      id: "TC040",
-      reason:
-        "Meaning reflection names what something meant. Conversation threading is how you get back to the thread worth reflecting on.",
+        "Topic energy tracking notices which topic has energy right now. TC038 uses that read across a whole conversation.",
     },
   ],
 };

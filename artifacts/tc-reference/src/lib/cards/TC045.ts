@@ -55,8 +55,19 @@ export const TC045: CardData = {
     },
   ],
   id: "TC045",
+  sources: [
+    {
+      label:
+        "Back et al. (2005), Approaching difficult communication tasks (CA Cancer J Clin)",
+      url: "https://doi.org/10.3322/canjclin.55.3.164",
+    },
+    {
+      label: "VitalTalk, Clinical communication resources",
+      url: "https://vitaltalk.org/resources/",
+    },
+  ],
   whyItWorks:
-    "Ask-tell-ask is a three-part information-sharing move: ask for the person's starting point, tell them the key information concisely, then ask what they make of it. It works because you learn what they already know before you speak, so your telling lands on the real gap rather than over their head or beneath them, and the closing ask turns a monologue into shared understanding instead of a broadcast. Ask-tell-ask is taught by VitalTalk, the clinician communication programme.",
+    "Ask-tell-ask is a three-part information-sharing move originally taught by the VitalTalk clinician communication programme (Back et al., 2005): ask for the person's starting point, tell them the key information concisely, then ask what they make of it. In everyday explanations, teaching a teammate, or helping a friend sort through a tricky issue, it works because you learn what they already know before you speak, so your telling lands on the real gap instead of over their head or beneath them.",
   whatItIsNot: [
     "It is not a script to recite mechanically: naming the framework out loud usually breaks it.",
     "It is not a way to avoid listening or to compress emotion into a template.",
@@ -65,22 +76,22 @@ export const TC045: CardData = {
   ],
   overview: {
     coreFormula: [
-      "Ask, tell, then ask",
-      'Ask: "What\'s your sense of this so far?"',
-      "Tell: the one point that matters, concisely.",
-      'Ask: "How does that land?"',
+      "Ask, tell, then ask.",
+      "What's your sense of this so far?",
+      "Give the one point that matters, concisely.",
+      "How does that land?",
     ],
     minimumViableMove:
-      "Ask one real question about where they are, tell one clear point, then ask what they make of it.",
+      "Ask where they are, tell one clear point, then ask what they make of it.",
     impact: "Medium",
     difficulty: "Easy-Medium",
     misuse:
       'It fails when the Tell swells into a lecture and the final Ask becomes cosmetic. You say "How does that land?" but have already stopped listening.',
     bestFor: [
-      "Teaching or explaining something new",
+      "Teaching a teammate or explaining how something works",
+      "Explaining a house, car, or quote issue cleanly",
+      "Helping a friend sort through options without lecturing",
       "Giving feedback",
-      "Clinical or medical explanations",
-      "Coaching conversations",
       "Sharing complex information without overwhelming",
       "Making a concise, memorable contribution in a meeting",
     ],
@@ -133,7 +144,7 @@ export const TC045: CardData = {
       phrases: [
         "Quick context check: what's already landed with everyone?",
         "Here's the one thing that matters, then I'll take questions.",
-        "The headline is X. The detail is only there if you want it.",
+        "The headline is the deadline moved to Friday. The detail is only there if you want it.",
         "I'll give you the short version. Say if you need more.",
         "Where's the group on this before I share the update?",
         "I've put the main point first so you can scan it.",
@@ -147,7 +158,7 @@ export const TC045: CardData = {
       tone: "Direct",
       phrases: [
         "Here's the key point, in one line.",
-        "The main thing is X. The rest is only support.",
+        "The main thing is the payment screen broke. The rest is only support.",
         "That's the core of it. How does that land?",
         "What do you make of that?",
         "Does that match what you were expecting?",
@@ -179,9 +190,9 @@ export const TC045: CardData = {
       phrases: [
         "Can I share what I'm seeing, and then hear your take?",
         "Before I give feedback, what's your own read on how it went?",
-        "Here's the one thing I'd change. How does that sit with you?",
+        "Here's the one thing I'd change. How does that sound to you?",
         "What have you been told so far?",
-        "I'll tell you the main point plainly, then we can sit with it.",
+        "I'll tell you the main point plainly, then give you a moment.",
         "What matters most to you to understand right now?",
         "Is this a good moment for the detail, or do you need a minute?",
       ],
@@ -208,7 +219,7 @@ export const TC045: CardData = {
     {
       condition: "The listener needs action",
       action: "End with one clean next step rather than an open reflection.",
-      phrase: "So the next step is X. Does that work?",
+      phrase: "So the next step is locking in Thursday. Does that work?",
     },
     {
       condition: "The listener already understands",
@@ -220,17 +231,17 @@ export const TC045: CardData = {
     {
       weak: "Using Ask-tell-ask as a visible script, naming each step and sounding rehearsed.",
       better: "Using Ask-tell-ask silently to organise a concise response.",
-      best: "Using it flexibly, then checking whether the listener is clearer, more heard, or better able to respond.",
+      best: "\"Where's everyone up to on the Friday event? Quick update: the caterer cancelled, so we'll need a backup by tomorrow. How does that affect your group?\"",
     },
     {
       weak: "Telling everything you know in case some of it turns out to be useful.",
       better: "Telling the one key point and stopping.",
-      best: "Telling the one point, then genuinely asking what they make of it.",
+      best: '"Before I weigh in, what have you tried so far? The main catch is our booking window closes Friday. What do you make of that?"',
     },
     {
       weak: 'Asking "Make sense?" as a full stop.',
       better: "Asking an open question at the end.",
-      best: "Asking, then letting their answer change your next sentence.",
+      best: '"How much background would help? Main takeaway: costs jumped ten percent. Which bit would you change first?"',
     },
   ],
   scenarios: [
@@ -262,13 +273,13 @@ export const TC045: CardData = {
       situation: "Explaining something technical",
       move: "Find their starting point so you don't over- or under-explain.",
       phrase:
-        "How much of this have you used before? The bit that trips people up is X. Want to try it?",
+        "How much of this have you used before? The bit that trips people up is the export filter. Want to try it?",
     },
     {
-      situation: "Clinical or high-stakes information",
-      move: "Ask what they already understand, tell the main point plainly, ask what it raises, with extra care.",
+      situation: "Helping a friend or family member weigh a tricky choice",
+      move: "Ask what they already know, give the main point plainly, ask what questions it raises.",
       phrase:
-        "What have you been told so far? The main thing is X. What questions does that bring up?",
+        "What have you been told so far? The main catch is the upfront fee. What questions does that bring up?",
     },
   ],
   calibration: {
@@ -413,10 +424,13 @@ export const TC045: CardData = {
     {
       step: "3",
       title: "Tell: one point, concisely",
-      body: "Say the single thing that matters most, in plain language. The main point is X. The rest is only support. Resist the urge to tell everything you know: length buries the signal.",
+      body: "Say the single thing that matters most, in plain language. Keep everything else in reserve. Resist the urge to tell everything you know: length buries the signal.",
       examples: [
         { label: "Weak", text: "a two-minute monologue covering every detail" },
-        { label: "Better", text: '"The one thing that trips people up is X."' },
+        {
+          label: "Better",
+          text: '"The one thing that trips people up is the export filter."',
+        },
       ],
     },
     {
@@ -441,30 +455,30 @@ export const TC045: CardData = {
     },
   ],
   liveThreadClues: [
-    "Let me explain...",
-    "So basically...",
-    "The thing you need to know is...",
-    "Can I give you some feedback?",
-    "Here's what I'd do...",
-    "What the report actually says is...",
+    '"Let me explain."',
+    '"So basically here is what happened."',
+    '"The thing you need to know is."',
+    '"Can I give you some feedback?"',
+    "\"Here's what I'd do.\"",
+    '"What the report actually says is."',
   ],
   depthDial: [
     {
       depth: "One-line",
       useWhen: "quick check, low stakes",
-      phrase: '"Quick sense-check: does this land?"',
+      phrase: "Quick sense-check: does this land?",
     },
     {
       depth: "Standard",
       useWhen: "most explanations and feedback",
       phrase:
-        "\"What's your read so far? ... Here's the key point. ... How does that sit?\"",
+        "What's your read so far? Here's the key point: the deadline moved. How does that sit?",
     },
     {
       depth: "Full",
       useWhen: "complex or sensitive material",
       phrase:
-        '"Before I dive in, where are you with this? ... Here\'s what matters most. ... What questions does that raise?"',
+        "Before I dive in, where are you with this? Here's what matters most, and what questions does that raise?",
     },
   ],
   commonMistakes: [
@@ -482,7 +496,7 @@ export const TC045: CardData = {
     {
       mistake: "Letting the Tell become a lecture",
       soundsLike: "A two-minute monologue with no pause",
-      better: '"The main point is X: the rest is only support."',
+      better: '"The main point is the timing: the rest is only support."',
     },
     {
       mistake: "Making the final Ask cosmetic",
@@ -520,7 +534,7 @@ export const TC045: CardData = {
         '"So before I explain, what\'s your read?"',
         '"Here\'s the key point."',
         '"How does that land?"',
-        "\"Just so we're aligned, what's your takeaway?\"",
+        "\"Just so we're on the same page, what's your takeaway?\"",
       ],
     },
     {
@@ -555,6 +569,16 @@ export const TC045: CardData = {
     },
   ],
   relatedTechniques: [
+    {
+      id: "TC134",
+      reason:
+        "Discover their criteria first finds out what matters to them before you pitch; Ask-tell-ask checks what they know before you explain.",
+    },
+    {
+      id: "TC148",
+      reason:
+        "Plain-English translation keeps the 'tell' step free of insider fog so your single point actually lands.",
+    },
     {
       id: "TC046",
       reason:

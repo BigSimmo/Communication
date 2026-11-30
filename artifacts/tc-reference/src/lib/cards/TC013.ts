@@ -55,8 +55,19 @@ export const TC013: CardData = {
     },
   ],
   id: "TC013",
+  sources: [
+    {
+      label: "Flynn & Lake (2008), If you need help, just ask (JPSP)",
+      url: "https://doi.org/10.1037/0022-3514.95.1.128",
+    },
+    {
+      label:
+        "Brown & Levinson (1987), Politeness: Some Universals in Language Usage (Cambridge UP)",
+      url: "https://doi.org/10.1017/CBO9780511813085",
+    },
+  ],
   whyItWorks:
-    "A clean request asks directly for the specific action you want, with just enough context and no hidden pressure. It works because it removes the load the other person would otherwise carry: the guessing about what you need, by when, and how much it matters. When the ask is clear, people can say yes, no, or offer a workable alternative without friction, and you come across as organised, respectful and easy to help.",
+    "A clean request asks directly for the specific action you want, with realistic timing and no hidden pressure. In Flynn and Lake's (2008) experiments, people consistently underestimated how willing others were to help when asked directly. It works because it removes the guesswork the other person would otherwise carry: what you need, by when, and how to say yes or no cleanly without friction.",
   whatItIsNot: [
     "It is not bluntness, pressure, passive-aggression, or overexplaining.",
     'It is not "Can you help?" with the real ask hidden underneath.',
@@ -66,13 +77,13 @@ export const TC013: CardData = {
   ],
   overview: {
     coreFormula: [
-      "I'm finalising the plan by Friday. Could you review the one-page version by Thursday afternoon? Even a yes/no on option B would help.",
+      "I'm finalising the plan by Friday. Could you review the one-page version by Thursday afternoon? Even a yes or no on the second option would help.",
       "Could you send me the exact address before 5 pm so I can book the transport?",
       "No pressure if your week is packed, but would you be open to a 10-minute call next Tuesday or Wednesday?",
-      "The decision I need is A or B. Could you send your preference by midday so I can finalise it?",
+      "Could you send through which option you prefer by midday so I can lock it in?",
     ],
     minimumViableMove:
-      'Ask for the exact action and timeframe: "Could you do X by Y?"',
+      "Ask for one clear action and realistic timing, with an easy way to confirm.",
     impact: "High",
     difficulty: "Easy-Medium",
     misuse:
@@ -103,11 +114,11 @@ export const TC013: CardData = {
       tag: "Default / specific",
       tone: "Direct",
       phrases: [
-        "Could you do X by Y?",
-        "The specific thing I need is...",
+        "Could you send the quotes by four on Thursday?",
         "What would be realistic from your side?",
         "Could you send the final version, not the draft?",
         "Could you review page 2 by Thursday and tell me whether the recommendation is clear?",
+        "Could you confirm the Tuesday slot by midday tomorrow?",
       ],
     },
     {
@@ -117,9 +128,8 @@ export const TC013: CardData = {
       tone: "Professional",
       phrases: [
         "Could you review the one-page summary by Thursday?",
-        "The decision I need from you is A or B.",
-        "Could you confirm the owner and deadline?",
-        "Could you send the final version by close of business?",
+        "Could you pick between Thursday morning and Friday afternoon?",
+        "Could you send the final version by four today?",
         "Could you give me one-line approval or one-line objection?",
         "By 3 pm Friday, so I can finalise it before the meeting.",
       ],
@@ -130,9 +140,9 @@ export const TC013: CardData = {
       tag: "Messages & email",
       tone: "Quick",
       phrases: [
-        "Quick ask: could you reply yes/no by Friday?",
-        "If easier, just pick 1, 2, or 3.",
-        "Could you send the file name and deadline in one message?",
+        "Quick ask: could you reply yes or no by Friday?",
+        "If easier, just pick option 1, 2, or 3.",
+        "Could you send the file name and your preferred date in one message?",
         "One sentence is enough.",
         "No need for detail, just whether this direction is okay.",
       ],
@@ -143,10 +153,10 @@ export const TC013: CardData = {
       tag: "Time-pressured asks",
       tone: "High-stakes",
       phrases: [
-        "To make this easy to respond to, the ask is...",
+        "To make this easy to answer, could you confirm whether Friday works?",
         "One line of direction would be enough.",
         "Would it be useful if I sent a concise version for review?",
-        "The only decision I need from you is...",
+        "The only decision I need from you is whether to go ahead on Thursday.",
         "If this isn't your call, who's the right person?",
       ],
     },
@@ -159,7 +169,7 @@ export const TC013: CardData = {
         "Only if it's easy.",
         "No issue if not.",
         "If now isn't a good time, I can ask someone else.",
-        "Would you be up for...?",
+        "Would you be up for grabbing coffee on Thursday morning?",
         "Completely fine if the answer is no.",
         "Could you send me that link later? No rush.",
       ],
@@ -170,11 +180,11 @@ export const TC013: CardData = {
       tag: "Ownership & done",
       tone: "Professional",
       phrases: [
-        "The outcome I need is...",
-        "The first step is...",
+        "The outcome I need by Friday is a one-page summary ready to send.",
+        "The first step is locking in the Thursday booking.",
         "Please send me a two-line update by Friday.",
         "What support do you need to get this done?",
-        "Let's define done: X, Y and Z.",
+        "Let's agree what done looks like: clean slides, checked numbers, and sent by three.",
         "Could you give me one line: approve, reject, or main concern?",
       ],
     },
@@ -188,7 +198,7 @@ export const TC013: CardData = {
         "Could you handle the booking and I'll do the transport?",
         "What would be a fair split from your side?",
         "Can we agree who's doing what by when?",
-        "Would you rather do X or Y?",
+        "Would you rather handle the groceries or pick up the kids?",
       ],
     },
     {
@@ -197,7 +207,7 @@ export const TC013: CardData = {
       tag: "Recover a clumsy ask",
       tone: "Repair",
       phrases: [
-        "I made that too vague. The actual ask is...",
+        "I made that too vague. Could you check the invoice before three today?",
         "Let me make this easier to answer.",
         "That sounded more demanding than intended.",
         "I buried the ask in too much context.",
@@ -227,7 +237,7 @@ export const TC013: CardData = {
     {
       condition: "If they delay",
       action: "Reduce the friction or clarify the real priority.",
-      phrase: "If it helps, a one-line yes/no is all I need today.",
+      phrase: "If it helps, a one-line yes or no is all I need today.",
     },
     {
       condition: "If they seem pressured",
@@ -238,7 +248,7 @@ export const TC013: CardData = {
       condition: "If they counteroffer",
       action: "Clarify the new action and close the loop.",
       phrase:
-        "That works, so you'll do X by Monday instead. Shall I confirm that?",
+        "That works, so you'll send the draft by Monday instead. Shall I lock that in?",
     },
   ],
   ladder: [
@@ -277,7 +287,7 @@ export const TC013: CardData = {
     {
       situation: "High-status person",
       move: "Respect their time. Narrow it to a single decision.",
-      phrase: "The only decision I need is A or B.",
+      phrase: "Could you pick between Thursday morning and Friday afternoon?",
     },
     {
       situation: "Guarded or resistant person",
@@ -287,7 +297,7 @@ export const TC013: CardData = {
     {
       situation: "Digital / text",
       move: 'Open with "Quick ask", give a deadline and an easy reply option.',
-      phrase: "Quick ask: could you reply yes/no by Friday?",
+      phrase: "Quick ask: could you reply yes or no by Friday?",
     },
     {
       situation: "Conflict",
@@ -456,12 +466,31 @@ export const TC013: CardData = {
     },
   ],
   liveThreadClues: [
-    "Can you help?",
-    "When you get a chance...",
-    "Any thoughts?",
-    "Sometime this week...",
-    "I need this urgently...",
-    "No worries if not, but...",
+    '"Can you help?"',
+    '"When you get a chance."',
+    '"Any thoughts?"',
+    '"Sometime this week works."',
+    '"I need this urgently."',
+    '"No worries if not, though I really need it."',
+  ],
+  depthDial: [
+    {
+      depth: "Quick",
+      useWhen: "simple everyday ask by text or in passing",
+      phrase: "Quick ask: could you reply yes or no on Friday by noon?",
+    },
+    {
+      depth: "Standard",
+      useWhen: "clear task with realistic timing and brief context",
+      phrase:
+        "Could you send the final version by four today so I can lock in the booking?",
+    },
+    {
+      depth: "Collaborative",
+      useWhen: "negotiating shared load or realistic timing",
+      phrase:
+        "Can we agree who's doing what by when, or what would be realistic from your side?",
+    },
   ],
   commonMistakes: [
     {
@@ -487,8 +516,8 @@ export const TC013: CardData = {
     },
     {
       mistake: "No easy response path",
-      soundsLike: "A long request with no clear yes/no or next step.",
-      better: '"A yes/no is enough," or "just pick A, B or C."',
+      soundsLike: "A long request with no clear yes or no or next step.",
+      better: '"A yes or no is enough," or "just pick option 1, 2 or 3."',
     },
     {
       mistake: "Pressure disguised as politeness",
@@ -497,17 +526,17 @@ export const TC013: CardData = {
     },
   ],
   recoveryPhrases: [
-    "I realise I buried the ask: the specific thing is...",
+    "I realise I buried the ask. Could you send the updated numbers by three today?",
     "That was too vague. Let me simplify.",
     "No pressure if that timeline doesn't work.",
     "What part of that is unclear or unrealistic?",
-    "I think I made this sound bigger than it is. The only thing I need is...",
+    "I think I made this sound bigger than it is. The only thing I need is the Tuesday quote.",
     "Let me separate the context from the ask.",
     "I may have framed that badly. Let me step back.",
-    "Sorry, that was a lot. Short version: could you do X by Friday?",
+    "Sorry, that was a lot. Could you send the file by Friday?",
   ],
   bestRecoveryLine:
-    "I realise I buried the ask: the specific thing I need is...",
+    "I realise I buried the ask. Could you send the updated numbers by three today?",
   chains: [
     {
       label: "Rapport chain",

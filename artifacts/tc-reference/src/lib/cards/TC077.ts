@@ -55,6 +55,17 @@ export const TC077: CardData = {
     },
   ],
   id: "TC077",
+  sources: [
+    {
+      label: "Yeomans et al. (2020), Conversational receptiveness (OBHDP)",
+      url: "https://doi.org/10.1016/j.obhdp.2020.03.011",
+    },
+    {
+      label:
+        "Brown & Levinson (1987), Politeness: Some Universals in Language Usage (Cambridge UP)",
+      url: "https://doi.org/10.1017/CBO9780511813085",
+    },
+  ],
   whyItWorks:
     "Agreement before disagreement means stating the part you can genuinely accept before you challenge, refine or reject another part of what was said. Mark the common ground or the valid piece first, then separate it from the exact point you do not accept. Disagreement usually fails in the first two seconds: if the other person hears only rejection, they defend the whole position. Naming the true yes first narrows the conflict to the contested part, which is not softer so much as more accurate.",
   whatItIsNot: [
@@ -66,7 +77,7 @@ export const TC077: CardData = {
   ],
   overview: {
     coreFormula: [
-      'Base: "I agree with [true part]. Where I see it differently is [specific disagreement]. My reason is [brief reason]. I\'d suggest [next step]."',
+      'True yes + specific split + brief reason + next step: "I agree we need this sorted today. Where I see it differently is skipping the test run, because a broken launch costs more tomorrow. Could we run a quick 20-minute check first?"',
       'Short: "I agree with the goal. I disagree with the method."',
       'Boundary: "I understand why that feels urgent. I\'m not comfortable doing it that way."',
       "Feedback: \"You're right that speed matters. The part I'd challenge is the idea that speed means skipping review.\"",
@@ -153,7 +164,7 @@ export const TC077: CardData = {
         "The part I agree with is that the handoff was unclear. The part I won't accept is that the whole delay sits with one person.",
         "I agree cost matters. I can't agree to that price without changing the scope.",
         "I agree the scope grew. I can't hold the same timeline unless we drop lower-priority work.",
-        "I want to separate those: I agree with X, not with Y.",
+        "I want to separate those: I agree the deadline matters, not that we skip the check.",
         "I agree with the concern. I question the conclusion, and I'd propose a different next step.",
         "Could we test both assumptions before we decide?",
       ],
@@ -181,7 +192,7 @@ export const TC077: CardData = {
         "That sounded like a token yes before a no. Let me say the agreement more clearly.",
         "I made my disagreement sound larger than it is. We agree on the aim. I only differ on the next step.",
         "I don't want my disagreement to erase the part you got right.",
-        "Let me restart: I agree that X matters. I just don't think Y follows from it.",
+        "Let me restart: I agree that getting this out fast matters. I just don't think cutting the check is the safest way.",
         "That came out as a setup. I did mean the first part.",
         "I accepted one part too quickly. Let me separate what I can agree with from what I can't.",
       ],
@@ -197,7 +208,7 @@ export const TC077: CardData = {
     {
       condition: "The other person is emotionally activated.",
       action:
-        "Validate the concern first, then make the agreement/disagreement split.",
+        "Acknowledge the concern first, then make the agreement/disagreement split.",
       phrase:
         "I can see this really matters to you. Can I show you where I land?",
     },
@@ -225,7 +236,8 @@ export const TC077: CardData = {
     {
       condition: "They treat your agreement as full consent.",
       action: "Clarify the split and re-name the contested piece.",
-      phrase: "I want to separate those: I agree with X, not with Y.",
+      phrase:
+        "I want to separate those: I agree the deadline matters, not that we skip the check.",
     },
   ],
   ladder: [
@@ -296,8 +308,8 @@ export const TC077: CardData = {
     adjust: [
       'They say "so you disagree with everything": re-name the specific agreement and separate the contested piece.',
       'They say "you\'re not listening" or "that\'s not what I meant": slow down and restate what you actually accept.',
-      'They use your agreement as proof you accepted the whole conclusion: clarify: "I agree with X, not with Y."',
-      "Their concern is emotional or identity-linked: add validation before the split.",
+      'They use your agreement as proof you accepted the whole conclusion: clarify: "I agree on the deadline, not on skipping the check."',
+      "Their concern is emotional or identity-linked: add acknowledgement before the split.",
       "The disagreement turns on facts, cost or safety: lead with evidence, not just wording.",
       "They pressure you to accept a demand because you granted one valid part: move to boundary language.",
     ],
@@ -428,7 +440,7 @@ export const TC077: CardData = {
     {
       step: "4",
       title: "Calibration: watch the response",
-      body: "Notice whether they relax, clarify, ask a better question or become more specific. If they tighten, slow down and validate the concern on its own before returning to the split.",
+      body: "Notice whether they relax, clarify, ask a better question or become more specific. If they tighten, slow down and acknowledge the concern on its own before returning to the split.",
     },
     {
       step: "5",
@@ -438,7 +450,7 @@ export const TC077: CardData = {
     {
       step: "6",
       title: "Chain: add structure when needed",
-      body: "When the moment needs more, combine with reflective listening, validation without agreement, double-sided reflection, SBI or NVC/OFNR.",
+      body: "When the moment needs more, combine with reflective listening, acknowledging without agreement, double-sided reflection, SBI or NVC/OFNR.",
     },
   ],
   liveThreadClues: [
@@ -470,7 +482,8 @@ export const TC077: CardData = {
     {
       depth: "Boundary",
       useWhen: "they push you to accept a demand because you granted one part",
-      phrase: '"I agree with X. I\'m still not able to say yes to Y."',
+      phrase:
+        '"I agree the timing is tight. I\'m still not able to say yes to dropping the check."',
     },
   ],
   commonMistakes: [
@@ -521,7 +534,7 @@ export const TC077: CardData = {
     "I accepted one part too quickly. Let me separate what I can agree with from what I can't.",
     "You're right to call out that concern. My disagreement is with the conclusion, not the concern.",
     "I'm not asking you to drop your point. I'm asking us to separate the shared part from the contested part.",
-    "Let me restart: I agree that X matters. I just don't think Y follows from it.",
+    "Let me restart: I agree that getting this out fast matters. I just don't think cutting the check is the safest way.",
   ],
   bestRecoveryLine:
     "That sounded like a token yes before a no. Let me say the agreement more clearly.",

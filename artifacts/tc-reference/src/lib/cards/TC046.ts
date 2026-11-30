@@ -55,8 +55,23 @@ export const TC046: CardData = {
     },
   ],
   id: "TC046",
+  sources: [
+    {
+      label: "Motivational Interviewing Network of Trainers (MINT)",
+      url: "https://motivationalinterviewing.org/",
+    },
+    {
+      label: "SAMHSA TIP 35 (NCBI Bookshelf), Enhancing Motivation for Change",
+      url: "https://www.ncbi.nlm.nih.gov/books/NBK64964/",
+    },
+    {
+      label:
+        "Hettema, Steele & Miller (2005), Motivational Interviewing (Annu Rev Clin Psychol)",
+      url: "https://doi.org/10.1146/annurev.clinpsy.1.102803.143833",
+    },
+  ],
   whyItWorks:
-    "Elicit-provide-elicit is a three-part way to share information or advice: first you draw out what the person already knows, wants or will allow (elicit), then you offer one clear point briefly (provide), then you ask what they make of it (elicit). It works because people absorb and act on information far better when it lands on ground they helped prepare. The opening elicit earns permission and shows you where to pitch the point. The brief provide respects their attention. The closing elicit hands the meaning back to them rather than imposing it. Elicit-provide-elicit is the information-sharing structure from motivational interviewing.",
+    "Elicit-provide-elicit is a three-part way to share autonomy-sensitive advice or behaviour options: first you draw out what the person already knows, wants or will allow (elicit), then you offer one clear point briefly (provide), then you ask what they make of it (elicit). Distinct from Ask-tell-ask (TC045) for factual teaching, Elicit-provide-elicit asks permission first so advice lands on prepared ground without pushing.",
   whatItIsNot: [
     "It is not a script to recite mechanically: naming the steps out loud, or forcing every sentence into the pattern, defeats it.",
     "It is not a way to avoid listening, or to compress someone's emotion into a template.",
@@ -65,23 +80,22 @@ export const TC046: CardData = {
   ],
   overview: {
     coreFormula: [
-      "Elicit, provide, then elicit",
-      'Elicit: "What do you already know about this?" or "Would it help to hear one option?"',
-      'Provide: one clear point, briefly: "The main thing is X."',
-      'Elicit: "What do you make of that?" or "How does that fit your situation?"',
-      'Minimum viable move: "Would it be useful to hear one option? The option is X. What do you make of that?"',
+      "Ask permission or starting point, offer one option neutrally, then ask what they make of it.",
+      "What do you already know about this, or would it help to hear one option?",
+      "We could split the cost or swap the dates.",
+      "What do you make of that, and how does it fit your situation?",
     ],
     minimumViableMove:
-      "Run one light loop silently: ask whether an option would help, give one clear point, then ask what they make of it, without ever naming the framework.",
+      "Ask if an option would help, give one clear point, then ask what they make of it.",
     impact: "Medium",
     difficulty: "Medium",
     misuse:
       "Using the questions as decoration around advice you had already decided to impose, or forcing every sentence into the structure until it sounds rehearsed and the person feels processed rather than heard.",
     bestFor: [
       "Autonomy-sensitive advice",
-      "Behaviour-change conversations",
+      "Everyday choices with family, housemates, or friends",
       "Coaching and mentoring",
-      "Clinical-style or expert explanations",
+      "Explaining an option without lecturing",
       "Giving feedback that needs to land",
       "Making a concise, memorable point in a meeting",
       "Offering an option without overriding the person's choice",
@@ -134,11 +148,11 @@ export const TC046: CardData = {
       tone: "Professional",
       phrases: [
         "The main point is this: the rest is just support.",
-        "In short: X. I'll keep the detail for if you want it.",
-        "Here's the one thing worth knowing: X.",
-        "The headline is X. Happy to go deeper wherever it's useful.",
+        "In short, splitting the cost down the middle is cleanest. I'll keep the detail for if you want it.",
+        "Here's the one thing worth knowing: the early train avoids the rush.",
+        "The headline is starting with a two-week trial. Happy to go deeper wherever it's useful.",
         "Let me give you the option first, then the reasoning.",
-        "If it helps, the approach I'd suggest is X.",
+        "If it helps, the approach I'd suggest is pushing the booking to Sunday.",
         "That's the summary. Where would you like me to expand?",
       ],
     },
@@ -182,7 +196,7 @@ export const TC046: CardData = {
         "Before I say anything, what matters most to you here?",
         "I'll give you one option, but the decision stays with you.",
         "Would information help right now, or would you rather I just listened?",
-        "Here's the risk as I see it. How does that sit with you?",
+        "Here's the risk as I see it. How does that sound to you?",
         "I could be wrong about this, so tell me how it reads from your side.",
       ],
     },
@@ -191,7 +205,8 @@ export const TC046: CardData = {
     {
       condition: "The listener needs speed",
       action: "Use the shortest version: one option, one line, one check.",
-      phrase: "Quick version: I'd go with X. Does that work for you?",
+      phrase:
+        "Quick version: I'd go with the earlier train. Does that work for you?",
     },
     {
       condition: "The listener needs support",
@@ -206,7 +221,8 @@ export const TC046: CardData = {
     {
       condition: "The listener needs to act",
       action: "End on one clean next step rather than more information.",
-      phrase: "So the next step is X. Shall we start there?",
+      phrase:
+        "So the next step is calling the venue tomorrow. Shall we start there?",
     },
     {
       condition: "The listener already sounds clear",
@@ -224,12 +240,12 @@ export const TC046: CardData = {
       weak: "Announces the framework and forces every sentence into elicit, provide, elicit, sounding rehearsed.",
       better:
         "Uses the structure silently to organise one concise, easy-to-follow response.",
-      best: "Uses it flexibly, drops it the moment it stops helping, and checks whether the listener is clearer, more heard, and better able to respond.",
+      best: '"Would one quick tip help? Keep the slide under twenty words so people actually read it. How does that fit your talk?"',
     },
     {
       weak: "Asks a question, ignores the answer, and delivers the advice anyway.",
       better: "Asks, then tailors the information to what the answer revealed.",
-      best: "Asks, adapts, and lets the closing question genuinely change what happens next.",
+      best: '"What part feels trickiest right now? One option is splitting the booking across two days. Would that work on your end?"',
     },
   ],
   scenarios: [
@@ -237,7 +253,7 @@ export const TC046: CardData = {
       situation: "Contributing in a work meeting",
       move: "Use one light loop to make the point concise and memorable rather than rambling.",
       phrase:
-        "Do we want options or a recommendation? Mine is X. How does that sit?",
+        "Do we want options or a recommendation? Mine is holding the launch a week. How does that sit?",
     },
     {
       situation: "Advice or an update by email",
@@ -249,25 +265,25 @@ export const TC046: CardData = {
       situation: "Giving feedback",
       move: "Elicit what kind of feedback would help before you provide any.",
       phrase:
-        "Do you want the headline or the detail? ... Here's the one thing. What's your take?",
+        "Do you want the headline or the detail? My main note is pacing. What's your take?",
     },
     {
       situation: "A difficult or sensitive conversation",
       move: "One sentence per step, then pause and let them fill the space.",
       phrase:
-        "Can I offer one thought? ... It's X. ... What do you make of that?",
+        "Can I offer one thought? Splitting the lease ends the friction. What do you make of that?",
     },
     {
       situation: "Coaching or mentoring",
       move: "Lead with their own knowledge so your input adds rather than replaces.",
       phrase:
-        "What have you already ruled out? ... Then the option left is X. Worth a try?",
+        "What have you already ruled out? Then the option left is asking for Friday off. Worth a try?",
     },
     {
       situation: "Explaining something you're the expert on",
       move: "Check what they already understand so you pitch the one point at the right level.",
       phrase:
-        "What's your understanding so far? ... The key thing is X. ... Does that clear it up?",
+        "What's your understanding so far? The key thing is turning off auto-sync first. Does that clear it up?",
     },
   ],
   calibration: {
@@ -354,7 +370,7 @@ export const TC046: CardData = {
       'Colleague: "A rough idea. I want to lead with the problem, I\'m just not sure how hard to hit it."',
       'You: "That\'s most of the decision made, then. One option: open with their number, what the problem is costing them, before you even name it. Keeps it their story, not your pitch."',
       'Colleague: "Oh, so the figure first, then the diagnosis."',
-      "You: \"That's it. How does that sit with the room you're presenting to?\"",
+      "You: \"That's it. How does that land with the room you're presenting to?\"",
       "Colleague: \"They're numbers people, so... yeah, that'll land.\"",
       "Why this works:",
       "the opening question surfaces what they already have",
@@ -388,7 +404,7 @@ export const TC046: CardData = {
     headline: "Find out what they know before you add to it.",
     body: "Use Elicit-provide-elicit to organise your own thinking, then take the scaffolding down before you speak. The other person should feel clarity, not choreography. The clearest sign you're doing it well is that they never notice you did anything at all.",
     example:
-      '"Would it help to hear one option? ... It\'s X. ... What do you make of that?" Three moves, no labels.',
+      '"Would it help to hear one option? We could split the booking. What do you make of that?" Three moves, no labels.',
     dont: "Don't announce the steps, and don't ask questions you don't actually want answered.",
     do: "Do let the closing question genuinely change what happens next.",
   },
@@ -414,7 +430,7 @@ export const TC046: CardData = {
       examples: [
         {
           label: "Headline",
-          text: '"The main thing is X. The rest is just support."',
+          text: '"The main thing is starting with a two-week trial. The rest is just support."',
         },
       ],
     },
@@ -424,7 +440,7 @@ export const TC046: CardData = {
       body: "Hand the meaning back. Ask what they make of it, how it fits, or what they'd change, and mean it. This closing question is where the move earns trust rather than just delivering information.",
       examples: [
         { label: "Check", text: '"What do you make of that?"' },
-        { label: "Fit", text: '"How does that sit with your situation?"' },
+        { label: "Fit", text: '"How does that fit with your situation?"' },
       ],
     },
     {
@@ -436,9 +452,9 @@ export const TC046: CardData = {
   liveThreadClues: [
     '"What would you do?"',
     '"Any advice?"',
-    '"I\'m stuck on..."',
-    '"I can\'t decide between..."',
-    '"Can you explain how..."',
+    '"I\'m stuck on this choice."',
+    '"I can\'t decide between those two."',
+    '"Can you explain how this works?"',
     '"What am I missing?"',
     '"Talk me through it."',
   ],
@@ -446,18 +462,19 @@ export const TC046: CardData = {
     {
       depth: "Light",
       useWhen: "They're nearly there, or short on time",
-      phrase: '"One thing: X. Sound right?"',
+      phrase: "One thing: try the Thursday train. Sound right?",
     },
     {
       depth: "Standard",
       useWhen: "A normal advice or explanation moment",
-      phrase: '"Would an option help? It\'s X. What do you make of it?"',
+      phrase:
+        "Would an option help? We could split the booking. What do you make of it?",
     },
     {
       depth: "Full",
       useWhen: "High stakes, and they've asked for depth",
       phrase:
-        '"Here\'s the option, the trade-off, and the risk, then I want your read on each."',
+        "Here's the option, the trade-off, and the risk, then I want your read on each.",
     },
   ],
   commonMistakes: [
@@ -501,7 +518,7 @@ export const TC046: CardData = {
     "How does that fit with what you'd heard before?",
     "Let me stop explaining and just hear your take.",
     "I think I answered a question you didn't ask. What did you actually want to know?",
-    "That came out like a lecture, sorry. The one thing that matters is X.",
+    "That came out like a lecture, sorry. The one thing that matters is holding off until Friday.",
     "Ignore the scaffolding. What's your read on it?",
   ],
   bestRecoveryLine:

@@ -55,6 +55,18 @@ export const TC033: CardData = {
     },
   ],
   id: "TC033",
+  sources: [
+    {
+      label:
+        "Bavelas, Coates & Johnson (2000), Listeners as co-narrators (JPSP)",
+      url: "https://doi.org/10.1037/0022-3514.79.6.941",
+    },
+    {
+      label:
+        "Weger et al. (2014), Relative effectiveness of active listening in initial interactions (Int J Listening)",
+      url: "https://doi.org/10.1080/10904018.2013.813234",
+    },
+  ],
   whyItWorks:
     'A minimal encourager is a small verbal or non-verbal signal ("mm", "yeah", "go on", a nod) that shows you are following without taking the floor. It keeps the other person talking while leaving their direction untouched. It works because people carry their own thread further when they can feel someone is with them: a tiny continuer removes the need to keep checking whether you are still listening, so they keep going and often reach clarity on their own.',
   whatItIsNot: [
@@ -119,7 +131,7 @@ export const TC033: CardData = {
         "Go on.",
         "Keep going.",
         "And then?",
-        "So...?",
+        "So what happened?",
         "Then?",
         "Say more about that.",
         "Tell me the rest.",
@@ -134,7 +146,7 @@ export const TC033: CardData = {
       phrases: [
         "I'm with you.",
         "That makes sense.",
-        "I hear you.",
+        "I'm following.",
         "Yeah, I get that.",
         "Of course.",
         "That's fair.",
@@ -180,7 +192,7 @@ export const TC033: CardData = {
       tag: "Digital / text",
       tone: "Quick",
       phrases: [
-        "Go on...",
+        "Go on, tell me.",
         "I'm listening.",
         "Mm, keep going.",
         "Right, and?",
@@ -238,12 +250,12 @@ export const TC033: CardData = {
     {
       weak: 'Too broad, too fast: "Tell me everything."',
       better: 'One small continuer: "mm" or "go on."',
-      best: "One continuer, then stop and watch how they respond before adding another.",
+      best: '"Mm, go on."',
     },
     {
       weak: 'Filling the gap with your own take: "You\'re overthinking this."',
       better: '"Yeah."',
-      best: '"Yeah." Then silence, so the floor stays theirs.',
+      best: '"Yeah?"',
     },
     {
       weak: 'Correcting them: "That\'s not right."',
@@ -264,7 +276,7 @@ export const TC033: CardData = {
     },
     {
       situation: "Conflict or upset",
-      move: "Pair the encourager with validation or an autonomy release. Never use it to steer.",
+      move: "Pair the encourager with acknowledgement or an easy out. Never use it to steer.",
       phrase: "Okay. Take your time. Say it however it comes.",
     },
     {
@@ -515,7 +527,7 @@ export const TC033: CardData = {
       sequence:
         "Minimal encouragers, summary check (TC011), then live thread follow-ups (TC001)",
       example: [
-        'Person talks it out while you signal: "Mm... go on."',
+        'Person talks it out while you signal: "Mm, go on."',
         'You: "So the sticking point is really the timing."',
         'You: "What made the timing feel off?"',
       ],

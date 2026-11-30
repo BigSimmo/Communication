@@ -55,8 +55,15 @@ export const TC057: CardData = {
     },
   ],
   id: "TC057",
+  sources: [
+    {
+      label:
+        "Gaertner et al. (1993), The Common Ingroup Identity Model (Eur Rev Soc Psychol)",
+      url: "https://doi.org/10.1080/14792779343000004",
+    },
+  ],
   whyItWorks:
-    'Shared identity language is the disciplined use of accurate "we", "us", "our" or same-side wording. You notice a legitimate overlap (a shared role, team, value, problem, constraint, goal or standard) and name it to reduce distance while keeping the difference intact. It shifts the perceived position from "you versus me" to "we\'re addressing something together", which helps most when people agree on the outcome but are tense about method, timing or status. The move is never to manufacture sameness, only to name a real overlap that leaves the other person\'s choice untouched.',
+    'Shared identity language is the disciplined use of accurate "we", "us", "our" or same-side wording. You notice a legitimate overlap (a shared role, team, value, problem, constraint, goal or standard) and name it to reduce distance while keeping the difference intact. In Common Ingroup Identity research, recategorising "you versus me" into a shared "we" reduces intergroup bias and defensiveness, though it must never erase a genuine grievance or power imbalance. The move works best when people agree on the outcome but feel tense about method, timing or status.',
   whatItIsNot: [
     '"People like us do this" used as pressure.',
     '"We all agree" when agreement does not actually exist.',
@@ -67,13 +74,13 @@ export const TC057: CardData = {
   overview: {
     coreFormula: [
       "Shared anchor + difference-respect + next cooperative move.",
-      '"As [accurate shared role/goal], we both care about [outcome]. I know we may differ on [route/timing]. Could we [next small step]?"',
-      'Short form: "We both care about [X]. We may differ on [Y]. Let\'s [next step]."',
-      'Minimum viable: "We\'re trying to protect the same thing from different angles."',
-      'High-safety: "I may be over-reading the common ground, but it seems we both care about [X]. Does that fit?"',
+      '"As the two organising Mum\'s birthday, we both want it to feel relaxed. We differ on the venue, so could we shortlist two quiet spots today?"',
+      "\"We both care about keeping the client happy. We differ on the timing, so let's check what's realistic first.\"",
+      '"We\'re trying to protect the same thing from different angles."',
+      '"I may be over-reading the common ground, but it seems we both care about getting this out cleanly. Does that fit?"',
     ],
     minimumViableMove:
-      'Name one small, true "we": "We both care about [shared outcome], even if we see the route differently."',
+      "Use one truthful 'we' around a shared aim before tackling where you differ.",
     impact: "Medium",
     difficulty: "Medium",
     misuse:
@@ -82,8 +89,8 @@ export const TC057: CardData = {
       "Team discussions where people share an outcome but differ on process.",
       "Social conversations where a light shared category can create ease.",
       "Conflict repair when both people still care about respect or the relationship.",
-      "Stakeholder conversations where common purpose is being lost in the detail.",
-      "Cross-functional work where each side feels the other does not understand its constraints.",
+      "Work or community chats where common purpose is being lost in the detail.",
+      "Cross-team work where each side feels the other does not understand its constraints.",
       "Community, family, or friend contexts where a real shared history can be named gently.",
     ],
   },
@@ -130,18 +137,18 @@ export const TC057: CardData = {
     },
     {
       id: "work-handoffs",
-      label: "Work / handoffs",
+      label: "Work & projects",
       tag: "Meetings and delivery",
       tone: "Professional",
       phrases: [
-        "We're on the same side of wanting a clean handoff.",
+        "We're on the same side of wanting this change to go smoothly.",
         "As the people responsible for the customer experience, we both have a stake in this.",
         "We're protecting different risks, but the outcome is shared.",
-        "Our shared standard is a decision people can actually execute.",
+        "Our shared standard is a decision people can actually follow through on.",
         "We both own how this lands, even if we came at it differently.",
         "As the two closest to this, we're best placed to get it right.",
-        "We both want a version that survives contact with real users.",
-        "Same brief on my end: something the team can ship without rework.",
+        "We both want a version that holds up in the real world.",
+        "Same brief on my end: something the team can ship without double-handling.",
       ],
     },
     {
@@ -197,8 +204,8 @@ export const TC057: CardData = {
       tone: "Quick",
       phrases: [
         "We may be typing past each other. I think we both want the same end state.",
-        "Same goal on my end: clear next steps and no surprise rework.",
-        "I read us as aligned on the problem, split on the fix.",
+        "Same goal on my end: clear next steps and no avoidable double-up.",
+        "I read us as seeing the same problem, split on the fix.",
         "For the group: our shared priority seems to be speed without avoidable mess.",
         "Reading back, I think we agree on the what and differ on the how.",
         "Genuine question, not a gotcha: are we actually after different things here?",
@@ -214,12 +221,13 @@ export const TC057: CardData = {
     {
       condition: "The anchor is real but might feel assumed or loaded",
       action: "Use a softer outcome frame and invite correction.",
-      phrase: "Tell me if this doesn't fit. It seems like we both want [X].",
+      phrase:
+        "Tell me if this doesn't fit. It seems like we both want Mum's 70th to feel relaxed.",
     },
     {
       condition: "They're resisting or setting a boundary",
       action:
-        "Don't use shared-identity language. Validate and respect the boundary.",
+        "Don't use shared-identity language. Acknowledge and respect the boundary.",
       phrase: "Fair enough, I'll speak only for myself here.",
     },
     {
@@ -237,7 +245,7 @@ export const TC057: CardData = {
       condition: "They accept the frame",
       action:
         "Move to a concrete next step that fits the need. Ask, summary, choice, or repair.",
-      phrase: "Good. Could we agree the owner and the next step now?",
+      phrase: "Good. Could we agree who is doing what next?",
     },
   ],
   ladder: [
@@ -276,12 +284,12 @@ export const TC057: CardData = {
       situation: "Client conversation",
       move: "Point at their outcome first, then own your specific concern.",
       phrase:
-        "We both want this to land well with your stakeholders. My concern is the handoff risk.",
+        "We both want this to land well with the wider group. My concern is the timing gap.",
     },
     {
       situation: "Online discussion",
       move: "Separate agreement on the problem from disagreement on the fix.",
-      phrase: "I think we're aligned on the problem and split on the fix.",
+      phrase: "I think we agree on the problem and are split on the fix.",
     },
     {
       situation: "Family logistics",
@@ -325,7 +333,7 @@ export const TC057: CardData = {
     {
       day: "Day 2",
       title: "Build the sentence",
-      task: 'Take three of those anchors and write the full formula for each: "We both care about [X]. We may differ on [Y]. Could we [next step]?"',
+      task: 'Take three of those anchors and write a full same-side line for each, e.g. "We both want Mum\'s 70th to feel relaxed. We differ on the venue, so could we shortlist two spots today?"',
     },
     {
       day: "Day 3",
@@ -400,9 +408,9 @@ export const TC057: CardData = {
     headline: 'Use the smallest true "we."',
     body: 'Don\'t say "we all agree" when you only share a concern. Don\'t say "we\'re the same" when you only share a goal. The safest shared-identity language is modest, concrete, and difference-friendly. If they accept it, move to the next cooperative step. If they resist it, release the frame immediately.',
     example:
-      '"We both care about [X], even if we see [Y] differently." That sentence is usually enough.',
+      '"We both care about keeping it fair, even if we see the roster differently." That sentence is usually enough.',
     dont: "\"We're all on the same page here.\" (when you're not)",
-    do: '"We both want the handoff to be clean, even if we\'d sequence it differently."',
+    do: '"We both want the move to go smoothly, even if we\'d sequence it differently."',
   },
   method: [
     {
@@ -476,6 +484,26 @@ export const TC057: CardData = {
       ],
     },
   ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "Quick check-in on a practical decision or everyday plan",
+      phrase: "We both want this to be easy on everyone.",
+    },
+    {
+      depth: "Medium",
+      useWhen: "Disagreeing on method or timing while sharing the goal",
+      phrase:
+        "We both want Mum's 70th to feel relaxed, even if we disagree on the venue.",
+    },
+    {
+      depth: "Deep",
+      useWhen:
+        "Tension is high and you need an explicit opt-out so 'we' never feels forced",
+      phrase:
+        "Tell me if I'm overstating it, though I think we both want to protect the friendship. Can we talk through what felt off?",
+    },
+  ],
   liveThreadClues: [
     '"I just want this to work too."',
     '"It\'s not that I disagree with the goal..."',
@@ -494,7 +522,8 @@ export const TC057: CardData = {
     {
       mistake: "Claiming an identity they haven't accepted.",
       soundsLike: '"As one of us, you\'ll get this."',
-      better: '"We both seem to care about X. Tell me if that doesn\'t fit."',
+      better:
+        '"We both seem to care about keeping this fair. Tell me if that doesn\'t fit."',
     },
     {
       mistake: "Treating disagreement as betrayal of the group.",
@@ -504,7 +533,7 @@ export const TC057: CardData = {
     {
       mistake: "Fake corporate or family language.",
       soundsLike: '"We\'re one big family here."',
-      better: '"We\'re the two people accountable for this handoff."',
+      better: '"We\'re the two people sorting out this changeover."',
     },
     {
       mistake: 'Using "we" to dodge responsibility.',
@@ -514,16 +543,16 @@ export const TC057: CardData = {
     {
       mistake: "Forgetting the next step.",
       soundsLike: 'A warm, vague "we\'re all aligned" and nothing more.',
-      better: '"...so could we agree the owner and deadline now?"',
+      better: '"...so could we agree who\'s taking which piece by Friday?"',
     },
   ],
   recoveryPhrases: [
     'I may have overstated the "we" there. Let me put it more simply.',
     "I'm not trying to recruit you into my view. I just think we share a concern about this.",
-    "That label might not fit for you. The concrete point is [X].",
+    "That label might not fit for you. The concrete point is keeping Friday's launch steady.",
     "Fair correction. I shouldn't assume we see that identity the same way.",
     "Let me take the pressure out of that: you don't have to agree with the frame.",
-    'I used "we" too broadly. I\'ll speak for myself: I care about [X].',
+    'I used "we" too broadly. I\'ll speak for myself: I care about keeping the timeline realistic.',
     "I don't want shared language to blur responsibility. This part is mine.",
     "Let's drop the label and stay with the decision.",
   ],

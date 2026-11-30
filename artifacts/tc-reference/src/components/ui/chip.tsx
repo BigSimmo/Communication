@@ -47,7 +47,10 @@ export function Chip({
           DOM text that the accessible name is checked against */}
       {count !== undefined && " "}
       {count !== undefined && (
-        <span className="text-[12px] font-semibold tabular-nums">{count}</span>
+        <span className="text-[12px] font-semibold tabular-nums">
+          {/* Same grouping as the page's own counts ("1,275 phrases") */}
+          {count.toLocaleString("en-GB")}
+        </span>
       )}
     </button>
   );

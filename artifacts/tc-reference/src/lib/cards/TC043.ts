@@ -55,6 +55,17 @@ export const TC043: CardData = {
     },
   ],
   id: "TC043",
+  sources: [
+    {
+      label: "Motivational Interviewing Network of Trainers (MINT)",
+      url: "https://motivationalinterviewing.org/",
+    },
+    {
+      label:
+        "Hettema, Steele & Miller (2005), Motivational Interviewing (Annu Rev Clin Psychol)",
+      url: "https://doi.org/10.1146/annurev.clinpsy.1.102803.143833",
+    },
+  ],
   whyItWorks:
     "OARS is the four core listening moves (Open questions, Affirmations, Reflections and Summaries) used flexibly to help someone think out loud. Rather than jumping to advice, you pick the move the moment needs: an open question to invite, an affirmation to recognise genuine effort, a reflection to show you've heard, a summary to tie it together. It works because people think more clearly and stay more willing when they feel understood first. OARS is the core skill set of motivational interviewing (Miller and Rollnick).",
   whatItIsNot: [
@@ -73,7 +84,7 @@ export const TC043: CardData = {
       'Summarise: "Let me pull that together and check I have it right."',
     ],
     minimumViableMove:
-      "Pick the single OARS move the moment needs (an open question, an affirmation, a reflection or a summary) and say it in plain words, without naming the framework.",
+      "Pick the one move the moment needs: open question, affirmation, reflection or summary.",
     impact: "Medium",
     difficulty: "Medium",
     misuse:
@@ -151,9 +162,9 @@ export const TC043: CardData = {
       phrases: [
         "Let me pull that together and check I have it right.",
         "So the main things are the cost, the timing and the team. Anything missing?",
-        "Where we've landed is X. Does that match how you see it?",
-        "To sum up before we move on...",
-        "So the real question underneath all this is...",
+        "Where we've landed is pushing the trip to Sunday. Does that match how you see it?",
+        "To sum up before we move on, cost and timing are the two things to settle.",
+        "So the real question underneath all this is whether you actually want the extra shift.",
         "Have I got that right?",
       ],
     },
@@ -170,7 +181,7 @@ export const TC043: CardData = {
         "What else?",
         "In what way?",
         "Mm, keep going.",
-        "So...?",
+        "So what happened next?",
       ],
     },
     {
@@ -234,17 +245,17 @@ export const TC043: CardData = {
     {
       weak: "Using OARS as a visible script, so it sounds rehearsed.",
       better: "Using OARS silently to organise a concise response.",
-      best: "Using OARS flexibly, then checking whether the person is clearer, more heard and better able to respond.",
+      best: '"It sounds like the late swap knocked your week sideways, and you\'ve worked hard to keep the team steady. What would help most before Friday?"',
     },
     {
       weak: "Only asking questions, back to back, like an interview.",
       better: "Adding a reflection so they feel heard between questions.",
-      best: "Letting reflections carry most of the weight, with questions used sparingly.",
+      best: '"So it wasn\'t just the extra hours, it was feeling left out of the decision. What matters most to you from here?"',
     },
     {
       weak: 'Generic praise, "Great job."',
       better: 'Naming what they did: "You worked through that carefully."',
-      best: 'Affirming the value behind it: "You clearly care about getting this right for them."',
+      best: '"You clearly care about getting this right for them. What part feels most urgent right now?"',
     },
   ],
   scenarios: [
@@ -270,7 +281,7 @@ export const TC043: CardData = {
       situation: "Coaching a decision",
       move: "Open and reflect before offering any view of your own.",
       phrase:
-        "What's pulling you each way? ... So it's the risk, not the role, that's the snag.",
+        "What's pulling you each way? Sounds like it's the risk, not the role, that's the snag.",
     },
     {
       situation: "Difficult conversation",
@@ -478,9 +489,9 @@ export const TC043: CardData = {
     },
   ],
   liveThreadClues: [
-    '"I don\'t really know where to start..." Reach for an open question.',
-    '"I\'ve been trying so hard..." Reach for an affirmation.',
-    '"It\'s complicated..." Reach for a reflection.',
+    '"I don\'t really know where to start." Reach for an open question.',
+    '"I\'ve been trying so hard." Reach for an affirmation.',
+    '"It\'s complicated." Reach for a reflection.',
     "They have given you a lot at once: reach for a summary.",
     "They are thinking aloud, not asking for an answer.",
     "They keep circling the same worry.",

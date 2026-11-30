@@ -55,6 +55,18 @@ export const TC012: CardData = {
     },
   ],
   id: "TC012",
+  sources: [
+    {
+      label:
+        "Misra et al. (2016), The iPhone Effect (Environment and Behavior)",
+      url: "https://doi.org/10.1177/0013916514539755",
+    },
+    {
+      label:
+        "Przybylski & Weinstein (2013), Mobile communication technology and conversation quality (JSPR)",
+      url: "https://doi.org/10.1177/0265407512453827",
+    },
+  ],
   whyItWorks:
     "Full-attention signal is the deliberate move of showing someone they have your attention by removing the things competing for it (the phone, the laptop, the room, your next sentence) and orienting visibly toward them. It works because most people are used to being half-listened to, so the moment you put something down and turn toward them they feel safe enough to say the real thing. It is a small, respectful move in the moment, not a performance of listening.",
   whatItIsNot: [

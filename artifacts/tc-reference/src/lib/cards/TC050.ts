@@ -79,7 +79,7 @@ export const TC050: CardData = {
       "Minimum viable move: What happened? Why does it matter? What's the next small step?",
     ],
     minimumViableMove:
-      "Silently sort what you want to say into what happened, why it matters, and the next step, then say those three things in plain language, without naming the framework.",
+      "Say what happened, why it matters, and the next step, in plain language.",
     impact: "Medium",
     difficulty: "Easy-Medium",
     misuse:
@@ -128,7 +128,7 @@ export const TC050: CardData = {
         "Let's start with just what happened. No need to solve it yet.",
         "That sounds like a lot. Shall we work out what it means before the next step?",
         'Take your time on the "so what". That\'s the part that matters.',
-        'No rush on the "now what". We can sit with the meaning first.',
+        'No rush on the "now what". We can stay with what it means first.',
         "What stood out to you about it?",
         "What do you make of it, and what feels like the next move?",
       ],
@@ -141,7 +141,7 @@ export const TC050: CardData = {
       phrases: [
         "Here's the situation, here's why it's significant, here's what I'd propose.",
         "In short: what we saw, what it tells us, what we do next.",
-        "The finding is X. The implication is Y. The recommendation is Z.",
+        "The finding is setup drops off. The implication is losing half our sign-ups. The recommendation is fixing onboarding first.",
         "Let me give you the headline, the meaning, then the ask.",
         "Three parts: what happened, the impact, the next step.",
         "I'll keep the background short and spend the time on what it means.",
@@ -154,13 +154,13 @@ export const TC050: CardData = {
       tag: 'The "Now What?" move',
       tone: "Direct",
       phrases: [
-        "So the next small step is...",
+        "So the next small step is testing the new form today.",
         "Given all that, here's what I'd do first.",
         "What's the one thing that changes because of this?",
         "The meaning is clear. Now what do we actually do?",
         "Let's turn that into a single next step.",
         "What would you like to happen next?",
-        "One concrete action from this: ...",
+        "One concrete action from this: I'll call the supplier before noon.",
       ],
     },
     {
@@ -171,7 +171,7 @@ export const TC050: CardData = {
       phrases: [
         "Let me check whether that structure is useful, or if we should approach it another way.",
         "I can keep this short and then we can adjust it.",
-        "The main point is X. The rest is only support.",
+        "The main point is fixing onboarding first. The rest is only support.",
         "Tell me if I've jumped ahead. I want the meaning right before the next step.",
         "Which part landed, and which should we drop?",
         "Let me back up to what actually happened.",
@@ -198,7 +198,7 @@ export const TC050: CardData = {
       tag: "Scannable, digital",
       tone: "Quick",
       phrases: [
-        "What happened: ... Why it matters: ... Next step: ...",
+        "What happened: sign-ups held steady. Why it matters: onboarding is leaking half. Next step: fix step one this week.",
         "Three quick lines: fact, meaning, action.",
         "Short version up top, then the detail if you want it.",
         "Labelling this so it's easy to scan: What / So what / Now what.",
@@ -227,7 +227,7 @@ export const TC050: CardData = {
     {
       condition: "The listener needs to act",
       action: 'Move quickly to a single clean "Now What?" and stop there.',
-      phrase: "So the one next step is...",
+      phrase: "So the one next step is fixing the sign-up screen today.",
     },
     {
       condition: "The listener looks confused or resistant",
@@ -240,18 +240,18 @@ export const TC050: CardData = {
     {
       weak: "Uses What? So what? Now what? as a visible script and sounds rehearsed.",
       better: "Uses the framework silently to organise a concise response.",
-      best: "Uses it flexibly, then checks whether the listener is clearer, more heard, or better able to respond.",
+      best: "\"We lost half our sign-ups on step two this week. At this rate we'll miss our monthly target, so let's simplify that screen tomorrow. Does that match what you're seeing?\"",
     },
     {
       weak: 'Jumps straight to "Now What?" before the meaning is understood.',
       better:
         'Slows down on "So What?" so the next step actually follows from the meaning.',
-      best: "Lets the meaning lead, so the next step feels obvious rather than imposed.",
+      best: "\"Three calls came back with the same complaint about late invoices. That means clients think we're disorganised, so I'll reset the Thursday reminder today.\"",
     },
     {
       weak: "Announces the framework by name and narrates each step.",
       better: "Keeps the labels in your head and speaks in plain sentences.",
-      best: "Sounds like a clear-thinking person, not someone running a template.",
+      best: '"Our delivery time slipped by two days, which puts Friday\'s job at risk. Can we book the backup van now?"',
     },
   ],
   scenarios: [
@@ -264,7 +264,8 @@ export const TC050: CardData = {
     {
       situation: "Written update or email",
       move: "Put each step in a short labelled paragraph or bullet so the reader can scan it.",
-      phrase: "What happened: ... Why it matters: ... Next step: ...",
+      phrase:
+        "What happened: sign-ups dropped at setup. Why it matters: people never finish. Next step: trim two screens.",
     },
     {
       situation: "Giving feedback",
@@ -466,12 +467,13 @@ export const TC050: CardData = {
     {
       depth: "One step",
       useWhen: "They only need direction",
-      phrase: "The next step is X.",
+      phrase: "The next step is fixing the onboarding screen.",
     },
     {
       depth: "Two steps",
       useWhen: "The meaning isn't obvious yet",
-      phrase: "This means X, so the next step is Y.",
+      phrase:
+        "This means onboarding is the leak, so the next step is simplifying step one.",
     },
     {
       depth: "Full three",
@@ -492,7 +494,7 @@ export const TC050: CardData = {
     },
     {
       mistake: 'Jumping to "Now What?" too early',
-      soundsLike: '"So the fix is obviously X."',
+      soundsLike: '"So the fix is obviously rebuilding the whole thing."',
       better: '"Before the fix, what does this actually tell us?"',
     },
     {
@@ -541,8 +543,8 @@ export const TC050: CardData = {
       label: "Turn it into an ask",
       sequence: "What? So what? Now what? Then clean request (TC013)",
       example: [
-        '"...so onboarding is the problem to solve."',
-        '"Could you own the first-run redesign and share a draft by Friday?"',
+        '"So onboarding is the real snag to fix."',
+        '"Could you run the first-run redesign and share a draft by Friday?"',
       ],
     },
     {

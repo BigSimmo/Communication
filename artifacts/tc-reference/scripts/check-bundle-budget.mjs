@@ -9,13 +9,16 @@ import { fileURLToPath } from "node:url";
 import { gzipSync } from "node:zlib";
 
 const KB = 1024;
-// gzip -9 bytes (KiB), about 10% above the build of 2026-11-21 after the
-// design round: entry 34.3, vendor 59.4, main CSS 12.7, card text index 178.5.
+// gzip -9 bytes (KiB), about 10% above the build of 2026-11-30 after the
+// catalogue grew from 107 to 157 cards: entry 37.6 (Library metadata in
+// data.ts and the five-category group map are first-paint by design),
+// vendor 59.4, main CSS 12.7, card text index 266.9 (all 157 cards' offline
+// search text). The reworded saved-phrase map loads lazily in its own chunk.
 export const BUDGETS = {
-  "entry JS": 38 * KB,
+  "entry JS": 42 * KB,
   "vendor JS": 66 * KB,
   "main CSS": 14 * KB,
-  "card-text-data JS": 196 * KB,
+  "card-text-data JS": 294 * KB,
 };
 
 const root = path.join(

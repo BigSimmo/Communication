@@ -1,12 +1,15 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import {
   loadFavouritesState,
+  migrateFavouritesState,
   saveFavouritesState,
   toggleFavouriteCard,
   toggleFavouritePhrase,
   type FavouritePhrase,
   type FavouritesState,
 } from "../lib/favourites-state";
+import { TC001 } from "../lib/cards/TC001";
+import { REPHRASED } from "../lib/rephrased-phrases";
 
 const KEY = "tc_favourites";
 const EMPTY: FavouritesState = { cardIds: [], phrases: [] };
@@ -139,13 +142,48 @@ describe("loadFavouritesState", () => {
           phrase("TC001", "Already clean."),
         ],
       };
-      expect(loadFavouritesState()).toEqual(expected);
+      expect(loadFavouritesState(REPHRASED)).toEqual(expected);
       // The migrated state is written back...
       expect(stored()).toEqual(expected);
       // ...and a second load is a no-op.
       const setItem = vi.spyOn(Storage.prototype, "setItem");
-      expect(loadFavouritesState()).toEqual(expected);
+      expect(loadFavouritesState(REPHRASED)).toEqual(expected);
       expect(setItem).not.toHaveBeenCalled();
+    });
+
+    it("keeps the exact ladder phrase identity across two loads", () => {
+      const old = '"Weird how?" Then listens and follows their answer.';
+      const replacement = '"It was fine, just weird? Weird how?"';
+      expect(REPHRASED.TC001?.[old]).toBe(replacement);
+      expect(TC001.ladder.map((row) => row.best)).toContain(replacement);
+
+      saveFavouritesState({ cardIds: [], phrases: [phrase("TC001", old)] });
+      const first = loadFavouritesState(REPHRASED);
+      expect(first.phrases).toEqual([phrase("TC001", replacement)]);
+
+      // Startup reads storage before its lazy map is available.
+      const setItem = vi.spyOn(Storage.prototype, "setItem");
+      expect(loadFavouritesState()).toEqual(first);
+      const second = loadFavouritesState(REPHRASED);
+      expect(second).toEqual(first);
+      expect(setItem).not.toHaveBeenCalled();
+      expect(
+        toggleFavouritePhrase(second, phrase("TC001", replacement)).phrases,
+      ).toEqual([]);
+    });
+
+    it("repairs an already dequoted replacement and merges it with the exact copy", () => {
+      const replacement = '"It was fine, just weird? Weird how?"';
+      saveFavouritesState({
+        cardIds: [],
+        phrases: [
+          phrase("TC001", replacement.slice(1, -1)),
+          phrase("TC001", replacement),
+        ],
+      });
+      expect(loadFavouritesState(REPHRASED).phrases).toEqual([
+        phrase("TC001", replacement),
+      ]);
     });
 
     it("only applies rewordings to the card they belong to", () => {
@@ -154,7 +192,7 @@ describe("loadFavouritesState", () => {
         KEY,
         JSON.stringify({ cardIds: [], phrases: [other] }),
       );
-      expect(loadFavouritesState().phrases).toEqual([other]);
+      expect(loadFavouritesState(REPHRASED).phrases).toEqual([other]);
     });
 
     it("leaves a lone quote character alone", () => {
@@ -164,6 +202,43 @@ describe("loadFavouritesState", () => {
         JSON.stringify({ cardIds: [], phrases: [lone] }),
       );
       expect(loadFavouritesState().phrases).toEqual([lone]);
+    });
+
+    it("merges saved copies that end up as the same line", () => {
+      const map = {
+        TC900: { "Old one.": "New line.", "Old two.": "New line." },
+      };
+      const state: FavouritesState = {
+        cardIds: [],
+        phrases: [
+          phrase("TC900", "Old one."),
+          phrase("TC900", "Old two."),
+          phrase("TC900", "New line."),
+          phrase("TC901", "New line."),
+        ],
+      };
+      expect(migrateFavouritesState(state, map).phrases).toEqual([
+        phrase("TC900", "New line."),
+        phrase("TC901", "New line."),
+      ]);
+    });
+
+    it("returns the same state object when nothing changes", () => {
+      const state: FavouritesState = {
+        cardIds: ["TC001"],
+        phrases: [phrase("TC001", "Already clean.")],
+      };
+      expect(migrateFavouritesState(state, { TC001: { Other: "x" } })).toBe(
+        state,
+      );
+    });
+
+    it("ignores inherited keys when looking up rewordings", () => {
+      const state: FavouritesState = {
+        cardIds: [],
+        phrases: [phrase("constructor", "toString")],
+      };
+      expect(migrateFavouritesState(state, {})).toBe(state);
     });
   });
 

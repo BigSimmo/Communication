@@ -308,7 +308,7 @@ export default function Playbooks() {
             <label className={FIELD_LABEL} style={{ color: "var(--fg-60)" }}>
               Techniques ({selectedCards.length} selected)
             </label>
-            {/* 107 techniques is too many to scan, so let people narrow it */}
+            {/* 157 techniques is too many to scan, so let people narrow it */}
             <input
               type="search"
               value={pickerQuery}

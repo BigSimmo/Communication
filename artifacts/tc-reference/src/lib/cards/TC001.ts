@@ -55,6 +55,23 @@ export const TC001: CardData = {
     },
   ],
   id: "TC001",
+  sources: [
+    {
+      label:
+        "Huang et al. (2017), It doesn't hurt to ask: Question-asking increases liking (JPSP)",
+      url: "https://doi.org/10.1037/pspi0000097",
+    },
+    {
+      label:
+        "Kluger & Malloy (2019), Question asking as a dyadic behavior (JPSP)",
+      url: "https://doi.org/10.1037/pspi0000156",
+    },
+    {
+      label:
+        "Yeomans et al. (2019), Cumulative benefits of follow-up questions (JPSP)",
+      url: "https://doi.org/10.1037/pspi0000220",
+    },
+  ],
   whyItWorks:
     "A live-thread follow-up is a question or comment that follows the most emotionally alive, meaningful, surprising, funny, tense, proud, uncertain, or specific part of what someone just said. It works because people open up and warm to you when they feel you noticed the real part of what they said, not just the surface facts. In Huang and colleagues 2017 studies, people who asked more questions, especially follow-up questions, were better liked, because they came across as more responsive. A 2019 reanalysis by Kluger and Malloy questioned how much of that liking comes from the asker alone, so treat it as a useful nudge, not a guarantee.",
   whatItIsNot: [
@@ -347,19 +364,19 @@ export const TC001: CardData = {
       condition: "You have already used the move once or twice.",
       action:
         "Do not repeat it mechanically: switch to a summary, a small contribution, or action.",
-      phrase: "Here's what I'm taking from this...",
+      phrase: "Here's what I'm taking from this: the timing caught you out.",
     },
   ],
   ladder: [
     {
       weak: '"Oh cool. So what do you do for work?" (ignores what they just said)',
       better: '"Weird how?" (then takes over with a story)',
-      best: '"Weird how?" Then listens and follows their answer.',
+      best: '"It was fine, just weird? Weird how?"',
     },
     {
       weak: '"Tell me more." (generic, could follow anything)',
       better: '"What was weird about it?"',
-      best: '"Technically fine, but weird? Weird how?" (picks up their exact word)',
+      best: '"Technically fine, but weird? Weird how?"',
     },
   ],
   example: {
@@ -459,7 +476,7 @@ export const TC001: CardData = {
     "We can change topic if you'd rather.",
     "I got curious there. My bad.",
     "I'll stop making you do all the talking.",
-    "That sounded like a job interview question. What I meant was...",
+    "That sounded like a job interview question. What I meant was, did that catch you off guard?",
   ],
   bestRecoveryLine:
     "I'm asking because it sounded interesting, but no pressure if you'd rather move on.",
@@ -510,7 +527,7 @@ export const TC001: CardData = {
     {
       label: "Conflict chain",
       sequence:
-        "Validate, live-thread follow-up, clarify need, then propose next step",
+        "Acknowledge the feeling, live-thread follow-up, clarify need, then propose next step",
       example: [
         '"I can see why that felt frustrating."',
         '"What part bothered you most?"',
@@ -543,7 +560,7 @@ export const TC001: CardData = {
     },
     {
       situation: "Conflict or objection",
-      move: "Add validation and reduce speed. Do not weaponise the technique.",
+      move: "Acknowledge the concern and slow down. Do not weaponise the technique.",
       phrase: "What did that mean to you when it happened?",
     },
     {
@@ -571,7 +588,7 @@ export const TC001: CardData = {
     {
       day: "Day 2",
       title: "Write the minimum viable move",
-      task: 'For each comment, write the smallest live-thread follow-up you could ask, often just "[word] how?"',
+      task: 'For each comment, write the smallest live-thread follow-up you could ask, often just their loaded word plus "how?", like "Weird how?"',
     },
     {
       day: "Day 3",
@@ -590,7 +607,7 @@ export const TC001: CardData = {
     },
     {
       day: "Day 6",
-      title: 'Run the "[word] how?" drill',
+      title: 'Run the "Weird how?" drill',
       task: 'Across three conversations, listen for a loaded word and ask about it ("Weird how?", "Intense how?") adding one warm comment before the question.',
     },
     {
@@ -618,12 +635,12 @@ export const TC001: CardData = {
     {
       id: "TC023",
       reason:
-        "TC001 follows the most alive part of the whole utterance. Use TC023 Loaded word follow-up when the energy sits in one specific loaded word.",
+        "TC001 is the broad umbrella: follow the most alive detail, feeling, or thread. Use TC023 Loaded word follow-up when the energy sits in one specific charged word.",
     },
     {
       id: "TC025",
       reason:
-        "Use TC025 Exact word pickup when the move is to reuse their exact word, rather than follow the broader thread.",
+        "Use TC025 Exact word pickup when you want to keep their exact distinctive word or metaphor intact instead of flattening it into your own phrasing.",
     },
     {
       id: "TC026",
@@ -633,12 +650,17 @@ export const TC001: CardData = {
     {
       id: "TC030",
       reason:
-        "Use TC030 Echo plus question when you want to echo their words first and then ask: a tighter, more structured cousin.",
+        "Use TC030 Echo plus question when you want to echo a 1-3 word phrase and add one forward question for momentum.",
+    },
+    {
+      id: "TC093",
+      reason:
+        'Use TC093 How-so prompt when someone gives a compressed opinion or preference and you want to draw out their reasoning without sounding like "Why?"',
     },
     {
       id: "TC038",
       reason:
-        "Use TC038 Conversation threading when several threads are open and the real skill is choosing which one to follow deliberately.",
+        "Use TC038 Conversation threading when several threads are open across a chat and the real skill is picking which branch to follow.",
     },
   ],
 };

@@ -55,6 +55,17 @@ export const TC022: CardData = {
     },
   ],
   id: "TC022",
+  sources: [
+    {
+      label:
+        "Anderson, Hildreth & Howland (2015), Is the desire for status a fundamental motive? (Psychol Bull)",
+      url: "https://doi.org/10.1037/a0038781",
+    },
+    {
+      label: "Grant & Gino (2010), A little thanks goes a long way (JPSP)",
+      url: "https://doi.org/10.1037/a0017935",
+    },
+  ],
   whyItWorks:
     "Status generosity means noticing a real strength, effort, judgement, contribution or piece of expertise in someone, then giving them credit or standing in a specific, restrained way that asks for nothing back. It is not lowering yourself so the other person can feel big. It is signalling that you can recognise their value without needing to compete with it. Because you are not fighting for every point of status, people relax around you: it lowers status threat, builds trust, and makes them more receptive, because they no longer feel they have to defend their competence or dignity in your company.",
   whatItIsNot: [
@@ -66,14 +77,14 @@ export const TC022: CardData = {
   ],
   overview: {
     coreFormula: [
-      'Behaviour + effect: "You did X, which helped Y."',
-      'Judgement + reason: "That was a good call because X."',
-      'Expertise invitation: "You\'d be the right person to ask about X."',
+      'Behaviour + effect: "Good call checking the lease clause first, that saved us a mess."',
+      'Judgement + reason: "Spotting that hidden fee early saved us hundreds."',
+      'Expertise invitation: "You know this council process best. What would you check first?"',
       'Credit + specificity: "That idea was yours, and it made the decision clearer."',
-      'Constraint empathy: "You handled that with very little time and imperfect information."',
+      'Constraint empathy: "You handled that with very little time and half the facts."',
     ],
     minimumViableMove:
-      'Spot one real contribution and name it specifically: "That was a good call because X."',
+      "Spot one specific good call someone made and credit it plainly in the room.",
     impact: "Medium",
     difficulty: "Medium",
     misuse:
@@ -175,16 +186,16 @@ export const TC022: CardData = {
       tag: "Credit the valid point, then reset",
       tone: "Repair",
       phrases: [
-        "The part I think you're right about is X.",
+        "The part I think you're right about is the timing.",
         "I should give you credit for raising that concern early.",
-        "Even though I see the decision differently, I think your concern about X is fair.",
+        "Even though I see the decision differently, I think your concern about the budget is fair.",
         "You were protecting something important there.",
         "That's a valid point, and I don't want to skip past it.",
-        "That sounded more flattering than I meant. I meant the specific point about X.",
-        "Let me say that less dramatically: your call on X helped.",
+        "That sounded more flattering than I meant. I just meant your point about the roster.",
+        "Let me say that less dramatically: your call on waiting a week helped.",
         "I'm not trying to overdo the praise. I just wanted to credit that part.",
         "That came out a bit much. The simple version is: that was useful.",
-        "I don't want that to sound transactional. I genuinely appreciated X.",
+        "I don't want that to sound transactional. I genuinely appreciated you flagging the snag early.",
       ],
     },
     {
@@ -208,7 +219,7 @@ export const TC022: CardData = {
       phrases: [
         "That's the part I wanted your judgement on.",
         "Your read on this would be useful because you've seen more versions of it.",
-        "I thought your point about X was the deciding factor.",
+        "I thought your point about the permit delay was the deciding factor.",
         "That distinction was helpful.",
         "I can see why people come to you for this.",
         "That was helpful, by the way.",
@@ -300,7 +311,8 @@ export const TC022: CardData = {
     {
       situation: "You want a high-status person's input without fawning",
       move: "Credit one specific distinction they drew.",
-      phrase: "Your distinction between X and Y was the useful part for me.",
+      phrase:
+        "Your distinction between urgent fixes and longer-term ones was the useful part for me.",
     },
     {
       situation: "They send a genuinely useful answer by text",
@@ -357,7 +369,7 @@ export const TC022: CardData = {
     {
       day: "Day 6",
       title: "Recover a miss",
-      task: 'Deliberately let one bit of praise come out too big, then practise a recovery line: "That came out bigger than I meant. I just meant your call on X helped."',
+      task: 'Deliberately let one bit of praise come out too big, then practise a recovery line: "That came out bigger than I meant. I just meant your call on waiting helped."',
     },
     {
       day: "Day 7",
@@ -388,7 +400,7 @@ export const TC022: CardData = {
       'You: "That\'s a good catch. The complexity is probably the thing that will slow people down."',
       'Person: "Exactly."',
       'You: "What would you simplify first?"',
-      'Person: "The handover is the weak point."',
+      'Person: "The Saturday morning pickup is the weak point."',
       "You: \"I think you're right about the friction. You're usually good at spotting where a plan will actually break in practice. That's the bit to fix first, then.\"",
       "Why this works:",
       "it credits a specific judgement rather than inflating the person",
@@ -483,6 +495,31 @@ export const TC022: CardData = {
     "They showed real judgement, taste or expertise.",
     "A quieter person contributed something useful.",
   ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "passing credit in a chat or meeting",
+      phrase: "That was a good call.",
+    },
+    {
+      depth: "Specific",
+      useWhen: "naming the judgement and its effect",
+      phrase:
+        "Good call checking the lease clause first, that saved us a mess.",
+    },
+    {
+      depth: "Group amplify",
+      useWhen: "making sure a quieter person gets credit in the room",
+      phrase:
+        "I want to come back to what Sam said, because that constraint is probably the key one.",
+    },
+    {
+      depth: "Competence question",
+      useWhen: "with a guarded or senior person",
+      phrase:
+        "You've seen more versions of this than I have. What would you look for first?",
+    },
+  ],
   commonMistakes: [
     {
       mistake: "Generic praise",
@@ -521,12 +558,12 @@ export const TC022: CardData = {
     },
   ],
   recoveryPhrases: [
-    "That sounded more over-the-top than I meant. I just meant your point about X was helpful.",
+    "That sounded more over-the-top than I meant. I just meant your point about the timing was helpful.",
     "Let me say that more simply: that was a good call.",
     "I'm not trying to flatter you. I genuinely think that specific part helped.",
-    "I may have made that sound bigger than intended. The practical thing is: your read on X was useful.",
+    "I may have made that sound bigger than intended. The practical thing is: your read on the budget was useful.",
     "No need to make a big thing of it. I just wanted to give you credit for that.",
-    "I don't want that to sound transactional. I genuinely appreciated X.",
+    "I don't want that to sound transactional. I genuinely appreciated you stepping in there.",
     "No agenda here. Just crediting where it's due.",
   ],
   bestRecoveryLine:

@@ -55,6 +55,17 @@ export const TC099: CardData = {
     },
   ],
   id: "TC099",
+  sources: [
+    {
+      label:
+        "Sezer, Gino & Norton (2018), Humblebragging: A distinct and ineffective self-presentation strategy (JPSP / PubMed)",
+      url: "https://pubmed.ncbi.nlm.nih.gov/28922000/",
+    },
+    {
+      label: "Sezer, Gino & Norton (2018), Humblebragging (DOI)",
+      url: "https://doi.org/10.1037/pspi0000108",
+    },
+  ],
   whyItWorks:
     'Humblebrag avoidance is the discipline of sharing good news cleanly instead of hiding it inside complaint, false modesty, embarrassment, or coded status signalling. It works because it removes the hidden ask: the listener no longer has to detect that your "problem" is actually praise, demand, or a quiet bid for admiration. A win named directly, with one honest feeling and proportionate context, lowers status threat, so people can celebrate you without feeling managed or tricked into admiring you. Sezer, Gino and Norton (2018) found humblebrags were liked less than straightforward bragging and seen as insincere.',
   whatItIsNot: [
@@ -73,7 +84,7 @@ export const TC099: CardData = {
       "The client renewed. I'm glad the work created enough trust to continue.",
     ],
     minimumViableMove:
-      "I have a win to share: [specific win]. I am pleased about it.",
+      "Share good news plainly without disguising it as a complaint or false modesty.",
     impact: "Low",
     difficulty: "Easy-Medium",
     misuse:
@@ -198,7 +209,7 @@ export const TC099: CardData = {
       condition: "Is this actually good news or status-relevant information?",
       action:
         "If not, drop the frame and say the real issue plainly. If yes, continue.",
-      phrase: "",
+      phrase: "Honestly, it's just a relief to have it sorted.",
     },
     {
       condition: "Does this moment belong to someone else's news?",
@@ -216,7 +227,8 @@ export const TC099: CardData = {
       condition: "Is the listener available and in the right mode for this?",
       action:
         "If not, save it or shorten it to one line. If yes, share cleanly.",
-      phrase: "I have a win to share: [win]. I am [feeling] because [context].",
+      phrase:
+        "Can I share a quick win? My paper got accepted, and I'm rapt after all that work.",
     },
     {
       condition: "How is the listener responding?",
@@ -323,7 +335,7 @@ export const TC099: CardData = {
     {
       day: "Day 2",
       title: "Convert to clean",
-      task: 'Rewrite each of yesterday\'s sentences as: "I have a win to share: [win]. I am [feeling] because [context]." Cut any comparison, superiority, or reassurance bait.',
+      task: "Rewrite each of yesterday's sentences as a plain win, one honest feeling, and one brief context line (for example: \"Good news: I got the job. Honestly rapt, it's been a big few months.\"). Cut any comparison or reassurance bait.",
     },
     {
       day: "Day 3",
@@ -402,7 +414,7 @@ export const TC099: CardData = {
     headline: "Do not smuggle a win in as a problem.",
     body: 'Say the win cleanly, then give the room back. If you feel the urge to add "it\'s no big deal", ask whether that phrase is real humility or a quiet request for reassurance. If it is reassurance, either ask for it honestly or leave it out.',
     example:
-      "I have good news: [win]. I am [feeling]. Thanks for letting me share it.",
+      "Good news: I got the lease. I'm really relieved. Thanks for letting me share it.",
     dont: "So embarrassing, they put my success story everywhere.",
     do: "The story is public now. I feel a bit exposed, but I'm proud of the work behind it.",
   },
@@ -454,7 +466,7 @@ export const TC099: CardData = {
       examples: [
         {
           label: "Pattern",
-          text: "Can I share a win? [Event]. I am [honest feeling] because [one context line]. Thanks for letting me share that.",
+          text: "Can I share a quick win? My paper got accepted. I'm honestly rapt because it took a year of rewrites. Thanks for letting me share that.",
         },
       ],
     },
@@ -468,6 +480,30 @@ export const TC099: CardData = {
     "I do not even know why they picked me...",
     "it is so annoying that everyone keeps...",
     "apparently I...",
+  ],
+  depthDial: [
+    {
+      depth: "Casual drop",
+      useWhen: "everyday win with a mate",
+      phrase: "Good news, I actually got the lease.",
+    },
+    {
+      depth: "With gratitude",
+      useWhen: "sharing team credit naturally",
+      phrase: "Pretty stoked, the team's proposal got signed off today.",
+    },
+    {
+      depth: "Honest excitement",
+      useWhen: "a milestone you worked hard for with someone close",
+      phrase:
+        "Can I share a quick win? My paper finally got accepted, and I'm rapt.",
+    },
+    {
+      depth: "Quick catch",
+      useWhen: "you catch yourself masking a win as a complaint mid-sentence",
+      phrase:
+        "Wait, that sounded like a whinge. Truth is, I'm really proud I got invited.",
+    },
   ],
   commonMistakes: [
     {

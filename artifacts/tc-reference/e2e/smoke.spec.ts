@@ -152,9 +152,14 @@ test.describe("core flows", () => {
 
   test("Saved keeps a favourited card after reload", async ({ page }) => {
     await page.goto("/");
-    const heart = page.getByRole("button", {
-      name: "Favourite Warm vocal baseline",
-    });
+    // The first card in the Library, whichever it is: a card further down
+    // sits below lazily rendered rows that can shift it mid-tap on WebKit.
+    const heart = page.getByRole("button", { name: /^Favourite / }).first();
+    const title = (await heart.getAttribute("aria-label"))?.replace(
+      /^Favourite /,
+      "",
+    );
+    expect(title).toBeTruthy();
     await heart.click();
     await expect(heart).toHaveAttribute("aria-pressed", "true");
 
@@ -164,7 +169,7 @@ test.describe("core flows", () => {
       page.getByRole("heading", { level: 1, name: "Saved" }),
     ).toBeVisible();
     await expect(
-      page.getByRole("main").getByRole("link", { name: /Warm vocal baseline/ }),
+      page.getByRole("main").getByRole("link", { name: title! }),
     ).toBeVisible();
   });
 });

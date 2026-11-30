@@ -28,10 +28,10 @@ const LIBRARY_IDS = new Set(
 );
 
 describe("Help me right now situations", () => {
-  it("has exactly nine situations with unique ids and labels", () => {
-    expect(SITUATIONS).toHaveLength(9);
-    expect(new Set(SITUATIONS.map((s) => s.id)).size).toBe(9);
-    expect(new Set(SITUATIONS.map((s) => s.label)).size).toBe(9);
+  it("has exactly twelve situations with unique ids and labels", () => {
+    expect(SITUATIONS).toHaveLength(12);
+    expect(new Set(SITUATIONS.map((s) => s.id)).size).toBe(12);
+    expect(new Set(SITUATIONS.map((s) => s.label)).size).toBe(12);
     for (const s of SITUATIONS) {
       expect(s.id, s.id).toMatch(/^[a-z]+(-[a-z]+)*$/);
       expect(s.tagline.split(" ").length, s.id).toBeLessThanOrEqual(6);

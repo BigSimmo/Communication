@@ -47,7 +47,7 @@ describe("Phrase Bank tone and length filters", () => {
     );
     // The Warm chip counts short Warm phrases
     expect(screen.getByTestId("tone-filter-warm")).toHaveTextContent(
-      String(expected),
+      expected.toLocaleString("en-GB"),
     );
 
     fireEvent.click(screen.getByTestId("phrases-reset"));

@@ -55,8 +55,24 @@ export const TC080: CardData = {
     },
   ],
   id: "TC080",
+  sources: [
+    {
+      label:
+        "Pollak et al. (2007), Oncologist communication about emotion (J Clin Oncol)",
+      url: "https://doi.org/10.1200/JCO.2007.12.4180",
+    },
+    {
+      label:
+        "Back et al. (2005), Approaching difficult communication tasks (CA Cancer J Clin)",
+      url: "https://doi.org/10.3322/canjclin.55.3.164",
+    },
+    {
+      label: "VitalTalk, Clinical communication resources",
+      url: "https://vitaltalk.org/resources/",
+    },
+  ],
   whyItWorks:
-    "NURSE is an empathy framework for the moment someone is signalling emotion and moving straight to facts, advice or defence would make things worse. The letters are five possible responses: Name the emotion, show Understanding, Respect the effort or care underneath, offer realistic Support, and Explore what matters next. The field move is never to recite all five. Notice the cue, choose the one or two statements that fit, say them plainly and leave room, because a person who feels accurately seen can think, decide and collaborate again. NURSE comes from VitalTalk, which teaches clinicians to respond to emotion. The everyday use here is the same: meet the feeling before the facts.",
+    "NURSE is an empathy framework for the moment someone is signalling emotion and moving straight to facts, advice or defence would make things worse. The letters are five possible responses: Name the emotion, show Understanding, Respect the effort or care underneath, offer realistic Support, and Explore what matters next. The field move is never to recite all five. Notice the cue, choose the one or two statements that fit, say them plainly and leave room, because a person who feels accurately heard can think, decide and collaborate again. NURSE comes from VitalTalk's oncology communication research (Pollak et al. 2007; Back et al. 2005), which teaches clinicians to respond to emotion. Here it is adapted for everyday conversations: meet the feeling before the facts.",
   whatItIsNot: [
     "It is not a checklist to be recited in order. You usually need one or two letters, not all five.",
     'It is not pretending to understand everything. Skip "I know exactly how you feel" unless you genuinely share the context and have been invited to compare.',
@@ -74,16 +90,16 @@ export const TC080: CardData = {
       "E, Explore the meaning, need or story behind the emotion.",
     ],
     minimumViableMove:
-      "It sounds really frustrating. Tell me more about what has been hardest about it.",
+      "Name the feeling first and ask one open question before offering facts or fixes.",
     impact: "Medium",
     difficulty: "Medium",
     misuse:
       "It fails when you stack all five letters mechanically, over-label the feeling, claim total understanding, or promise support you cannot deliver. The worst version uses warmth to soften someone up for pressure: false reassurance does more harm than an honest limit.",
     bestFor: [
       "Visible frustration, fear, disappointment, grief, anger or shame",
+      "A stressed partner, worried friend or frustrated family member",
       "Complaint handling and customer escalation",
       "Team tension and difficult feedback",
-      "Family stress and healthcare-style conversations",
       "Moments where facts alone would sound cold",
       "Written replies that need a short acknowledgement before the answer",
     ],
@@ -119,9 +135,9 @@ export const TC080: CardData = {
       tone: "Warm",
       phrases: [
         "It sounds like this has been really frustrating.",
-        "I'm hearing a lot of worry in this.",
+        "You sound really worried about how this will pan out.",
         "I may be wrong, but it sounds disappointing.",
-        "It sounds scary not to have a clear answer yet.",
+        "It's tough not having a clear answer yet.",
         "You sound worn down by this.",
         "There's real weight in what you're saying.",
       ],
@@ -129,7 +145,7 @@ export const TC080: CardData = {
     {
       id: "understanding-respecting",
       label: "Understanding & respect",
-      tag: "Show it makes sense. Respect the effort (U · R)",
+      tag: "Show it makes sense. Respect the effort (U & R)",
       tone: "Warm",
       phrases: [
         "I can see why that would feel like a lot.",
@@ -178,7 +194,7 @@ export const TC080: CardData = {
       tone: "Repair",
       phrases: [
         "I may have named that wrong. What's the better word for it?",
-        "That came out too formulaic. Plainly: I can see this matters.",
+        "That sounded a bit stiff. Honestly, I can see how much this matters to you.",
         "I shouldn't have said I understand exactly. I want to listen better.",
         "Let me be more concrete about what I can and can't do.",
         "I don't want to push past what you're saying. Let me slow down.",
@@ -242,22 +258,28 @@ export const TC080: CardData = {
       weak: '"Calm down, I understand." Dismisses the feeling, overclaims understanding and asks them to regulate for your comfort.',
       better:
         '"It sounds like this has been frustrating." Names the emotion without arguing or fixing.',
-      best: '"It sounds like this has been frustrating, especially after you tried to handle it carefully. Tell me what part matters most now." Names, respects the effort and explores the current need.',
+      best: '"It sounds like this has been frustrating, especially after you tried to handle it carefully. Tell me what part matters most now."',
     },
     {
       weak: '"You\'re amazing, honestly." Generic praise that could be aimed at anyone.',
       better:
         '"I can tell you\'ve put work into this." Closer, but still vague.',
-      best: '"You kept chasing this for a week and kept notes on every call. That took real effort." Respect anchored to something specific and real.',
+      best: '"You kept chasing this for a week and kept notes on every call. That took real effort."',
     },
     {
       weak: '"Here\'s what you should do." Jumps to a fix before the person feels heard.',
       better:
-        '"That sounds hard. Have you tried X?" Acknowledges, then still rushes the solution.',
-      best: '"That sounds hard. Before I suggest anything, what part is weighing on you most?" Acknowledges, then explores the real concern first.',
+        '"That sounds hard. Have you tried calling them?" Acknowledges, then still rushes the solution.',
+      best: '"That sounds hard. Before I suggest anything, what part is weighing on you most?"',
     },
   ],
   scenarios: [
+    {
+      situation: "Partner or housemate after a rough day",
+      move: "Name the exhaustion and respect the effort before suggesting any fix.",
+      phrase:
+        "You sound knackered after today, especially after sorting all those calls. What part is still weighing on you?",
+    },
     {
       situation: "Customer complaint",
       move: "Acknowledge the frustration and the effort already spent, then be clear about what you can do now.",
@@ -265,31 +287,25 @@ export const TC080: CardData = {
         "I can see why this delay is frustrating. You've already spent time chasing it. I can check the status now and be clear about what I can do today.",
     },
     {
-      situation: "Manager hearing bad news from a team member",
-      move: "Name the stress, respect the work done, then ask what needs attention first.",
-      phrase:
-        "That sounds stressful, especially after the work you've already put in. Tell me what part needs attention first.",
-    },
-    {
-      situation: "Friend in distress",
+      situation: "Friend waiting on uncertain news",
       move: "Stay present and warm. Explore what is hardest rather than reaching for a fix.",
       phrase:
         "That sounds really heavy. I'm here with you. What feels hardest right now?",
     },
     {
-      situation: "Healthcare-style family conversation",
-      move: "Name the fear of uncertainty, then offer to share what is known and unknown.",
+      situation: "Worried parent or sibling waiting on a call back",
+      move: "Name the stress of sitting in limbo, then offer to share what is known and unknown.",
       phrase:
-        "It sounds scary not to have a clear answer yet. I can explain what we know and what we're still checking.",
+        "It's stressful sitting in limbo without a clear answer yet. I can tell you what I know so far and what I'm still waiting to hear.",
     },
     {
-      situation: "Disagreement",
+      situation: "Disagreement with a mate or teammate",
       move: "Respect the value they're protecting, then understand the concern before responding.",
       phrase:
         "I can see this matters to you. I respect that you're trying to protect the outcome. Let me understand the concern before I respond.",
     },
     {
-      situation: "Heated digital message",
+      situation: "Heated text message",
       move: "Acknowledge in one line, signal that a real answer is coming, then check the main concern.",
       phrase:
         "I can see why this is frustrating. I want to answer directly, but first I want to make sure I understand the main concern.",
@@ -544,7 +560,7 @@ export const TC080: CardData = {
   ],
   recoveryPhrases: [
     "I may have named that badly. What's the better word for what you're feeling?",
-    "That came out too formulaic. Plainly: I can see this matters.",
+    "That sounded a bit stiff. Honestly, I can see how much this matters to you.",
     "I shouldn't have said I understand exactly. I can see some of why this is hard, and I want to listen better.",
     "Let me be more concrete about what I can and can't do.",
     "I hear you. I'll answer directly now, and we can come back to the concern after that.",
@@ -560,7 +576,7 @@ export const TC080: CardData = {
         "Name the emotion lightly, then add respect, support or exploration if a label alone isn't enough.",
       example: [
         '"You sound really disappointed."',
-        '"...and after the effort you put in, that makes sense. What would help most now?"',
+        '"After all the effort you put in, that makes sense. What would help most now?"',
       ],
     },
     {

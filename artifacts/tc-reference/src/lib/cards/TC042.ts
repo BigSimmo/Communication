@@ -55,8 +55,19 @@ export const TC042: CardData = {
     },
   ],
   id: "TC042",
+  sources: [
+    {
+      label: "Toastmasters International (impromptu speaking resources)",
+      url: "https://www.toastmasters.org/",
+    },
+    {
+      label:
+        "Lasky-Fink & Rogers (2022), Signals of value drive engagement (PLOS ONE)",
+      url: "https://doi.org/10.1371/journal.pone.0276072",
+    },
+  ],
   whyItWorks:
-    "PREP is a structured way to make a point clearly: state the point, give one reason, show one example, then return to the point. It works because it hands the listener the thing that matters first, then the support for it, so they spend no effort decoding where you are going. That lowers cognitive load, keeps the reason and example in a sensible order, and lets the person understand, decide or act without wading through everything in your head. Used lightly, it organises your thinking while you still sound human, responsive and respectful.",
+    "PREP is a structured practitioner speaking pattern: state the point, give one reason, show one example, then return to the point. It aligns with empirical research showing that concise, value-first framing drives higher engagement and lowers the listener's effort spent decoding where you are going. Used lightly, it organises your thinking while you still sound human, responsive and respectful.",
   whatItIsNot: [
     "PREP is not a script to recite mechanically, and you never name the framework out loud.",
     "It is not a way to avoid listening, or to compress someone's emotion into a template.",
@@ -65,14 +76,14 @@ export const TC042: CardData = {
   ],
   overview: {
     coreFormula: [
-      "Point, reason, example, then point",
-      "My point is X. The reason is Y. For example, Z. So the short answer is X.",
-      "Point: lead with the one thing that matters.",
-      "Reason: give the single strongest why, not every why.",
-      "Example: make it concrete with one case, not three.",
+      "Point, reason, example, then point.",
+      'Example: "I\'d push the trip to Sunday. Rain is forecast all Saturday, like last month when we got bogged at the gate. So Sunday gives us a dry run."',
+      "Lead with the one thing that matters first.",
+      "Give the single strongest reason, not every reason.",
+      "Make it concrete with one example, then land back on the point.",
     ],
     minimumViableMove:
-      "State your point in one sentence, give one reason, offer one concrete example, then land back on the point, without ever naming the framework.",
+      "State your point, give one reason and one example, then land back on the point.",
     impact: "Medium",
     difficulty: "Easy-Medium",
     misuse:
@@ -108,8 +119,8 @@ export const TC042: CardData = {
         "Bottom line first, then the why.",
         "Let me keep this to a sentence.",
         "One point, one reason, one example.",
-        "The headline is X.",
-        "Quick answer: X. Want the reasoning?",
+        "The headline is we should wait a week.",
+        "Quick answer: move it to Friday. Want the reasoning?",
       ],
     },
     {
@@ -118,14 +129,14 @@ export const TC042: CardData = {
       tag: "Work contexts",
       tone: "Professional",
       phrases: [
-        "My recommendation is X. The reason is Y. For example, Z. So my vote is X.",
+        "I'd push the booking a week. The builder isn't free until Monday, and last time we rushed a start we lost three days fixing tiles. So next week is safer.",
         "The point is we should move the deadline. Testing isn't ready. Staging failed twice this week. So I'd push it a week.",
-        "In short, I'd go with option B: it's cheaper to run, and the March trial proved that out.",
-        "My read is we're aligned on scope, just not on timing.",
-        "One point for the record: the risk sits in the handover, not the build.",
+        "In short, I'd go with the second quote: it's cheaper to run, and their March job came in on budget.",
+        "My read is we agree on the plan, just not on timing.",
+        "One point for the record: the risk sits in the transition, not the build.",
         "Here's my answer, the reason behind it, and one example, then I'll stop.",
         "I'll give you a recommendation and a reason, and leave the decision with you.",
-        "The main point is X. Everything else is just support for it.",
+        "The main point is holding off till Friday. Everything else is just support for it.",
       ],
     },
     {
@@ -163,12 +174,12 @@ export const TC042: CardData = {
       tag: "Soften and simplify",
       tone: "Repair",
       phrases: [
-        "That was a speech. Short version: I'd go with X.",
-        "That came out like a mini-speech. The real point is just X.",
+        "That was a speech. Short version: I'd go with the second quote.",
+        "That came out like a mini-speech. The real point is keeping Thursday free.",
         "Let me back up. I don't think that was the useful frame.",
         "I don't want the structure to bury the actual issue.",
         "Which part of that was useful, and what should we drop?",
-        "Sorry, I over-explained. Short version: X.",
+        "Sorry, I over-explained. Short version: let's wait until Friday.",
       ],
     },
     {
@@ -242,7 +253,7 @@ export const TC042: CardData = {
     {
       depth: "PREP + next step",
       useWhen: "They need action",
-      phrase: "...so let's re-test payments today and hold the date.",
+      phrase: "So let's re-test payments today and hold the date.",
     },
   ],
   decisionTree: [
@@ -277,17 +288,17 @@ export const TC042: CardData = {
     {
       weak: "Recites PREP as a visible script and sounds rehearsed.",
       better: "Uses PREP silently to organise a concise response.",
-      best: "Uses PREP flexibly, then checks whether the listener is clearer, more heard, or better able to respond.",
+      best: "\"I'd hold the launch a week. Testing is two days behind, and payments failed twice on staging yesterday. Let's move to next Thursday.\"",
     },
     {
       weak: 'Announces "I\'ll use PREP here" out loud.',
       better: "Drops the label and just makes the point cleanly.",
-      best: "Structure is invisible. It sounds like a clear person thinking well.",
+      best: '"We should go with the local supplier. They cost five percent more, though last month they delivered in two days when the cheap one took three weeks. Let\'s book them today."',
     },
     {
       weak: "Piles on three examples and loses the point.",
       better: "Gives one example that fits.",
-      best: "Picks the single example that makes the point land, then returns to it.",
+      best: '"The main snag is onboarding. Half of new sign-ups dropped off on step two last week before seeing the dashboard. Fixing that step comes first."',
     },
   ],
   scenarios: [
@@ -475,23 +486,23 @@ export const TC042: CardData = {
     },
   ],
   recoveryPhrases: [
-    "That was a speech. Short version: I'd go with X.",
+    "That was a speech. Short version: I'd go with the Friday date.",
     "I've made my point. What's your read?",
     "Let me drop the example and just give you the reason.",
     "Did the example help, or should I just give you the bottom line?",
-    "That came out like a mini-speech: the real point is just X.",
-    "Sorry, I over-explained. Short version: X.",
+    "That came out like a mini-speech. The real point is pushing the date a week.",
+    "Sorry, I over-explained. Short version: let's hold off till Friday.",
     "Let me stop structuring and just listen for a minute.",
   ],
   bestRecoveryLine:
-    "That came out like a mini-speech: the real point is just X.",
+    "That came out like a mini-speech. The real point is pushing the date a week.",
   chains: [
     {
       label: "Clarity check",
       sequence: "PREP, then summary check",
       example: [
         "Make the point cleanly.",
-        '"Just so we\'re aligned, what did you take from that?"',
+        '"Just so we\'re on the same page, what did you take from that?"',
         "Fix any gap before moving on.",
       ],
     },
@@ -516,7 +527,7 @@ export const TC042: CardData = {
       sequence: "Validation, then PREP",
       example: [
         '"Yeah, this deadline\'s brutal. I get it."',
-        'Then: "Here\'s what I think we do, and why..."',
+        '"Here\'s what I think we do, because testing is still a step behind."',
       ],
     },
   ],

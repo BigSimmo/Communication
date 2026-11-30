@@ -60,6 +60,132 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
       impact: "medium",
       difficulty: "Medium",
     },
+    {
+      id: "TC110",
+      title: "Downward inflection",
+      summary:
+        "Drop your pitch at the end of a key sentence so it lands as a statement, not a question.",
+      loaded: true,
+      impact: "high",
+      difficulty: "Easy-Medium",
+    },
+    {
+      id: "TC111",
+      title: "Arrival presence",
+      summary:
+        "Pause for two seconds at the threshold, exhale, and look up before you speak.",
+      loaded: true,
+      impact: "high",
+      difficulty: "Easy",
+    },
+    {
+      id: "TC112",
+      title: "Warm eye contact",
+      summary:
+        "Hold soft, easy eye contact when greeting and listening, and look away naturally to think.",
+      loaded: true,
+      impact: "high",
+      difficulty: "Easy-Medium",
+    },
+    {
+      id: "TC113",
+      title: "The delayed smile",
+      summary:
+        "Look at them for half a second before smiling, so the warmth feels genuinely for them.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Easy",
+    },
+    {
+      id: "TC114",
+      title: "Calm stillness",
+      summary:
+        "Quiet your hands, feet, and head nods while listening or landing an important point.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Medium",
+    },
+    {
+      id: "TC115",
+      title: "Vocal pace and contrast",
+      summary:
+        "Move briskly through light context, then slow and clear on the sentence that matters.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Medium",
+    },
+    {
+      id: "TC116",
+      title: "Clean silent beat (cutting fillers)",
+      summary:
+        "When you catch an 'um' or 'like' rising mid-sentence, close your mouth for half a second.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Medium",
+    },
+    {
+      id: "TC117",
+      title: "Match then lead energy",
+      summary:
+        "Meet their pace and mood on the first line, then gently steer the energy where it helps.",
+      loaded: true,
+      impact: "high",
+      difficulty: "Medium",
+    },
+    {
+      id: "TC118",
+      title: "Warm vocal resonance",
+      summary:
+        "Breathe low and relax your jaw and throat so your natural voice sounds rich, not tight.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Medium",
+    },
+    {
+      id: "TC119",
+      title: "Natural open gestures",
+      summary:
+        "Keep your hands visible and uncrossed, moving naturally with your points as you speak.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Easy",
+    },
+    {
+      id: "TC120",
+      title: "Open group stance",
+      summary:
+        "Angle your shoulders and feet outward by a step so a newcomer can join the circle cleanly.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Easy",
+    },
+    {
+      id: "TC121",
+      title: "Owning nerves lightly",
+      summary:
+        "Name a momentary wobble with light ease instead of fighting it, then move straight on.",
+      loaded: true,
+      impact: "high",
+      difficulty: "Easy-Medium",
+    },
+    {
+      id: "TC122",
+      title: "Steady voice projection",
+      summary:
+        "Support your breath and aim your voice clearly to the back of the table without shouting.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Easy-Medium",
+    },
+    {
+      id: "TC123",
+      title: "Grounded posture reset",
+      summary:
+        "Plant both feet, lift your ribs lightly, and drop your shoulders on an exhale to reset.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Easy",
+    },
   ],
   "Influence / Framing": [
     {
@@ -106,6 +232,132 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
       impact: "medium",
       difficulty: "Easy-Medium",
     },
+    {
+      id: "TC124",
+      title: 'Calibrated "how" and "what" questions',
+      summary:
+        "Ask open 'how' or 'what' questions to explore constraints without blame.",
+      loaded: true,
+      impact: "high",
+      difficulty: "Easy-Medium",
+    },
+    {
+      id: "TC125",
+      title: "Pre-emptive self-critique",
+      summary:
+        "Name the obvious flaw in your own idea briefly before anyone else has to.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Medium",
+    },
+    {
+      id: "TC126",
+      title: "Micro-story framing",
+      summary:
+        "Swap an abstract claim for a true, 20-second example with a real turn.",
+      loaded: true,
+      impact: "high",
+      difficulty: "Medium",
+    },
+    {
+      id: "TC127",
+      title: "Everyday analogy",
+      summary:
+        "Compare an unfamiliar idea to an ordinary thing they already picture easily.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Easy-Medium",
+    },
+    {
+      id: "TC128",
+      title: "Future pacing",
+      summary:
+        "Walk calmly through how next week will feel once a choice is in place.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Medium",
+    },
+    {
+      id: "TC129",
+      title: "Side-by-side problem framing",
+      summary:
+        "Put the shared snag on the table beside you both instead of facing off.",
+      loaded: true,
+      impact: "high",
+      difficulty: "Medium",
+    },
+    {
+      id: "TC130",
+      title: "Spoken rhythm and contrast",
+      summary:
+        "Shape a key line with crisp contrast and clean beats so it sticks.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Medium",
+    },
+    {
+      id: "TC131",
+      title: "No-oriented phrasing",
+      summary:
+        "Frame an ask so saying 'no' is easy, safe, and clears the path.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Easy-Medium",
+    },
+    {
+      id: "TC132",
+      title: "High-road reframing",
+      summary:
+        "Step up one level from petty friction to the bigger goal you both want.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Hard",
+    },
+    {
+      id: "TC133",
+      title: 'The plain "because" bridge',
+      summary:
+        "Add one short, real reason right after an ask so it makes instant sense.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Easy",
+    },
+    {
+      id: "TC134",
+      title: "Discover their criteria first",
+      summary:
+        "Ask what makes a good outcome for them before pitching your option.",
+      loaded: true,
+      impact: "high",
+      difficulty: "Easy-Medium",
+    },
+    {
+      id: "TC135",
+      title: "Balanced stakes framing",
+      summary:
+        "Lay out both the upside of acting and the real cost of staying put.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Medium",
+    },
+    {
+      id: "TC136",
+      title: "Grounded peer precedent",
+      summary:
+        "Share one real, specific peer example without faking crowd pressure.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Easy-Medium",
+    },
+    {
+      id: "TC137",
+      title: "Planting a seed",
+      summary:
+        "Drop one calm, memorable thought now and let them sit with it later.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Easy-Medium",
+    },
   ],
   "Clarity / Direction": [
     {
@@ -120,7 +372,8 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
     {
       id: "TC013",
       title: "Clean request",
-      summary: 'Ask for the exact action and timeframe: "Could you do X by Y?"',
+      summary:
+        "Ask for one clear action and realistic timing, with an easy way to confirm.",
       loaded: true,
       impact: "high",
       difficulty: "Easy-Medium",
@@ -138,7 +391,7 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
       id: "TC019",
       title: "Small ask",
       summary:
-        'Ask for only one small, concrete part of what you need: "Could you do just X?"',
+        "Shrink a big favour down to one small, concrete step they can easily say yes to.",
       loaded: true,
       impact: "medium",
       difficulty: "Easy-Medium",
@@ -156,7 +409,7 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
       id: "TC034",
       title: "Two-option questions",
       summary:
-        'Offer two clear paths with a way out: "Is it more X, or more Y, or something else?"',
+        "Offer two clear options plus an easy out so they are not stuck with a blank page.",
       loaded: true,
       impact: "medium",
       difficulty: "Easy-Medium",
@@ -219,7 +472,7 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
       id: "TC048",
       title: "SCQA",
       summary:
-        "Situation, the complication that matters, the question it forces, then your answer.",
+        "Set the scene, name what changed and the question it raises, then give your answer.",
       loaded: true,
       impact: "medium",
       difficulty: "Easy-Medium",
@@ -300,7 +553,7 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
       id: "TC080",
       title: "NURSE",
       summary:
-        "It sounds really frustrating. Tell me more about what has been hardest about it.",
+        "Name the feeling first and ask one open question before offering facts or fixes.",
       loaded: true,
       impact: "medium",
       difficulty: "Medium",
@@ -359,6 +612,69 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
       impact: "high",
       difficulty: "Medium",
     },
+    {
+      id: "TC147",
+      title: "Drop-in story hook",
+      summary:
+        "Drop straight into a 10-second real scene with zero preamble, then land your point.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Easy-Medium",
+    },
+    {
+      id: "TC148",
+      title: "Plain-English translation",
+      summary:
+        "Swap insider jargon for plain everyday words that say what actually happens.",
+      loaded: true,
+      impact: "high",
+      difficulty: "Easy-Medium",
+    },
+    {
+      id: "TC149",
+      title: "Light signposting",
+      summary:
+        "Name the shape of your next 30 seconds in a few words before you dive into detail.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Easy",
+    },
+    {
+      id: "TC150",
+      title: "Bringing quiet voices in",
+      summary:
+        "Invite a quiet person in with a warm, specific question and an easy opt-out.",
+      loaded: true,
+      impact: "high",
+      difficulty: "Easy-Medium",
+    },
+    {
+      id: "TC151",
+      title: "Landing the plane",
+      summary:
+        "Close a chat cleanly by naming the call, who is doing what, and when you check back.",
+      loaded: true,
+      impact: "high",
+      difficulty: "Easy-Medium",
+    },
+    {
+      id: "TC152",
+      title: "Warm digital tone",
+      summary:
+        "Add one brief human cue to a short text or email so flat wording never reads as cold.",
+      loaded: true,
+      impact: "high",
+      difficulty: "Easy",
+    },
+    {
+      id: "TC153",
+      title: "Early expectation reset",
+      summary:
+        "Flag a shifting plan early with the new realistic timing and a genuine way out.",
+      loaded: true,
+      impact: "high",
+      difficulty: "Easy-Medium",
+    },
   ],
   "Connection / Warmth": [
     {
@@ -409,7 +725,7 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
       id: "TC006",
       title: "Emotional labelling",
       summary:
-        'Offer one tentative label ("That sounds [emotion]") softly, then stop talking.',
+        "Offer one gentle guess at the feeling, like 'That sounds frustrating,' then pause.",
       loaded: true,
       impact: "high",
       difficulty: "Easy-Medium",
@@ -436,7 +752,7 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
       id: "TC010",
       title: "Warm presence",
       summary:
-        "Slow down, orient to them, and make one warm comment before your point.",
+        "Slow down, turn towards them, and drop one warm line before getting to the point.",
       loaded: true,
       impact: "high",
       difficulty: "Easy-Medium",
@@ -471,7 +787,7 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
       id: "TC018",
       title: "Specific appreciation",
       summary:
-        'Name one specific thing they did and its effect: "I appreciated X because it helped Y."',
+        "Name one specific thing they did and the difference it made, in one plain line.",
       loaded: true,
       impact: "high",
       difficulty: "Easy-Medium",
@@ -480,7 +796,7 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
       id: "TC022",
       title: "Status generosity",
       summary:
-        'Spot one real contribution and name it specifically: "That was a good call because X."',
+        "Spot one specific good call someone made and credit it plainly in the room.",
       loaded: true,
       impact: "medium",
       difficulty: "Medium",
@@ -488,7 +804,8 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
     {
       id: "TC023",
       title: "Loaded word follow-up",
-      summary: 'Pick the most emotionally charged word and ask "[word] how?"',
+      summary:
+        "Pick the most charged word they used and ask one short follow-up about it.",
       loaded: true,
       impact: "medium",
       difficulty: "Easy-Medium",
@@ -506,7 +823,7 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
       id: "TC025",
       title: "Exact word pickup",
       summary:
-        "Pick one distinctive word they used and ask '[word] how?' or 'What do you mean by [word]?'",
+        "Reuse their exact key word or image and ask what made it feel that way.",
       loaded: true,
       impact: "medium",
       difficulty: "Easy-Medium",
@@ -550,7 +867,7 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
       id: "TC037",
       title: "Double-sided reflection",
       summary:
-        "Part of you wants one thing, and part of you is worried about the cost.",
+        "Name both sides of their mixed feelings calmly without pushing them either way.",
       loaded: true,
       impact: "medium",
       difficulty: "Hard",
@@ -558,7 +875,8 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
     {
       id: "TC038",
       title: "Conversation threading",
-      summary: "Can I come back to something you said earlier about that part?",
+      summary:
+        "Pick up an open thread from earlier in the chat and ask if they want to explore it.",
       loaded: true,
       impact: "low",
       difficulty: "Medium",
@@ -567,7 +885,7 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
       id: "TC039",
       title: "Common-ground discovery",
       summary:
-        "It sounds like we both care about getting this handled cleanly.",
+        "Name the shared goal you both care about before working through the differences.",
       loaded: true,
       impact: "medium",
       difficulty: "Medium",
@@ -576,7 +894,7 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
       id: "TC040",
       title: "Meaning reflection",
       summary:
-        "It sounds like that mattered because it changed what you could count on.",
+        "Reflect why an event mattered to them, not just what happened on the surface.",
       loaded: true,
       impact: "medium",
       difficulty: "Hard",
@@ -593,7 +911,8 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
     {
       id: "TC054",
       title: "Similarity signalling",
-      summary: "I recognise that part. What has it been like on your side?",
+      summary:
+        "Share one brief, real overlap from your own life, then hand the focus back to them.",
       loaded: true,
       impact: "low",
       difficulty: "Easy-Medium",
@@ -611,7 +930,7 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
       id: "TC057",
       title: "Shared identity language",
       summary:
-        'Name one small, true "we": "We both care about [shared outcome]."',
+        "Use one truthful 'we' around a shared aim before tackling where you differ.",
       loaded: true,
       impact: "medium",
       difficulty: "Medium",
@@ -628,7 +947,8 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
     {
       id: "TC059",
       title: "Energy-based topic switching",
-      summary: "That may be enough on this for now. Want to switch gears?",
+      summary:
+        "Notice when energy drops on a topic and offer a clean, low-pressure switch.",
       loaded: true,
       impact: "low",
       difficulty: "Medium",
@@ -645,7 +965,8 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
     {
       id: "TC061",
       title: "Tone reflection",
-      summary: "I might be hearing a bit of [tone] in that. Is that right?",
+      summary:
+        "Check the tone you heard gently in one line and let them correct your read.",
       loaded: true,
       impact: "medium",
       difficulty: "Medium",
@@ -654,7 +975,7 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
       id: "TC062",
       title: "Thread return",
       summary:
-        'Bridge back to an earlier open thread: "Can I come back to the part about X?"',
+        "Bridge back cleanly to an earlier unfinished point once the moment opens up.",
       loaded: true,
       impact: "low",
       difficulty: "Medium",
@@ -671,7 +992,8 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
     {
       id: "TC064",
       title: "Check before interpreting",
-      summary: "Can I check my read before I respond?",
+      summary:
+        "Ask to test your read of what they meant before reacting or jumping to conclusions.",
       loaded: true,
       impact: "high",
       difficulty: "Medium",
@@ -697,7 +1019,7 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
       id: "TC070",
       title: "Careful normalising",
       summary:
-        "Given [specific context], it makes sense that [reaction] would show up.",
+        "Normalise a tough reaction in plain words without excusing what went wrong.",
       loaded: true,
       impact: "medium",
       difficulty: "Medium",
@@ -706,7 +1028,7 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
       id: "TC071",
       title: "Conversation re-entry after interruption",
       summary:
-        "You were saying [X] before we got interrupted: want to pick that back up?",
+        "Help an interrupted speaker pick up the exact thread they were cut off from.",
       loaded: true,
       impact: "low",
       difficulty: "Easy-Medium",
@@ -732,7 +1054,8 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
     {
       id: "TC078",
       title: "Callback bridge",
-      summary: "Can I come back to the part where you said X?",
+      summary:
+        "Call back to a specific earlier detail when it naturally deepens the current point.",
       loaded: true,
       impact: "low",
       difficulty: "Medium",
@@ -768,7 +1091,7 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
       id: "TC090",
       title: "Do-not-fix-yet discipline",
       summary:
-        "Say you won't fix it yet, then listen and reflect before offering any solution.",
+        "Promise not to jump straight to fixes, then listen and reflect before advising.",
       loaded: true,
       impact: "medium",
       difficulty: "Hard",
@@ -785,7 +1108,8 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
     {
       id: "TC096",
       title: "Capitalisation extension",
-      summary: "That's worth enjoying. What was the best part?",
+      summary:
+        "Savour their good news gently with one warm follow-up that lets them enjoy the win.",
       loaded: true,
       impact: "medium",
       difficulty: "Easy-Medium",
@@ -834,6 +1158,60 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
       loaded: true,
       impact: "high",
       difficulty: "Medium",
+    },
+    {
+      id: "TC154",
+      title: "Warm introductions",
+      summary:
+        "Give both names, one true shared thread to pull, and step back so they can talk.",
+      loaded: true,
+      impact: "high",
+      difficulty: "Easy",
+    },
+    {
+      id: "TC155",
+      title: "Calibrated vulnerability",
+      summary:
+        "Share one small, steady truth about where you are at without making them rescue you.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Medium",
+    },
+    {
+      id: "TC156",
+      title: "Light inside-joke callbacks",
+      summary:
+        "Call back a tiny shared moment from earlier to spark warmth without excluding anyone.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Easy-Medium",
+    },
+    {
+      id: "TC157",
+      title: "Behind-the-back praise",
+      summary:
+        "Say one specific, genuine good thing about someone when they are not in the room.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Easy",
+    },
+    {
+      id: "TC158",
+      title: "Lively everyday openers",
+      summary:
+        "Skip autopilot small talk and ask one grounded, lively question that is fun to answer.",
+      loaded: true,
+      impact: "high",
+      difficulty: "Easy",
+    },
+    {
+      id: "TC159",
+      title: "The effortless next-day follow-up",
+      summary:
+        "Send a brief, zero-pressure note the next day naming one real moment you enjoyed.",
+      loaded: true,
+      impact: "high",
+      difficulty: "Easy",
     },
   ],
   "Resilience / Recovery": [
@@ -903,7 +1281,7 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
       id: "TC085",
       title: "Question-stacking restraint",
       summary:
-        "I asked too many things at once. One question: what is the main part?",
+        "Catch a question stack mid-flight, drop the extras, and ask the one that matters.",
       loaded: true,
       impact: "low",
       difficulty: "Easy-Medium",
@@ -938,7 +1316,8 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
     {
       id: "TC099",
       title: "Humblebrag avoidance",
-      summary: "I have a win to share: [specific win]. I am pleased about it.",
+      summary:
+        "Share good news plainly without disguising it as a complaint or false modesty.",
       loaded: true,
       impact: "low",
       difficulty: "Easy-Medium",
@@ -978,6 +1357,87 @@ export const LIBRARY_CATEGORIES: Record<string, LibraryCard[]> = {
       loaded: true,
       impact: "medium",
       difficulty: "Medium",
+    },
+    {
+      id: "TC138",
+      title: "Playful banter deflection",
+      summary:
+        "Smile, agree-and-amplify or shrug lightly, then steer back without biting.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Medium",
+    },
+    {
+      id: "TC139",
+      title: "Graceful floor reclaim",
+      summary:
+        "Hold a steady hand or voice, acknowledge the cut-in briefly, and finish your point.",
+      loaded: true,
+      impact: "high",
+      difficulty: "Medium",
+    },
+    {
+      id: "TC140",
+      title: "Defusing passive-aggression",
+      summary:
+        "Respond to the literal words with calm curiosity, and invite the real issue plainly.",
+      loaded: true,
+      impact: "high",
+      difficulty: "Hard",
+    },
+    {
+      id: "TC141",
+      title: "Shaking off a social slip",
+      summary:
+        "Acknowledge a small slip lightly in one beat, skip the apology spiral, and carry on.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Easy-Medium",
+    },
+    {
+      id: "TC142",
+      title: "Taking a compliment cleanly",
+      summary:
+        "Look them in the eye, say a warm thank you, and let the kind word land.",
+      loaded: true,
+      impact: "medium",
+      difficulty: "Easy",
+    },
+    {
+      id: "TC143",
+      title: "Redirecting a rambler warmly",
+      summary:
+        "Wait for a breath, reflect one real detail to show you heard, then steer to the point.",
+      loaded: true,
+      impact: "high",
+      difficulty: "Medium",
+    },
+    {
+      id: "TC144",
+      title: "Steadiness under unfair blame",
+      summary:
+        "Drop your pace, separate facts from blame, and state clearly what is and isn't yours.",
+      loaded: true,
+      impact: "high",
+      difficulty: "Hard",
+    },
+    {
+      id: "TC145",
+      title: 'Confident "I don\'t know"',
+      summary:
+        "Say 'I don't know' plainly, share what you do know, and name how you'll find out.",
+      loaded: true,
+      impact: "high",
+      difficulty: "Easy-Medium",
+    },
+    {
+      id: "TC146",
+      title: "Reconnecting after awkwardness or distance",
+      summary:
+        "Send a short, low-pressure note without heavy guilt, and make replying effortless.",
+      loaded: true,
+      impact: "high",
+      difficulty: "Easy-Medium",
     },
   ],
 };

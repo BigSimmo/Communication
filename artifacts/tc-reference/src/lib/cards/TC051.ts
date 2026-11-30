@@ -60,9 +60,14 @@ export const TC051: CardData = {
       label: "Julian Treasure, 5 ways to listen better (TED)",
       url: "https://www.juliantreasure.com/ted-talks",
     },
+    {
+      label:
+        "Weger et al. (2014), Relative effectiveness of active listening (Int J Listening)",
+      url: "https://doi.org/10.1080/10904018.2013.813234",
+    },
   ],
   whyItWorks:
-    'RASA is a four-step response structure: Receive, Appreciate, Summarise, Ask. Julian Treasure\'s version: you pay full attention to what someone actually says, show you are with them through small listening noises like "hmm", "oh" or "OK", reflect the core meaning back in a line, then ask one useful follow-up. It works because it makes thinking easier for the other person: they feel accurately heard, the point is sequenced so what matters comes first, and they are left with room to respond. Its pull comes from clarity and respect, not from pressure.',
+    'RASA is Julian Treasure\'s four-step response mnemonic (Receive, Appreciate, Summarise, Ask), backed by empirical active-listening research (Weger et al., 2014). You pay full attention to what someone says, offer small listening cues like "hmm", "oh" or "OK", reflect the core meaning back in one line, then ask one useful follow-up question. People become markedly more receptive when they feel accurately heard first.',
   whatItIsNot: [
     "It is not a script to recite mechanically, or four letters to perform out loud.",
     "It is not a way to avoid listening, compress emotion into a template, or force the other person into your structure.",
@@ -78,7 +83,7 @@ export const TC051: CardData = {
       "Ask: follow with one useful question that moves it forward.",
     ],
     minimumViableMove:
-      "Silently run the four steps, then say one line that reflects the core point back and asks a single useful question, without ever naming the framework.",
+      "Reflect the core point back in one line and ask a single useful question.",
     impact: "Medium",
     difficulty: "Easy-Medium",
     misuse:
@@ -107,14 +112,14 @@ export const TC051: CardData = {
       tag: "Short one-liners",
       tone: "Quick",
       phrases: [
-        "So the main thing is X. Have I got that right?",
-        "Let me make sure I've got it: the key point is X.",
+        "So the main thing is timing. Have I got that right?",
+        "Let me make sure I've got it: the key point is getting Friday sorted.",
         "What matters most here, in one line?",
-        "So, if I heard you right...",
-        "The heart of it seems to be X. What's the next question?",
+        "So if I heard you right, the cost is the main snag.",
+        "The heart of it seems to be feeling left out. What's the next question?",
         "Say more about the part that matters most.",
         "Where would it help to go from here?",
-        "Quick check: is X the bit that really counts?",
+        "Quick check: is Friday's deadline the bit that really counts?",
       ],
     },
     {
@@ -139,13 +144,13 @@ export const TC051: CardData = {
       tag: "Work and decision contexts",
       tone: "Professional",
       phrases: [
-        "Let me summarise where we've landed: we're aligned on the timeline, and you want to revisit the budget.",
-        "So the decision on the table is X. Have I framed that fairly?",
-        "Here's what I'm hearing as the priority. Tell me if I've missed anything.",
-        "To keep this useful: the core issue is X, and the rest is context.",
+        "Let me summarise where we've landed: we're agreed on the timeline, and you want to revisit the budget.",
+        "So the decision on the table is whether to move the date. Have I framed that fairly?",
+        "Sounds like this is the main priority. Tell me if I've missed anything.",
+        "To keep this useful: the core issue is the handover gap, and the rest is context.",
         "I'll keep this short, then we can adjust it together.",
-        "Summarising for the notes: X is agreed, Y is still open.",
-        "The main point is X. Everything else is support.",
+        "Summarising for the notes: Thursday is locked in, and catering is still open.",
+        "The main point is holding Friday's deadline. Everything else is support.",
         "Before we move on, what would be the most useful next step?",
       ],
     },
@@ -155,12 +160,12 @@ export const TC051: CardData = {
       tag: "Clean reflect plus one question",
       tone: "Direct",
       phrases: [
-        "The key point seems to be X. What would be useful to explore next?",
-        "So what I'm taking from that is X. Is that the crux?",
-        "If I'm honest, the real question underneath this is X.",
-        "Let me name it plainly: X. What do you want to do about it?",
+        "The key point seems to be reliability. What would be useful to explore next?",
+        "So what I'm taking from that is timing is the sticking point. Is that the crux?",
+        "If I'm honest, the real question underneath this is whether you still want the role.",
+        "Let me name it plainly: the workload is too heavy. What do you want to do about it?",
         "That's the summary. What's the one thing you need from me?",
-        "So the choice is between X and Y. Which one pulls at you more?",
+        "So the choice is between staying put and taking the new shift. Which one pulls at you more?",
         "Given all that, what's the next concrete step?",
       ],
     },
@@ -187,7 +192,7 @@ export const TC051: CardData = {
       phrases: [
         "Before I try to tidy this up, how are you actually doing with it?",
         "I don't want to summarise too soon. Take your time.",
-        "Let me sit with what you said before I say anything back.",
+        "Let me take a beat with what you said before I say anything back.",
         "That sounds really hard. I just want to make sure I've heard it.",
         "I could reflect it back, but first, is there more you need to say?",
         "The point can wait. What do you need right now?",
@@ -200,7 +205,7 @@ export const TC051: CardData = {
       condition: "They need speed",
       action:
         "Compress to one reflect-and-ask line and skip the appreciate step.",
-      phrase: "The key point is X. What's the next step?",
+      phrase: "The key point is the Friday deadline. What's the next step?",
     },
     {
       condition: "They're carrying emotion",
@@ -216,7 +221,8 @@ export const TC051: CardData = {
     {
       condition: "They need a decision or action",
       action: "Run the structure quickly, then close on one clean next step.",
-      phrase: "So the point is X. Shall we agree the next step?",
+      phrase:
+        "So the point is pushing till Monday. Shall we agree the next step?",
     },
     {
       condition: "They look confused by the framing",
@@ -229,17 +235,17 @@ export const TC051: CardData = {
     {
       weak: "Using RASA as a visible script and sounding rehearsed.",
       better: "Using RASA silently to organise a concise response.",
-      best: "Using RASA flexibly, then checking whether the person is clearer, more heard, or better able to respond.",
+      best: '"Thanks for flagging that so early. From what you said, the main snag is the roster swap at short notice. How should we handle late shifts from here?"',
     },
     {
       weak: "Announcing the framework and forcing every sentence into the four steps.",
       better: "Moving through the steps quietly, without naming any of them.",
-      best: "Noticing when a different move is needed and adapting without defending the structure.",
+      best: '"I get why that landed badly. The core worry sounds like fairness on weekends. What would feel balanced next month?"',
     },
     {
       weak: "Jumping to your summary before they've finished talking.",
       better: "Receiving fully, then reflecting the core point back.",
-      best: 'Receiving, appreciating and summarising so accurately that they say "exactly".',
+      best: '"Appreciate you being straight with me. So it\'s less about the cost and more about getting a heads-up before things move. Have I got that right?"',
     },
   ],
   scenarios: [
@@ -247,7 +253,7 @@ export const TC051: CardData = {
       situation: "Work meeting",
       move: "Run the structure silently, then contribute one concise, memorable summary.",
       phrase:
-        "So we're aligned on the timeline. The open question is budget. What do we want to decide today?",
+        "So we're agreed on the timeline. The open question is budget. What do we want to decide today?",
     },
     {
       situation: "Email or written update",
@@ -265,13 +271,13 @@ export const TC051: CardData = {
       situation: "Difficult conversation",
       move: "Use one sentence per step, then pause and let them respond.",
       phrase:
-        "I hear you. I get why it matters. The core seems to be X. What would help now?",
+        "I hear you. I get why it matters. The core seems to be trust. What would help now?",
     },
     {
       situation: "Coaching or mentoring",
       move: "Weight the Ask: reflect briefly, then hand the thinking back.",
       phrase:
-        "So the sticking point is X. What options have you already considered?",
+        "So the sticking point is the roster change. What options have you already considered?",
     },
     {
       situation: "Someone in distress",
@@ -425,7 +431,7 @@ export const TC051: CardData = {
       examples: [
         {
           label: "Reflect the core",
-          text: "So the key point is X: the rest is support.",
+          text: "So the key point is the timeline: the rest is support.",
         },
         { label: "Check it", text: "Have I got the crux right?" },
       ],
@@ -448,12 +454,31 @@ export const TC051: CardData = {
     "You feel the urge to jump straight to advice.",
     "A meeting is going in circles with no clear point.",
   ],
+  depthDial: [
+    {
+      depth: "Quick",
+      useWhen: "short chat where they just need one reflection and a steer",
+      phrase: "So the main thing is timing. What would help first?",
+    },
+    {
+      depth: "Warm",
+      useWhen: "someone is venting or carrying stress",
+      phrase:
+        "Thanks for talking me through it. Sounds like the uncertainty is the hardest bit. What do you need right now?",
+    },
+    {
+      depth: "Deep",
+      useWhen: "a complex decision or sensitive one-to-one",
+      phrase:
+        "I appreciate you laying all that out. So the core tension is between keeping your weekends and taking on the extra lead. Which way are you leaning?",
+    },
+  ],
   commonMistakes: [
     {
       mistake: "Announcing the framework",
       soundsLike: '"Let me receive, appreciate, summarise and ask here."',
       better:
-        '"That sounds exhausting. So the real problem is X. What would help?"',
+        '"That sounds exhausting. So the real problem is not knowing who\'s in charge. What would help?"',
     },
     {
       mistake: "Over-structuring, so the steps matter more than the person",
@@ -500,7 +525,7 @@ export const TC051: CardData = {
       sequence: "RASA, then summary check",
       example: [
         "Run the four steps to reflect the core point.",
-        '"So the key point is X. Have I understood that the way you meant it?"',
+        '"So the key point is the timeline. Have I understood that the way you meant it?"',
       ],
     },
     {
@@ -524,7 +549,7 @@ export const TC051: CardData = {
       sequence: "Validate the concern, then RASA",
       example: [
         "If emotion is present, validate before you organise anything.",
-        "\"It's completely fair to be frustrated. Can I reflect back what I'm hearing?\"",
+        "\"It's completely fair to be frustrated. Can I check I've understood you properly?\"",
       ],
     },
   ],

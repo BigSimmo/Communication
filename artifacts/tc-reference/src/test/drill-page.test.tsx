@@ -390,7 +390,7 @@ describe("Drill page: track and pace", () => {
   it("suggests a shorter track to a new reader only", async () => {
     await renderDrill();
     expect(screen.getByTestId("drill-track-hint")).toHaveTextContent(
-      "Everything takes about 2 years at a week each. Core 15 takes about 6 weeks.",
+      "Everything takes about 3 years at a week each. Core 15 takes about 6 weeks.",
     );
     cleanup();
     seedDrill({ cardIndex: 2 });
@@ -521,7 +521,7 @@ describe("Drill page: progress", () => {
     expect(
       within(progress).getByRole("heading", { name: "Your progress" }),
     ).toBeInTheDocument();
-    expect(progress).toHaveTextContent("1 of 107 techniques started");
+    expect(progress).toHaveTextContent("1 of 157 techniques started");
     const overall = within(progress).getByTestId("drill-progress-overall");
     // An old review without a rating, at ease 2.5, reads as Confident
     expect(overall).toHaveTextContent("Confident1");

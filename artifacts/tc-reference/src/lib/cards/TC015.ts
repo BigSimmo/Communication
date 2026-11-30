@@ -55,6 +55,18 @@ export const TC015: CardData = {
     },
   ],
   id: "TC015",
+  sources: [
+    {
+      label:
+        "Feng & MacGeorge (2006), Predicting receptiveness to advice (South Commun J)",
+      url: "https://doi.org/10.1080/10417940500503548",
+    },
+    {
+      label:
+        "Goldsmith & Fitch (1997), The normative context of advice as social support (Hum Commun Res)",
+      url: "https://doi.org/10.1111/j.1468-2958.1997.tb00406.x",
+    },
+  ],
   whyItWorks:
     "Premature advice restraint is the deliberate move of holding back advice until you understand whether it is wanted, useful and well timed. It works because most people share a problem to feel understood first, not to be fixed: when you solve too fast you answer a question they never asked, and your suggestion arrives as pressure or superiority rather than help. Restraint earns you the right to advise, and it makes the advice you eventually give land better, because it fits the real problem instead of the one you assumed.",
   whatItIsNot: [
@@ -67,7 +79,7 @@ export const TC015: CardData = {
   overview: {
     coreFormula: [
       "Reflect first, mode check, permissioned suggestion, then fit check.",
-      '"That sounds [hard part]. Do you want me to listen, help think it through, or suggest options?"',
+      '"That sounds exhausting. Do you want me to listen, help think it through, or suggest options?"',
       '"I have one thought, but I don\'t want to steamroll you. Useful, or not yet?"',
       "Operating rhythm: notice, small move, pause, calibrate, then follow or release.",
     ],
@@ -91,7 +103,7 @@ export const TC015: CardData = {
     "They have clearly and explicitly asked for advice",
     "Urgent time pressure where a decision is genuinely needed now",
     "They are stuck in repeated venting with no movement and want to move on",
-    "Practical help is what is needed, not emotional attunement",
+    "Practical help is what is needed, not someone just listening",
     "You would only be stalling with mode-checks to avoid giving a straight answer",
   ],
   phraseBank: [
@@ -184,7 +196,7 @@ export const TC015: CardData = {
         "Before I recommend, what constraint matters most?",
         "Do you want a quick read or a few options?",
         "I'll hold advice until I know the outcome you're after.",
-        "What are you optimising for here?",
+        "What matters most to you here?",
         "My concise suggestion, if useful, is to solve one part and revisit the rest.",
       ],
     },
@@ -573,7 +585,7 @@ export const TC015: CardData = {
     "I jumped into fixing too quickly. Sorry, what do I need to understand first?",
     "That was advice-mode too fast. Do you want me to back up?",
     "I'm solving before I've actually heard you. Let me slow down.",
-    "That came out like a lecture. The part I meant to ask is...",
+    "That came out like a lecture. What I meant to ask is what feels hardest here.",
     "I may be giving suggestions when you just need space. Which would help?",
     "Let me reset: what's the hardest part of this for you?",
   ],

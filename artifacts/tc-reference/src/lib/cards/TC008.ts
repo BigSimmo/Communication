@@ -55,8 +55,19 @@ export const TC008: CardData = {
     },
   ],
   id: "TC008",
+  sources: [
+    {
+      label:
+        "Stanford Encyclopedia of Philosophy: Paul Grice (Maxim of Quantity)",
+      url: "https://plato.stanford.edu/entries/grice/",
+    },
+    {
+      label: "Grice (1975), Logic and Conversation",
+      url: "https://doi.org/10.1163/9789004368811_003",
+    },
+  ],
   whyItWorks:
-    "No-overexplaining discipline is the skill of noticing when your point has landed and resisting the urge to add more words for reassurance, approval, or anxiety relief. The rule of thumb is simple: explain until the listener can act or understand, not until you feel emotionally safe. It works because concise points feel more considered than long anxious ones, and because leaving space invites the other person in rather than burying your meaning under excess words.",
+    "No-overexplaining discipline is the skill of noticing when your point has landed and resisting the urge to add more words for reassurance, approval, or anxiety relief. Grice's Maxim of Quantity captures the everyday balance: say as much as the listener needs to understand or act, and no more. It works because concise points feel more considered than long anxious ones, and because leaving space invites the other person in rather than burying your meaning under excess words.",
   whatItIsNot: [
     "It is not being abrupt, withholding context, or acting mysterious.",
     "It is not giving less information than the situation requires.",
@@ -66,11 +77,11 @@ export const TC008: CardData = {
   overview: {
     coreFormula: [
       "Point, one reason, optional example, then pause or check.",
-      "My view is X. The main reason is Y. [pause]",
-      "Short version: X. The detail is Y if useful.",
-      "I'd do X, mainly because Y. Happy to unpack it if helpful.",
-      "I can't do X. I can do Y. [stop]",
-      "That came out long. Simple version: X.",
+      "\"I'd leave it until Tuesday, mainly because the roster isn't out yet.\" Then pause.",
+      '"Short answer is I\'m in. Happy to go through the details if useful."',
+      "\"I'd go with Thursday, mainly so we're not rushing the setup. Want more detail?\"",
+      '"I can\'t make Friday night, though I could catch up Sunday morning." Then stop.',
+      '"That came out long. Basically, let\'s hold off until next week."',
     ],
     minimumViableMove: "Make the point once, give one reason, then pause.",
     impact: "Low",
@@ -102,12 +113,12 @@ export const TC008: CardData = {
       tag: "Stating a view cleanly",
       tone: "Direct",
       phrases: [
-        "My view is X, mainly because Y.",
-        "I'd choose X. The reason is pretty simple: Y.",
-        "The headline is X. The detail is Y.",
-        "I think X is the better move.",
-        "I'm leaning X because it solves the main issue.",
-        "Honestly, X. That's the whole answer.",
+        "I'd go with Thursday, mainly so we're not rushing the setup.",
+        "I'd pick option B. The reason is pretty simple: it cuts out double handling.",
+        "The headline is we wait a week. The detail is the lease isn't signed yet.",
+        "I think waiting till Monday is the better move.",
+        "I'm leaning towards the smaller place because the commute is half as long.",
+        "Honestly, Friday works best. That's the whole answer.",
       ],
     },
     {
@@ -130,7 +141,7 @@ export const TC008: CardData = {
       tag: "Clean refusals",
       tone: "Direct",
       phrases: [
-        "I can't do that, but I can do this.",
+        "I can't do Friday, though I can do Monday morning.",
         "I'm not available for that.",
         "That won't work for me.",
         "I'm going to say no to that.",
@@ -144,11 +155,11 @@ export const TC008: CardData = {
       tag: "Bottom line first",
       tone: "Professional",
       phrases: [
-        "Bottom line: I recommend X.",
-        "The decision I'd make is X.",
-        "The main risk is Y.",
-        "The next step is X by Friday.",
-        "My recommendation is X. The trade-off is Y.",
+        "Bottom line: I'd hold off until Friday.",
+        "The decision I'd make is staying with the current supplier.",
+        "The main risk is the delivery window.",
+        "The next step is getting the quote signed by Friday.",
+        "My recommendation is a two-week trial. The trade-off is a slower start.",
         "Headline first: we're on track. Detail if you want it.",
       ],
     },
@@ -161,8 +172,8 @@ export const TC008: CardData = {
         "Simple answer: yes.",
         "I liked it. Not because it was perfect, because it felt easy.",
         "I'll spare you the essay: I'm into it.",
-        "Short version: I had a good time.",
-        "I could overanalyse it, but the honest answer is X.",
+        "Honestly, I had a great time.",
+        "I could overthink it, though the real answer is I'd love to go.",
         "Yeah, I'd like to see you again. That simple.",
       ],
     },
@@ -172,11 +183,11 @@ export const TC008: CardData = {
       tag: "One concern, not a case",
       tone: "High-stakes",
       phrases: [
-        "The part I disagree with is X.",
-        "My concern is Y.",
-        "I see it differently, mainly because X.",
-        "I don't want to over-argue it. My view is X.",
-        "I'll say the key point and stop: X.",
+        "The part I disagree with is skipping the final check.",
+        "My concern is the weekend timing.",
+        "I see it differently, mainly because we haven't tested the backup.",
+        "I don't want to over-argue it. My view is we should wait a day.",
+        "Here's my key point: we need one more pair of eyes on it.",
         "Here's my one concern, then I'll listen.",
       ],
     },
@@ -187,7 +198,7 @@ export const TC008: CardData = {
       tone: "Quick",
       phrases: [
         "Quick answer: yes.",
-        "Short version: I can do Thursday.",
+        "I can do Thursday arvo.",
         "I'm out this week, but keen another time.",
         "Main thought: choose option B.",
         "No long explanation. I just don't think that works for me.",
@@ -200,12 +211,12 @@ export const TC008: CardData = {
       tag: "Catch and simplify",
       tone: "Repair",
       phrases: [
-        "I'm overexplaining. Short version: X.",
+        "I'm overexplaining. Let's hold off until next week.",
         "Let me make that cleaner.",
-        "I'm giving too much detail. The point is X.",
-        "I'll stop there before I turn this into a TED Talk.",
-        "Simple version: X. Happy to expand if useful.",
-        "Ignore the ramble: the point is X.",
+        "I'm giving too much detail. The main thing is I can't make Saturday.",
+        "I'll stop there before I turn this into a speech.",
+        "Basically, I'd rather wait till Monday. Happy to expand if useful.",
+        "Ignore the ramble, the short answer is yes.",
       ],
     },
   ],
@@ -213,19 +224,20 @@ export const TC008: CardData = {
     {
       condition: "You've made your point and feel the urge to keep talking",
       action: "Stop. Make the point once, give one reason, then pause.",
-      phrase: "My view is X, mainly because Y.",
+      phrase: "I'd go with Thursday, mainly so we're not rushing.",
     },
     {
       condition: 'They look genuinely confused or ask "what do you mean?"',
       action:
         "Add one clarifying reason or example. Don't just repeat the same words.",
-      phrase: "Let me put it another way: the key thing is X.",
+      phrase: "Let me put it another way: the key snag is the delivery window.",
     },
     {
       condition: "They actually ask for your full reasoning",
       action:
         "Give the longer version in one clean layer. Staying terse here reads as evasive.",
-      phrase: "Happy to walk through it: the main factors are...",
+      phrase:
+        "Happy to walk through it. The two main factors are cost and timing.",
     },
     {
       condition:
@@ -249,24 +261,25 @@ export const TC008: CardData = {
     {
       weak: '"Yes, and the reason is... and also... and to be fair..." (keeps going)',
       better: '"Yes. It\'s cheaper." (then keeps adding reasons)',
-      best: '"Yes. It\'s cheaper." Then stops and waits.',
+      best: "Yes, it's cheaper.",
     },
     {
       weak: "Blurts a short answer, then fills the silence with justifications.",
       better: "Gives the point and one reason, then stops.",
-      best: "Says just enough that the point lands, and lets the pause do the rest.",
+      best: "I'd go with option B, mainly because it avoids rework.",
     },
     {
       weak: "Talks about being concise instead of just being concise.",
       better: "Stops after the point and one reason.",
-      best: "Makes brevity feel like ordinary, confident conversation.",
+      best: "I can't make Friday, though Monday morning works.",
     },
   ],
   scenarios: [
     {
       situation: "High-status or senior person",
       move: "Lead with the answer, then one reason. Rambling doesn't read as respect. It reads as nerves.",
-      phrase: "My recommendation is X. The main reason is Y.",
+      phrase:
+        "My recommendation is option B. The main reason is it avoids rework.",
     },
     {
       situation: "Dating or social",
@@ -276,7 +289,7 @@ export const TC008: CardData = {
     {
       situation: "Conflict or disagreement",
       move: "Too much detail sounds defensive. State the concern, pause, and invite their response.",
-      phrase: "My one concern is X. What's your read?",
+      phrase: "My one concern is the Friday deadline. What's your read?",
     },
     {
       situation: "Digital or text",
@@ -291,7 +304,7 @@ export const TC008: CardData = {
     {
       situation: "When detail is genuinely needed",
       move: "Use layers: give the headline first, then offer the long version.",
-      phrase: "Short answer is X. Want the full reasoning?",
+      phrase: "Short answer is Thursday suits best. Want the full reasoning?",
     },
   ],
   calibration: {
@@ -347,7 +360,7 @@ export const TC008: CardData = {
     {
       day: "Day 7",
       title: "Repair on the fly",
-      task: 'Next time you catch yourself over-explaining, name it and reset out loud: "I\'m overexplaining. Short version is X."',
+      task: "Next time you catch yourself over-explaining, name it and reset out loud: \"I'm rambling a bit. Simple version: let's wait till next week.\"",
     },
   ],
   checklist: [
@@ -461,7 +474,7 @@ export const TC008: CardData = {
     {
       step: "7",
       title: "Repair if you overdo it",
-      body: 'If you catch yourself rambling, name it lightly and reset: "I\'m overexplaining. Short version is X." A clean reset costs nothing and buys back your credibility.',
+      body: "If you catch yourself rambling, name it lightly and reset: \"I'm rambling a bit. Simple answer is let's wait until Monday.\" A clean reset costs nothing and buys back your credibility.",
     },
   ],
   liveThreadClues: [
@@ -481,12 +494,14 @@ export const TC008: CardData = {
     {
       depth: "Headline + one reason",
       useWhen: "most everyday conversations",
-      phrase: '"My view is X, mainly because Y."',
+      phrase:
+        "\"I'd leave it until Tuesday, mainly because the roster isn't out yet.\"",
     },
     {
       depth: "+ one example",
       useWhen: "they look unsure or want it concrete",
-      phrase: '"For instance, last time we tried X and it worked."',
+      phrase:
+        '"For instance, last time we pushed early it created twice as much rework."',
     },
     {
       depth: "Full version",
@@ -537,16 +552,17 @@ export const TC008: CardData = {
     },
   ],
   recoveryPhrases: [
-    "I'm overexplaining. Short version: X.",
+    "I'm rambling a bit. Simple version: let's hold off until next week.",
     "Let me make that cleaner.",
-    "That sounded colder than I meant. What I mean is...",
-    "I'm giving too much detail. The point is X.",
+    "That sounded colder than I meant. What I meant is I'd love to come, just not this week.",
+    "I'm giving too much detail. The main point is Thursday works better.",
     "I'll pause there.",
     "I can explain the longer version if useful.",
-    "I think I repeated myself there. The useful bit is X.",
-    "Simple answer: X.",
+    "I think I repeated myself there. The useful bit is we need one more day.",
+    "Simple answer: yes, I'm in.",
   ],
-  bestRecoveryLine: "I'm overexplaining. Short version: X.",
+  bestRecoveryLine:
+    "I'm rambling a bit. Simple version: let's hold off until next week.",
   chains: [
     {
       label: "Boundary chain",
@@ -581,7 +597,7 @@ export const TC008: CardData = {
     {
       label: "Conflict chain",
       sequence:
-        "Validate, key concern, one reason, pause, then clarify if needed",
+        "Acknowledge, key concern, one reason, pause, then clarify if needed",
       example: [
         '"I get why you\'d want to ship now."',
         '"My one concern is the data migration."',
@@ -609,7 +625,7 @@ export const TC008: CardData = {
     {
       id: "TC014",
       reason:
-        "Validate the concern: when the person needs their worry acknowledged first, a bare short answer will land cold. Validate, then shorten.",
+        "Validate the concern: when the person needs their worry acknowledged first, a bare short answer will land cold. Acknowledge it, then shorten.",
     },
     {
       id: "TC044",

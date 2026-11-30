@@ -55,6 +55,17 @@ export const TC092: CardData = {
     },
   ],
   id: "TC092",
+  sources: [
+    {
+      label:
+        "Brown & Levinson (1987), Politeness: Some Universals in Language Usage (Cambridge UP)",
+      url: "https://doi.org/10.1017/CBO9780511813085",
+    },
+    {
+      label: "Yeomans et al. (2020), Conversational receptiveness (OBHDP)",
+      url: "https://doi.org/10.1016/j.obhdp.2020.03.011",
+    },
+  ],
   whyItWorks:
     "Face-saving disagreement protects the other person's standing while still naming a real difference. It has three parts: a truthful bridge (something reasonable or valid in their view), a precise disagreement (the exact claim, plan or criterion you see differently), and a collaborative landing that lets them revise without a public climbdown. Many disagreements stick not because the content is impossible but because changing position feels like losing face. The move does not remove the disagreement, only the unnecessary humiliation, so people can inspect the facts calmly instead of defending harder.",
   whatItIsNot: [
@@ -120,11 +131,11 @@ export const TC092: CardData = {
       tag: "Professional phrases",
       tone: "Professional",
       phrases: [
-        "I agree with the objective. I differ on the risk assessment.",
+        "I agree with the objective. I see the risk side differently.",
         "The constraint you're naming is real. I don't think the proposed response solves it.",
         "I can see the logic. My concern is the second assumption.",
         "I wouldn't frame it as a bad idea. I'd frame it as a fit issue for this use case.",
-        "I think we're aligned on the outcome and misaligned on the method.",
+        "I think we agree on the goal, just not on the route.",
         "There's a useful point in that. I'd separate it from one conclusion.",
       ],
     },
@@ -210,7 +221,7 @@ export const TC092: CardData = {
     {
       condition: "You do not actually disagree",
       action:
-        "Do not manufacture a difference: validate, reflect or stay curious instead.",
+        "Do not manufacture a difference: acknowledge, reflect or stay curious instead.",
       phrase: "That makes sense. Say more about how you're seeing it.",
     },
     {
@@ -290,7 +301,7 @@ export const TC092: CardData = {
     },
     {
       situation: "A friend reads someone's intent harshly",
-      move: "Validate the hurt, separate impact from intent.",
+      move: "Acknowledge the hurt, separate impact from intent.",
       phrase:
         "I get why that hurt. I'm not sure the fairest read is that they meant to leave you out.",
     },
@@ -382,7 +393,7 @@ export const TC092: CardData = {
     ],
     with: [
       "Colleague: We should launch next week. We've waited long enough.",
-      "You: I'm with you on the cost of waiting. The team needs a visible milestone. I'd separate that from one conclusion, though: full launch next week. My worry isn't the feature quality. It's the support load in the first 72 hours. Could we keep the milestone with a limited release and decide full launch once we've seen the triage volume?",
+      "You: I'm with you on the cost of waiting. The team needs a visible milestone. I'd separate that from one conclusion, though: full launch next week. My worry isn't the feature quality. It's the support load in the first 72 hours. Could we keep the milestone with a limited release and decide full launch once we've seen the support volume?",
       "Colleague: So you're not saying stop. You're saying limit the exposure?",
       "You: Exactly. Same momentum, smaller blast radius.",
       "Colleague: That seems workable.",
@@ -519,7 +530,7 @@ export const TC092: CardData = {
       depth: "Final decision",
       useWhen: "discussion has happened and the difference remains",
       phrase:
-        "I understand the argument. My decision is still to hold the launch until the triage path is ready.",
+        "I understand the argument. My decision is still to hold the launch until the support plan is ready.",
     },
   ],
   commonMistakes: [

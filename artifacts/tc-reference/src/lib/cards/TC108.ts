@@ -42,8 +42,12 @@ export const TC108: CardData = {
   sources: [
     {
       label:
-        "Mastroianni et al. (2021), Do conversations end when people want them to? PNAS",
-      url: "https://www.pnas.org/doi/10.1073/pnas.2011809118",
+        "Mastroianni et al. (2021), Do conversations end when people want them to? (PNAS)",
+      url: "https://doi.org/10.1073/pnas.2011809118",
+    },
+    {
+      label: "Mastroianni et al. (2021), PMC full text",
+      url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7960395/",
     },
     {
       label: "Adam Mastroianni, research summary",
@@ -62,8 +66,8 @@ export const TC108: CardData = {
   overview: {
     coreFormula: [
       "Wait for a natural pause, not mid-sentence.",
-      'Signal the close: "I\'m going to head off..."',
-      'Appreciate something specific: "...but I loved hearing about your trip."',
+      'Signal the close: "I\'m going to head off in a minute,"',
+      'Appreciate something specific: "and I really loved hearing about your trip."',
       'Leave a thread if you mean it: "Send me that recipe."',
       "Go. Don't linger.",
     ],
@@ -79,7 +83,7 @@ export const TC108: CardData = {
       "Phone calls you need to finish.",
       "Moving on to speak to someone else.",
       "Ending a date or catch-up on a high.",
-      "Ending a long call with a patient, client or family member when others are waiting.",
+      "Ending a long phone call cleanly when you need to wrap up.",
       "Closing a chat with a colleague during a busy shift.",
     ],
   },
@@ -164,7 +168,7 @@ export const TC108: CardData = {
     },
     {
       id: "care-settings",
-      label: "Patients, clients and families",
+      label: "Friends, clients and families",
       tag: "Closing kindly when others are waiting",
       tone: "Professional",
       phrases: [
@@ -476,7 +480,7 @@ export const TC108: CardData = {
     },
     {
       mistake: "No next step",
-      soundsLike: "Leaving a patient or client unsure when they'll hear back.",
+      soundsLike: "Leaving a friend or client unsure when they'll hear back.",
       better: '"I\'ll ring you tomorrow with the update."',
     },
     {

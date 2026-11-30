@@ -55,8 +55,14 @@ export const TC049: CardData = {
     },
   ],
   id: "TC049",
+  sources: [
+    {
+      label: "University of Edinburgh Reflection Toolkit: CARL framework",
+      url: "https://reflection.ed.ac.uk/reflectors-toolkit/reflecting-on-experience/carl",
+    },
+  ],
   whyItWorks:
-    "CARL is a structured way to tell the story of an experience: Context (what the situation was), Action (what you did), Result (what happened), Learning (what you took from it). Sequencing a reflection in those four beats makes it far easier for the listener to follow, while you still sound human, responsive and respectful. The influence comes from clarity, not pressure: a point someone can follow reads as clear thinking.",
+    "CARL is a practitioner reflection framework that tells the story of an experience in four beats: Context (what the situation was), Action (what you did), Result (what happened), and Learning (what you took from it). Sequencing a reflection in those four beats makes it far easier for the listener to follow, while you still sound human, responsive and respectful.",
   whatItIsNot: [
     "It is not a script to recite mechanically, and the letters are never meant to be said out loud.",
     "It is not a way to avoid listening, or to compress someone's emotion into a template.",
@@ -65,13 +71,13 @@ export const TC049: CardData = {
   ],
   overview: {
     coreFormula: [
-      "Context, action, result, then learning",
-      "Context: what the situation was. Action: what you did. Result: what happened. Learning: what you took from it.",
-      'Worked: "The launch was slipping. I cut scope to the core feature. We shipped on time. I now agree the must-haves up front."',
-      "Minimum viable move: Context: X. Action: Y. Result: Z. Learning: L.",
+      "Context, action, result, then learning.",
+      "What the situation was, what you did, what happened, and what you took from it.",
+      'Work example: "The launch was slipping. I cut scope to the core feature. We shipped on time. I now agree the must-haves up front."',
+      'Everyday example: "The car failed inspection. I got two independent quotes instead of one. Saved four hundred bucks. Now I always compare before booking."',
     ],
     minimumViableMove:
-      "Silently order your point as Context, Action, Result, Learning, then say it in four plain sentences without ever naming the framework.",
+      "Order your point as context, action, result, learning, in four plain sentences.",
     impact: "Medium",
     difficulty: "Easy-Medium",
     misuse:
@@ -130,7 +136,7 @@ export const TC049: CardData = {
       tag: "Work and email",
       tone: "Professional",
       phrases: [
-        "Context: where we were. Action: what we changed. Result: what shifted. Learning: what we'll carry forward.",
+        "Here's where we started, what we changed, what shifted, and what we'll carry forward.",
         "Here's the situation, what we did, the outcome, and the takeaway.",
         "I'll set the scene, then the decision, then the result.",
         "The headline is the result. The rest is background.",
@@ -146,10 +152,10 @@ export const TC049: CardData = {
       tag: "Cutting to the core",
       tone: "Direct",
       phrases: [
-        "The main point is X. The rest is only support.",
+        "The main point is agreeing scope up front. The rest is only support.",
         "Bottom line first, then the story behind it.",
         "Here's what I'd do differently next time.",
-        "The result was Y, and here's why.",
+        "The result was shipping on time, and here's why.",
         "I'll give you the lesson, then the evidence for it.",
         "Skip to the learning. This is what changes now.",
         "One clean next step out of all of this.",
@@ -163,7 +169,7 @@ export const TC049: CardData = {
       phrases: [
         "Let me cut to what I learned.",
         "Too much context there. Here's what I actually did.",
-        "Short version: I did X, it worked, and next time I'd do Y.",
+        "I trimmed the list, it worked, and next time I'd trim earlier.",
         "Is the learning the useful part for you, or the result?",
         "Let me drop the scaffolding and just tell you what happened.",
         "I got a bit formulaic there: one plain sentence instead.",
@@ -185,12 +191,32 @@ export const TC049: CardData = {
     },
   ],
   liveThreadClues: [
-    "Tell me about a time when...",
+    "Tell me about a time you handled a setback.",
     "Walk me through what happened.",
     "What did you learn from that?",
     "How did that project go?",
     "Can you give me an example?",
     "What would you do differently?",
+  ],
+  depthDial: [
+    {
+      depth: "Quick",
+      useWhen: "passing update where only the outcome and change matter",
+      phrase:
+        "We missed Tuesday, so I cut two extras. Shipped Friday, and now we lock scope on day one.",
+    },
+    {
+      depth: "Standard",
+      useWhen: "interviews, reviews, or everyday debriefs",
+      phrase:
+        "The launch was slipping. I trimmed it to the core feature, we hit Friday, and I now agree must-haves up front.",
+    },
+    {
+      depth: "Deep",
+      useWhen: "coaching or reflective conversation",
+      phrase:
+        "With the launch slipping, I took the call to drop two add-ons so the core worked cleanly. We hit Friday on budget, and the real lesson for me was locking scope before day one.",
+    },
   ],
   method: [
     {
@@ -264,17 +290,17 @@ export const TC049: CardData = {
     {
       weak: "Announces the framework and recites every step.",
       better: "Uses CARL silently to organise a concise answer.",
-      best: "Moves through it so lightly it just sounds like clear thinking.",
+      best: '"Our Friday rush fell behind when two orders clashed. I paused intake for ten minutes and paired new staff with seniors. Since then, I check overlaps at noon."',
     },
     {
       weak: "Ends on a vague lesson that changes nothing.",
       better: "Names a real, specific learning.",
-      best: "Names the learning and what it changes next time.",
+      best: '"We missed the Tuesday handover because nobody owned the checklist. Now one person signs it at four, which keeps the whole crew clear."',
     },
     {
       weak: "Pushes the structure harder when the listener looks lost.",
       better: "Notices and simplifies.",
-      best: "Drops the frame and checks what the listener actually needs.",
+      best: '"Actually, skip the background for a sec. What\'s the bit you need answered first?"',
     },
   ],
   example: {
@@ -386,7 +412,7 @@ export const TC049: CardData = {
   recoveryPhrases: [
     "Let me cut to what I learned.",
     "Too much context there. Here's what I actually did.",
-    "Short version: I did X, it worked, and next time I'd do Y.",
+    "I trimmed the list, it worked, and next time I'd trim earlier.",
     "Is the learning the useful part for you, or the result?",
     "Let me drop the labels and just tell you what happened.",
     "I got a bit formulaic there. Here's the plain version.",
@@ -398,7 +424,7 @@ export const TC049: CardData = {
       label: "Clarity chain",
       sequence: "CARL, then summary check",
       example: [
-        '"...and the learning was to agree scope up front."',
+        '"The learning was to agree scope up front."',
         '"Does that match what you were expecting to hear?"',
       ],
     },
@@ -406,7 +432,7 @@ export const TC049: CardData = {
       label: "Action chain",
       sequence: "CARL, then clean request",
       example: [
-        '"...so the fix is a scope check at kickoff."',
+        '"So the fix is a scope check at kickoff."',
         '"Could you add that to next week\'s agenda?"',
       ],
     },
@@ -423,7 +449,7 @@ export const TC049: CardData = {
       sequence: "Validate the concern, then CARL",
       example: [
         '"That deadline sounded genuinely stressful."',
-        "\"Here's what happened and what I'd change...\"",
+        "\"Here's what happened and what I'd change next time.\"",
       ],
     },
   ],
@@ -437,7 +463,8 @@ export const TC049: CardData = {
     {
       situation: "Written update or email",
       move: "Put each step in a short labelled paragraph so the reader can scan it.",
-      phrase: "Context: ... Action: ... Result: ... Learning: ...",
+      phrase:
+        "The launch slipped, so I cut two extras, we shipped Friday, and now we lock must-haves early.",
     },
     {
       situation: "Feedback conversation",

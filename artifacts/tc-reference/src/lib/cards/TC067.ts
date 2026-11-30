@@ -55,10 +55,17 @@ export const TC067: CardData = {
     },
   ],
   id: "TC067",
+  sources: [
+    {
+      label:
+        "Brooks, Gino & Schweitzer (2015), Smart people ask for (my) advice (Manag Sci)",
+      url: "https://doi.org/10.1287/mnsc.2014.2054",
+    },
+  ],
   whyItWorks:
-    "Advice request means asking someone for a bounded piece of guidance because their experience, judgement or perspective could genuinely help. Name the context, give one true reason their view is useful, ask a single answerable question, make it easy to decline, then listen and take the answer in. It works because you treat them as capable without making them responsible for your outcome, so contributing feels voluntary rather than extracted.",
+    "Advice request means asking someone for a bounded piece of guidance because their experience, judgement or perspective could genuinely help. Name the context, give one true reason their view is useful, ask a single answerable question, make it easy to decline, then listen and take the answer in. Research by Brooks, Gino and Schweitzer (2015) shows genuine advice-seeking builds perceived competence and warmth, though the effect holds for real advice-seeking rather than disguised bragging or dumping your homework onto someone else.",
   whatItIsNot: [
-    "It is not fishing for validation while pretending to want advice.",
+    "It is not fishing for reassurance or praise while pretending to want advice.",
     "It is not outsourcing your judgement or making someone else responsible for your choice.",
     "It is not flattery used as bait for free labour, an introduction, emotional caretaking or an endorsement.",
     'It is not a vague dump such as "What should I do with my life?", nor advice shopping until someone confirms the answer you already want.',
@@ -67,7 +74,7 @@ export const TC067: CardData = {
   overview: {
     coreFormula: [
       "Context + relevance + one bounded advice question + autonomy release + uptake.",
-      "I'm choosing how to open this stakeholder update. You're good at making things clear fast, so what would you lead with?",
+      "I'm choosing how to open this project update. You're good at making things clear fast, so what would you lead with?",
       "I'm deciding whether to raise this in the meeting or one-to-one. You've handled similar dynamics, so what would you watch for?",
       "I'm rewriting this message. Could I ask your first impression on the tone? One sentence is enough.",
       "You know this client better than I do. What's one mistake I should avoid on the first call?",
@@ -82,7 +89,7 @@ export const TC067: CardData = {
       "Asking mentors, colleagues, friends or experienced peers for a bounded view",
       "Building rapport with someone whose judgement you genuinely respect",
       "Inviting a person to contribute without asking them to take over",
-      "Stakeholder conversations where you need judgement before action",
+      "Team or partner conversations where you need judgement before action",
       "Networking messages that should feel respectful rather than extractive",
       "Learning a decision criterion, a pitfall or a first step",
       "Giving status to someone without resorting to generic praise",
@@ -131,7 +138,7 @@ export const TC067: CardData = {
     {
       id: "professional",
       label: "Work and decisions",
-      tag: "Meeting, email, stakeholder",
+      tag: "Meeting, email, work decisions",
       tone: "Professional",
       phrases: [
         "Could I get your advice on the framing before I send this?",
@@ -201,7 +208,7 @@ export const TC067: CardData = {
   ],
   decisionTree: [
     {
-      condition: "Do I genuinely want their advice, not validation or rescue?",
+      condition: "Do I genuinely want their advice, not reassurance or rescue?",
       action:
         "If no, use appreciation, a clean request or direct disclosure instead of an advice request.",
       phrase: "",
@@ -244,19 +251,19 @@ export const TC067: CardData = {
       weak: '"Can I pick your brain?" Vague, extractive and open-ended, so the person can\'t tell the size of the request.',
       better:
         '"Could I ask your advice on this client email?" Clearer, but still doesn\'t specify the kind of advice or the effort needed.',
-      best: '"Could I ask your advice on the opening line of this client email? You know this client well, and a quick instinct is enough." Specific scope, real relevance, low effort and an easy out.',
+      best: '"Could I ask your advice on the opening line of this client email? You know this client well, and a quick instinct is enough."',
     },
     {
       weak: '"What should I do?" Dumps ownership of the decision onto them.',
       better:
         '"What would you do in my situation?" More personal, but still broad.',
-      best: "\"What's one factor you'd weigh before deciding?\" Asks for judgement without outsourcing the decision.",
+      best: "\"What's one factor you'd weigh before deciding?\"",
     },
     {
       weak: '"You\'re a genius at this, so please tell me exactly how to handle it." Over-flattery plus a heavy burden.',
       better:
         '"You have good judgement here. What do you think?" Respectful, but still broad.',
-      best: '"You have a good read on this audience. What tone would you avoid in the first paragraph?" Specific, respectful and answerable.',
+      best: '"You have a good read on this audience. What tone would you avoid in the first paragraph?"',
     },
   ],
   scenarios: [
@@ -273,7 +280,7 @@ export const TC067: CardData = {
     },
     {
       situation: "Digital networking with a new contact",
-      move: "Make the scope tiny and explicit, and do not ask for a roadmap or referral.",
+      move: "Make the scope tiny and explicit, and do not ask for a roadmap or an intro.",
       phrase:
         "I know this is a small ask from a new contact. If you have one quick pointer on where to start, I'd appreciate it. No pressure.",
     },
@@ -354,7 +361,7 @@ export const TC067: CardData = {
     },
   ],
   checklist: [
-    "Do I genuinely want advice, not validation or rescue?",
+    "Do I genuinely want advice, not reassurance or rescue?",
     "Have I narrowed the question to one part they could answer briefly?",
     "Is my reason for asking them true and specific, rather than flattery?",
     "Did I stop after asking, instead of adding pressure or preamble?",
@@ -535,7 +542,7 @@ export const TC067: CardData = {
       mistake: "Debating the answer",
       soundsLike:
         '"Yeah, but that won\'t work because..." after every suggestion.',
-      better: '"I hadn\'t thought of that. Let me sit with it."',
+      better: '"I hadn\'t thought of that. Let me think it over."',
     },
     {
       mistake: "No uptake",
@@ -558,7 +565,7 @@ export const TC067: CardData = {
     "You don't need to solve it for me. I'm only asking for a pointer.",
     "I can see this is more than a quick question. I should narrow it or book proper time.",
     "I'm noticing I'm defending instead of listening. Let me take in what you said.",
-    "I asked for your view and I appreciate it. I'll sit with it before reacting.",
+    "I asked for your view and I appreciate it. I'll think it over before reacting.",
     "Completely fine. Thanks for considering it, and I won't keep pressing.",
   ],
   bestRecoveryLine:

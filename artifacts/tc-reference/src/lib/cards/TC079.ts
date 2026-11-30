@@ -55,6 +55,17 @@ export const TC079: CardData = {
     },
   ],
   id: "TC079",
+  sources: [
+    {
+      label:
+        "Edmondson (1999), Psychological Safety and Learning Behavior in Work Teams (Admin Sci Q)",
+      url: "https://doi.org/10.2307/2666999",
+    },
+    {
+      label: "Yeomans et al. (2020), Conversational receptiveness (OBHDP)",
+      url: "https://doi.org/10.1016/j.obhdp.2020.03.011",
+    },
+  ],
   whyItWorks:
     'Permission to disagree is asking for, or clearly signalling, a small conversational opening before you offer a different view. It works because it separates two things people usually fuse: the relationship signal and the content disagreement. The relationship signal says, "I\'m not attacking you". The content sentence says, "Here\'s the one part I see differently." Pausing before contradiction makes the disagreement opt-in and bounded, so the other person can stay engaged long enough to consider it instead of defending their identity.',
   whatItIsNot: [
@@ -66,10 +77,10 @@ export const TC079: CardData = {
   overview: {
     coreFormula: [
       "Permission + bound the disagreement + state the different view + return choice.",
-      "Can I offer a different read on [specific part]? I see [point] differently because [reason]. Does that land, or should I say it another way?",
-      "Can I push back gently on one part? I think [specific point], not [overbroad claim].",
-      "I agree with the goal. May I challenge one assumption? The risk I see is [specific risk].",
-      "Can I say this from a different angle? I hear why it feels that way, and I see one piece differently.",
+      '"Can I offer a different read on the timeline? I think we need an extra week because testing takes two days. Does that land, or should I say it another way?"',
+      '"Can I push back gently on the Friday deadline? I think we\'ll rush the good bits."',
+      '"I agree with the goal. May I challenge one assumption? The risk I see is support getting swamped on Monday."',
+      '"Can I say this from a different angle? I hear why it feels that way, and I see one piece differently."',
     ],
     minimumViableMove:
       'Ask for a small opening before you disagree ("Can I push back gently on one piece?") then keep your first difference to a single bounded sentence and hand the floor back.',
@@ -208,7 +219,7 @@ export const TC079: CardData = {
     },
     {
       condition: "They are emotionally activated",
-      action: "Validate or summarise before you disagree.",
+      action: "Acknowledge or summarise before you disagree.",
       phrase:
         "I get why that worries you. Can I offer a different read on the cause?",
     },
@@ -229,7 +240,7 @@ export const TC079: CardData = {
     },
     {
       condition: "It did not land",
-      action: "Recover, validate, or stop. Do not push harder.",
+      action: "Recover, acknowledge, or stop. Do not push harder.",
       phrase: "That came out sharper than I meant. Let me restate it.",
     },
   ],
@@ -346,7 +357,7 @@ export const TC079: CardData = {
     {
       day: "Day 7",
       title: "Chain it",
-      task: "In a real disagreement, pair the move with one neighbour (validate first, or ask what would make it workable after) and notice whether the channel stayed open.",
+      task: "In a real disagreement, pair the move with one neighbour (acknowledge first, or ask what would make it workable after) and notice whether the channel stayed open.",
     },
   ],
   checklist: [
@@ -448,7 +459,7 @@ export const TC079: CardData = {
     {
       step: "4",
       title: "Calibration: read the response",
-      body: "Watch for permission, openness, hesitation, withdrawal, irritation or curiosity. Continue only while there is enough conversational consent. If they close, switch to validation or a low-pressure invitation.",
+      body: "Watch for permission, openness, hesitation, withdrawal, irritation or curiosity. Continue only while there is enough conversational consent. If they close, switch to acknowledgement or a low-pressure invitation.",
     },
     {
       step: "5",
@@ -464,7 +475,7 @@ export const TC079: CardData = {
     {
       step: "6",
       title: "Chain: add structure if needed",
-      body: "Pair with validation, autonomy release, a clean request, or SBI when the disagreement needs evidence, choice or a concrete next action.",
+      body: "Pair with acknowledgement, autonomy release, a clean request, or SBI when the disagreement needs evidence, choice or a concrete next action.",
     },
   ],
   liveThreadClues: [
@@ -474,6 +485,30 @@ export const TC079: CardData = {
     'You feel the urge to say a flat "no" or "that\'s wrong"',
     'The claim is global: "doomed", "always", "never", "makes no sense"',
     'Identity language creeps in: "you don\'t care", "you never listen"',
+  ],
+  depthDial: [
+    {
+      depth: "Gentle nudge",
+      useWhen: "a close mate or low-stakes chat where you see it another way",
+      phrase: "Mind if I throw a different read into the mix?",
+    },
+    {
+      depth: "Angle check",
+      useWhen: "someone looks protective of an idea they just shared",
+      phrase:
+        "I get why you went there. Can I offer a slightly different angle?",
+    },
+    {
+      depth: "Single assumption",
+      useWhen: "a work meeting is about to lock in a shaky plan",
+      phrase:
+        "I agree with the goal. May I challenge one assumption before we decide?",
+    },
+    {
+      depth: "Safety line",
+      useWhen: "pushback cannot wait because real harm or risk is on the table",
+      phrase: "For safety, I need to flag one concern before we go ahead.",
+    },
   ],
   commonMistakes: [
     {
