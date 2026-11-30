@@ -55,6 +55,18 @@ export const TC036: CardData = {
     },
   ],
   id: "TC036",
+  sources: [
+    {
+      label:
+        "Sandstrom & Dunn (2014), Minimal social interactions lead to belonging (SPPS)",
+      url: "https://doi.org/10.1177/1948550613502990",
+    },
+    {
+      label:
+        "Epley & Schroeder (2014), Mistakenly seeking solitude (JEP: General)",
+      url: "https://doi.org/10.1037/a0037323",
+    },
+  ],
   whyItWorks:
     "A contextual opener starts a conversation by naming one real shared context (the room, the queue, the task, the timing, a previous thread) and then making it easy for the other person to step in. It works because it begins with something already true for both of you, so nobody has to invent a starting point from nothing. Instead of an abrupt personal question or a memorised line, you orient to what is actually in front of you. That signals attention to the moment rather than a script, and it gives the other person a low-pressure way to respond, correct you, or move straight to the point.",
   whatItIsNot: [
@@ -66,12 +78,11 @@ export const TC036: CardData = {
   ],
   overview: {
     coreFormula: [
-      "Formula: notice shared context, name it simply, add an easy entry point, pause, then follow the thread they choose.",
-      'Social: "Looks like we both ended up in the quieter corner. I\'m Sam."',
-      'Meeting: "The shared question today is whether we narrow the scope or move the date."',
-      "Clinical: \"I've read the referral, but I'd rather start with what feels most important from your side.\"",
-      'Re-entry: "Last time Friday was the pressure point. Is that still the right place to start?"',
-      'Digital: "Context first: I\'m writing because the decision point has moved closer."',
+      "Notice shared context, name it simply, add an easy entry point, pause, then follow the thread they choose.",
+      "Looks like we both ended up in the quieter corner. I'm Sam.",
+      "The shared question today is whether we trim the scope or move the date.",
+      "Last time Friday was the pressure point. Is that still where we're starting?",
+      "I'm writing now because the deadline has moved closer.",
     ],
     minimumViableMove:
       "Name the shared context in one ordinary line, then give the other person an easy way to enter: \"Looks like we're both waiting for the same session. I'm Sam.\"",
@@ -85,7 +96,7 @@ export const TC036: CardData = {
       "You share a room, queue, event, task, deadline or mutual problem.",
       "The other person looks socially cautious or busy.",
       "Starting a meeting with focus rather than vague pleasantries.",
-      "Opening a clinical-style, client or supervision conversation.",
+      "Opening a client, parent-teacher, or one-to-one catch-up.",
       "Returning to a conversation after time has passed.",
       "Sending a cold message that needs to explain why it exists.",
     ],
@@ -138,22 +149,22 @@ export const TC036: CardData = {
         "I know we've limited time, so I'll start with the context.",
         "This seems like the right moment to separate what's urgent from what's important.",
         "Before we solve it, can I quickly name what I think the situation is?",
-        "It sounds like the handover is the shared pressure point.",
+        "It sounds like the Friday pickup timing is the shared pressure point.",
         "The context I'm bringing in is that the deadline has moved closer.",
       ],
     },
     {
       id: "professional_clinical",
-      label: "Professional / client / clinical-style",
+      label: "Client / one-to-one catch-up",
       tag: "Orienting before questions",
       tone: "Professional",
       phrases: [
-        "Before we start, I know there can be a lot of admin around this. I'll keep the opening brief.",
-        "I've read the referral, but I'd rather hear what feels most important from your side.",
-        "Before I ask questions, I want to orient to what today is meant to help with.",
-        "Let's start with what made today feel worth booking.",
-        "The paperwork gives one version. I want to understand the lived version.",
-        "We can go at a practical pace. Where would it be easiest to start?",
+        "Before we start, I know there's a bit of paperwork around this. I'll keep the start brief.",
+        "I've read the notes you sent, though I'd rather hear what feels most important from your side.",
+        "Before I ask questions, I want to make sure today actually helps with what you need.",
+        "Let's start with what made today worth booking in.",
+        "The brief gives one version. I want to hear how it's actually feeling on your end.",
+        "We can keep this practical. Where would it be easiest to start?",
       ],
     },
     {
@@ -190,7 +201,7 @@ export const TC036: CardData = {
       tag: "Reconnecting to the last thread",
       tone: "Repair",
       phrases: [
-        "Last time we were mainly talking about capacity. Is that still the right starting point?",
+        "Last time we were mainly talking about how stretched the week was. Is that still the right starting point?",
         "I remember you were waiting on a decision. Did that land yet?",
         "Since our last conversation, what has moved and what has stayed stuck?",
         "I want to reconnect with the main thing rather than restart from scratch.",
@@ -205,11 +216,11 @@ export const TC036: CardData = {
       tone: "Quick",
       phrases: [
         "Picking this up from your message about Friday.",
-        "Context first: I'm writing with the deadline in mind.",
+        "Writing with Friday's deadline in mind so you have time to weigh in.",
         "Before the details, the shared issue seems to be timing.",
         "This might be easier if I separate the context from the ask.",
         "The reason I'm messaging now is that the decision point has moved closer.",
-        "Coming back to the part about scope...",
+        "Coming back to what we talked about on the guest list.",
       ],
     },
   ],
@@ -258,12 +269,12 @@ export const TC036: CardData = {
     {
       weak: "Tell me why you're here.",
       better: "What brings you in today?",
-      best: "I've read the referral, but I'd rather start with what feels most important from your side.",
+      best: "I've read the notes you sent, though I'd rather start with what feels most important from your side.",
     },
     {
       weak: "We need to talk.",
       better: "Can we talk about what happened yesterday?",
-      best: "I want to pick up yesterday while it's still fresh, especially the point where the handover broke down.",
+      best: "I want to pick up yesterday while it's still fresh, especially where the timing went sideways.",
     },
     {
       weak: "Hi.",
@@ -278,10 +289,10 @@ export const TC036: CardData = {
       phrase: "Looks like we're both waiting for the same session. I'm Sam.",
     },
     {
-      situation: "Clinic or client opening",
+      situation: "Client or project kick-off",
       move: "Orient to the process before asking personal questions.",
       phrase:
-        "I've read the referral, but I'd rather hear what feels most important from your side.",
+        "I've read the notes you sent, though I'd rather hear what feels most important from your side.",
     },
     {
       situation: "Hallway interruption",
@@ -315,7 +326,7 @@ export const TC036: CardData = {
       "The conversation moves from awkwardness to a shared thread.",
       "The opener disappears and the topic becomes the focus.",
       "In meetings, people orient to the shared purpose faster.",
-      "In clinical-style conversations, they start from what matters to them, not the paperwork.",
+      "In client or one-to-one conversations, they start from what matters to them, not the paperwork.",
     ],
     adjust: [
       "They give a polite but flat answer. Drop the frame and just ask plainly.",
@@ -379,18 +390,18 @@ export const TC036: CardData = {
       'A: "Just generally."',
       'B: "Oh. A few things, I guess."',
       "Why it's weak: the question demands a biography from nothing and ignores the shared moment.",
-      'A (clinic): "Tell me why you\'re here."',
-      'B: "I thought you\'d have the referral."',
-      "Why it's weak: the referral becomes an interrogation prop rather than a starting point.",
+      'A (service chat): "Tell me why you booked this."',
+      'B: "I thought you\'d have the booking notes."',
+      "Why it's weak: the notes become an interrogation prop rather than a starting point.",
     ],
     with: [
-      "A: \"Looks like we're both early for the handover meeting. I'm Priya, from the inpatient side.\"",
-      'B: "I\'m Sam, from community."',
-      'A: "Are you here for the capacity discussion as well? We\'re probably seeing the same pressure from different ends."',
-      "Why this works: it names the shared setting and offers a name and role as an easy entry point.",
-      "A (clinic): \"I've read the referral, but I don't want the paperwork to decide the opening. What feels most important for us to understand today?\"",
-      "B: \"That I'm not just stressed. I feel like I'm running out of options.\"",
-      "A: \"So the starting point isn't only workload. It's feeling trapped.\"",
+      'A: "Looks like we both picked the busy time at the coffee cart. I\'m Priya."',
+      'B: "I\'m Sam. Been to one of these workshops before?"',
+      'A: "First time here too. Which afternoon session are you heading to?"',
+      "Why this works: it names the shared setting and offers a name and easy question as a low-pressure entry point.",
+      "A (client chat): \"I've read the brief you sent, though I don't want the notes to decide where we start. What feels most important to tackle today?\"",
+      "B: \"That the launch isn't the real worry. It's the budget blowing out next month.\"",
+      "A: \"So the starting point isn't only the timeline. It's keeping costs predictable.\"",
       "Why this works: it shows preparation without replacing their account, and lets them set the real starting point.",
     ],
     note: "The weak versions demand disclosure. The strong versions start from what is already true and give the other person an easy way in.",
@@ -483,7 +494,7 @@ export const TC036: CardData = {
       examples: [
         {
           label: "Live detail",
-          text: "You mentioned community. How is capacity looking your end?",
+          text: "You mentioned the morning rush. How is the schedule looking on your end?",
         },
         {
           label: "Straight to task",
@@ -500,6 +511,31 @@ export const TC036: CardData = {
     "A shared event: a talk, session or thing that just happened.",
     "A prior thread: the last live point from a previous conversation.",
     "A shared purpose: the outcome the group is orienting around.",
+  ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "sharing a coffee queue, lift, or waiting room",
+      phrase: "Looks like we both picked the busy time.",
+    },
+    {
+      depth: "Social",
+      useWhen: "standing near someone new at an event or kids' sport sideline",
+      phrase:
+        "Have you been to one of these before, or is this your first time too?",
+    },
+    {
+      depth: "Work",
+      useWhen: "opening a meeting with a clear shared focus",
+      phrase:
+        "Before we get into the detail, the main thing today is to agree the next step.",
+    },
+    {
+      depth: "Re-entry",
+      useWhen: "picking up a thread from an earlier chat",
+      phrase:
+        "Last time Friday was the pressure point. Is that still the right place to start?",
+    },
   ],
   commonMistakes: [
     {
@@ -570,11 +606,11 @@ export const TC036: CardData = {
       ],
     },
     {
-      label: "Clinical-style opener",
+      label: "Client or service kick-off",
       sequence:
-        "Acknowledge the referral, do not let paperwork make the first move, ask what matters most from their side, listen for the live thread, then reflect.",
+        "Acknowledge the notes sent ahead, let them set the real starting point, ask what matters most from their side, listen for the live thread, then reflect.",
       example: [
-        "\"I've read the referral, but I'd rather hear what feels most important from your side.\"",
+        "\"I've read the notes you sent, though I'd rather hear what feels most important from your side.\"",
       ],
     },
     {

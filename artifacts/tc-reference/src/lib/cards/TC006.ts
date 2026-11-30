@@ -57,8 +57,13 @@ export const TC006: CardData = {
   id: "TC006",
   sources: [
     {
-      label: "Lieberman et al. 2007, affect labelling (Psychological Science)",
+      label:
+        "Lieberman et al. (2007), Putting feelings into words: affect labeling (Psychol Sci)",
       url: "https://pubmed.ncbi.nlm.nih.gov/17576282/",
+    },
+    {
+      label: "Lieberman et al. (2007), Affect labeling (DOI)",
+      url: "https://doi.org/10.1111/j.1467-9280.2007.01916.x",
     },
   ],
   whyItWorks:
@@ -79,7 +84,7 @@ export const TC006: CardData = {
       "You sound excited, but also a bit unsure.",
     ],
     minimumViableMove:
-      "Offer one tentative label ('That sounds [emotion]' or just '[emotion]?') in a soft tone, then stop talking.",
+      "Offer one gentle guess at the feeling, like 'That sounds frustrating,' then pause.",
     impact: "High",
     difficulty: "Easy-Medium",
     misuse:
@@ -122,10 +127,10 @@ export const TC006: CardData = {
       tag: "Low-pressure openers",
       tone: "Warm",
       phrases: [
-        "I might be reading this wrong, but it sounds like...",
-        "Part of this seems to be...",
-        "It sounds like there's some...",
-        "I may be off, but that seems...",
+        "I might be reading this wrong, but it sounds like that stung.",
+        "Part of this seems to be feeling left out of the call.",
+        "It sounds like there's some hesitation there.",
+        "I may be off, but that seems pretty disappointing.",
         "Not angry exactly. More worn down?",
       ],
     },
@@ -253,7 +258,7 @@ export const TC006: CardData = {
     {
       weak: "Calm down.",
       better: "I can see this is frustrating.",
-      best: "I can hear how strongly this landed. Let's slow it down and work out the real issue.",
+      best: "That clearly landed hard. Let's slow it down and work out the real issue.",
     },
     {
       weak: "Why are you upset?",
@@ -280,7 +285,7 @@ export const TC006: CardData = {
     },
     {
       situation: "Conflict or objection",
-      move: "Add validation and slow the pace. Do not weaponise the label.",
+      move: "Acknowledge the concern and slow the pace. Do not weaponise the label.",
       phrase:
         "It sounds like that landed as unfair. Let's slow down and get to the real issue.",
     },
@@ -329,7 +334,7 @@ export const TC006: CardData = {
     {
       day: "Day 2",
       title: "One soft label",
-      task: "Offer a single tentative label once ('That sounds...', 'It seems like...', or 'Part of this might be...') then let the conversation carry on. One label, that's all.",
+      task: "Offer a single tentative label once ('That sounds frustrating.', 'It seems like a lot.', or 'Part of this might be disappointment.') then let the conversation carry on. One label, that's all.",
     },
     {
       day: "Day 3",
@@ -440,9 +445,12 @@ export const TC006: CardData = {
       title: "Make it tentative",
       body: "Wrap the label in a soft opener so it's an offer, not a verdict. Tentativeness leaves them room to correct you, which is the whole point.",
       examples: [
-        { label: "Opener", text: "It sounds like..." },
-        { label: "Opener", text: "Part of this might be..." },
-        { label: "Opener", text: "I may be off, but..." },
+        { label: "Opener", text: "It sounds like that was exhausting." },
+        { label: "Opener", text: "Part of this might be frustration." },
+        {
+          label: "Opener",
+          text: "I may be off, but that seemed disappointing.",
+        },
       ],
     },
     {
@@ -580,7 +588,7 @@ export const TC006: CardData = {
     {
       label: "Conflict chain",
       sequence:
-        "Validate the concern, label the emotion, name the shared goal, then ask what would make it workable",
+        "Acknowledge the concern, label the emotion, name the shared goal, then ask what would make it workable",
       example: [
         "You: It sounds like that landed as unfair.",
         "Them: It did.",

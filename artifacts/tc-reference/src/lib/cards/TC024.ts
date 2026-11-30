@@ -55,6 +55,17 @@ export const TC024: CardData = {
     },
   ],
   id: "TC024",
+  sources: [
+    {
+      label:
+        "Sandstrom & Dunn (2014), Minimal social interactions lead to belonging (SPPS)",
+      url: "https://doi.org/10.1177/1948550613502990",
+    },
+    {
+      label: "Clark (1996), Using Language (Cambridge UP)",
+      url: "https://doi.org/10.1017/CBO9780511620539",
+    },
+  ],
   whyItWorks:
     "A warm opening is the first five to fifteen seconds of an interaction, where you make the other person feel recognised, socially safe and oriented before you move into the real purpose. Warm first, then clear: the warmth is not there to delay the point but to make it easier to receive. A brief, genuine signal that you see the person lowers the sense of threat, so a request, a piece of feedback or a disagreement lands with less friction and less defensiveness.",
   whatItIsNot: [
@@ -101,7 +112,7 @@ export const TC024: CardData = {
       tag: "Brief and easy",
       tone: "Quick",
       phrases: [
-        "Good to see you. Quick one...",
+        "Good to see you. Quick question before we start.",
         "Thanks for making time. I'll keep this brief.",
         "I know you're busy, so straight to the useful bit.",
         "Before we get into it, good to see you.",
@@ -131,12 +142,12 @@ export const TC024: CardData = {
       tag: "Meetings and colleagues",
       tone: "Professional",
       phrases: [
-        "Thanks for making time. The thing I wanted to cover is...",
+        "Thanks for making time. The thing I wanted to cover is Friday's timeline.",
         "Good to connect. I'll give you the short version first.",
         "I appreciate you looking at this with me.",
         "Before the details, here's the main point.",
         "I wanted to get your read on something specific.",
-        "Thanks for making time. The main thing I want to settle is...",
+        "Thanks for making time. The main thing I want to settle is who covers Friday.",
         "I'll give you the useful version first, then you can tell me if detail would help.",
       ],
     },
@@ -149,7 +160,7 @@ export const TC024: CardData = {
         "Can I ask a small favour?",
         "Would you be open to a quick ask?",
         "I wanted to ask something specific and easy to answer.",
-        "No pressure if not, but I wanted to check...",
+        "No pressure if not, though I wanted to check if Thursday still suits.",
         "I'll make the ask clear so it's easy to say yes or no.",
         "One specific question, and it's an easy yes or no.",
       ],
@@ -179,7 +190,7 @@ export const TC024: CardData = {
         "I have one specific question.",
         "I'll keep this to two minutes.",
         "The reason I'm bringing this to you is specific.",
-        "I know your time is tight. One specific question...",
+        "I know your time is tight. One specific question about Friday.",
       ],
     },
     {
@@ -189,10 +200,10 @@ export const TC024: CardData = {
       tone: "Quick",
       phrases: [
         "Quick ask. No pressure if today is too full.",
-        "Thought of you because of your point about X.",
-        "Hope your week is going okay. One specific question...",
+        "Thought of you because of your point about keeping it simple.",
+        "Hope your week is going okay. Could I get your read on Thursday's plan?",
         "Can I get your quick read on this?",
-        "Short version: I'm trying to decide between X and Y.",
+        "I'm tossing up between starting small next week or waiting until next month.",
         "No rush on this. Whenever suits.",
       ],
     },
@@ -202,12 +213,12 @@ export const TC024: CardData = {
       tag: "Picking a thread back up",
       tone: "Repair",
       phrases: [
-        "Picking this back up from the other day...",
+        "Picking this back up from the other day, I had one more thought.",
         "I wanted to come back to what we were discussing.",
         "I realised I left this hanging.",
         "Coming back to this, because your point stuck with me.",
         "Before we move on, I wanted to return to one thing.",
-        "Picking this back up from our last chat. Your point about X stuck with me.",
+        "Picking this back up from our last chat. Your point about timing stuck with me.",
       ],
     },
   ],
@@ -216,12 +227,13 @@ export const TC024: CardData = {
       condition: "They respond warmly.",
       action:
         "Continue naturally into the conversation or ask. Don't over-explain the opening.",
-      phrase: "Great, so the thing I wanted to check is...",
+      phrase:
+        "Great, so the thing I wanted to check is whether Thursday suits.",
     },
     {
       condition: "They seem rushed.",
       action: "Shift straight to the bottom line.",
-      phrase: "Quick version is...",
+      phrase: "Quick version is we need a call before four today.",
     },
     {
       condition: "They seem guarded.",
@@ -243,24 +255,24 @@ export const TC024: CardData = {
       condition: "They engage with small talk.",
       action: "Follow one live thread, then bridge back to your purpose.",
       phrase:
-        "Sounds like a week. On that note, the thing I wanted to raise is...",
+        "Sounds like a week. On that note, I wanted to check in on Friday.",
     },
   ],
   ladder: [
     {
       weak: "Heyyyyy! Hope you're amazing! Sorry to bother you, this will only take a second...",
-      better: "Hey, hope your day's going okay. Quick ask...",
+      better: "Hey, hope your day's going okay. Quick ask about Friday.",
       best: "Hey, quick ask. No pressure if today's full.",
     },
     {
       weak: "How are you? Good? Great. Anyway, I need...",
-      better: "Good to see you. I wanted to ask about...",
-      best: "Good to see you. I'll keep this simple. I wanted your read on...",
+      better: "Good to see you. I wanted to ask about the roster.",
+      best: "Good to see you. I'll keep this simple. I wanted your read on the roster.",
     },
     {
       weak: "Sorry, sorry, I know you're busy, sorry, can I...",
       better: "I know you're busy, so I'll be brief.",
-      best: "I know your time is tight. One specific question...",
+      best: "I know your time is tight. One specific question about Friday.",
     },
     {
       weak: "We need to talk.",
@@ -277,7 +289,8 @@ export const TC024: CardData = {
     {
       situation: "Work meeting",
       move: "Respect their time, orient, then state your purpose.",
-      phrase: "Thanks for making time. The main thing I want to settle is...",
+      phrase:
+        "Thanks for making time. The main thing I want to settle is Friday's plan.",
     },
     {
       situation: "A difficult issue",
@@ -287,7 +300,8 @@ export const TC024: CardData = {
     {
       situation: "High-status or busy person",
       move: "Keep the warmth compact and the relevance high.",
-      phrase: "I know your time is tight. One specific question...",
+      phrase:
+        "I know your time is tight. One specific question about the quote.",
     },
     {
       situation: "Digital message",
@@ -298,7 +312,7 @@ export const TC024: CardData = {
       situation: "Re-opening after silence",
       move: "Acknowledge the gap and reconnect with the earlier thread.",
       phrase:
-        "Picking this back up from our last chat. Your point about X stuck with me.",
+        "Picking this back up from our last chat. Your point about timing stuck with me.",
     },
   ],
   calibration: {
@@ -350,7 +364,7 @@ export const TC024: CardData = {
     {
       day: "Day 6",
       title: "Practise a recovery",
-      task: 'After a deliberately over-long opening, practise one recovery line: "I\'m giving too much preamble. Quick version is..."',
+      task: 'After a deliberately over-long opening, practise one recovery line: "I\'m giving too much preamble. Quick version is we need a call by Friday."',
     },
     {
       day: "Day 7",
@@ -479,12 +493,13 @@ export const TC024: CardData = {
     {
       depth: "Minimal (~5 sec)",
       useWhen: "Busy or high-status person",
-      phrase: "I know your time is tight. One specific question...",
+      phrase: "I know your time is tight. One specific question about Friday.",
     },
     {
       depth: "Brief (~10 sec)",
       useWhen: "Most work conversations",
-      phrase: "Thanks for making time. The thing I wanted to cover is...",
+      phrase:
+        "Thanks for making time. The thing I wanted to cover is Thursday's draft.",
     },
     {
       depth: "Warm (10-15 sec)",
@@ -507,17 +522,18 @@ export const TC024: CardData = {
     {
       mistake: "Too much preamble",
       soundsLike: '"How are you? Busy? Sorry. This is small. Maybe..."',
-      better: 'Warm line, then purpose: "Good to see you. Quick one..."',
+      better:
+        'Warm line, then purpose: "Good to see you. Quick question about Friday."',
     },
     {
       mistake: "Fake enthusiasm",
       soundsLike: '"Amazing to connect!!! So excited!!!"',
-      better: 'Calm warmth: "Good to connect. I wanted to ask..."',
+      better: 'Calm warmth: "Good to connect. I wanted to ask about Friday."',
     },
     {
       mistake: "Hiding the ask",
       soundsLike: "A long friendly opening, then a sudden demand.",
-      better: 'Bridge early: "The reason I\'m asking is..."',
+      better: 'Bridge early: "The reason I\'m asking is we lock dates today."',
     },
     {
       mistake: "Over-apologising",
@@ -533,19 +549,21 @@ export const TC024: CardData = {
     {
       mistake: "No transition to purpose",
       soundsLike: "Friendly chat that drifts with no direction.",
-      better: 'Use a purpose bridge: "The thing I wanted to check is..."',
+      better:
+        'Use a purpose bridge: "The thing I wanted to check is whether Thursday suits."',
     },
   ],
   recoveryPhrases: [
-    "I'm giving too much preamble. Quick version is...",
+    "I'm giving too much preamble. Quick version is we need a decision today.",
     "Let me get to the point.",
-    "That sounded more apologetic than I meant. The simple ask is...",
+    "That sounded more apologetic than I meant. The simple ask is whether Thursday suits.",
     "I don't want to bury the lead.",
     "Let me say this more directly and respectfully.",
-    "I realise that came across a bit formal. What I mean is...",
+    "I realise that came across a bit formal. What I mean is let's keep this simple.",
     "I'm trying to be considerate of your time, so I'll make it clear.",
   ],
-  bestRecoveryLine: "I'm giving too much preamble. Quick version is...",
+  bestRecoveryLine:
+    "I'm giving too much preamble. Quick version is we need a call today.",
   chains: [
     {
       label: "Rapport chain",
@@ -574,7 +592,7 @@ export const TC024: CardData = {
       example: [
         '"I value the relationship, so I\'d rather be direct."',
         '"I know the deadline mattered to you too."',
-        '"The handover slipped, and I\'d like us to sort out why."',
+        '"The pickup timing slipped, and I\'d like us to sort out why."',
       ],
     },
     {

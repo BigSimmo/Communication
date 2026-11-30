@@ -55,6 +55,18 @@ export const TC023: CardData = {
     },
   ],
   id: "TC023",
+  sources: [
+    {
+      label:
+        "Huang et al. (2017), It doesn't hurt to ask: Question-asking increases liking (JPSP)",
+      url: "https://doi.org/10.1037/pspi0000097",
+    },
+    {
+      label:
+        "Yeomans et al. (2019), Cumulative benefits of follow-up questions (JPSP)",
+      url: "https://doi.org/10.1037/pspi0000220",
+    },
+  ],
   whyItWorks:
     'A loaded-word follow-up picks up the one emotionally charged word someone just used ("weird", "intense", "messy", "freeing") and asks about that exact word in a short, natural way. It works because that charged word is usually the doorway into the meaningful part of what they were saying, and inviting them to define it makes them feel precisely heard rather than merely answered.',
   whatItIsNot: [
@@ -72,7 +84,7 @@ export const TC023: CardData = {
       "For a decision: \"When you say 'risky', is the concern timing, cost, or quality?\"",
     ],
     minimumViableMove:
-      'Pick the word carrying the most emotional charge and ask "[word] how?": "Weird how?", "Intense how?", "Messy how?", "Freeing how?"',
+      "Pick the most charged word they used and ask one short follow-up about it.",
     impact: "Medium",
     difficulty: "Easy-Medium",
     misuse:
@@ -148,7 +160,7 @@ export const TC023: CardData = {
       phrases: [
         "When you say 'risky', what risk are you most concerned about?",
         "You called it 'messy'. Is that a people issue, a process issue, or a timing issue?",
-        "When you say 'not aligned', where exactly is the mismatch?",
+        "When you say 'off track', where exactly is the mismatch?",
         "You said 'unclear'. What part needs clarifying first?",
         "What makes this feel more complicated than it looks?",
       ],
@@ -244,12 +256,12 @@ export const TC023: CardData = {
     {
       weak: '"Where was it?" (chases a surface fact)',
       better: '"What happened?" (general)',
-      best: '"Draining how?" (picks up the loaded word)',
+      best: '"Draining how?"',
     },
     {
       weak: '"Draining? Why? Who? What did they do?" (a volley of questions)',
       better: '"Draining how?"',
-      best: '"Draining how?" Then a pause, then a reflection of what they say.',
+      best: '"Draining how? Sounds like that took a lot out of you."',
     },
   ],
   scenarios: [
@@ -314,7 +326,7 @@ export const TC023: CardData = {
     {
       day: "Day 2",
       title: "Rehearse the move",
-      task: 'Say the minimum viable move out loud three times: pick a charged word and ask "[word] how?", such as "Weird how?", "Intense how?" or "Messy how?" Make it sound casual, not clever.',
+      task: 'Say the minimum viable move out loud three times: pick a charged word and ask a quick "how?" follow-up, such as "Weird how?", "Intense how?" or "Messy how?" Make it sound casual, not clever.',
     },
     {
       day: "Day 3",
@@ -324,7 +336,7 @@ export const TC023: CardData = {
     {
       day: "Day 4",
       title: 'Convert every "why?"',
-      task: 'Turn "Why?" into "What made it [word]?" Rewrite three recent "why" questions this way and use one for real.',
+      task: 'Turn "Why?" into "What made it intense?" or "What made it awkward?" Rewrite three recent "why" questions this way and use one for real.',
     },
     {
       day: "Day 5",
@@ -392,7 +404,7 @@ export const TC023: CardData = {
     example:
       'They say "It was technically fine, just draining." Follow "draining", not "where was it?"',
     dont: "Don't turn their word into evidence against them.",
-    do: 'Pick the most loaded word and ask "[word] how?" with genuine curiosity.',
+    do: 'Pick the most loaded word and ask a quick "how?" follow-up like "Weird how?" with genuine curiosity.',
   },
   method: [
     {
@@ -448,6 +460,30 @@ export const TC023: CardData = {
     '"freeing" / "surprising"',
     '"not what I expected"',
     '"...but..." (the charged word often lands right after it)',
+  ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "casual chat with one obvious charged word",
+      phrase: "Weird how?",
+    },
+    {
+      depth: "Two-option",
+      useWhen: 'a bare "how?" might stall or feel abrupt',
+      phrase: "Good-weird or bad-weird?",
+    },
+    {
+      depth: "Warm",
+      useWhen: "the word carries real weight",
+      phrase:
+        "That word sounds like it carries a bit. What made it feel messy?",
+    },
+    {
+      depth: "Guarded",
+      useWhen: "they seem hesitant, so an easy out helps",
+      phrase:
+        "No pressure to go into it, but when you say 'heavy', what kind of heavy?",
+    },
   ],
   commonMistakes: [
     {
@@ -513,10 +549,10 @@ export const TC023: CardData = {
     {
       label: "Conversation-flow chain",
       sequence:
-        'Notice the charged word, ask "[word] how?", let them define it, then follow the next thread',
+        'Notice the charged word, ask "Messy how?", let them define it, then follow the next thread',
       example: [
         '"Messy how?"',
-        '"...so it was really the timing that made it messy."',
+        '"So it was really the timing that made it messy."',
         '"And the funding side. Was that messy too?"',
       ],
     },
@@ -545,32 +581,32 @@ export const TC023: CardData = {
     {
       id: "TC001",
       reason:
-        "Live thread follow-ups follows the most alive part of the whole utterance, not one word. Use it when continuity matters more than a single charged word.",
+        "Live thread follow-ups is the broad umbrella: follow the most alive detail, feeling, or thread. Use TC023 when the energy sits in one emotionally charged word.",
     },
     {
       id: "TC025",
       reason:
-        "Exact word pickup reuses the person's precise word to show you caught it. Use it when their specific wording matters more than your paraphrase.",
+        "Exact word pickup mirrors their exact distinctive word or metaphor back instead of flattening it into your words. Use TC023 to explore an emotionally loaded descriptor.",
     },
     {
       id: "TC026",
       reason:
-        "Tactical mirroring repeats one to three key words and pauses. Use it when you want more detail with the least possible steering.",
+        "Tactical mirroring repeats one to three key words and then pauses. Use it when you want more detail with the least possible steering.",
     },
     {
       id: "TC030",
       reason:
-        "Echo plus question echoes a key phrase and adds one clean forward question. Use it when you need both acknowledgement and movement.",
+        "Echo plus question echoes a 1-3 word phrase and adds one forward question for momentum. Use TC023 when one charged word is the whole doorway.",
+    },
+    {
+      id: "TC093",
+      reason:
+        'How-so prompt unpacks a compressed opinion or preference ("You prefer B, how so?"). Use TC023 for a feeling-heavy word.',
     },
     {
       id: "TC038",
       reason:
-        "Conversation threading tracks and returns to the important thread across turns. Use it when the conversation has several branches to manage.",
-    },
-    {
-      id: "TC040",
-      reason:
-        "Meaning reflection mirrors back the meaning beneath the words rather than asking about one word. Use it when you already grasp what they mean and want to confirm it.",
+        "Conversation threading tracks and returns to an earlier branch across a chat. Use TC023 right in the moment.",
     },
   ],
 };

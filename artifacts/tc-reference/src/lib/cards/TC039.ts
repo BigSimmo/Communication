@@ -55,6 +55,16 @@ export const TC039: CardData = {
     },
   ],
   id: "TC039",
+  sources: [
+    {
+      label: "Clark & Brennan (1991), Grounding in communication (APA)",
+      url: "https://doi.org/10.1037/10096-006",
+    },
+    {
+      label: "Yeomans et al. (2020), Conversational receptiveness (OBHDP)",
+      url: "https://doi.org/10.1016/j.obhdp.2020.03.011",
+    },
+  ],
   whyItWorks:
     "Common-ground discovery means finding one real shared point (a concern, value, experience, goal or constraint) and naming it lightly, without pretending sameness or forcing agreement. It works because it gives a stuck exchange one honest overlap to build from: the other person feels heard, friction drops, and you can work on the difference from shared ground.",
   whatItIsNot: [
@@ -72,7 +82,7 @@ export const TC039: CardData = {
       "The common thread is that nobody wants surprises here.",
     ],
     minimumViableMove:
-      "It sounds like we both care about getting this handled cleanly.",
+      "Name the shared goal you both care about before working through the differences.",
     impact: "Medium",
     difficulty: "Medium",
     misuse:
@@ -80,7 +90,7 @@ export const TC039: CardData = {
     bestFor: [
       "When trust is low but there is a shared goal",
       "When a conversation is stuck in difference and needs one honest overlap",
-      "When you need alignment without pretending full agreement",
+      "When you need common ground without pretending full agreement",
       "When friction or overtalking is pulling the conversation off the thread that matters",
       "When you want to lower the temperature without conceding your own position",
     ],
@@ -129,7 +139,7 @@ export const TC039: CardData = {
       tag: "Meeting / decision phrases",
       tone: "Professional",
       phrases: [
-        "It sounds like we're aligned on the timeline, even if the budget still needs a look.",
+        "It sounds like we agree on the timeline, even if the budget still needs a look.",
         "The shared goal seems to be making the next step workable.",
         "Different reasons, same concern about timing.",
         "We both want a decision we can actually stand behind.",
@@ -173,7 +183,7 @@ export const TC039: CardData = {
       tag: "Written, one line",
       tone: "Quick",
       phrases: [
-        "Think we both want the same thing here: a clean handover.",
+        "Think we both want the same thing here: a smooth weekend.",
         "We're on the same side on the timing, at least.",
         "The useful part may be this: we both want the same outcome.",
         "Sounds like we both want the same result, even if the route's different.",
@@ -373,7 +383,7 @@ export const TC039: CardData = {
       "Trust",
       "Less friction",
       "The conversation stays on the thread that matters",
-      "Alignment without pretending full agreement",
+      "Shared direction without pretending full agreement",
       "Dignity preserved: they can accept, redirect, or decline without being cornered",
     ],
     whyMostFail: [
@@ -550,7 +560,7 @@ export const TC039: CardData = {
       example: [
         '"You\'ve carried most of this, and it shows." (status generosity)',
         '"We both want it to land well." (common ground)',
-        '"So the plan is X, then Y. Have I got that right?" (summary check)',
+        '"So the plan is lock the date first, then split the prep. Have I got that right?" (summary check)',
       ],
     },
   ],

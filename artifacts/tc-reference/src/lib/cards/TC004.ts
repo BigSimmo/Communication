@@ -55,8 +55,20 @@ export const TC004: CardData = {
     },
   ],
   id: "TC004",
+  sources: [
+    {
+      label:
+        "Weger et al. (2014), Relative effectiveness of active listening in initial interactions (Int J Listening)",
+      url: "https://doi.org/10.1080/10904018.2013.813234",
+    },
+    {
+      label:
+        "Bodie (2011), The Active-Empathic Listening Scale (Communication Quarterly)",
+      url: "https://doi.org/10.1080/01463373.2011.583495",
+    },
+  ],
   whyItWorks:
-    "Reflective listening is saying back the core meaning, feeling or concern in someone's words before you add your own. You reflect the point underneath briefly, in plain language, and let them confirm, correct or deepen it. It works because people become more receptive once they feel understood, and a quick check catches misunderstandings before you build on them.",
+    "Reflective listening is saying back the core meaning, feeling or concern in someone's words before you add your own. You reflect the point underneath briefly, in plain language, and let them confirm, correct or deepen it. It works because people become more receptive once they feel understood, and a tentative check catches misunderstandings before you build on them, whereas mechanical parroting reads as fake.",
   whatItIsNot: [
     'It is not parroting, clinical mirroring, or saying "I hear you" on autopilot.',
     "It is not agreeing with everything or pretending to understand.",
@@ -65,13 +77,12 @@ export const TC004: CardData = {
   overview: {
     coreFormula: [
       "Hear the words, identify the core meaning or feeling, reflect it briefly, pause for correction, then proceed.",
-      "Short form: notice, name or respond, invite, calibrate, then release.",
       "So the main thing is that the plan changed after you'd already committed.",
       "It sounds like the frustrating part was the lack of warning.",
       "You wanted support, not someone solving it instantly.",
     ],
     minimumViableMove:
-      'Use one sentence: "So the main thing is..." or "It sounds like the frustrating part was..."',
+      'Reflect the point underneath in one plain line: "So the main thing is they changed the plan."',
     impact: "High",
     difficulty: "Medium",
     misuse:
@@ -99,13 +110,13 @@ export const TC004: CardData = {
       tag: "Concise starters",
       tone: "Quick",
       phrases: [
-        "So the main thing is...",
-        "Sounds like the hard part was...",
-        "So you wanted X, and got Y.",
-        "So the real issue is...",
-        "It sounds like what mattered most was...",
-        "So, underneath it, this is about...",
-        "The bit that stung was...",
+        "So the main thing is the plan changed without notice.",
+        "Sounds like the hard part was having no say in it.",
+        "So you were hoping for a quiet weekend, and got a last-minute shift instead.",
+        "So the real issue is not knowing where things stand.",
+        "It sounds like what mattered most was getting a heads-up.",
+        "So, underneath it, this is about being able to rely on them.",
+        "The bit that stung was finding out last.",
       ],
     },
     {
@@ -132,8 +143,8 @@ export const TC004: CardData = {
         "So the main concern is the decision process, not just the outcome.",
         "It sounds like the bottleneck is clarity of ownership.",
         "The issue is less the deadline and more the repeated change in scope.",
-        "So what you need before you commit is a clear owner.",
-        "It sounds like we're aligned on the timeline, but you want to revisit the budget.",
+        "So what you need before you commit is knowing who is running it.",
+        "It sounds like we agree on the timeline, though you want to revisit the budget.",
         "So the risk you're flagging is that the scope keeps moving.",
         "It sounds like the sticking point is who signs it off.",
       ],
@@ -192,7 +203,7 @@ export const TC004: CardData = {
         "That reads like uncertainty more than disagreement.",
         "So the main thing is the timing caught you off guard?",
         "Reading back, the hard bit was being left out of the call.",
-        "So, short version: you needed a heads-up you didn't get.",
+        "Basically, you needed a heads-up you didn't get.",
       ],
     },
   ],
@@ -206,7 +217,8 @@ export const TC004: CardData = {
     {
       condition: "You are guessing beyond what they actually said",
       action: "Make the reflection tentative so they can correct it.",
-      phrase: "I might be reading this wrong, but it sounds like...",
+      phrase:
+        "I might be reading this wrong, but it sounds like the timing caught you out.",
     },
     {
       condition: "They correct your reflection",
@@ -230,18 +242,18 @@ export const TC004: CardData = {
       weak: "I hear you. (Too generic to prove you actually understood.)",
       better:
         "You're annoyed because they changed the plan. (More specific, but stated too certainly.)",
-      best: "It sounds like the frustrating part was the plan changing after you'd already committed. (Specific, tentative and grounded.)",
+      best: "It sounds like the frustrating part was the plan changing after you'd already committed.",
     },
     {
       weak: "Makes sense. (Vague. It could mean almost anything.)",
       better:
         "So you're worried about the deadline. (Names one thing, but maybe the wrong one.)",
-      best: "So the real worry isn't the deadline itself. It's the scope changing under you. (Names the point beneath the words.)",
+      best: "So the real worry isn't the deadline itself. It's the scope changing under you.",
     },
     {
       weak: "That's rough. (Sympathy, but shows no understanding.)",
       better: "You're upset they let you down. (Assumes the feeling.)",
-      best: "It sounds like the hard part wasn't just the let-down, but feeling you couldn't rely on them. (Tentative and specific.)",
+      best: "It sounds like the hard part wasn't just the let-down, but feeling you couldn't rely on them.",
     },
   ],
   scenarios: [
@@ -508,7 +520,7 @@ export const TC004: CardData = {
   recoveryPhrases: [
     "I may be reading that wrong.",
     "Let me try that again.",
-    "Maybe the better way to say it is...",
+    "Maybe the better way to say it is that the timing felt unfair.",
     "I don't want to put words in your mouth.",
     "Tell me where I've got that wrong.",
     "That came out more certain than I meant. What's the actual version?",
@@ -518,7 +530,7 @@ export const TC004: CardData = {
     "I don't want to put words in your mouth. Tell me where I've got it wrong.",
   chains: [
     {
-      label: "Reflect, then validate",
+      label: "Reflect, then acknowledge",
       sequence: "TC004, then TC005",
       example: [
         '"So the frustrating part was being left out of the call."',
@@ -538,7 +550,7 @@ export const TC004: CardData = {
       sequence: "TC004, then TC011",
       example: [
         '"So it\'s the scope moving, not the deadline."',
-        '"Let me play it back: two changes since Monday, and you want one owner before we restart."',
+        '"Let me play it back: two changes since Monday, and you want one person in charge before we restart."',
       ],
     },
     {

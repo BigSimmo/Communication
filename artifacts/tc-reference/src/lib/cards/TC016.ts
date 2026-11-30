@@ -57,8 +57,13 @@ export const TC016: CardData = {
   id: "TC016",
   sources: [
     {
-      label: "Gable et al. 2004, sharing positive events (JPSP)",
+      label:
+        "Gable et al. (2004), What do you do when things go right? (JPSP / PubMed)",
       url: "https://pubmed.ncbi.nlm.nih.gov/15301629/",
+    },
+    {
+      label: "Gable et al. (2004), Capitalization and positive events (DOI)",
+      url: "https://doi.org/10.1037/0022-3514.87.2.228",
     },
   ],
   whyItWorks:
@@ -449,6 +454,29 @@ export const TC016: CardData = {
     '"I\'m really pleased with..."',
     '"We pulled it off."',
   ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "a quick catch-up or casual win",
+      phrase: "That's brilliant. What was the best part of finding out?",
+    },
+    {
+      depth: "Warm",
+      useWhen: "you want them to savour the moment",
+      phrase: "You worked hard for that. What moment made it feel real?",
+    },
+    {
+      depth: "Personal",
+      useWhen: "someone close, or a milestone they had doubted",
+      phrase:
+        "You sounded unsure about this last month, so I'm really glad it landed. How are you feeling about it?",
+    },
+    {
+      depth: "Mixed news",
+      useWhen: "there is good news with a catch",
+      phrase: "First, that's a real win. We can sort the logistics after.",
+    },
+  ],
   commonMistakes: [
     {
       mistake: "One-upping with your own story",
@@ -538,7 +566,7 @@ export const TC016: CardData = {
     {
       id: "TC096",
       reason:
-        "Capitalisation extension keeps a shared positive moment going over time. TC016 is the in-the-moment response. Reach for TC096 to stretch the good feeling out afterwards.",
+        "TC016 is the immediate, in-the-moment reaction when someone shares good news (warmth plus one energising question). Use TC096 Capitalisation extension to gently stretch or revisit a win when they downplay it or later on.",
     },
     {
       id: "TC018",

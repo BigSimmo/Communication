@@ -55,6 +55,17 @@ export const TC040: CardData = {
     },
   ],
   id: "TC040",
+  sources: [
+    {
+      label: "Bodie (2011), Active-Empathic Listening Scale (Comm Q)",
+      url: "https://doi.org/10.1080/01463373.2011.583495",
+    },
+    {
+      label:
+        "Pasupathi (2001), Social construction of the personal past (Psychol Bull)",
+      url: "https://doi.org/10.1037/0033-2909.127.5.651",
+    },
+  ],
   whyItWorks:
     "Meaning reflection names the personal significance beneath what someone said, tentatively and respectfully, so the conversation touches what a detail meant to them, not only what happened. It works because people feel genuinely understood when you land on meaning rather than facts, and because tentative phrasing lets them accept, correct, or decline your read without being cornered.",
   whatItIsNot: [
@@ -72,7 +83,7 @@ export const TC040: CardData = {
       "I may be reading this wrong, but that seems like the real thread.",
     ],
     minimumViableMove:
-      "It sounds like that mattered because it changed what you could count on.",
+      "Reflect why an event mattered to them, not just what happened on the surface.",
     impact: "Medium",
     difficulty: "Hard",
     misuse:
@@ -133,7 +144,7 @@ export const TC040: CardData = {
         "It sounds like the concern isn't the timeline. It's whether the team felt consulted.",
         "That reads less like a process issue and more like a respect one.",
         "It sounds like what stung was being left out, not the decision itself.",
-        "So the real issue may be trust in the handover, not the deadline.",
+        "So the real issue may be feeling left out of the loop, not the deadline.",
         "It sounds like this landed as 'my work wasn't seen', not just 'the plan changed'.",
         "That seems to matter for what it signals about how we make calls here.",
       ],
@@ -430,12 +441,36 @@ export const TC040: CardData = {
     },
   ],
   liveThreadClues: [
-    "it wasn't even about the [thing]...",
+    "it wasn't even about the money...",
     "what really got to me was...",
     "honestly, it just...",
     "and that was the part that...",
     "I could have handled it if...",
     "it felt like...",
+  ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "casual moment where something meant more than it looked",
+      phrase: "Sounds like that meant more than it looked.",
+    },
+    {
+      depth: "Warm",
+      useWhen: "a detail points to trust or reliability",
+      phrase:
+        "It sounds like that mattered because it changed what you could count on.",
+    },
+    {
+      depth: "Name and check",
+      useWhen: "offering a tentative read on the meaning",
+      phrase:
+        "It sounds like what stung was being left out, not the change itself. Tell me if I've got that wrong.",
+    },
+    {
+      depth: "Repair",
+      useWhen: "the read misses or feels too heavy",
+      phrase: "I may be reading that wrong. Ignore it if it doesn't fit.",
+    },
   ],
   commonMistakes: [
     {
@@ -501,7 +536,7 @@ export const TC040: CardData = {
       example: [
         "\"You said 'dumped on'. Dumped on how?\" (loaded word)",
         '"It sounds like it meant you weren\'t trusted to be kept in the loop." (meaning)',
-        '"So the real issue is the handover, not the deadline. Have I got that right?" (summary check)',
+        '"So the real issue is being kept in the loop, not the deadline. Have I got that right?" (summary check)',
       ],
     },
     {

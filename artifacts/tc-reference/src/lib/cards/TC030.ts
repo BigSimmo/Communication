@@ -55,6 +55,18 @@ export const TC030: CardData = {
     },
   ],
   id: "TC030",
+  sources: [
+    {
+      label:
+        "Bavelas, Coates & Johnson (2000), Listeners as co-narrators (JPSP)",
+      url: "https://doi.org/10.1037/0022-3514.79.6.941",
+    },
+    {
+      label:
+        "Huang et al. (2017), It doesn't hurt to ask: Question-asking increases liking (JPSP)",
+      url: "https://doi.org/10.1037/pspi0000097",
+    },
+  ],
   whyItWorks:
     'Echo plus question is a conversation-flow move: you repeat a distinctive word or short phrase the other person just used, then attach one small, natural question that helps them expand it. A pure mirror only repeats and pauses. Echo plus question repeats the useful phrase and gives the conversation a gentle direction. It quietly says, "I heard that bit. Help me understand it." It works because your curiosity is tied to their actual words rather than a generic script, which makes people feel precisely heard, lowers the effort of deciding what to say next, and keeps the thread coherent: attention shown without stealing the spotlight.',
   whatItIsNot: [
@@ -149,7 +161,7 @@ export const TC030: CardData = {
         "When you say 'risk', what risk specifically?",
         "By 'not sustainable', what are you seeing?",
         "What does 'done properly' mean here?",
-        "You mentioned 'alignment'. Alignment around what?",
+        "You mentioned 'getting on the same page'. Around which bit?",
         "When you say 'priority', what matters most: speed, cost or quality?",
         "'Blocked'. Blocked by what?",
       ],
@@ -223,9 +235,9 @@ export const TC030: CardData = {
       examples: [
         {
           label: "Heavy",
-          text: '"So the whole thing was weirdly political and full of hidden stakeholders..."',
+          text: '"So the whole thing was weirdly political with lots of unspoken side deals."',
         },
-        { label: "Light", text: '"Weirdly political..."' },
+        { label: "Light", text: '"Weirdly political."' },
       ],
     },
     {
@@ -260,7 +272,7 @@ export const TC030: CardData = {
       examples: [
         {
           label: "Contribute",
-          text: '"That tracks. I find the invisible-stakeholder part harder than the actual work too."',
+          text: '"That tracks. I find the unspoken politics harder than the actual work too."',
         },
       ],
     },
@@ -274,6 +286,29 @@ export const TC030: CardData = {
     "intense",
     "unfair / dismissed / rushed",
     "interesting",
+  ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "quick nudge to keep a story moving",
+      phrase: "Messy how?",
+    },
+    {
+      depth: "Warm",
+      useWhen: "echoing a felt word with warmth",
+      phrase: "You said 'draining'. What part was draining?",
+    },
+    {
+      depth: "Two-option",
+      useWhen: 'a bare "how?" might stall',
+      phrase: "Good-intense or bad-intense?",
+    },
+    {
+      depth: "Guarded",
+      useWhen: "they seem cautious, so softness helps",
+      phrase:
+        "No need to go into it, though when you say 'odd', what kind of odd?",
+    },
   ],
   influencePayoff: {
     feeling: '"You actually caught the word that mattered to me."',
@@ -308,7 +343,7 @@ export const TC030: CardData = {
     {
       weak: "Repeating the whole sentence back",
       better: "Repeating just the key word",
-      best: "Echoing the useful phrase and adding one small question",
+      best: "\"You said 'under the pump'. What's driving that?\"",
     },
     {
       weak: '"What exactly do you mean by that?" in a sharp tone',
@@ -336,8 +371,8 @@ export const TC030: CardData = {
     with: [
       'Person: "The new project is good, but weirdly political."',
       'You: "Weirdly political. How so?"',
-      'Person: "Not hostile. Just lots of hidden stakeholders."',
-      'You: "Hidden stakeholders. So the work isn\'t the hard part, the map is?"',
+      'Person: "Not hostile. Just lots of unspoken rules."',
+      'You: "Unspoken rules. So the work isn\'t the hard part, the map is?"',
       'Person: "Exactly."',
       "Why this works:",
       "echoes the exact phrase that carried the energy",
@@ -476,7 +511,7 @@ export const TC030: CardData = {
     },
     {
       situation: "Conflict or objection",
-      move: "Echo the charged word, but only after you have validated the feeling.",
+      move: "Echo the charged word, but only after you have acknowledged the feeling.",
       phrase: "Dismissed. What made it land that way?",
     },
     {
@@ -487,7 +522,8 @@ export const TC030: CardData = {
     {
       situation: "High-status or busy person",
       move: "Keep the wording precise and time-respecting.",
-      phrase: "By priority, what should we optimise for?",
+      phrase:
+        "When you say priority, what matters most: speed, cost, or keeping it simple?",
     },
     {
       situation: "Shy or guarded person",
@@ -584,27 +620,32 @@ export const TC030: CardData = {
     {
       id: "TC001",
       reason:
-        "TC001 Live thread follow-ups follows the most alive part of the whole utterance. TC030 grabs one specific word or phrase, repeats it, then asks. Use TC001 when the energy is in the overall thread rather than a single word.",
+        "TC001 Live thread follow-ups is the broad umbrella for following the most alive thread. TC030 echoes a 1-3 word phrase and pairs it with one forward question.",
     },
     {
       id: "TC023",
       reason:
-        "TC023 Loaded word follow-up zeroes in on a single emotionally charged word. TC030 can echo a longer phrase or idea and always attaches a forward question. Use TC023 when one loaded word is the whole story.",
+        "TC023 Loaded word follow-up zooms in on one emotionally charged word. TC030 works on any distinctive 1-3 word phrase to combine acknowledgement with momentum.",
     },
     {
       id: "TC025",
       reason:
-        "TC025 Exact word pickup reuses their exact word to signal you were listening. TC030 echoes and then explicitly asks them to expand. Use TC025 for a lighter touch with no question attached.",
+        "TC025 Exact word pickup mirrors their exact word or metaphor without flattening it. TC030 pairs the echo with a forward question.",
     },
     {
       id: "TC026",
       reason:
-        "TC026 Tactical mirroring repeats the last few words and pauses: a pure mirror. TC030 adds a small question so they know which thread to open. Use TC026 when silence alone will draw them out.",
+        "TC026 Tactical mirroring repeats 1-3 words and pauses with no question. Use TC030 when a short question helps guide the next turn.",
+    },
+    {
+      id: "TC093",
+      reason:
+        'TC093 How-so prompt unpacks a compressed opinion or preference without sounding like "Why?" Use TC030 to anchor on their exact words first.',
     },
     {
       id: "TC038",
       reason:
-        "TC038 Conversation threading tracks and returns to several threads across a whole conversation. TC030 works one phrase in the moment. Use TC038 when you need to weave multiple topics together over time.",
+        "TC038 Conversation threading tracks and returns to earlier branches across a chat. TC030 works on one phrase right in the moment.",
     },
   ],
 };

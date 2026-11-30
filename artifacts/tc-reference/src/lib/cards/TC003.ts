@@ -55,8 +55,19 @@ export const TC003: CardData = {
     },
   ],
   id: "TC003",
+  sources: [
+    {
+      label: "Brooks & John (2018), The Surprising Power of Questions (HBR)",
+      url: "https://hbr.org/2018/05/the-surprising-power-of-questions",
+    },
+    {
+      label:
+        "Huang et al. (2017), It doesn't hurt to ask: Question-asking increases liking (JPSP)",
+      url: "https://doi.org/10.1037/pspi0000097",
+    },
+  ],
   whyItWorks:
-    "Comment-before-question is the habit of adding one short, honest reaction to what someone just said before you ask your next question, so they feel met rather than interrogated. Because they can tell you took in what they already said, the question lands as interest instead of a demand, and they answer more openly.",
+    "Comment-before-question is the habit of adding one short, honest reaction to what someone just said before you ask your next question, so they feel met rather than interrogated. Because they can tell you took in what they already said, the question lands as responsive interest instead of an interrogation, and they answer more openly.",
   whatItIsNot: [
     "It is not padding, flattery, therapy-speak, fake intimacy or a trick to earn a question. The comment must be true, brief and connected.",
     "It is not a licence to keep talking. If the person resists, shortens their answers or redirects, release the technique and follow them.",
@@ -64,7 +75,6 @@ export const TC003: CardData = {
   overview: {
     coreFormula: [
       "Hear the content, make one relevant comment, ask one question, then stop and listen.",
-      "Short form: notice, name or respond, invite, calibrate, then release.",
       '"That sounds like a big shift. What made you decide?"',
       '"That\'s a lot to weigh up. Which part mattered most?"',
       '"Sounds like it came after some thought. What tipped it?"',
@@ -228,18 +238,18 @@ export const TC003: CardData = {
       weak: "Why did you do that? (A bare question can sound cross-examining.)",
       better:
         "That's a big choice. Why did you do it? (Adds context, but still slightly blunt.)",
-      best: "That's a big choice. What made it feel like the right move? (Warmer and easier to answer.)",
+      best: "That's a big choice. What made it feel like the right move?",
     },
     {
       weak: "What's the budget? (Lands as a demand.)",
       better:
         "Budgets are always tight on these. What's the budget? (Softer, but generic.)",
-      best: "Budget's usually the hard part of these. Where does it need to land for this to work? (Invites the real answer.)",
+      best: "Budget's usually the hard part of these. Where does it need to land for this to work?",
     },
     {
       weak: "Are you okay? (Easy to bat away with 'fine'.)",
       better: "You seem a bit off. Are you okay? (Names it, but still yes/no.)",
-      best: "You've gone quiet since that meeting. What's sitting with you? (Specific, and opens a door.)",
+      best: "You've gone quiet since that meeting. What's sitting with you?",
     },
   ],
   scenarios: [
@@ -267,13 +277,13 @@ export const TC003: CardData = {
     },
     {
       situation: "Networking",
-      move: "Validate the interest before asking how, so it doesn't feel transactional.",
+      move: "Acknowledge the interest before asking how, so it doesn't feel transactional.",
       phrase:
         '"That sounds like a genuinely hard problem to work on. How did you get into it?"',
     },
     {
       situation: "Catching up with a friend",
-      move: "Name the shift you heard before asking them to unpack it.",
+      move: "Name the shift you heard before asking what changed.",
       phrase:
         '"That\'s a big change since we last spoke. How are you actually finding it?"',
     },
@@ -416,7 +426,7 @@ export const TC003: CardData = {
       examples: [
         {
           label: "Too much",
-          text: '"Wow, that must have been such a complicated, emotional thing to navigate..."',
+          text: '"Wow, that must have been such a complicated, emotional thing to navigate for you."',
         },
         { label: "Enough", text: '"That\'s a big move. What prompted it?"' },
       ],
@@ -564,7 +574,7 @@ export const TC003: CardData = {
       sequence: "TC003, then TC011",
       example: [
         'You: "That\'s a lot of moving parts. What matters most to get right?" (TC003)',
-        "Them: [lays out the priorities]",
+        'Them: "The Friday deadline is locked, though the budget has a bit of wriggle room."',
         'You: "So the deadline is fixed and the budget can flex a little. Have I got that right?" (TC011)',
       ],
     },
@@ -573,7 +583,7 @@ export const TC003: CardData = {
       sequence: "TC003, then TC040",
       example: [
         'You: "That sounds like a real turning point. What made it land?" (TC003)',
-        "Them: [explains]",
+        'Them: "Two weeks into the placement I realised I dreaded Mondays."',
         'You: "So it wasn\'t the job itself. It was finally trusting your own read on it." (TC040)',
       ],
     },
