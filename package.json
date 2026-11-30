@@ -9,6 +9,8 @@
   },
   "scripts": {
     "preinstall": "node ./scripts/require-pnpm.mjs",
+    "postinstall": "node ./scripts/install-git-hooks.mjs",
+    "hooks:install": "node ./scripts/install-git-hooks.mjs",
     "run": "node ./scripts/local-app.mjs run",
     "app:run": "node ./scripts/local-app.mjs run",
     "app:guard": "node ./scripts/local-app.mjs guard",
