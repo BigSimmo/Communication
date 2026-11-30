@@ -54,9 +54,24 @@ export const TC021: CardData = {
       group: "Practice Tools",
     },
   ],
+  sources: [
+    {
+      label:
+        "Carpenter (2013), But You Are Free meta-analysis (Communication Studies)",
+      url: "https://doi.org/10.1080/10510974.2012.727941",
+    },
+    {
+      label: "Miron & Brehm (2006), Reactance Theory: 40 Years Later",
+      url: "https://doi.org/10.1024/0044-3514.37.1.9",
+    },
+    {
+      label: "Ryan & Deci (2000), Self-Determination Theory (Am Psychol)",
+      url: "https://doi.org/10.1037/0003-066X.55.1.68",
+    },
+  ],
   id: "TC021",
   whyItWorks:
-    "Autonomy release is the deliberate move of preserving the other person's sense of choice after you make a suggestion, request, recommendation, invitation, or argument. You still make the ask clearly. You simply make it genuinely easy to say no, decide differently, or take time, so influence does not feel like pressure. It works because people become far more willing to cooperate when they never feel punished for a no, and because warmth that comes with a real exit is not experienced as a trap.",
+    "Autonomy release preserves the other person's sense of choice right after you make a clear request, suggestion, invitation, or case. You still state what you want plainly, then make it genuinely safe to say no, pass, or take time. Carpenter's (2013) meta-analysis of 42 studies (more than 22,000 participants) found that adding a brief freedom reminder roughly doubled compliance, with stronger effects face-to-face than in writing. The boundary condition from reactance theory (Miron & Brehm, 2006) is decisive: fake 'no pressure' bolted onto guilt or hidden penalties backfires immediately.",
   whatItIsNot: [
     "It is not passive vagueness, fake indifference, or a way to avoid being clear.",
     'It is not a manipulative "no pressure" line bolted onto heavy pressure.',
@@ -66,10 +81,10 @@ export const TC021: CardData = {
   overview: {
     coreFormula: [
       "Clear ask or recommendation + brief reason + real freedom cue + easy next option.",
-      "I'd suggest option B because it keeps this simple. But it's your call.",
-      "Could you read the one-page version by Thursday? No pressure if the week is already full.",
+      "I'd go with the shorter option because it keeps this simple. But it's your call.",
+      "Could you read the one-page version by Thursday? No pressure if your week is already full.",
       "My view is that we should keep it smaller. You might see it differently, though.",
-      "Would you be open to a quick call? Easy no if now isn't a good time.",
+      "Would you be up for a quick call? Easy no if now isn't a good time.",
     ],
     minimumViableMove:
       'Make the ask clearly, then add one genuine freedom line: "No pressure. It\'s completely okay if not."',
@@ -80,7 +95,7 @@ export const TC021: CardData = {
     bestFor: [
       "Requests, invitations and favours where you want cooperation without guilt.",
       "Advice or recommendations that might trigger defensiveness.",
-      "Persuasion, sales, dating, networking, leadership and conflict conversations.",
+      "Everyday asks, social invites, leadership and disagreement.",
       "Busy, senior, shy, guarded or resistant people.",
       "Digital follow-ups where tone can easily sound pushy.",
       "Moments where preserving the relationship matters more than forcing immediate agreement.",
@@ -114,12 +129,12 @@ export const TC021: CardData = {
       tag: "Work & decisions",
       tone: "Professional",
       phrases: [
-        "My recommendation would be X, but I'm open to being challenged.",
+        "I'd lean towards pushing it to next week, though tell me if I'm missing something.",
         "If that doesn't fit your priorities, we can adjust.",
-        "A yes/no is fine. No need for a long reply.",
+        "A quick yes or no is fine. No need for a long reply.",
         "If now isn't the right time, we can park it.",
-        "I think X is the cleaner option, but you own the final call.",
-        "I'm offering this as a suggestion, not a mandate.",
+        "I think keeping the smaller version is cleaner, though it's your call.",
+        "I'm offering this as a suggestion, not a rule.",
       ],
     },
     {
@@ -132,11 +147,11 @@ export const TC021: CardData = {
         "Only if it suits you.",
         "If you're not feeling it, all good.",
         "You can absolutely say no.",
-        "I'd enjoy it, but I don't want it to feel like an obligation.",
-        "I'd like to see you again, but no pressure if you're not feeling it.",
+        "I'd enjoy it, though I don't want it to feel like a chore.",
+        "I'd like to see you again, and no pressure if you're not feeling it.",
         "If you're keen, great. If not, no awkwardness.",
-        "I'm interested, but I'm not trying to corner you.",
-        "You can be direct with me. I'd rather know.",
+        "I'm interested, and I'm not trying to corner you.",
+        "You can be straight with me. I'd rather know.",
       ],
     },
     {
@@ -146,10 +161,10 @@ export const TC021: CardData = {
       tone: "Direct",
       phrases: [
         "Quick ask: could you review this by Friday? No pressure if your week is packed.",
-        "Would you be open to X? Totally fine if not.",
-        "A yes/no reply is enough.",
-        "No need to respond today if you're busy.",
-        "If this isn't your area, feel free to ignore or redirect me.",
+        "Would you be up for a quick coffee on Thursday? Totally fine if not.",
+        "A quick yes or no reply is plenty.",
+        "No need to reply today if you're flat out.",
+        "If this isn't your area, feel free to skip it or point me to who is.",
       ],
     },
     {
@@ -159,8 +174,8 @@ export const TC021: CardData = {
       tone: "High-stakes",
       phrases: [
         "I'm not trying to force you into my view.",
-        "You don't have to agree with me for me to hear you.",
-        "My suggestion is X, but I can see why you might not be there yet.",
+        "You don't have to agree with me for me to hear you out.",
+        "I'd suggest we pause the change for a week, though I get why you might not be sold on that.",
         "Let's slow it down. You're free to push back.",
         "I want to explain my view, not box you in.",
       ],
@@ -171,9 +186,9 @@ export const TC021: CardData = {
       tag: "Senior, time-poor people",
       tone: "Professional",
       phrases: [
-        "I know your time is tight, so a one-line answer is completely fine.",
-        "If this isn't worth your attention, no issue.",
-        "I'd value your quick read, but only if it's easy.",
+        "I know your week is packed, so a one-line reply is completely fine.",
+        "If this isn't a priority right now, no stress at all.",
+        "I'd value your quick read, only if it's easy.",
         "Happy to send a shorter version if that helps.",
       ],
     },
@@ -195,9 +210,9 @@ export const TC021: CardData = {
       tag: "When it lands as pressure",
       tone: "Repair",
       phrases: [
-        "That sounded more pushy than I meant.",
+        "That sounded pushier than I meant.",
         "Let me reset. I'm not trying to pressure you.",
-        "I realise I said 'no pressure' but kept pushing. That's on me.",
+        "I realise I said 'no pressure' and then kept pushing. That's on me.",
         "You're genuinely free to say no.",
         "I can see that landed like pressure. I'll step back.",
       ],
@@ -231,26 +246,27 @@ export const TC021: CardData = {
     },
     {
       condition: "They become defensive",
-      action: "Stop persuading and validate the concern.",
+      action: "Stop persuading and acknowledge the concern.",
       phrase: "I can see why it might feel like pressure. I'll step back.",
     },
     {
       condition: "They ask what you prefer",
       action: "State your preference while preserving their choice.",
-      phrase: "My preference is X, but I'm okay either way.",
+      phrase:
+        "I'd probably go with Saturday, though I'm genuinely fine either way.",
     },
   ],
   ladder: [
     {
       weak: "You should do this. No pressure.",
       better: "I'd suggest this, but it's your call.",
-      best: "My suggestion is X because Y. If that doesn't fit, no issue. We can choose another path.",
+      best: "I'd go with the shorter plan because it saves everyone a weekend. If that doesn't suit, all good, we can try another way.",
     },
     {
       weak: "Can you just quickly help me?",
       better:
         "Could you look at this for five minutes? No pressure if today is full.",
-      best: "Could you give me a five-minute read on the first page by Thursday? A one-line answer is enough, and no issue if you're too full.",
+      best: "Could you give me a five-minute read on the first page by Thursday? A one-line answer is enough, and no stress if your week is packed.",
     },
     {
       weak: "Do you want to catch up? It's fine if you don't.",
@@ -260,7 +276,7 @@ export const TC021: CardData = {
     {
       weak: "I'm not forcing you, but...",
       better: "You might see this differently.",
-      best: "I want to explain why I see it this way, but you don't need to agree for me to hear your side.",
+      best: "I want to explain why I see it this way, and you don't need to agree for me to hear your side.",
     },
   ],
   scenarios: [
@@ -292,7 +308,7 @@ export const TC021: CardData = {
       situation: "High-status person",
       move: "Respect their time and make non-response socially acceptable.",
       phrase:
-        "If this isn't worth your attention, no issue. A quick yes/no would still help if easy.",
+        "If this isn't a priority right now, no stress. A quick yes or no would still help if easy.",
     },
     {
       situation: "Shy or guarded person",
@@ -303,7 +319,7 @@ export const TC021: CardData = {
     {
       situation: "Digital follow-up",
       move: "Make the reply easy and non-guilt-based.",
-      phrase: "Just circling back once. No pressure if now isn't a good time.",
+      phrase: "Just checking in once. No pressure if now isn't a good time.",
     },
   ],
   calibration: {
@@ -380,7 +396,7 @@ export const TC021: CardData = {
       "You: \"I'd like you to come if you're free. No pressure if it's not your thing.\"",
       'Other: "I\'m not sure yet."',
       'You: "All good. Decide closer to the day."',
-      "You: \"I'd genuinely like you there, but I don't want it to feel like an obligation.\"",
+      "You: \"I'd genuinely like you there, and I don't want it to feel like an obligation.\"",
       'Other: "That helps. I\'m a bit overloaded this week."',
       'You: "Makes sense. Leave it for now. If you end up having energy, great."',
       "Why it works: the ask stays clear, hesitation isn't punished, and the intention is named. Interest without obligation, so a no needs no defence.",
@@ -409,7 +425,7 @@ export const TC021: CardData = {
   fieldTip: {
     headline: "Autonomy release only works when the freedom is real.",
     body: "Say it once, mean it, and let your behaviour prove it. The real test isn't the words. It's how you react when they actually say no.",
-    example: "I'd genuinely like your help, but an easy no is completely fine.",
+    example: "I'd genuinely like your help, and an easy no is completely fine.",
     dont: 'Don\'t bolt "no pressure" onto heavy pressure, or cool off the moment they hesitate.',
     do: "Do make the ask clearly, add one genuine freedom line, then accept whatever answer comes.",
   },
@@ -418,7 +434,12 @@ export const TC021: CardData = {
       step: "1",
       title: "Name your ask or recommendation clearly",
       body: "Do not hide the request in vagueness. Autonomy release works best after clarity, not instead of it.",
-      examples: [{ label: "Phrase", text: "I'd suggest we do X." }],
+      examples: [
+        {
+          label: "Phrase",
+          text: "I'd suggest we leave the extra feature for next month.",
+        },
+      ],
     },
     {
       step: "2",
@@ -463,12 +484,12 @@ export const TC021: CardData = {
     },
   ],
   liveThreadClues: [
-    "You're about to make a request, recommendation or invitation.",
-    "The person is busy, senior, shy, guarded or resistant.",
-    "You notice you want the yes a little too much.",
-    "The ask could easily read as pushy in a text or email.",
-    "They've gone quiet, hesitant or over-apologetic.",
-    "You're offering advice that could trigger defensiveness.",
+    "Long pause after you ask.",
+    '"I guess I could..."',
+    "They start explaining why their week is slammed.",
+    'A short "sure" with a flat tone.',
+    "You catch yourself adding a second reason to persuade them.",
+    "You are drafting a follow-up text that feels slightly pushy.",
   ],
   depthDial: [
     {
@@ -489,7 +510,7 @@ export const TC021: CardData = {
     {
       depth: "Strong",
       useWhen: "busy, senior or guarded person",
-      phrase: "If this isn't worth your time, no issue at all.",
+      phrase: "If your plate's full, leave this with me, no issue at all.",
     },
     {
       depth: "Repair",
@@ -507,7 +528,7 @@ export const TC021: CardData = {
       mistake: "Vague autonomy instead of a clear ask",
       soundsLike: "Only if you want, maybe, no worries...",
       better:
-        'Be clear first ("Could you do X by Friday?") then release the choice.',
+        'Be clear first ("Could you look at the draft by Friday?") then release the choice.',
     },
     {
       mistake: "Punishing the no",
@@ -531,10 +552,10 @@ export const TC021: CardData = {
     },
   ],
   recoveryPhrases: [
-    "That sounded more pushy than I meant.",
-    "I said no pressure, but I realise I kept selling it. I'll step back.",
+    "That sounded pushier than I meant.",
+    "I said no pressure, then realised I kept selling it. I'll step back.",
     "You're genuinely free to say no.",
-    "Let me reset. My view is X, but I'm not trying to corner you.",
+    "Let me reset. I'd prefer we wait a week, though I'm not trying to corner you.",
     "All good if the answer is no.",
     "I don't want you managing my reaction. Be honest.",
     "No need to decide now.",
@@ -567,7 +588,7 @@ export const TC021: CardData = {
     {
       label: "Conflict chain",
       sequence:
-        "Validate concern, state your view, autonomy release, then ask what would make it workable",
+        "Acknowledge concern, state your view, autonomy release, then ask what would make it workable",
       example: [
         "I get why this feels off.",
         "My view is we keep it smaller.",
@@ -582,7 +603,7 @@ export const TC021: CardData = {
       example: [
         "Quick one about Thursday's draft.",
         "Could you give it a five-minute read?",
-        "A yes/no reply is plenty.",
+        "A quick yes or no reply is plenty.",
         "No pressure if now isn't a good time.",
       ],
     },
@@ -598,6 +619,11 @@ export const TC021: CardData = {
     },
   ],
   relatedTechniques: [
+    {
+      id: "TC131",
+      reason:
+        "TC131 No-oriented phrasing builds the safe exit right inside the opening question, whereas TC021 states the ask first and adds the freedom release after.",
+    },
     {
       id: "TC020",
       reason:
