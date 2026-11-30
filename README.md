@@ -71,6 +71,8 @@ scripts/
 pnpm install
 ```
 
+Installing dependencies configures the repository's Git hooks. The commit hook catches common private-key headers and other likely secrets or patient identifiers in staged additions. The push hook rejects direct updates to `main` and `master`; use a feature branch and pull request.
+
 ### Run TC Reference (protected flow)
 
 ```bash
