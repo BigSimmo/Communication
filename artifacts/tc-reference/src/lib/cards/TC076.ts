@@ -151,7 +151,7 @@ export const TC076: CardData = {
         "I don't want this to sound like a cross-examination. What's the one thing I should know first?",
         "I want clarity without turning this into blame. What most changed the plan?",
         "Rather than pepper you with questions: what trade-off did you end up choosing?",
-        "It sounds like we're aligned on the timeline. Can I check one thing on scope?",
+        "It sounds like we're on the same page on the timeline. Can I check one thing on scope?",
         "I'm not asking who failed. I'm asking what made it hard.",
       ],
     },

@@ -135,7 +135,7 @@ export const TC092: CardData = {
         "The constraint you're naming is real. I don't think the proposed response solves it.",
         "I can see the logic. My concern is the second assumption.",
         "I wouldn't frame it as a bad idea. I'd frame it as a fit issue for this use case.",
-        "I think we're aligned on the outcome and misaligned on the method.",
+        "I think we agree on the goal, just not on the route.",
         "There's a useful point in that. I'd separate it from one conclusion.",
       ],
     },

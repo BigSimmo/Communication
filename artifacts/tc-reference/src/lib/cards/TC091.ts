@@ -251,13 +251,13 @@ export const TC091: CardData = {
       weak: "\"Haha, well at least it can't get worse.\" Forced levity shrinks the other person's experience and offers no care.",
       better:
         '"I almost made a joke, but I don\'t want to minimise it. That sounds rough." Names the restraint and replaces the joke with acknowledgement.',
-      best: '"I was about to deflect with humour. Let me not. That sounds like it put you in a hard position. Do you want me to listen, help think it through, or just sit with you for a minute?" Protects dignity, names the moment, and offers autonomy.',
+      best: "I was about to deflect with humour. Let me not. That sounds like it put you in a hard position. Do you want me to listen, help think it through, or just keep you company for a minute?",
     },
     {
       weak: '"Relax, I\'m kidding." Defends your intent instead of tracking the impact.',
       better:
         '"That didn\'t land. Sorry, I was trying to lighten it, and I missed." Owns the miss.',
-      best: "\"I can see that felt dismissive. I'm sorry. I'll drop the joke and take the point seriously.\" Repairs without asking the other person to comfort you.",
+      best: "I can see that felt dismissive. I'm sorry. I'll drop the joke and take the point seriously.",
     },
   ],
   scenarios: [

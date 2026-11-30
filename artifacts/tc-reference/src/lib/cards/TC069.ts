@@ -238,25 +238,25 @@ export const TC069: CardData = {
       weak: '"Why not?" This sounds like a challenge and makes the person defend themselves.',
       better:
         '"What\'s your hesitation?" This opens the door, but can still sound slightly evaluative.',
-      best: '"What part of that\'s the main concern?" This focuses on the issue rather than the person.',
+      best: "What part of that's the main concern?",
     },
     {
       weak: '"That\'s not really a problem." This dismisses the objection outright.',
       better:
         '"I think I can solve that." This may help, but it rushes past the concern.',
-      best: '"Is the concern the risk itself, or the confidence that we can manage it?" This separates concern types before solving.',
+      best: "Is the concern the risk itself, or the confidence that we can manage it?",
     },
     {
       weak: '"You\'re overthinking it." This attacks the person.',
       better:
         "\"I can see why you'd ask.\" This validates, but doesn't clarify anything.",
-      best: '"Fair question. What would you need to know before this felt safe enough to consider?" This clarifies their decision criteria.',
+      best: "Fair question. What would you need to know before this felt safe enough to consider?",
     },
     {
       weak: '"But the data says it works." This buries the objection under proof.',
       better:
         '"What data would help?" This offers evidence, but may still miss the point.',
-      best: '"Is your concern the evidence, the rollout risk, or trust in the source?" This diagnoses before proving.',
+      best: "Is your concern the evidence, the rollout risk, or trust in the source?",
     },
   ],
   scenarios: [

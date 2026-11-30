@@ -261,17 +261,17 @@ export const TC008: CardData = {
     {
       weak: '"Yes, and the reason is... and also... and to be fair..." (keeps going)',
       better: '"Yes. It\'s cheaper." (then keeps adding reasons)',
-      best: '"Yes. It\'s cheaper." Then stops and waits.',
+      best: "Yes, it's cheaper.",
     },
     {
       weak: "Blurts a short answer, then fills the silence with justifications.",
       better: "Gives the point and one reason, then stops.",
-      best: "Says just enough that the point lands, and lets the pause do the rest.",
+      best: "I'd go with option B, mainly because it avoids rework.",
     },
     {
       weak: "Talks about being concise instead of just being concise.",
       better: "Stops after the point and one reason.",
-      best: "Makes brevity feel like ordinary, confident conversation.",
+      best: "I can't make Friday, though Monday morning works.",
     },
   ],
   scenarios: [
