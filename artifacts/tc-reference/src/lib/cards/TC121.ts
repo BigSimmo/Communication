@@ -332,7 +332,7 @@ export const TC121: CardData = {
     note: "People forgive a momentary wobble in half a second—they only feel awkward when you fight it or apologise for it.",
   },
   influencePayoff: {
-    feeling: '"They handled that moment with real ease—totally human and steady."',
+    feeling: '"They handled that moment with real ease, totally human and steady."',
     principle:
       "When you are prepared, owning a brief visible wobble in one relaxed beat disarms tension and builds warmth instead of leaking panic.",
     gains: [

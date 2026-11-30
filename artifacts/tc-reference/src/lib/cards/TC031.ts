@@ -534,7 +534,7 @@ export const TC031: CardData = {
       label: "Steady then go deeper",
       sequence: "Slow down under pressure, then meaning reflection",
       example: [
-        '"Give me a beat. The main thing I\'m hearing is you feel rushed on this."',
+        '"Give me a beat. Sounds like the deadline feels too tight from your side."',
         '"It sounds like what matters to you is having enough time to do it well."',
       ],
     },
