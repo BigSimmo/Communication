@@ -55,8 +55,19 @@ export const TC020: CardData = {
     },
   ],
   id: "TC020",
+  sources: [
+    {
+      label:
+        "Carpenter (2013), But You Are Free meta-analysis (Communication Studies)",
+      url: "https://doi.org/10.1080/10510974.2012.727941",
+    },
+    {
+      label: "Flynn & Lake (2008), If you need help, just ask (JPSP)",
+      url: "https://doi.org/10.1037/0022-3514.95.1.128",
+    },
+  ],
   whyItWorks:
-    "A low-friction ask is a request shaped so it is genuinely easy to answer. You reduce the effort, the uncertainty, the timing pressure or the social cost of replying, while keeping a real option to decline. It works because people respond far more readily when saying yes is cheap and saying no is free: they do not have to guess what you need, weigh a hidden cost, or manage your feelings before they answer. The move is behavioural, not theoretical: one short, plain line that lowers the friction without lowering the clarity of what you are actually asking.",
+    "A low-friction ask is a request shaped so it is genuinely easy to answer. You reduce the effort, the uncertainty, the timing pressure or the social cost of replying, while keeping a real option to decline. In Carpenter's (2013) meta-analysis of 42 studies, freedom-preserving phrasing roughly doubled compliance, though only when refusal felt genuinely safe and with stronger effects face-to-face than in writing. Fake 'no pressure' lines backfire when people sense hidden obligation.",
   whatItIsNot: [
     'It is not making a manipulative ask sound easy, or saying "no pressure" after you have already applied pressure.',
     "It is not hiding the real cost of saying yes, or engineering a false agreement.",
@@ -71,7 +82,7 @@ export const TC020: CardData = {
       'Make no genuinely acceptable: "No worries at all if not."',
     ],
     minimumViableMove:
-      'Add one small easing clause to your request ("if it\'s easy" or "no worries if not") that makes a genuine no just as available as a yes.',
+      'Add one easing clause ("no worries if not") so a genuine no is as easy as a yes.',
     impact: "Medium",
     difficulty: "Easy-Medium",
     misuse:
@@ -316,7 +327,7 @@ export const TC020: CardData = {
     {
       day: "Day 3",
       title: "Draft the line",
-      task: 'Rewrite one of those asks as a single plain sentence with a genuine exit, e.g. "...no worries if not".',
+      task: 'Rewrite one of those asks as a single plain sentence with a genuine exit, e.g. "If it\'s easy, could you send the link? No worries if not."',
     },
     {
       day: "Day 4",

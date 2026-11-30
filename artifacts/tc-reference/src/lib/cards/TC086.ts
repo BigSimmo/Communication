@@ -55,8 +55,19 @@ export const TC086: CardData = {
     },
   ],
   id: "TC086",
+  sources: [
+    {
+      label: "LEAP Institute (Dr Xavier Amador), LEAP communication method",
+      url: "https://leapinstitute.org/",
+    },
+    {
+      label:
+        "Amador (2023), Denial of anosognosia in schizophrenia (Schizophr Res)",
+      url: "https://doi.org/10.1016/j.schres.2023.01.009",
+    },
+  ],
   whyItWorks:
-    "LEAP (Listen, Empathise, Agree, Partner) is a relationship-first sequence for moments when direct persuasion, correction, or advice would only harden resistance. Instead of the usual correct, explain, pressure, argue, you go the other way: enter their world, show that their experience makes sense from their side, name the one part you can honestly agree with, then invite a small next step that keeps their choice intact. It works by lowering threat: people who feel accurately heard and not shamed have far more room to think. LEAP was developed by Dr Xavier Amador, growing out of helping his brother, who had schizophrenia, accept treatment. The everyday version here borrows its listen-first order for any stuck disagreement.",
+    "LEAP (Listen, Empathise, Agree, Partner) is a relationship-first sequence for moments when direct persuasion, correction, or advice would only harden resistance. Instead of the usual correct, explain, pressure, argue, you go the other way: enter their world, show that their experience makes sense from their side, name the one part you can honestly agree with, then invite a small next step that keeps their choice intact. It works by lowering threat: people who feel accurately heard and not shamed have far more room to think. LEAP was developed by Dr Xavier Amador, growing out of clinical work on anosognosia and helping his brother, who had schizophrenia, accept treatment (Amador 2023). The everyday version here borrows only its listen-first order for ordinary stuck disagreements.",
   whatItIsNot: [
     "It is not agreement with every claim. You can empathise with a fear without endorsing a false belief, or agree that someone wants freedom without agreeing that every choice is safe.",
     'It is not a debate trick. If the hidden agenda is "pretend to listen so I can get my way," it turns manipulative and usually fails.',
@@ -67,13 +78,13 @@ export const TC086: CardData = {
   overview: {
     coreFormula: [
       'Listen: "I want to understand this from your side. What\'s the part people keep missing?"',
-      'Empathise: "Given that, I can see why this feels risky / insulting / exhausting."',
+      'Empathise: "Given that, I can see why this feels risky, insulting, or exhausting."',
       'Agree: "I agree you should have a real say in what happens next."',
       'Partner: "Can we find one step that protects that and still handles the concern?"',
-      'Compact: "From your side, [their view]. I can see why [feeling] is there. I agree [true point]. Would you be open to [small next step]?"',
+      "All together: \"From your side, moving house feels rushed. I can see why you're worn out thinking about it. I agree we shouldn't sign anything until you're comfortable. Would you be open to looking at one place on Saturday just to compare?\"",
     ],
     minimumViableMove:
-      'Say "I want to understand your side before I respond. What matters most to you here?", reflect it back, name one honest thing you agree with, then ask "Would you be open to working out one next step together?"',
+      "Ask what matters most to them, reflect it, agree on one thing, then plan a next step.",
     impact: "Medium",
     difficulty: "Hard",
     misuse:
@@ -85,7 +96,7 @@ export const TC086: CardData = {
       "The factual argument has already been made and is not landing",
       "You need to preserve dignity while still moving towards action",
       "The other person has a strong need for control, safety, respect, or status",
-      "Family, care, management, customer, or coaching talks where trust is weak",
+      "Family, household, workplace, or neighbour talks where trust is thin",
     ],
   },
   notFor: [
@@ -163,7 +174,7 @@ export const TC086: CardData = {
         "Before I propose anything, I want to understand the constraint you're protecting.",
         "I agree any plan has to respect that constraint. Can we design around it?",
         "I can see why that would feel risky for the team.",
-        "It sounds like we're aligned on the timeline. Can we work through the budget?",
+        "It sounds like we're agreed on the timeline. Can we work through the budget?",
         "Can we design around that constraint together?",
         "I'd rather understand your objection properly than argue past it.",
       ],
@@ -255,10 +266,10 @@ export const TC086: CardData = {
   ],
   scenarios: [
     {
-      situation: "Family refuses support",
+      situation: "Parent or relative refuses help around the house",
       move: "Listen for what feels humiliating or controlling. Protect dignity and choice before any next step.",
       phrase:
-        "I agree you should have a say. Could we choose one low-pressure next step together?",
+        "I agree you should stay in charge of your own place. Could we pick one small thing that just takes the heavy lifting off your back?",
     },
     {
       situation: "Workplace impasse",
@@ -273,7 +284,7 @@ export const TC086: CardData = {
         "I agree this should have been clearer. Here are two ways we can make the next step easier.",
     },
     {
-      situation: "Friend in a charged personal decision",
+      situation: "Friend stuck on a risky decision",
       move: "Ask what they want protected, reflect it, then offer to compare the options together.",
       phrase:
         "I agree keeping your independence matters. Want to look at choices that don't take that away?",
@@ -282,13 +293,13 @@ export const TC086: CardData = {
       situation: "Digital conflict",
       move: "Slow the thread and reflect before solving, since text reads colder than intended.",
       phrase:
-        "I think I missed your main concern. What I'm hearing is... Is that right?",
+        "I think I missed your main concern. It sounds like you're worried the cost will blow out once we start. Is that right?",
     },
     {
-      situation: "Safety-adjacent conversation",
-      move: "Preserve dignity while naming the safety boundary. Don't let LEAP replace proper procedure.",
+      situation: "Stubborn safety disagreement at home",
+      move: "Preserve dignity while naming the practical safety boundary.",
       phrase:
-        "I want your choice involved as much as possible, and I can't ignore immediate safety. Let's pick the least intrusive safe step.",
+        "I want your call on the car repairs, and I can't ignore bald tyres before a long drive. Let's pick the simplest garage option together.",
     },
   ],
   calibration: {
@@ -344,7 +355,7 @@ export const TC086: CardData = {
     {
       day: "Day 7",
       title: "Boundary with respect",
-      task: "Run a full LEAP in a real conversation, adding a clear limit: \"I want to respect your choice, and I also can't ignore [risk]. What's the least intrusive safe step?\"",
+      task: "Run a full LEAP in a real conversation, adding a clear limit: \"I want to respect your choice, and I also can't ignore the leaky roof before winter. What's the simplest next step?\"",
     },
   ],
   checklist: [
@@ -357,21 +368,21 @@ export const TC086: CardData = {
   ],
   example: {
     without: [
-      "You: You need to talk to someone about this.",
-      "Them: I don't need help. Everyone's overreacting.",
-      "You: You're clearly not seeing it. We're worried for a reason.",
-      "Them: Stop treating me like I'm broken.",
+      "You: You need to let us hire someone to help with the yard.",
+      "Dad: I don't need help. Everyone's fussing over nothing.",
+      "You: You're clearly struggling with it. We're worried for a reason.",
+      "Dad: Stop treating me like I'm helpless.",
       "You: I'm only telling you the truth.",
     ],
     with: [
-      "You: Can I try to say your side back before I respond?",
-      "Them: Fine.",
-      "You: You feel like everyone's already decided there's a problem, and now every conversation sounds like a trap. You want people to stop using concern to control you. Is that close?",
-      "Them: Yes. That's exactly it.",
-      "You: I can see why that makes you suspicious. I agree the next step has to be your choice, not a power struggle. My concern is safety, not winning. Would you pick between two low-pressure options, we call someone you trust together, or we set one check-in for tomorrow?",
-      "Them: The check-in is fine.",
+      "You: Can I say back what I think is bugging you before I push anything?",
+      "Dad: Fine.",
+      "You: It feels like everyone's decided you can't manage your own place, and now every offer sounds like taking over. You want to keep calling the shots in your own backyard. Is that close?",
+      "Dad: Yes. That's exactly it.",
+      "You: I can see why that gets your back up. I agree the house is yours and any call stays with you. My only worry is that steep back slope after rain. Would you pick between two low-key options: I do just the back bank with you on Saturday, or we get a bloke in once a month for the whipper-snipping only?",
+      "Dad: Just doing the bank together Saturday is fine.",
     ],
-    note: "The poor version argues from facts and worry, so the other person has to defend their autonomy. The advanced version asks permission, reflects their side exactly, separates agreement from endorsement, names the boundary, and offers a choice-based step.",
+    note: "The poor version argues from worry and facts, so the other person has to defend their independence. The strong version asks permission, reflects their side accurately, separates agreement from control, names the practical risk, and offers a choice-based step.",
   },
   influencePayoff: {
     feeling:
@@ -469,19 +480,19 @@ export const TC086: CardData = {
       depth: "Compact",
       useWhen: "You get one turn and need all four moves in a breath",
       phrase:
-        "From your side, [their view]. I get why [feeling] is there. I agree [true point]. Would you be open to [small step]?",
+        "From your side, moving feels rushed. I get why that's exhausting. I agree we shouldn't sign anything yet. Would you be open to looking at one place Saturday?",
     },
     {
       depth: "Boundary",
       useWhen: "Autonomy matters but a real safety or impact risk is present",
       phrase:
-        "I want to respect your choice, and I can't ignore [risk]. Can we find the least intrusive next step that handles both?",
+        "I want to respect your choice, and I can't ignore bald tyres before a long drive. Can we pick the simplest garage check that works for you?",
     },
     {
       depth: "Digital",
       useWhen: "Text or chat, where tone is easily misread",
       phrase:
-        "I may be missing your side. What I'm hearing is [summary]. I agree [shared point]. Would [small step] be acceptable?",
+        "I may be missing your side. It sounds like you're worried the cost will blow out. I agree we need a hard cap first. Would a quick quote check tomorrow work?",
     },
   ],
   commonMistakes: [
@@ -507,7 +518,7 @@ export const TC086: CardData = {
       mistake: 'Adding "but" too soon',
       soundsLike: '"I understand, but here\'s the thing..."',
       better:
-        'Two clean sentences: "I understand this matters to you. My concern is X. Can we handle both?"',
+        'Two clean sentences: "I understand this matters to you. My concern is the cost. Can we handle both?"',
     },
     {
       mistake: "Rushing to Partner before Agree",

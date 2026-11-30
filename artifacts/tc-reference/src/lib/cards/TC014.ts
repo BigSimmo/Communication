@@ -55,21 +55,32 @@ export const TC014: CardData = {
     },
   ],
   id: "TC014",
+  sources: [
+    {
+      label:
+        "Shenk & Fruzzetti (2011), Validating and invalidating responses on emotional reactivity (J Soc Clin Psychol)",
+      url: "https://doi.org/10.1521/jscp.2011.30.2.163",
+    },
+    {
+      label: "Yeomans et al. (2020), Conversational receptiveness (OBHDP)",
+      url: "https://doi.org/10.1016/j.obhdp.2020.03.011",
+    },
+  ],
   whyItWorks:
-    "Validate the concern is the deliberate move of acknowledging that a worry is legitimate before you answer or reframe it. You validate the concern, not the conclusion. You are not agreeing that they are right, only that the worry is reasonable. It works because people become far less defensive once they feel their concern has genuinely been heard: resistance stops being something they must defend and becomes information you can both work with, and you stay warm and credible instead of steamrolling their point.",
+    "Acknowledge the concern first before answering or reframing it. You recognise that the worry is reasonable without pretending their conclusion is right. Experimental research on validating responses and conversational receptiveness shows that people become far less defensive once they feel their concern has been taken seriously: resistance stops being something they must defend and becomes practical information you can both work with.",
   whatItIsNot: [
     "It is not agreeing their conclusion is right, pretending to share their view, or flattering resistance.",
-    "You validate the concern, not necessarily the conclusion, and never a false fact.",
+    "You recognise the concern, not necessarily the conclusion, and never a false fact.",
     "It is not a delay tactic. Once you've acknowledged the worry, you still have to answer it.",
     "It is not a substitute for actually listening to the answer they give back.",
   ],
   overview: {
     coreFormula: [
-      "Concern named + why it makes sense + clarifying bridge + response.",
+      "Name the concern, say why it makes sense, ask one clarifying question, then answer it.",
       "That's a fair concern. If this felt rushed, I'd be cautious too. Is the main worry timing or risk?",
       "I can see why cost would be the sticking point. The question is whether the saving is worth the trade-off.",
       "That makes sense. You're not saying no to the idea. You're worried about whether it will actually work.",
-      "I'd worry about follow-through too. That's why I'd start with one owner and a two-week trial.",
+      "I'd worry about follow-through too. That's why I'd start with one person running a two-week trial.",
     ],
     minimumViableMove:
       'Say "That\'s a fair concern" and name the concern out loud before you respond.',
@@ -132,7 +143,7 @@ export const TC014: CardData = {
       tone: "Professional",
       phrases: [
         "That's a legitimate risk to consider.",
-        "The concern I'm hearing is reliability, not the principle.",
+        "Sounds like the concern is reliability, not the principle.",
         "It sounds like the main issue is implementation.",
         "I agree that sustainability is the key risk.",
         "The worry isn't whether the idea is appealing. It's whether the execution is realistic.",
@@ -174,7 +185,7 @@ export const TC014: CardData = {
       phrases: [
         "That's the right risk to test.",
         "I agree that execution is the constraint.",
-        "The concern is valid. My answer is...",
+        "That's a fair concern. My answer is we can cap the trial at two weeks.",
         "Yes, that's the key trade-off.",
         "I wouldn't ignore that constraint either.",
       ],
@@ -185,11 +196,11 @@ export const TC014: CardData = {
       tag: "One clean sentence",
       tone: "Quick",
       phrases: [
-        "Fair concern. I think the key issue is...",
-        "I get the hesitation. The way I'd reduce the risk is...",
+        "Fair concern. I think the key issue is keeping the weekly hours reasonable.",
+        "I get the hesitation. The way I'd reduce the risk is starting with a two-week trial.",
         "Is your main worry time, cost, or complexity?",
-        "That's a reasonable pushback. I'd solve it by...",
-        "Agree that follow-through is the risk. My suggestion is...",
+        "That's a reasonable pushback. I'd solve it by keeping the first step reversible.",
+        "Agree that follow-through is the risk. My suggestion is we test it on Friday first.",
       ],
     },
     {
@@ -216,11 +227,12 @@ export const TC014: CardData = {
     {
       condition: "They soften or get more specific",
       action: "Move to options or a small next step.",
-      phrase: "Then how about we start small: one owner, a two-week trial?",
+      phrase:
+        "Then how about we start small: one person running a two-week trial?",
     },
     {
       condition: "They accuse you of patronising them",
-      action: "Drop the validation script and answer directly.",
+      action: "Drop the softening preamble and answer directly.",
       phrase: "Fair. Let me be direct.",
     },
     {
@@ -249,7 +261,7 @@ export const TC014: CardData = {
     {
       weak: "Validates, then immediately argues the conclusion.",
       better: "Validates the concern, then asks a clarifying question.",
-      best: "Validates, clarifies, and turns the objection into a smaller, workable step.",
+      best: '"That makes sense. What part feels most risky right now, and could we test it on Friday first?"',
     },
     {
       weak: '"Your feelings are completely valid." (validates everything, including a false conclusion)',
@@ -262,7 +274,7 @@ export const TC014: CardData = {
       situation: "Workplace objection",
       move: "Name the risk worth testing, then ask which part actually worries them.",
       phrase:
-        "That's the right risk to test. Is your concern the workload, the owner, or whether people will actually use it?",
+        "That's the right risk to test. Is your concern the workload, who's running it, or whether people will actually use it?",
     },
     {
       situation: "Sales / pitching",
@@ -328,13 +340,13 @@ export const TC014: CardData = {
     },
     {
       day: "Day 3",
-      title: "Validate, then clarify",
-      task: 'After validating, add a single clarifying question ("Is the main worry X or Y?") instead of a rebuttal. Notice whether the real concern changes once they answer.',
+      title: "Acknowledge, then clarify",
+      task: 'After naming their concern, add a single clarifying question ("Is the main worry cost or timing?") instead of a rebuttal. Notice whether the real concern changes once they answer.',
     },
     {
       day: "Day 4",
       title: "Bridge to a smaller step",
-      task: "Take one live objection and turn it into a design change: a smaller trial, one clear owner, a reversible step. Validate, then offer the smaller version.",
+      task: "Take one live objection and turn it into a practical tweak: a smaller trial, one named contact, or a reversible step. Acknowledge the worry, then offer the smaller version.",
     },
     {
       day: "Day 5",
@@ -373,14 +385,14 @@ export const TC014: CardData = {
       'Person: "I don\'t think this will work."',
       "You: \"That's a fair concern. If previous attempts have been messy, I'd be cautious too. Is the main worry that it will take too much time, or that people won't follow through?\"",
       'Person: "Mostly follow-through."',
-      "You: \"Then I wouldn't suggest a broad rollout. I'd suggest a small trial with one clear owner.\"",
+      "You: \"Then I wouldn't suggest a broad rollout. I'd suggest a small trial with one person running it.\"",
       "A second objection:",
       'Person: "This sounds good on paper, but it will become another thing nobody maintains."',
       "You: \"That's probably the right thing to worry about. The idea isn't the hard part. Keeping it alive is. What would make maintenance realistic rather than wishful?\"",
       "Why this works:",
-      "It validates the real concern without pretending the conclusion is correct.",
+      "It takes the real concern seriously without pretending the conclusion is correct.",
       "It asks a clarifying question instead of arguing against a vague objection.",
-      "It converts resistance into design: smaller trial, clearer owner, lower risk.",
+      "It converts resistance into a safer step: smaller trial, clearer responsibility, lower risk.",
       "It keeps dignity intact, making the other person more willing to collaborate.",
     ],
     note: "The strong version grants that the worry is fair, finds out which part is real, then answers that part with a smaller, safer step.",
@@ -454,7 +466,7 @@ export const TC014: CardData = {
       examples: [
         {
           label: "Respond",
-          text: "\"Then I wouldn't suggest a broad rollout. I'd start with one owner and a two-week trial.\"",
+          text: "\"Then I wouldn't suggest a broad rollout. I'd start with one person running a two-week trial.\"",
         },
       ],
     },
@@ -465,14 +477,32 @@ export const TC014: CardData = {
     },
   ],
   liveThreadClues: [
-    "I don't think this will work...",
-    "Yes, but...",
-    "I'm not sure about...",
-    "My worry is...",
-    "This will just become...",
-    "It's going to take too much...",
-    "We tried this before and...",
-    "I don't have time for...",
+    '"I don\'t think this will work."',
+    '"Yes, but..."',
+    '"I\'m not sure about this."',
+    '"My worry is the upkeep."',
+    '"This will just become extra admin."',
+    '"We tried this before and it fizzled out."',
+    '"I don\'t have time for another system."',
+  ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "quick acknowledgement before answering",
+      phrase: "That's a fair concern. Let's keep the first step small.",
+    },
+    {
+      depth: "Clarifying",
+      useWhen: "the objection is still vague",
+      phrase:
+        "I can see why that would give you pause. Is the main worry time or cost?",
+    },
+    {
+      depth: "Deep",
+      useWhen: "past friction makes them wary",
+      phrase:
+        "Given how messy last time was, I'd be cautious too. What would make a small two-week trial feel safe to test?",
+    },
   ],
   commonMistakes: [
     {
@@ -532,7 +562,7 @@ export const TC014: CardData = {
         '"That\'s a fair concern."',
         '"Is the worry the cost or the upkeep?"',
         '"Then let\'s make the first step small and reversible."',
-        '"My recommendation is a two-week trial with one owner."',
+        '"My recommendation is a two-week trial with one person running it."',
       ],
     },
     {

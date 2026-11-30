@@ -55,8 +55,24 @@ export const TC081: CardData = {
     },
   ],
   id: "TC081",
+  sources: [
+    {
+      label: "Mind Tools, The COIN Conversation Model (after Anna Carroll)",
+      url: "https://www.mindtools.com/a94k5vp/the-coin-conversation-model/",
+    },
+    {
+      label:
+        "Kluger & DeNisi (1996), Effects of feedback interventions on performance (Psychol Bull)",
+      url: "https://doi.org/10.1037/0033-2909.119.2.254",
+    },
+    {
+      label:
+        "Steelman, Levy & Snell (2004), The Feedback Environment Scale (Educ Psychol Meas)",
+      url: "https://doi.org/10.1177/0013164403258440",
+    },
+  ],
   whyItWorks:
-    "COIN is a four-part structure for giving clear behavioural feedback (Context, Observation, Impact, Next step) without tipping into blame, personality judgement or a lecture. You name the specific moment, describe what was actually seen or heard, explain the practical effect, and agree what should change. It works because it keeps feedback anchored to observable behaviour rather than identity or motive, which lowers defensiveness, and because it ends with a concrete action instead of a vague complaint, which makes the feedback easy to hear and easy to act on.",
+    "COIN is a four-part structure for giving clear behavioural feedback (Context, Observation, Impact, Next step) without tipping into blame, personality judgement or a lecture. You name the specific moment, describe what was actually seen or heard, explain the practical effect, and agree what should change. It is Anna Carroll's practitioner feedback mnemonic, backed by broader feedback research: Kluger and DeNisi (1996) found roughly a third of feedback interventions worsened performance when they pulled attention toward ego or character rather than specific task behaviour. Anchoring feedback in one concrete moment keeps it easy to hear and easy to act on.",
   whatItIsNot: [
     "It is not a way to prosecute someone with a tidy acronym.",
     "It is not a substitute for listening, inquiry, HR or legal process, safety escalation, or trauma-aware support when those are what the moment needs.",
@@ -67,23 +83,23 @@ export const TC081: CardData = {
   overview: {
     coreFormula: [
       "COIN = Context, observation, impact, then next step.",
-      'Context: "In yesterday\'s client handoff..."',
-      'Observation: "...the risk note was missing from the summary..."',
-      'Impact: "...so the next person had to reconstruct the issue under time pressure..."',
-      'Next step: "...next time, please add the risk note before sending the handoff."',
-      'Compact: "In [moment], I noticed [observable behaviour]. The impact was [specific effect]. Next time, could we [workable next step]?"',
+      'Context: "At school pickup yesterday..."',
+      'Observation: "...there was no text until twenty past three..."',
+      'Impact: "...so I waited outside wondering if the bus was late..."',
+      'Next step: "...next time, could you flick me a quick text before three?"',
+      'All together: "In yesterday\'s catch-up, we skipped over the budget question before Sam finished. It meant we had to reopen it later. Next time, can we hear everyone out before moving on?"',
     ],
     minimumViableMove:
-      "In [context], I noticed [behaviour]. The impact was [effect]. Next time, can we [specific next step]?",
+      "Name the context, the behaviour and its impact, then ask for a specific next step.",
     impact: "Medium",
     difficulty: "Hard",
     misuse:
       "It fails when you stack old grievances into one note, dress an interpretation up as an observation, or use the tidy acronym to ambush, shame or corner someone. The structure cannot make an ambush feel fair, and once it turns to pressure the clarity is lost.",
     bestFor: [
-      "Manager feedback anchored to one recent example",
-      "Peer-to-peer friction without formal authority",
-      "Collaboration breakdowns and missed handoffs",
-      "Quality issues with a clear, specific instance",
+      "Sharehouse, family, or partner friction over a specific moment",
+      "Peer-to-peer collaboration without formal authority",
+      "Manager or coach feedback anchored to one recent example",
+      "Missed arrangements, late messages, or broken agreements",
       "Meetings where one behaviour is creating avoidable cost",
       "Relationship repair after a specific incident",
       "When the next step can be made concrete",
@@ -105,25 +121,25 @@ export const TC081: CardData = {
       tag: "Openers & permission",
       tone: "Quick",
       phrases: [
-        "Can I share one specific behaviour-impact note?",
+        "Can I share one quick note about what happened earlier?",
         "Can I give you one quick piece of feedback from today?",
         "Have you got a minute for one small observation?",
-        "Mind if I flag one thing from the handoff?",
+        "Mind if I flag one thing from this morning?",
         "One quick note from the meeting, if that's okay?",
         "Can I name one thing I noticed earlier?",
       ],
     },
     {
       id: "scaffolds",
-      label: "Fill-in scaffolds",
-      tag: "Core formula templates",
+      label: "Everyday four-part lines",
+      tag: "Concrete everyday versions",
       tone: "Direct",
       phrases: [
-        "In [context], I noticed [behaviour]. The impact was [effect]. Next time, can we [next step]?",
-        "In [moment], I noticed [observable behaviour]. The impact was [specific effect]. Could we [workable next step]?",
-        "The behaviour I noticed was [X], and the effect was [Y].",
-        "Next time, could we [specific next step]?",
-        "Can we agree [next step] for next time?",
+        "At pickup yesterday, there was no text until twenty past three, so I was waiting outside guessing. Next time, could you message me before three?",
+        "On Sunday night, the bin stayed full on the porch and animals got into it. Could we wheel it out right after dinner next week?",
+        "When we booked the weekend away, the rate jumped before I saw the extra fees. Next time, could we check the final total before hitting pay?",
+        "In the kitchen this morning, the coffee pot was left empty on the burner. Next time, could you flick it off if it's the last cup?",
+        "Before training tonight, the venue changed without a group text and two of us went to the old oval. Could we ping the chat if it shifts?",
         "That's how I saw the impact. What am I missing?",
         "Does that next step work for you?",
       ],
@@ -131,17 +147,16 @@ export const TC081: CardData = {
     {
       id: "work-meetings",
       label: "Work & meetings",
-      tag: "Manager and peer feedback",
+      tag: "Team and peer feedback",
       tone: "Professional",
       phrases: [
-        "In this morning's review, I noticed we moved past the risk question before Alex had finished. The impact was that we lost the thread and had to reopen it later. Next time, can we let the owner finish before moving on?",
-        "In today's planning meeting, the task owner changed before the risk was discussed. The impact was that two people left with different assumptions. Next time, can we confirm the risk before assigning the owner?",
-        "In the planning chat, I noticed my estimate was changed before I'd explained the constraint. The impact was that the plan looked cleaner than it was. Next time, can we check the constraint before changing the number?",
-        "In the last client update, the risk caveat was missing. The impact was that support had to answer the same question repeatedly. Next time, please include the caveat before the update goes out.",
-        "In the planning thread, the owner changed before the dependency was confirmed. The impact was rework. Next time, can we confirm dependencies before assigning the owner?",
-        "In the retro, we skipped the action review. The impact was that the same issue came back this sprint. Next time, can we hold five minutes for actions?",
+        "In this morning's catch-up, we moved past the budget question before Alex finished. That meant we lost the thread and had to reopen it later. Next time, can we let each person finish before moving on?",
+        "In today's planning chat, the deadline shifted before we checked who was free. Two people left with different plans. Next time, can we check who's covering what before locking the date?",
+        "In yesterday's chat, my estimate changed before I'd explained the catch, so the timeline looked tighter than it is. Next time, can we check the catch before changing the number?",
+        "In Friday's client update, the delivery note was missing, so reception got the same question three times. Next time, could we add that note before sending it out?",
+        "In the catch-up, we skipped checking who was doing what, so the same snag popped up this week. Next time, can we save five minutes at the end for next steps?",
         "Can I give one specific note from today's meeting?",
-        "In the review, the numbers changed after sign-off. The impact was that I briefed the wrong figure. Next time, can we lock the version before it goes out?",
+        "In the review, the numbers changed after we signed off, so I shared the old figure. Next time, can we freeze the file before anyone sends it?",
       ],
     },
     {
@@ -150,11 +165,11 @@ export const TC081: CardData = {
       tag: "Feedback under stakes",
       tone: "High-stakes",
       phrases: [
-        "In yesterday's stand-up, the deadline changed while the blockers were still open. The impact is that I'm not sure which priority to protect. Could we confirm the priority before I re-plan?",
-        "In yesterday's prioritisation meeting, the deadline changed before blockers were reviewed. The impact is that I'm not sure what to drop. Could we confirm the trade-off before I re-plan?",
-        "One COIN note: in the handoff the blocker was absent. It delayed triage. Next time, flag blockers in the first line.",
-        "This one isn't optional: the caveat needs to be in before the release goes live.",
-        "In the last two handoffs, the status field was blank. That meant the next person had to chase context. From tomorrow, please fill the status line before you close the task.",
+        "Yesterday, the deadline moved while three jobs were still stuck, so I wasn't sure what to put first. Could we agree what drops before I re-plan?",
+        "On Monday's call, the finish time changed without checking what was already booked. That left me double-booked on Thursday. Can we check clashes before locking times?",
+        "On the last two quotes, the call-out fee was left off the summary, so the customer queried the bill. Please include it on line one before sending.",
+        "This one isn't optional: the safety check has to happen before we open the doors.",
+        "In the last two shift swaps, the board wasn't updated, so two of us turned up for the same morning. From tomorrow, please write your name on the board as soon as you swap.",
         "I need to be straight about the effect here, then I'd like to hear your side.",
       ],
     },
@@ -164,7 +179,7 @@ export const TC081: CardData = {
       tag: "Calm, personal delivery",
       tone: "Warm",
       phrases: [
-        "I value how we work together, so I want to flag one small thing.",
+        "I value how we get along, so I want to flag one small thing.",
         "This is a small thing, and I'm only raising it because it's easy to fix.",
         "When we talked last night, I interrupted twice while you were explaining. The impact was that you had to restart your point. Next time, I'll pause and ask before responding.",
         "I might be missing context here, so tell me if I've read it wrong.",
@@ -178,12 +193,12 @@ export const TC081: CardData = {
       tag: "Text and message-length",
       tone: "Quick",
       phrases: [
-        "Context: the last release note. Observation: the migration caveat was missing. Impact: support fielded the same question repeatedly. Next step: add caveats before release notes go live.",
-        "Quick note on the handoff: status field was blank, so the next person had to chase context. Could we fill it before closing next time?",
-        "One thing from the doc: the owner wasn't set, so two of us started the same task. Can we assign it before sharing?",
-        "Small flag: the deadline moved but the blockers didn't get updated. Can we sync those so the plan matches?",
-        "Noticed the caveat dropped off this version, support got the same question three times. Add it back before the next send?",
-        "Behaviour: numbers changed after sign-off. Impact: the wrong figure went out. Next step: lock the version first?",
+        "Quick note from yesterday: the spare keys didn't go back on the hook, so I nearly missed the early train. Could we drop them on the hook straight after use?",
+        "Quick flag on the club roster: the Saturday slot was still blank, so nobody brought the kit bag. Can we fill in names by Thursday night next week?",
+        "One thing from the doc: nobody's name was next to the intro, so two of us wrote one. Can we put names beside each part before we start?",
+        "Small flag: the dinner time moved to seven, though the calendar invite still says six. Mind updating the invite so nobody waits an hour?",
+        "Noticed the parking note dropped off the party invite, so three people got stuck at the gate. Can we pop it back in before Friday's reminder?",
+        "Quick check on the spreadsheet: the figures changed after we checked them, so the wrong total went out. Can we lock the tab once it's ready?",
       ],
     },
     {
@@ -238,40 +253,46 @@ export const TC081: CardData = {
     {
       weak: '"You\'re unreliable and your updates are always messy." Labels character, exaggerates and offers no repair path.',
       better:
-        '"The last update was missing the status and owner, so I had to ask three follow-up questions." Observable and impact-based, but still needs a next step.',
-      best: '"In yesterday\'s handoff, the status and owner fields were blank. The impact was that triage took an extra ten minutes and the next owner was unclear. Next time, can you fill both fields before closing the handoff?"',
+        '"The last shift swap wasn\'t on the board, so two of us turned up this morning." Observable and impact-based, but still needs a next step.',
+      best: '"On yesterday\'s shift swap, the board stayed blank, so two of us came in at seven. Next time, could you write your name on the board as soon as you swap?"',
     },
     {
       weak: '"You were dismissive in there." An interpretation dressed as a fact. Easy to deny.',
       better:
-        '"You spoke over the last two sentences before I finished the risk point." A clean observation, but no consequence or ask.',
-      best: '"In the risk discussion, I got spoken over before I finished, so the risk didn\'t get logged. Next time, can we let each point land before responding?"',
+        '"You spoke over the last two sentences before I finished explaining the budget." A clean observation, but no consequence or ask.',
+      best: '"In the budget chat, I got spoken over before I finished, so the extra cost didn\'t get noted. Next time, can we let each point land before responding?"',
     },
     {
       weak: '"You made everyone miserable on Friday." Turns impact into guilt and mind-reads the room.',
       better:
-        '"The decision had to be reopened after the meeting." States a real effect, but leaves it hanging.',
-      best: "\"In Friday's call, the decision was reopened after we'd closed it. The impact was an extra hour for six people. Next time, can we confirm everyone's a yes before we move on?\"",
+        '"The plan had to be reopened after we\'d already locked it in." States a real effect, but leaves it hanging.',
+      best: "\"In Friday's call, the plan was reopened after we'd locked it in. The impact was an extra hour for six people. Next time, can we confirm everyone's a yes before we move on?\"",
     },
   ],
   scenarios: [
     {
-      situation: "Manager feedback on a specific incident",
-      move: "Anchor to one recent example and end with a concrete operational next step.",
+      situation: "Sharehouse or partner chore slip",
+      move: "Anchor to one specific morning and keep the fix simple.",
       phrase:
-        "In the last client update, the risk caveat was missing. The impact was that support answered the same question repeatedly. Next time, please include the caveat before it goes out.",
+        "In the kitchen this morning, the wet towels stayed on the couch, so the cushions got damp. Next time, could you hang them on the rail before heading out?",
     },
     {
-      situation: "Peer collaboration without authority",
+      situation: "Late pickup or changed plan",
+      move: "Name the practical cost without accusing them of not caring.",
+      phrase:
+        "At pickup yesterday, there was no text until twenty past three, so I waited outside guessing. Next time, could you flick me a quick text before three?",
+    },
+    {
+      situation: "Peer collaboration at work",
       move: "Keep it a joint request, not an order. You're asking, not instructing.",
       phrase:
-        "In the planning thread, the owner changed before the dependency was confirmed. The impact was rework. Next time, can we confirm dependencies before assigning the owner?",
+        "In the planning chat, the finish date changed before we checked who was free. Two of us left with different plans. Next time, can we check clashes before locking the date?",
     },
     {
-      situation: "Upward feedback to someone senior",
-      move: "Focus on the practical cost to the work, not the person's judgement.",
+      situation: "Sports club or committee note",
+      move: "Name the missed step and suggest an easy cutoff time.",
       phrase:
-        "In yesterday's meeting, the deadline changed before blockers were reviewed. The impact is that I'm not sure what to drop. Could we confirm the trade-off before I re-plan?",
+        "On Saturday's club roster, the kit-bag slot was still blank, so nobody brought the bibs. Can we lock in names by Thursday night next week?",
     },
     {
       situation: "Relationship repair",
@@ -280,16 +301,10 @@ export const TC081: CardData = {
         "When we talked last night, I interrupted twice while you were explaining. The impact was that you had to restart. Next time, I'll pause and ask before responding.",
     },
     {
-      situation: "Digital or written feedback",
-      move: "Use short labelled lines only when clarity matters more than warmth.",
+      situation: "Short text message",
+      move: "Keep it warm, specific, and one quick line.",
       phrase:
-        "Context: last release note. Observation: caveat missing. Impact: repeated support questions. Next step: add caveats before release.",
-    },
-    {
-      situation: "Group retrospective",
-      move: "Run COIN on the process, not a person, unless a direct person-to-person channel is appropriate.",
-      phrase:
-        "In the retro, we skipped the action review, and the same issue returned. Next time, can we hold five minutes for actions?",
+        "Quick note from yesterday: the spare keys didn't go back on the hook, so I nearly missed the early train. Could we drop them on the hook straight after use?",
     },
   ],
   calibration: {
@@ -396,7 +411,7 @@ export const TC081: CardData = {
     headline: "Name the moment, not the person.",
     body: 'COIN works when the listener can think, "I can change that behaviour," not, "I have to defend who I am." If you can\'t make the observation clean enough for a fair stranger to recognise, you\'re not ready to give feedback yet. Ask a question first.',
     dont: '"You\'re dismissive and unreliable."',
-    do: '"In the risk discussion, I got spoken over before I finished. Next time, can we let each point land?"',
+    do: '"In the budget chat, I got spoken over before I finished. Next time, can we let each point land?"',
   },
   method: [
     {
@@ -405,7 +420,7 @@ export const TC081: CardData = {
       body: "Choose a single, recent behaviour that had a real effect, and name where and when it happened. One moment keeps the feedback anchored instead of becoming a pile of grievances.",
       examples: [
         { label: "Vague", text: '"Lately you\'ve been all over the place."' },
-        { label: "Context", text: '"In yesterday\'s client handoff..."' },
+        { label: "Context", text: '"At school pickup yesterday..."' },
       ],
     },
     {
@@ -413,10 +428,10 @@ export const TC081: CardData = {
       title: "State what you saw (Observation)",
       body: "Describe only what a camera would have caught. No mind-reading, exaggeration or character labels. If you can't, you're interpreting, not observing, and it's time to ask a question instead.",
       examples: [
-        { label: "Interpretation", text: '"You were dismissive."' },
+        { label: "Interpretation", text: '"You were inconsiderate."' },
         {
           label: "Observation",
-          text: '"...the risk note was missing from the summary..."',
+          text: '"...there was no text until twenty past three..."',
         },
       ],
     },
@@ -428,7 +443,7 @@ export const TC081: CardData = {
         { label: "Guilt", text: '"You made everyone miserable."' },
         {
           label: "Impact",
-          text: '"...so the next person had to reconstruct the issue under time pressure..."',
+          text: '"...so I waited outside wondering if the bus was late..."',
         },
       ],
     },
@@ -437,10 +452,10 @@ export const TC081: CardData = {
       title: "Agree what changes (Next step)",
       body: "Turn it into a workable action or request. Keep it specific and, where you can, open to a better alternative rather than a flat instruction.",
       examples: [
-        { label: "Vague", text: '"Just be more careful."' },
+        { label: "Vague", text: '"Just be more organised."' },
         {
           label: "Next step",
-          text: '"Next time, please add the risk note before sending the handoff."',
+          text: '"Next time, could you flick me a quick text before three?"',
         },
       ],
     },
@@ -471,30 +486,34 @@ export const TC081: CardData = {
   depthDial: [
     {
       depth: "Invitation",
-      useWhen: "Peer, low stakes, and you might be missing context",
-      phrase: '"Next time, could we...? Or is there a better way?"',
+      useWhen: "Peer, housemate, or friend, and you might be missing context",
+      phrase:
+        "Next time, could we drop the spare keys straight back on the hook? Or is there an easier spot?",
     },
     {
       depth: "Request",
       useWhen: "Clear cost, collaborative relationship",
-      phrase: '"Next time, can we...?"',
+      phrase:
+        "Next time, can we check clashes before locking the Thursday time?",
     },
     {
       depth: "Instruction",
       useWhen: "Repeated issue and the call is yours to make",
-      phrase: '"From now on, please..."',
+      phrase:
+        "From tomorrow, please write your name on the roster board as soon as you swap.",
     },
     {
       depth: "Boundary",
       useWhen: "Non-negotiable: a safety, quality or standard line",
-      phrase: '"This one isn\'t optional: it needs to be..."',
+      phrase:
+        "This one isn't optional: the safety check has to happen before we open the doors.",
     },
   ],
   commonMistakes: [
     {
       mistake: "Stacking grievances into one note",
       soundsLike: '"Last week, yesterday and the month before..."',
-      better: 'Pick the single cleanest example: "In yesterday\'s handoff..."',
+      better: 'Pick the single cleanest example: "At pickup yesterday..."',
     },
     {
       mistake: "Dressing interpretation up as observation",
@@ -504,13 +523,13 @@ export const TC081: CardData = {
     {
       mistake: "Making impact sound like guilt",
       soundsLike: '"You made everyone miserable."',
-      better: '"The decision had to be reopened after the meeting."',
+      better: '"The plan had to be reopened after we locked it in."',
     },
     {
       mistake: "Skipping the next step",
       soundsLike: '"...and that really wasn\'t good enough."',
       better:
-        '"Next time, can we confirm the risk before assigning the owner?"',
+        '"Next time, can we check clashes before locking the Thursday time?"',
     },
     {
       mistake: "Ambushing after privately building a case",
@@ -522,7 +541,7 @@ export const TC081: CardData = {
       mistake: "Over-polishing the acronym",
       soundsLike: '"Per the framework, the observation phase indicates..."',
       better:
-        'Plain speech: "In the review, the caveat was missing, so support kept getting the same question."',
+        'Plain speech: "On the quote, the call-out fee was left off, so the customer queried the bill."',
     },
     {
       mistake: "Using COIN when care should come first",
@@ -549,7 +568,7 @@ export const TC081: CardData = {
       sequence: "Warm opening, then COIN",
       example: [
         '"Good to catch you. I know this week\'s been full-on."',
-        '"In this morning\'s review, we moved past the risk before Alex finished. The impact was that we had to reopen it. Next time, can we let the owner finish?"',
+        '"In this morning\'s catch-up, we moved past the budget before Alex finished. The impact was that we had to reopen it. Next time, can we let each person finish?"',
       ],
     },
     {
@@ -557,7 +576,7 @@ export const TC081: CardData = {
       sequence: "Validate the concern, then COIN",
       example: [
         "\"You're right that the timeline was brutal. That part wasn't on you.\"",
-        '"Still, in the handoff the status field was blank, so triage stalled. Next time, can we fill it before closing?"',
+        '"Still, on the shift swap the board stayed blank, so two of us came in early. Next time, can you pop your name up straight away?"',
       ],
     },
     {
@@ -565,16 +584,16 @@ export const TC081: CardData = {
       sequence: "Permission-based advice, then COIN",
       example: [
         '"Can I share one specific note from the meeting?"',
-        '"In the planning chat, my estimate changed before I\'d explained the constraint. The impact was a plan that looked cleaner than it was. Next time, can we check the constraint first?"',
+        '"In the planning chat, my estimate changed before I\'d explained the catch. The impact was a timeline that looked tighter than it is. Next time, can we check the catch first?"',
       ],
     },
     {
       label: "COIN, summary check, then autonomy release",
       sequence: "COIN, summary check, then autonomy release",
       example: [
-        '"...so next time, can we confirm dependencies before assigning the owner?"',
-        '"Just to check we\'re aligned: we lock dependencies first, then assign?"',
-        "\"But if there's a better way to handle it your end, I'm open to that.\"",
+        '"Next time, can we check clashes before locking the Thursday time?"',
+        '"Just to check we\'re on the same page: we check clashes first, then lock the date?"',
+        "\"If there's a better way to handle it your end, I'm open to that.\"",
       ],
     },
   ],

@@ -55,6 +55,17 @@ export const TC019: CardData = {
     },
   ],
   id: "TC019",
+  sources: [
+    {
+      label: "Flynn & Lake (2008), If you need help, just ask (JPSP)",
+      url: "https://doi.org/10.1037/0022-3514.95.1.128",
+    },
+    {
+      label:
+        "Brown & Levinson (1987), Politeness: Some Universals in Language Usage (Cambridge UP)",
+      url: "https://doi.org/10.1017/CBO9780511813085",
+    },
+  ],
   whyItWorks:
     "Small ask is one deliberate move: reduce a request to a small, concrete next action that is easy to understand and reasonable to answer. Instead of handing someone a whole problem, you name the single smallest useful step and make the boundary of the ask honest. It works because a small, clear, bounded action is a cheap yes: the other person does not have to guess what you want, weigh a large commitment, or negotiate scope before anything can happen. A clean small yes also builds the trust that makes the next ask easier.",
   whatItIsNot: [
@@ -73,7 +84,7 @@ export const TC019: CardData = {
       'Example: "Could you look at just the first paragraph and tell me if the tone lands? No need to edit the rest."',
     ],
     minimumViableMove:
-      'Name one small, concrete part of what you need and ask for only that: "Could you do just X?"',
+      "Shrink a big favour down to one small, concrete step they can easily say yes to.",
     impact: "Medium",
     difficulty: "Easy-Medium",
     misuse:
@@ -192,8 +203,8 @@ export const TC019: CardData = {
         "To make sure I answer the right thing: is it the date you need?",
         "Quick one. Could you confirm just the date?",
         "One small ask: can you send the file, not the summary?",
-        "Short version: yes or no on the first option?",
-        "Just checking the one point before I reply properly: is X right?",
+        "Yes or no on the first option?",
+        "Just checking the one point before I reply properly: is Thursday still the cut-off?",
       ],
     },
   ],
@@ -307,7 +318,7 @@ export const TC019: CardData = {
     {
       day: "Day 2",
       title: "Say the minimum move aloud",
-      task: 'Take one real request and shrink it to a single line: "Could you do just X?" Say it aloud three times until it stops sounding scripted.',
+      task: 'Take one real request and shrink it to a single line: "Could you look at just the first page?" Say it aloud three times until it stops sounding scripted.',
     },
     {
       day: "Day 3",
@@ -443,7 +454,7 @@ export const TC019: CardData = {
   liveThreadClues: [
     '"I don\'t even know where to start."',
     '"That\'s a lot to take on right now."',
-    '"Can you just... help?" (a vague, oversized ask)',
+    '"Can you help with the whole thing?" (a vague, oversized ask)',
     '"I\'m swamped this week."',
     '"We keep meaning to get to this."',
     '"Send me everything you\'ve got."',
@@ -495,7 +506,7 @@ export const TC019: CardData = {
     },
     {
       mistake: "Repeating it mechanically",
-      soundsLike: '"Could you do just X?" for the fifth time in one chat',
+      soundsLike: 'Repeating "Just one quick thing" five times in one chat',
       better: "Vary it, or switch to an ordinary sentence.",
     },
     {

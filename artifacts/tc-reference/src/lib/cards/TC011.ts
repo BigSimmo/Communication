@@ -55,8 +55,19 @@ export const TC011: CardData = {
     },
   ],
   id: "TC011",
+  sources: [
+    {
+      label: "Clark & Brennan (1991), Grounding in communication (APA)",
+      url: "https://doi.org/10.1037/10096-006",
+    },
+    {
+      label:
+        "Weger et al. (2014), Relative effectiveness of active listening in initial interactions (Int J Listening)",
+      url: "https://doi.org/10.1080/10904018.2013.813234",
+    },
+  ],
   whyItWorks:
-    "Summary check is the deliberate move of briefly saying back what you heard and checking whether you have got it right. It works because people become more receptive once they feel understood: a short, accurate recap proves you were actually listening, surfaces misunderstandings before they poison the next step, and hands the other person the pen to correct you. That willingness to be corrected builds trust and lets any advice, request or disagreement land on what they genuinely care about rather than on what you assumed.",
+    "Summary check is the deliberate move of briefly saying back what you heard and checking whether you have got it right. It works because people become more receptive once they feel understood: a short, accurate recap proves you were actually listening, surfaces misunderstandings before they poison the next step, and hands the other person the pen to correct you. Unlike multi-turn conflict looping (TC109), a summary check is a single clean recap before a decision, advice, or next step.",
   whatItIsNot: [
     "It is not a courtroom recap, a lecture, or a way to prove you were right all along.",
     'It is not "So basically..." followed by your own agenda.',
@@ -65,15 +76,15 @@ export const TC011: CardData = {
   ],
   overview: {
     coreFormula: [
-      "Content: So the practical issue is that X happened, then Y changed, and now Z is uncertain.",
-      "Emotion: So it wasn't just inconvenient. It felt genuinely frustrating and unfair.",
-      "Meaning: The part that seems to matter most is that it made you feel you weren't being taken seriously.",
-      "Values: What I'm hearing is that control and fairness matter more here than speed.",
-      "Decision: So the choice is between a faster option with more uncertainty and a slower one with more confidence.",
-      "Loop-breaking: I think we're circling two things: the decision itself, and how it was communicated.",
+      'Catch the practical issue plainly: "So the delivery slipped to Thursday, which leaves us short for Friday."',
+      'Name the feeling underneath: "So it wasn\'t just inconvenient. It felt genuinely frustrating and unfair."',
+      'Reflect the personal meaning: "The part that seems to matter most is feeling like your input wasn\'t taken seriously."',
+      'Spot the priority: "Sounds like control and fairness matter more here than speed."',
+      'Frame a decision cleanly: "So the choice is between a faster option with more uncertainty and a slower one with more confidence."',
+      'Untangle a loop: "I think we\'re circling two things: the roster change itself, and how it was announced."',
     ],
     minimumViableMove:
-      'Reflect back the one thing that matters most, then check it: "So the main thing is X, not just Y. Have I got that right?"',
+      'Reflect back the one thing that matters most, then check: "Have I got that right?"',
     impact: "High",
     difficulty: "Easy-Medium",
     misuse:
@@ -105,8 +116,8 @@ export const TC011: CardData = {
       tone: "Quick",
       phrases: [
         "Let me check I have this right.",
-        "So the main thing is...",
-        "The key issue sounds like...",
+        "So the main thing is Tuesday at ten, got that right?",
+        "The key issue sounds like the timing rather than the cost.",
         "Have I got that right?",
         "What have I missed?",
         "Let me say it back to make sure.",
@@ -120,10 +131,10 @@ export const TC011: CardData = {
       tone: "Warm",
       phrases: [
         "I want to make sure I'm not missing the part that matters.",
-        "Let me see if I'm hearing the real issue.",
-        "So it's not just X. It's also Y.",
+        "Let me see if I've caught the real issue.",
+        "So it's not just the extra work. It's that nobody asked first.",
         "That sounds like the part that has stayed with you.",
-        "The thing underneath this seems to be...",
+        "The thing underneath this seems to be feeling left out of the call.",
         "Before I respond, I want to be sure I have understood.",
         "I want to get this right before I say anything else.",
       ],
@@ -135,10 +146,10 @@ export const TC011: CardData = {
       tone: "High-stakes",
       phrases: [
         "Let me summarise your side before I give mine.",
-        "The part I'm hearing is...",
-        "You're not just objecting to X. You're worried about Y.",
-        "I think you're trying to protect...",
-        "What I don't want to miss is...",
+        "From what you said, the notice came too late.",
+        "You're not just objecting to the cost. You're worried about whether it'll actually get used.",
+        "I think you're trying to protect your weekend time.",
+        "What I don't want to miss is how much effort you've already put in.",
         "Tell me where I'm off.",
       ],
     },
@@ -149,12 +160,12 @@ export const TC011: CardData = {
       tone: "Professional",
       phrases: [
         "Let me summarise the decision point.",
-        "There seem to be three issues here: X, Y and Z.",
-        "The trade-off appears to be...",
-        "The risk you're flagging is...",
-        "So the next step is...",
+        "There seem to be three issues here: the date, the budget, and who's hosting.",
+        "The trade-off appears to be speed versus getting it right first time.",
+        "The risk you're flagging is that nobody owns the follow-up.",
+        "So the next step is sorting the guest list before Friday.",
         "So the decision is between the faster, riskier option and the slower, safer one.",
-        "Can we check we're aligned before moving on?",
+        "Can we check we're on the same page before moving on?",
       ],
     },
     {
@@ -163,11 +174,11 @@ export const TC011: CardData = {
       tag: "Before you recommend",
       tone: "Direct",
       phrases: [
-        "If I have understood your priority, it is...",
-        "Given that the main concern is X, my suggestion would be...",
-        "Before I offer a view, the goal seems to be...",
-        "So any option needs to protect...",
-        "If that's right, the simplest next step may be...",
+        "If I've understood your priority, it's keeping Friday free.",
+        "Given the main concern is cost, my suggestion would be starting smaller.",
+        "Before I offer a view, the goal seems to be getting home on time.",
+        "So any option needs to protect your Saturday morning.",
+        "If that's right, the simplest next step may be holding off a week.",
         "Does that match what you care about most?",
       ],
     },
@@ -177,12 +188,12 @@ export const TC011: CardData = {
       tag: "One clean message",
       tone: "Quick",
       phrases: [
-        "Quick recap so I know I have understood:",
-        "My read: X is the issue, Y is the concern, Z is the next step. Correct me if I missed anything.",
-        "I think the main point is...",
-        "Before I reply properly, am I right that the core issue is...?",
+        "Quick recap so I know I've got it right: Tuesday at ten at the cafe, sorted?",
+        "My read: the date is the snag, timing is the worry, and a quick call is the next step. Correct me if I missed anything.",
+        "I think the main point is we need a firm date by Thursday.",
+        "Before I reply properly, am I right that the main issue is the pickup time?",
         "Tell me if I'm oversimplifying.",
-        "My short version of what you said is...",
+        "My short version of what you said is that the trip feels too rushed.",
       ],
     },
     {
@@ -194,7 +205,7 @@ export const TC011: CardData = {
         "I think I summarised that too quickly. Let me try again.",
         "I missed the emotional part there.",
         "That summary was more my agenda than yours. Sorry.",
-        "Let me back up. What I should have checked is...",
+        "Let me back up. What I should have checked is what bothered you most.",
         "I'm not trying to close this down. I just want to get it right.",
         "Can you correct my version?",
       ],
@@ -205,7 +216,8 @@ export const TC011: CardData = {
       condition:
         "They have told a long or tangled story, or emotion is in the room.",
       action: "Use the minimum viable move: reflect the core, then check it.",
-      phrase: "So the main thing is X, not just Y. Have I got that right?",
+      phrase:
+        "So the main thing is feeling sidelined, not just the roster change. Have I got that right?",
     },
     {
       condition: "Distress is present, not just information.",
@@ -229,7 +241,7 @@ export const TC011: CardData = {
     {
       condition: "A simple, urgent answer is what they actually need.",
       action: "Skip the recap and give the direct answer or practical help.",
-      phrase: "Short version: yes, let's do it. I'll sort the details.",
+      phrase: "Yes, let's do it. I'll sort the details today.",
     },
     {
       condition: "You have already summarised once.",
@@ -252,7 +264,7 @@ export const TC011: CardData = {
     {
       weak: "Summarises the facts and stops there.",
       better: "Adds the feeling or meaning underneath the facts.",
-      best: "Names what it represented to them, in their own words, and invites correction.",
+      best: '"It sounds like being left out of the call mattered more than the roster swap itself. Have I got that right?"',
     },
   ],
   scenarios: [
@@ -277,18 +289,19 @@ export const TC011: CardData = {
       situation: "Digital message",
       move: "Write one clean sentence. Avoid long explanations or stacked questions.",
       phrase:
-        "Quick recap so I'm sure I read this right: X is the issue, Y is the ask. Correct me if not.",
+        "Quick recap so I'm sure I read this right: the date is the snag, and a quick call is the ask. Correct me if not.",
     },
     {
       situation: "Shy or guarded person",
       move: "Make it lighter, more tentative and lower pressure.",
-      phrase: "I might be off, but it sounds like the main thing is X?",
+      phrase:
+        "I might be off, but it sounds like the main thing is the timing?",
     },
     {
       situation: "High-status or busy person",
       move: "Keep the wording brief, grounded and useful.",
       phrase:
-        "So the decision is X versus Y. Which do you want me to run with?",
+        "So the choice is Tuesday's quote or Thursday's. Which do you want me to run with?",
     },
   ],
   calibration: {
@@ -299,7 +312,7 @@ export const TC011: CardData = {
       "The conversation becomes more focused.",
       "They stop repeating the same point.",
       "They become more willing to hear your view or move to next steps.",
-      'They add nuance: "It\'s more X than Y."',
+      'They add nuance: "It\'s more the timing than the cost."',
     ],
     adjust: [
       'They say "not really" or repeat the same concern. You have missed the real one.',
@@ -371,7 +384,7 @@ export const TC011: CardData = {
       'Person: "I keep raising this and nobody actually changes anything."',
       "You: \"Let me check I have the important part: it's not just that the process is slow. You've raised it several times and it feels like nothing you say changes the outcome. Is that right?\"",
       'Person: "Exactly."',
-      "You: \"I'm hearing three layers: the practical issue hasn't moved, the repeated effort has been draining, and the real worry is whether your input is taken seriously. Which is the main one?\"",
+      'You: "Sounds like there are three layers: the practical issue hasn\'t moved, the repeated effort has been draining, and the real worry is whether your input is taken seriously. Which is the main one?"',
       'Person: "The last one. I don\'t feel taken seriously."',
       "You: \"That's the part I didn't want to miss. So the problem isn't only the task. It's trust in whether the feedback loop is real.\"",
       "Why it works:",
@@ -406,7 +419,7 @@ export const TC011: CardData = {
       'A good summary check makes them think: "Yes. That\'s exactly what I was trying to say."',
     body: "Keep the recap shorter than their original point, aim it at the meaning rather than the facts, and hand them the pen to correct you. If they have to repeat themselves after your summary, it missed.",
     example:
-      '"Let me check I have the important part...", then stop and let them fix it.',
+      '"Let me check I have the important part: the timing felt rushed?", then stop and let them fix it.',
     do: 'Aim at the feeling or meaning underneath the facts, then check: "Have I got that right?"',
     dont: "Don't use the recap as a runway for your own agenda.",
   },
@@ -423,7 +436,7 @@ export const TC011: CardData = {
       examples: [
         {
           label: "Content",
-          text: "So the issue is that X happened, then Y changed, and now Z is uncertain.",
+          text: "So the issue is the delivery slipped, the venue changed, and now Friday's up in the air.",
         },
         {
           label: "Meaning",
@@ -457,12 +470,30 @@ export const TC011: CardData = {
     },
   ],
   liveThreadClues: [
-    '"I keep saying this and nothing changes..."',
-    '"It\'s complicated..."',
-    '"There\'s a lot going on..."',
-    "\"I don't know, it's just...\"",
+    '"I keep saying this and nothing changes."',
+    '"It\'s complicated."',
+    '"There\'s a lot going on."',
+    '"I don\'t know how to explain it."',
     '"Anyway, that\'s the situation."',
     '"We keep going round in circles."',
+  ],
+  depthDial: [
+    {
+      depth: "Light",
+      useWhen: "everyday check before replying or deciding",
+      phrase: "So the main thing is Tuesday at ten, got that right?",
+    },
+    {
+      depth: "Meaning check",
+      useWhen: "facts are clear, but the emotional point isn't",
+      phrase: "So it wasn't just inconvenient. It felt unfair.",
+    },
+    {
+      depth: "Deep",
+      useWhen: "several issues are tangled or trust is bruised",
+      phrase:
+        "Sounds like two things happened: the date moved late, and nobody checked with you first. What have I missed?",
+    },
   ],
   commonMistakes: [
     {
@@ -475,7 +506,7 @@ export const TC011: CardData = {
     {
       mistake: "Making it too long",
       soundsLike: "A paragraph-length replay of everything they just said.",
-      better: '"So the core of it is X. Have I got that right?"',
+      better: '"So the core of it is the deadline. Have I got that right?"',
     },
     {
       mistake: "Sounding clinical or superior",
@@ -484,7 +515,7 @@ export const TC011: CardData = {
     },
     {
       mistake: "Only catching the facts",
-      soundsLike: '"So X happened, then Y, then Z."',
+      soundsLike: '"So this happened, then that changed, then Friday moved."',
       better: '"So it wasn\'t just inconvenient. It felt unfair."',
     },
     {
@@ -496,7 +527,8 @@ export const TC011: CardData = {
       mistake: "Using it to steer to your agenda",
       soundsLike:
         '"So what you really want is exactly what I was about to suggest."',
-      better: "\"If I've got your priority right, it's X. Does that match?\"",
+      better:
+        "\"If I've got your priority right, it's keeping Friday free. Does that match?\"",
     },
   ],
   recoveryPhrases: [
@@ -519,7 +551,7 @@ export const TC011: CardData = {
       example: [
         '"What\'s been going on with it?"',
         '"That sounds exhausting."',
-        '"So the main thing is X, not just Y. Right?"',
+        '"So the main thing is feeling sidelined, not just the delay. Right?"',
         '"What would make it feel different?"',
       ],
     },
@@ -530,7 +562,7 @@ export const TC011: CardData = {
       example: [
         '"What matters most to you here?"',
         '"So control and fairness beat speed for you."',
-        '"Given that, the option that protects both is..."',
+        '"Given that, the option that protects both is keeping the roster flexible."',
         '"But it\'s your call."',
       ],
     },
@@ -552,36 +584,36 @@ export const TC011: CardData = {
       example: [
         '"I think I got ahead of you."',
         '"That was my agenda, not yours."',
-        '"Let me check the real issue is X."',
+        '"Let me check the real issue is feeling left out of the decision."',
         '"What did I miss?"',
       ],
     },
   ],
   relatedTechniques: [
     {
+      id: "TC109",
+      reason:
+        "Summary check is a single-pass recap before a call or decision; looping for understanding runs multi-turn repair during conflict until they confirm yes.",
+    },
+    {
+      id: "TC064",
+      reason:
+        "Check before interpreting tests your read of an unclear cue before reacting; Summary check pulls a whole tangled turn together.",
+    },
+    {
+      id: "TC151",
+      reason:
+        "Once your summary check confirms shared understanding, Landing the plane locks in the decision, who does what, and when you check back.",
+    },
+    {
       id: "TC004",
       reason:
         "Reflective listening mirrors the feeling in the moment. Summary check pulls the whole thing together and asks you to confirm it. Reach for TC004 for ongoing warmth, TC011 just before you respond, decide or advise.",
     },
     {
-      id: "TC003",
-      reason:
-        "Comment-before-question softens a single question with a brief comment. Summary check recaps the whole message and checks it. Use TC003 for one exchange, TC011 after a long or tangled share.",
-    },
-    {
       id: "TC038",
       reason:
         "Conversation threading tracks and returns to open threads across a chat. Summary check compresses what's been said into one checkable statement. Thread when there's more to explore, summarise when it's time to converge.",
-    },
-    {
-      id: "TC030",
-      reason:
-        "Echo plus question echoes a word or phrase then asks. Summary check restates the meaning of the whole and invites correction. Echo to keep them talking, summarise to make sure you've actually got it.",
-    },
-    {
-      id: "TC037",
-      reason:
-        "Double-sided reflection names both sides of a tension they're feeling. Summary check confirms your overall read is right. Use TC037 for ambivalence, TC011 to check before acting.",
     },
   ],
 };

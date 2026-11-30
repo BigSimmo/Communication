@@ -60,9 +60,14 @@ export const TC074: CardData = {
       label: "Yale: Using DESC (after Bower and Bower, Asserting Yourself)",
       url: "https://your.yale.edu/sites/default/files/2025-03/adviformanagers_usingdesctomakeyourdifficultconversations.pdf",
     },
+    {
+      label:
+        "Omura et al. (2017), Effectiveness of assertiveness communication training programs (Int J Nurs Stud)",
+      url: "https://doi.org/10.1016/j.ijnurstu.2017.09.001",
+    },
   ],
   whyItWorks:
-    "DESC is a four-step way to make an assertive request or set a boundary without it turning into blame, threat or a character judgement. You Describe the observable behaviour, Express its effect, Specify the concrete change you want, and name the Consequence: a clear next step or choice, not a punishment. It works because it separates observation from judgement, feeling from accusation, request from demand, and consequence from punishment, which lowers defensiveness and makes your concern easy to understand and easy to respond to.",
+    "DESC is a four-step way to make an assertive request or set a boundary without it turning into blame, threat or a character judgement. You Describe the observable behaviour, Express its effect, Specify the concrete change you want, and name the Consequence: a clear next step or choice, not a punishment. It works because it separates observation from judgement, feeling from accusation, request from demand, and consequence from punishment, which lowers defensiveness and makes your concern easy to understand and easy to respond to. Developed by Bower and Bower (1976), DESC is a structured practitioner script supported by broader assertiveness training research rather than standalone trials of the acronym itself.",
   whatItIsNot: [
     "It is not a script for cornering someone into agreement.",
     "It is not a way to dress up a threat, ultimatum, punishment, sales close, seduction move, or power play.",
@@ -72,13 +77,13 @@ export const TC074: CardData = {
   overview: {
     coreFormula: [
       'D, Describe: name the observable behaviour. "In the last two meetings, the decision changed after we\'d already agreed the scope."',
-      'E, Express: name the effect, not the motive. "That makes it hard to plan the work and keep the team aligned."',
+      'E, Express: name the effect, not the motive. "That makes it hard to plan the work and keep everyone on the same page."',
       'S, Specify: ask for the concrete change. "I need scope changes flagged before the meeting ends."',
       "C, Consequence: name your next step, not a punishment. \"If that isn't possible, I'll pause implementation until we have it in writing.\"",
-      "Skeleton: \"When [behaviour] happens, it affects [impact]. I need [specific change]. If that can't happen, I'll [my own next step].\"",
+      "Everyday example: \"When the bin stays overflowing all weekend, the kitchen smells by Monday. Could you take it out on Sunday nights? If it's still full Monday morning, I'll leave it by your door rather than doing it myself.\"",
     ],
     minimumViableMove:
-      "When [specific behaviour] happens, it affects [impact]. I need [specific change]. If that can't happen, I'll [clear next step].",
+      "Name the behaviour, its impact, the change you need, and what you'll do if not.",
     impact: "Medium",
     difficulty: "Hard",
     misuse:
@@ -115,7 +120,7 @@ export const TC074: CardData = {
         "One ask, send changes in writing, and I'll re-quote before I continue.",
         "I need it by Thursday. After that it moves to the next cycle.",
         "Small thing, but it keeps happening. Can we sort it?",
-        "Two-line version: this happens, I need that, or I'll do this.",
+        "In short, when the brief shifts mid-week, I need it in writing, or I'll pause the build.",
       ],
     },
     {
@@ -174,7 +179,7 @@ export const TC074: CardData = {
         "The part I need to be clear about is my next step, not controlling yours.",
         "Let me separate the facts from my reaction.",
         "I skipped listening. Before I restate the request, what am I missing?",
-        "That was too much at once. One-line version: when this happens, I need that, or I'll do this.",
+        "That was a mouthful. Plainly, when plans change last-minute, I need a quick text, or I'll make other plans.",
       ],
     },
     {
@@ -207,7 +212,7 @@ export const TC074: CardData = {
       condition: "It's observable and repeated",
       action: "Use DESC: describe, express, specify, then set the boundary.",
       phrase:
-        "When this keeps happening, it affects the work. I need one clear change. If not, I'll...",
+        "When the timing keeps shifting after we agree, I lose half a day. Please confirm changes by noon, or I'll hold the work until next week.",
     },
     {
       condition: "They're distressed or escalated",
@@ -233,12 +238,12 @@ export const TC074: CardData = {
       weak: '"You keep ignoring what I ask for, so don\'t be surprised if I stop helping." This attacks motive and turns the consequence into punishment.',
       better:
         "\"When the request changes after I've started, I lose time. I need the scope settled before I begin. If it changes, I'll need to re-estimate.\" Clearer and far less blaming.",
-      best: '"I want to keep helping, and I also need the scope stable. When it changes after I start, I lose time and quality drops. Please confirm the scope before I begin. If it changes, I\'ll pause and send a new estimate before continuing." Warmth, specificity, request and boundary held together.',
+      best: '"I want to keep helping, and I also need the scope stable. When it changes after I start, I lose time and quality drops. Please confirm the scope before I begin. If it changes, I\'ll pause and send a new estimate before continuing."',
     },
     {
       weak: "Overloading the other person with a long case file of everything they've ever done.",
       better: "Naming one concrete pattern.",
-      best: "Naming one pattern, one impact, one request and one respectful next step, then pausing for their response.",
+      best: '"Twice this week the brief shifted on Thursday afternoon, which left me working till ten. Please lock changes by Wednesday, or I\'ll move delivery to Tuesday."',
     },
   ],
   scenarios: [
@@ -270,7 +275,7 @@ export const TC074: CardData = {
       situation: "Digital overload",
       move: "Ask for the context you need and set a default if it's missing.",
       phrase:
-        "When I get multiple urgent messages without context, I can't triage. Please include the deadline and decision needed. If not, I'll respond in the normal queue.",
+        "When I get multiple urgent messages without context, I can't tell what's actually urgent. Please include the deadline and decision needed. If not, I'll respond in the normal queue.",
     },
     {
       situation: "Team disagreement",
@@ -390,7 +395,7 @@ export const TC074: CardData = {
     example:
       'Threat: "Do that again and you\'ll regret it." Boundary: "If it happens again, I\'ll pause the discussion and reschedule with an agenda."',
     do: "Keep the consequence about your own next action. What you will do.",
-    dont: "Don't make the consequence leverage over them. What they will suffer.",
+    dont: "Don't make the consequence pressure over them. What they will suffer.",
   },
   method: [
     {
@@ -414,7 +419,7 @@ export const TC074: CardData = {
         },
         {
           label: "Express",
-          text: '"That makes it hard to plan the work and keep the team aligned."',
+          text: '"That makes it hard to plan the work and keep everyone on track."',
         },
         {
           label: "Specify",
@@ -525,7 +530,7 @@ export const TC074: CardData = {
     "Let me separate the facts from my reaction.",
     "I can hear that the consequence landed heavily. The request is still important, and I want to make it fair.",
     "I skipped listening. Before I restate the request, what am I missing?",
-    "That was too much at once. One-sentence version: when this happens, I need that, or I'll do this.",
+    "That was a mouthful. Plainly, when plans change last-minute, I need a quick text, or I'll make other plans.",
   ],
   bestRecoveryLine:
     "I made that sound more like a threat than a boundary. Let me restate it.",
@@ -561,7 +566,7 @@ export const TC074: CardData = {
       label: "DESC, then summary check",
       sequence: "After the ask, confirm what they heard when accuracy matters.",
       example: [
-        '"...and if it changes, launch moves to the next cycle."',
+        '"If approval lands after Thursday, launch moves to the next cycle."',
         '"Can you tell me what you heard me asking for?"',
       ],
     },

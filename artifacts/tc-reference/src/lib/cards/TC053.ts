@@ -60,9 +60,14 @@ export const TC053: CardData = {
       label: "Center for Nonviolent Communication: NVC 101",
       url: "https://www.cnvc.org/learn/nvc-101",
     },
+    {
+      label:
+        "Shenk & Fruzzetti (2011), Validating and invalidating responses (J Soc Clin Psychol)",
+      url: "https://doi.org/10.1521/jscp.2011.30.2.163",
+    },
   ],
   whyItWorks:
-    "NVC / OFNR (Nonviolent Communication) is a four-part way of saying something hard: state a plain observation, name the feeling it stirred, connect that to the need underneath, then make one clear, doable request. Separating the fact from the feeling, the need and the ask keeps difficult expression from tipping into blame, so the other person can hear the point and act on it instead of defending themselves. NVC was developed by Marshall Rosenberg, founder of the Center for Nonviolent Communication.",
+    "NVC / OFNR (Nonviolent Communication) is Marshall Rosenberg's clinical and mediation framework: state a plain observation, name the feeling it stirred, connect that to the need underneath, then make one clear, doable request. Separating observation from evaluation and blame reduces emotional defensiveness so the other person can hear the ask cleanly. Keep the phrasing natural and conversational in everyday speech rather than reciting the steps like a script.",
   whatItIsNot: [
     'It is not a script to recite mechanically: naming the steps out loud ("my feeling is...") kills it.',
     "It is not a way to avoid listening, compress emotion into a template, or force the other person into your structure.",
@@ -72,13 +77,13 @@ export const TC053: CardData = {
   ],
   overview: {
     coreFormula: [
-      "Observation, feeling, need, then request",
-      "When X happened, I felt Y, because I need Z. Would you be willing to do A?",
+      "Observation, feeling, need, then request.",
+      '"When the roster changed without a text, I felt caught out, because I rely on knowing my week. Could you message me by five if it shifts?"',
       '"When the report went out without my name on it, I felt overlooked, because credit matters to me. Would you add it before the next send?"',
       "Use the structure to organise your thinking, then speak like a person.",
     ],
     minimumViableMove:
-      "Say one plain observation, one feeling, the need under it, and one doable request: four short sentences, no jargon, no naming the steps.",
+      "One observation, one feeling, the need under it, and one doable request.",
     impact: "High",
     difficulty: "Hard",
     misuse:
@@ -122,11 +127,11 @@ export const TC053: CardData = {
       tag: "Clean observations",
       tone: "Professional",
       phrases: [
-        "When the meeting ran twenty minutes over...",
-        "The last three replies came back after midnight...",
-        "I noticed the report went out without my name on it...",
-        "Twice this week the plan changed after we'd agreed it...",
-        "When you said \"we'll see\" and then it didn't happen...",
+        "When the meeting ran twenty minutes over, I couldn't get back for school pickup on time.",
+        "The last three replies came back after midnight, so I went into the morning guessing.",
+        "I noticed the report went out without my name on it.",
+        "Twice this week the plan changed after we'd agreed it.",
+        "When we left it at maybe and Tuesday passed, I wasn't sure where we stood.",
         'Not "you never listen": "the last two times I raised this, we moved on quickly."',
         "I'm working from what I saw, not what I assumed. Tell me if I've misread it.",
       ],
@@ -198,10 +203,10 @@ export const TC053: CardData = {
       tone: "Quick",
       phrases: [
         "Quick note: two things landed late this week and it threw my planning.",
-        "Not urgent, but I'd like ten minutes to talk through how the handover went.",
+        "Not urgent, but I'd like ten minutes to talk through how the shift change went.",
         "One ask: could we confirm the date by Friday?",
         "I'd rather say this in person than over text. Are you free later?",
-        "Short version: I felt out of the loop on the change. Can we reset how we flag these?",
+        "I felt out of the loop on the change. Can we reset how we flag these?",
         "No drama. I just want to name it and agree a fix.",
         "Sending this so it's not a surprise when we talk.",
       ],
@@ -212,7 +217,8 @@ export const TC053: CardData = {
       condition: "They need it fast",
       action:
         "Compress to the minimum move: one observation, one need, one request.",
-      phrase: "When X happened I felt Y. Would you be willing to do A?",
+      phrase:
+        "When the plan changed late, I got stressed. Could you text me by five next time?",
     },
     {
       condition: "They're upset first",
@@ -228,7 +234,8 @@ export const TC053: CardData = {
     {
       condition: "They need a decision or next step",
       action: "End on one clean, doable request.",
-      phrase: "So the one thing I'm asking is...",
+      phrase:
+        "So the one thing I'm asking is a quick text by six if plans shift.",
     },
     {
       condition: "They challenge the framing",
@@ -246,17 +253,17 @@ export const TC053: CardData = {
       weak: "Announces the framework and forces every sentence into Observation, Feeling, Need, Request.",
       better:
         "Uses the four steps silently to organise a shorter, clearer response.",
-      best: "Moves through the steps invisibly, then checks whether the other person feels clearer and more heard.",
+      best: '"Twice this week the roster changed after five, and I felt stretched trying to cover pickup. Could you let me know by three if it shifts?"',
     },
     {
       weak: 'Dresses a judgement up as an observation: "you always do this."',
       better: "States a plain fact you would both recognise.",
-      best: "Names the fact so cleanly the other person nods before you've even reached the feeling.",
+      best: "\"Monday's delivery arrived three hours after the window we agreed, and I'd like a quick text if traffic runs late.\"",
     },
     {
       weak: "Ends with a vague complaint or a flat demand.",
       better: "Ends with a specific, doable request.",
-      best: "Makes a request the other person can genuinely say no to, and means it.",
+      best: '"Could you look at the first page before four today, or let me know if your plate is full?"',
     },
   ],
   scenarios: [
@@ -269,7 +276,7 @@ export const TC053: CardData = {
       situation: "Email",
       move: "Break the four steps into short, scannable lines the reader can take in at a glance.",
       phrase:
-        "What happened / how it left me / what I need / the ask: one line each.",
+        "Monday's roster shifted late, which threw my planning. I need a day's notice. Could you text by five next time?",
     },
     {
       situation: "Giving feedback",
@@ -292,7 +299,7 @@ export const TC053: CardData = {
       situation: "Repairing after a row",
       move: "Validate the hurt first, then use the structure lightly.",
       phrase:
-        "That landed badly and I get why. Here's what I actually meant...",
+        "That landed badly and I get why. Here's what I actually meant: I wanted us both clear before Friday.",
     },
   ],
   calibration: {
@@ -477,28 +484,30 @@ export const TC053: CardData = {
   liveThreadClues: [
     '"always"',
     '"never"',
-    '"you made me..."',
+    '"you made me feel awful"',
     '"typical"',
     '"you never listen"',
     '"obviously"',
-    '"you\'re being..."',
+    '"you\'re being unfair"',
   ],
   depthDial: [
     {
       depth: "Minimal",
       useWhen: "Low stakes or short on time",
-      phrase: '"When X happened I needed Y. Could you do A?"',
+      phrase:
+        "When the delivery slipped, I needed a heads-up. Could you message me if it moves?",
     },
     {
       depth: "Standard",
       useWhen: "A real but manageable issue",
-      phrase: '"When X happened, I felt Y, because I need Z. Would you do A?"',
+      phrase:
+        "When plans changed late, I got stressed, because I rely on knowing my week. Could you text by five next time?",
     },
     {
       depth: "Full",
       useWhen: "Strong trust and a genuinely tender issue",
       phrase:
-        '"When X happened, I felt Y. Underneath that I think I need Z, and it matters to me. Would you be willing to A?"',
+        "When the report went out without my name, I felt sidelined. Being counted matters to me here, and I'd appreciate adding it before the next send if you're okay with that.",
     },
   ],
   commonMistakes: [
@@ -540,9 +549,9 @@ export const TC053: CardData = {
     },
   ],
   recoveryPhrases: [
-    "That sounded scripted. Plainly: I was upset, and I'd like X.",
+    "That sounded scripted. Plainly, I was upset, and I'd like a heads-up by five.",
     "That came out as blame, and I didn't mean it that way.",
-    "Let me back up. What actually happened was...",
+    "Let me back up. What actually happened was the roster moved after we agreed it.",
     "I don't want the framing to bulldoze your side of it.",
     "Have I misread this? Tell me where I'm wrong.",
     "Forget how I said it. Here's the one thing I'm asking.",
@@ -550,7 +559,7 @@ export const TC053: CardData = {
     "That sounded like a lecture. Let me try again.",
   ],
   bestRecoveryLine:
-    "That sounded scripted. Plainly: I was upset, and I'd like X.",
+    "That sounded scripted. Plainly, I was upset, and I'd like a heads-up by five.",
   chains: [
     {
       label: "Validate first, then structure",
@@ -564,7 +573,7 @@ export const TC053: CardData = {
       label: "Structure, then check",
       sequence: "NVC / OFNR, then summary check",
       example: [
-        '"When X happened I felt Y. I need Z. Would you do A?"',
+        '"When the plan shifted late, I got stressed. I need a bit of notice. Could you text by five?"',
         '"Have I got that right from your side?"',
       ],
     },
@@ -572,7 +581,7 @@ export const TC053: CardData = {
       label: "Structure, then release",
       sequence: "NVC / OFNR, then autonomy release",
       example: [
-        '"...would you be willing to do A?"',
+        '"Would you be willing to text me by six if it moves?"',
         '"It\'s genuinely your call. I just wanted to ask straight."',
       ],
     },
@@ -580,7 +589,7 @@ export const TC053: CardData = {
       label: "Structure, then a clean ask",
       sequence: "NVC / OFNR, then clean request",
       example: [
-        '"...because I need a bit more notice."',
+        '"I felt caught out, because I need a bit more notice."',
         '"So the ask is: a text by six if it shifts."',
       ],
     },
