@@ -133,6 +133,7 @@ async function run() {
   } catch (error) {
     throw new Error(
       `${error.message}\nServer log: ${stdoutPath}\nError log: ${stderrPath}`,
+      { cause: error },
     );
   }
 
@@ -372,7 +373,9 @@ async function readState() {
     return parseRecordedState(await readFile(statePath, "utf8"));
   } catch (error) {
     if (error.code === "ENOENT") return null;
-    throw new Error("Cannot read recorded local app state; state preserved");
+    throw new Error("Cannot read recorded local app state; state preserved", {
+      cause: error,
+    });
   }
 }
 

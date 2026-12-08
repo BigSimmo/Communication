@@ -35,7 +35,7 @@ export function SegmentedTabs<T extends string>({
 
   const onKeyDown = (e: KeyboardEvent<HTMLButtonElement>) => {
     const index = tabs.findIndex((t) => t.id === value);
-    let next = index;
+    let next: number;
     if (e.key === "ArrowRight") next = (index + 1) % tabs.length;
     else if (e.key === "ArrowLeft")
       next = (index - 1 + tabs.length) % tabs.length;

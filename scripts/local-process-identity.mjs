@@ -21,6 +21,7 @@ export async function withLocalAppStateLock(
     if (error.code === "EEXIST")
       throw new Error(
         "Local app state is locked by another operation or interrupted owner; state preserved. Inspect the owner before an explicitly approved lock recovery.",
+        { cause: error },
       );
     throw error;
   }
@@ -276,7 +277,9 @@ export async function waitForProcessExit(
         return true;
       } catch (error) {
         if (error.code === "ESRCH") return false;
-        throw new Error("Cannot confirm process exit; state preserved");
+        throw new Error("Cannot confirm process exit; state preserved", {
+          cause: error,
+        });
       }
     },
     delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
@@ -314,6 +317,7 @@ export function killProcessTree(
   } catch (error) {
     throw new Error(
       `OS stop failed (${error.code || "unknown"}); recorded state preserved`,
+      { cause: error },
     );
   }
 }
