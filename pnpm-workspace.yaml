@@ -37,7 +37,7 @@ packages:
 catalog:
   "@tailwindcss/vite": ^4.3.4
   # Match the Node 24 runtime used in CI and documented in README.md.
-  "@types/node": ~26.6.11
+  "@types/node": ~24.19.2
   "@types/react": ^19.3.3
   "@types/react-dom": ^19.3.0
   "@vitejs/plugin-react": ^6.3.1
