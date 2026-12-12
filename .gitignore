@@ -61,3 +61,8 @@ Thumbs.db
 # Playwright output
 test-results/
 playwright-report/
+
+# Local secrets: never commit real env files
+.env
+.env.*
+!.env.example
