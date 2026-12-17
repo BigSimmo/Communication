@@ -279,10 +279,12 @@ describe("core accessibility contracts", () => {
     expect(card.tagName).toBe("A");
     expect(card).toHaveAttribute("href", "/card/TC001");
     expect(within(card).queryByRole("button")).not.toBeInTheDocument();
-    // IDs are quiet metadata; amber is kept for actions and high impact
-    expect(within(card).getByText(/^TC001/)).toHaveStyle({
-      color: "var(--fg-55)",
-    });
+    // IDs are quiet metadata; amber is kept for actions and high impact.
+    // jsdom 31 treats an unresolved custom property as invalid when computing
+    // colour, so an anchor inherits its default blue. The author style is the contract.
+    const cardId = within(card).getByText(/^TC001/);
+    expect(cardId).toBeInstanceOf(HTMLElement);
+    expect((cardId as HTMLElement).style.color).toBe("var(--fg-55)");
   });
 
   it("associates playbook labels with their fields", () => {
