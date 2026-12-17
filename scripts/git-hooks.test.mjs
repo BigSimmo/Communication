@@ -94,11 +94,12 @@ test(
 
 test("the pre-push hook has no protected-branch override", posix, () => {
   const hook = new URL("../.githooks/pre-push", import.meta.url);
+  const zero = "0".repeat(40);
   for (const branch of ["main", "master", "feature/synthetic"]) {
     const ref = `refs/heads/${branch}`;
     const result = run("sh", [hook.pathname, "origin"], {
       env: { ...process.env, CONFIRM_PUSH_TO_MAIN: "I_CONFIRM_PUSH_TO_MAIN" },
-      input: `${ref} ${"a".repeat(40)} ${ref} ${"b".repeat(40)}\n`,
+      input: `${ref} ${"a".repeat(40)} ${ref} ${zero}\n`,
     });
     const isProtected = branch === "main" || branch === "master";
     assert.equal(
@@ -110,3 +111,81 @@ test("the pre-push hook has no protected-branch override", posix, () => {
       assert.match(result.stderr, /Refusing push to protected branch/);
   }
 });
+
+test(
+  "the pre-push hook unconditionally blocks non-fast-forward feature pushes",
+  posix,
+  (t) => {
+    const root = mkdtempSync(join(tmpdir(), "communication-prepush-test-"));
+    t.after(() =>
+      rmSync(root, {
+        recursive: true,
+        force: true,
+        maxRetries: 5,
+        retryDelay: 100,
+      }),
+    );
+    const git = (...args) => run("git", ["-C", root, ...args]);
+    assert.equal(git("init", "-q").status, 0);
+    const commit = (content, message) => {
+      writeFileSync(join(root, "file.txt"), content);
+      assert.equal(git("add", "file.txt").status, 0);
+      const res = git(
+        "-c",
+        "user.name=Hook Test",
+        "-c",
+        "user.email=test@example.invalid",
+        "-c",
+        "commit.gpgsign=false",
+        "commit",
+        "-qm",
+        message,
+      );
+      assert.equal(res.status, 0, res.stderr);
+      return git("rev-parse", "HEAD").stdout.trim();
+    };
+    const c1 = commit("one\n", "first");
+    const c2 = commit("two\n", "second");
+    const zero = "0".repeat(40);
+    const hook = new URL("../.githooks/pre-push", import.meta.url);
+    const ref = "refs/heads/feature/synthetic";
+    const env = {
+      ...process.env,
+      CONFIRM_PUSH_TO_MAIN: "I_CONFIRM_PUSH_TO_MAIN",
+    };
+
+    const ff = run("sh", [hook.pathname, "origin"], {
+      cwd: root,
+      env,
+      input: `${ref} ${c2} ${ref} ${c1}\n`,
+    });
+    assert.equal(ff.status, 0, ff.stderr);
+
+    const del = run("sh", [hook.pathname, "origin"], {
+      cwd: root,
+      env,
+      input: `(delete) ${zero} ${ref} ${c2}\n`,
+    });
+    assert.equal(del.status, 0, del.stderr);
+
+    const rewind = run("sh", [hook.pathname, "origin"], {
+      cwd: root,
+      env,
+      input: `${ref} ${c1} ${ref} ${c2}\n`,
+    });
+    assert.equal(rewind.status, 1, "expected rewind push to be blocked");
+    assert.match(rewind.stderr, /force-push/);
+
+    const unknownTip = run("sh", [hook.pathname, "origin"], {
+      cwd: root,
+      env,
+      input: `${ref} ${c2} ${ref} ${"b".repeat(40)}\n`,
+    });
+    assert.equal(
+      unknownTip.status,
+      1,
+      "expected unknown remote tip to be blocked",
+    );
+    assert.match(unknownTip.stderr, /remote tip is not in this checkout/);
+  },
+);
