@@ -38,15 +38,15 @@ catalog:
   "@tailwindcss/vite": ^4.3.4
   # Match the Node 24 runtime used in CI and documented in README.md.
   "@types/node": ~24.19.2
-  "@types/react": ^19.3.3
+  "@types/react": ^19.3.4
   "@types/react-dom": ^19.3.0
   "@vitejs/plugin-react": ^6.3.1
   lucide-react: ^1.89.0
   react: 19.3.1
   react-dom: 19.3.1
   tailwindcss: ^4.3.4
-  tsx: ^4.23.15
-  vite: 8.4.2
+  tsx: ^4.23.16
+  vite: 8.4.3
 
 autoInstallPeers: false
 
