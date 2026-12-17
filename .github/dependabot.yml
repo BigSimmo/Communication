@@ -14,8 +14,14 @@ updates:
           - "*"
     # typescript-eslint does not support TypeScript 7 yet (lint fails on 7.0).
     # Stay on 6.x. Minor and patch updates are still allowed.
+    # @types/node must match the Node 24 runtime (CI and engines). A major
+    # bump exposes newer Node APIs and fails the runtime contract. Stay on
+    # 24.x. Minor and patch updates are still allowed.
     ignore:
       - dependency-name: "typescript"
+        update-types:
+          - "version-update:semver-major"
+      - dependency-name: "@types/node"
         update-types:
           - "version-update:semver-major"
   - package-ecosystem: "github-actions"
