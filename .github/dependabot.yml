@@ -12,6 +12,12 @@ updates:
       pnpm-dependencies:
         patterns:
           - "*"
+    # typescript-eslint does not support TypeScript 7 yet (lint fails on 7.0).
+    # Stay on 6.x. Minor and patch updates are still allowed.
+    ignore:
+      - dependency-name: "typescript"
+        update-types:
+          - "version-update:semver-major"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
