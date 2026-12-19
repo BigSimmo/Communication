@@ -52,6 +52,7 @@ artifacts/
 │   ├── server.mjs           ← Production static server
 │   ├── vite.config.ts
 │   └── package.json
+native/                      ← iPhone app shell (Capacitor); see native/README.md
 scripts/
 └── local-app.mjs            ← Protected run/guard/stop flow for local app
 ```
