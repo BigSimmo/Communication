@@ -58,6 +58,7 @@ export const TC143: CardData = {
     "Not nodding endlessly for twenty minutes until you resent them.",
     "Not cutting off someone who is sharing something emotionally heavy.",
     "Not using fake praise before abruptly shutting them down.",
+    "Not finishing their sentences or taking over their story.",
   ],
   overview: {
     coreFormula: [
@@ -78,12 +79,16 @@ export const TC143: CardData = {
       "Video calls running close to a hard stop",
       "Relatives or neighbours who wander through five tangents before the news",
       "Keeping warmth high while steering a meeting back onto track",
+      "Moving a long group chat or call back to the agenda without sounding rude",
     ],
   },
   notFor: [
     "Distressed friends who genuinely need space to vent",
     "Early minutes of an open chat where the real issue hasn't surfaced yet",
     "Deliberate power plays where a firm turn hold (TC139) is needed",
+    "Someone telling you something hard, who needs your full attention.",
+    "A first conversation where you don't yet know whether the long story is the point.",
+    "A mate or relative who rarely talks and has finally opened up.",
   ],
   phraseBank: [
     {
@@ -98,6 +103,8 @@ export const TC143: CardData = {
         "Helpful background, thank you. What's the one call we need in the next five minutes?",
         "Got it, the supplier shift threw everything out. So what's our option for Monday?",
         "Let's park the extra background for later and just confirm next steps now.",
+        "Thanks for the full picture. What do you need from this group today?",
+        "I'll stop you there for a second, because the next bit matters most. What's the decision?",
       ],
     },
     {
@@ -111,6 +118,8 @@ export const TC143: CardData = {
         "Haha, love the detail. Did you end up taking the job?",
         "Hold on, so the main thing is you're moving next month?",
         "Sounds like a wild day. Did you end up sorting the car?",
+        "I love that you're telling me all this. Quick one before I forget, are you coming Saturday?",
+        "That sounds like a lot. How did it all turn out?",
       ],
     },
     {
@@ -124,6 +133,7 @@ export const TC143: CardData = {
         "Got the backstory. What happened in the end?",
         "Sounds huge. What's the verdict?",
         "Catching up fast here, what did you decide?",
+        "So where did it land?",
       ],
     },
     {
@@ -137,6 +147,7 @@ export const TC143: CardData = {
         "Pause you there just for time, what's the bit you most need from me?",
         "I've got three minutes before the call, give me the one decision we need.",
         "Two minutes left, what's the one thing you need?",
+        "I've got a meeting at two, so can I have the short version?",
       ],
     },
     {
@@ -149,6 +160,7 @@ export const TC143: CardData = {
         "Finish that last bit, then let's look at the plan.",
         "Sorry to cut across you there, I just want to make sure we sort the plan before we run out of time.",
         "Didn't mean to rush that story, give me the quick ending!",
+        "Sorry, I rushed you. Go on, finish that bit.",
       ],
     },
     {
@@ -160,6 +172,20 @@ export const TC143: CardData = {
         "I want to protect time for the final decision, so let's skip straight to the options.",
         "We've got ten minutes left and two decisions to make. Where are we landing on the first one?",
         "Thank you for the full background. Let's focus strictly on the risk for Friday.",
+        "Let's stay on the one decision we need today and park the rest.",
+      ],
+    },
+    {
+      id: "calls_and_messages",
+      label: "Messages and calls",
+      tag: "Long voice notes and walls of text",
+      tone: "Quick",
+      phrases: [
+        "Got the backstory, thanks. What's the one thing you need from me?",
+        "I'm about to board the train, so give me the headline and I'll ring you tonight.",
+        "Could you put the main ask in one line so I can reply properly?",
+        "Love the detail. Can we jump on a quick call to sort the rest?",
+        "I've got five minutes on this call. What's the key thing?",
       ],
     },
   ],
@@ -195,6 +221,12 @@ export const TC143: CardData = {
       phrase:
         "Sorry to cut across you there, I just want to make sure we sort the plan before we run out of time.",
     },
+    {
+      condition: "The talker is a mate or relative and you actually have time",
+      action:
+        "Enjoy the story, then pick a good moment and ask for the ending.",
+      phrase: "That's a great story. How did it end?",
+    },
   ],
   ladder: [
     {
@@ -211,6 +243,11 @@ export const TC143: CardData = {
       weak: '"Get to the point, we don\'t have all day."',
       better: '"We only have two minutes left."',
       best: "\"I'm keen to hear the rest, though I've got a hard stop in five. What's the key bit?\"",
+    },
+    {
+      weak: '"Can you hurry up? I\'ve got things to do."',
+      better: '"We should probably get going soon."',
+      best: '"Sounds like the delivery mix-up was a mess. I\'ve got ten minutes, so what do you need from me?"',
     },
   ],
   scenarios: [
@@ -245,6 +282,13 @@ export const TC143: CardData = {
       phrase:
         "Helpful background, thank you. What's the one call we need in the next five minutes?",
     },
+    {
+      situation:
+        "Someone on a group call keeps adding extra detail to the same point",
+      move: "Thank them, sum up the point and move to the decision or the next speaker.",
+      phrase:
+        "Thanks, that covers the main point. Let's hear from the others and come back to the decision.",
+    },
   ],
   calibration: {
     working: [
@@ -252,11 +296,16 @@ export const TC143: CardData = {
       "They stop repeating the background once they see you caught it.",
       "The conversation lands on a clear next step or shared laugh.",
       "You finish on time without looking rushed or cold.",
+      "The speaker says yes, that's it, and moves to the point.",
+      "The conversation ends on a friendly note and nobody feels cut off.",
     ],
     adjust: [
       "They rewind and start over: you didn't name a specific enough detail from what they just said.",
       "They look deflated: you cut in mid-emotion rather than waiting for a breath.",
       "They keep looping anyway: bookmark the side thread (TC065) or wrap up kindly (TC108).",
+      "They pick up the same story again later: bookmark it with a time to continue (TC065).",
+      "You keep nodding while your body says you're leaving: match your words to your posture.",
+      "The group feels rushed: slow your pace and add a warm line before the next step.",
     ],
   },
   drill: [
@@ -302,6 +351,7 @@ export const TC143: CardData = {
     "Did I keep my body and tone warm rather than visibly impatient?",
     "Did I offer a clear forward question or time cap?",
     "Did I avoid redirecting someone who was genuinely distressed?",
+    "Did I thank them for the background before I moved us on?",
   ],
   example: {
     without: [
@@ -380,12 +430,25 @@ export const TC143: CardData = {
         },
       ],
     },
+    {
+      step: "5",
+      title: "Check they feel heard",
+      body: "Watch whether their shoulders drop and they follow your steer. If not, name another detail or give them a short last word before you move on.",
+      examples: [
+        {
+          label: "Check",
+          text: '"Is there anything else I should know before we lock it in?"',
+        },
+      ],
+    },
   ],
   liveThreadClues: [
     "Listener eyes glazing over while speaker starts a fourth backstory",
     "Three 'and then' clauses with no main point",
     "Clock ticking past the meeting finish",
     "Friend stuck in an endless loop on minor logistics",
+    "You're mentally rewriting your to-do list while they talk",
+    "The speaker repeats the same detail with a new example each time",
   ],
   depthDial: [
     {
@@ -435,12 +498,30 @@ export const TC143: CardData = {
       soundsLike: '"Quick headline on why you\'re upset?"',
       better: "Drop the steer and listen (TC012 / TC098) when emotion is high.",
     },
+    {
+      mistake: "Cutting off mid-sentence",
+      soundsLike: '"Yeah, yeah, sorry, but can we just move on?"',
+      better: '"Hang on, that\'s useful. So what do you need from me?"',
+    },
+    {
+      mistake: "Faking interest then bolting",
+      soundsLike: "Saying fascinating and then walking off.",
+      better: '"I want to hear the rest. Can we catch up at lunch?"',
+    },
+    {
+      mistake: "Redirecting with no warmth",
+      soundsLike: '"Right. Next topic."',
+      better: '"Thanks for the background. What do we need to decide first?"',
+    },
   ],
   recoveryPhrases: [
     "Sorry to jump in, I didn't mean to cut you off, I just want to make sure we sort this before three.",
     "Finish that last bit, then let's look at the plan.",
     "Sorry to cut across you there, I just want to make sure we sort the plan before we run out of time.",
     "Didn't mean to rush that story, give me the quick ending!",
+    "Sorry, I jumped in too quickly. I do want to hear this.",
+    "That was abrupt of me. Go on, what happened next?",
+    "Let me back up. I'm interested in the story, just short on time today.",
   ],
   bestRecoveryLine:
     "Sorry to cut across you there, I just want to make sure we sort the plan before we run out of time.",
@@ -460,6 +541,24 @@ export const TC143: CardData = {
       example: [
         '"Sounds like a massive week. Quick one before I head off, are you around Saturday?"',
         '"Great to see you, I\'ve got to run for the train now!"',
+      ],
+    },
+    {
+      label: "Redirect then specific appreciation",
+      sequence:
+        "Redirecting a rambler warmly (TC143), then specific appreciation (TC018)",
+      example: [
+        '"Thanks for the full background, that helps."',
+        '"What you said about the supplier makes the plan much clearer."',
+      ],
+    },
+    {
+      label: "Redirect then bookmark the rest",
+      sequence:
+        "Redirecting a rambler warmly (TC143), then conversation bookmarking (TC065)",
+      example: [
+        "\"I've got the picture on the first part. Let's come back to the venue stuff over coffee.\"",
+        '"Can we book ten minutes tomorrow to go through it?"',
       ],
     },
   ],
@@ -482,6 +581,16 @@ export const TC143: CardData = {
     {
       id: "TC108",
       reason: "Graceful exit: wrap up warmly when time really is up.",
+    },
+    {
+      id: "TC139",
+      reason:
+        "Graceful floor reclaim: take the floor back when someone has held it too long.",
+    },
+    {
+      id: "TC150",
+      reason:
+        "Bringing quiet voices in: after the redirect, invite others in so one person doesn't dominate.",
     },
   ],
 };

@@ -53,6 +53,7 @@ export const TC133: CardData = {
     "Not stacking four excuses when one plain reason is enough (see TC008).",
     "Not lying about why you need something.",
     "Not turning a simple request into a guilty apology.",
+    "Not a magic phrase that works whatever you say after it.",
   ],
   overview: {
     coreFormula: [
@@ -72,6 +73,7 @@ export const TC133: CardData = {
       "Setting a firm personal boundary kindly without over-explaining",
       "Requesting a specific deadline so it doesn't feel arbitrary",
       "Written messages where bare demands can sound abrupt",
+      "Asking someone to change a plan or booking at short notice",
     ],
   },
   notFor: [
@@ -79,6 +81,8 @@ export const TC133: CardData = {
     "Your reason is weak or made-up—silence or a plain ask is more honest.",
     "A firm non-negotiable safety or policy rule shouldn't be debated with excuses.",
     "The real reason is private and sharing it puts you in an awkward spot (you don't owe anyone your private details).",
+    "The request is so small and obvious that any reason sounds odd, like asking for the salt.",
+    "You're asking for something big and a reason won't change whether they can say yes.",
   ],
   phraseBank: [
     {
@@ -94,6 +98,8 @@ export const TC133: CardData = {
         "Could you hold the lift for a sec because I've got both hands full?",
         "Mind passing the big knife because I'm carving the roast?",
         "Could you flick me the address again so I head to the right door?",
+        "Could you shuffle along a bit because my mate's coming to sit with us?",
+        "Mind turning the music down a touch because I can't hear the phone?",
       ],
     },
     {
@@ -109,6 +115,8 @@ export const TC133: CardData = {
         "Let's meet near your side of town so you're not driving twice.",
         "I'm keeping Saturday clear because it's the only free day we've got this month.",
         "Let's grab a table inside because the wind out here is freezing.",
+        "Could we eat at six because the little ones get cranky after seven?",
+        "Can we take two cars so I can leave early for the footy?",
       ],
     },
     {
@@ -123,6 +131,8 @@ export const TC133: CardData = {
         "I'm locking the scope today so we don't blow out Friday's release.",
         "Could you put your reply at the top because I'm pulling ten responses together before lunch?",
         "Can we book the small room so we're not shouting across an open floor?",
+        "Could you cc me on the thread so I can pick it up while you're away?",
+        "Can we start at nine sharp because the room's booked from ten?",
       ],
     },
     {
@@ -137,6 +147,8 @@ export const TC133: CardData = {
         "I can only stay until five because I'm picking up my kid from training.",
         "I need the final number today because the supplier cutoff is four.",
         "I'm turning my phone off after eight so I actually get some sleep tonight.",
+        "I won't be able to reply tonight because I'm at the kids' concert.",
+        "I'm saying no to the extra stall because I want to do the first one properly.",
       ],
     },
     {
@@ -150,6 +162,8 @@ export const TC133: CardData = {
         "Let me put that shorter: I need it by three so I have time to check it before four.",
         "I skipped the reason earlier, basically it saves us paying twice.",
         "Anyway, short version is Saturday's already locked in.",
+        "Short answer: I can't make it because it clashes with work.",
+        "I'll stop there, the main reason is I need Friday free.",
       ],
     },
     {
@@ -163,6 +177,34 @@ export const TC133: CardData = {
         "I'm asking for a second pair of eyes because it's a big quote and easy to miss a digit.",
         "I want to check this before we sign because changing it after settlement is messy.",
         "Let's agree the split upfront so nobody feels stitched up at the end of the job.",
+        "I'd like to confirm the price in an email so we're both working from the same number.",
+      ],
+    },
+    {
+      id: "written-asks",
+      label: "Texts and emails",
+      tag: "Asks that read clearly",
+      tone: "Quick",
+      phrases: [
+        "Can you reply by Wednesday because the venue needs numbers on Thursday?",
+        "Please check the attachment because the dates changed since last week.",
+        "Could you use the new form because the old one's been retired?",
+        "I'm sending this early so you've got the weekend to look it over.",
+        "Can you confirm by five because the shop closes at six?",
+        "Please call rather than text because it's easier to sort the details by voice.",
+      ],
+    },
+    {
+      id: "shops-services",
+      label: "Shops and services",
+      tag: "Everyday asks to strangers",
+      tone: "Warm",
+      phrases: [
+        "Could you check the back for another one because I'm after the same size for my brother?",
+        "Can I get a receipt because I might need to return it?",
+        "Could we sit near the window because my dad finds the stairs tricky?",
+        "Would you mind boxing half of that because I'll never finish it?",
+        "Could you ring me when it's ready because I'm out in the garden and can't hear the phone?",
       ],
     },
   ],
@@ -191,6 +233,18 @@ export const TC133: CardData = {
       phrase:
         "I get that's annoying, and I still have to confirm the booking by noon. What's realistic?",
     },
+    {
+      condition: "You're asking a stranger for a small favour in public",
+      action: "Add one short true reason so the ask feels ordinary.",
+      phrase:
+        "Could you shuffle along a bit because my mate's coming to sit with us?",
+    },
+    {
+      condition: "You've asked and they're quiet or frowning",
+      action: "Offer the reason you left out.",
+      phrase:
+        "I asked without saying why, it's just so we both finish before the shop closes.",
+    },
   ],
   ladder: [
     {
@@ -207,6 +261,11 @@ export const TC133: CardData = {
       weak: "Put it in five bullets.",
       better: "Could you make this shorter?",
       best: "Let's keep the update to five dot points because everyone's reading this on their phones.",
+    },
+    {
+      weak: "Just do it by Thursday.",
+      better: "Please do it by Thursday.",
+      best: "Could you do it by Thursday because the printer needs a day before the launch?",
     },
   ],
   scenarios: [
@@ -240,6 +299,12 @@ export const TC133: CardData = {
       phrase:
         "Let's keep the update to five dot points because everyone's reading this on their phones.",
     },
+    {
+      situation: "Asking the group to move dinner earlier",
+      move: "Add the one practical reason and let them decide.",
+      phrase:
+        "Could we eat at six because the little ones get cranky after seven?",
+    },
   ],
   calibration: {
     working: [
@@ -247,11 +312,16 @@ export const TC133: CardData = {
       "They shape their reply to fit your real constraint (e.g. putting the summary on top).",
       "Written asks get faster responses with less pushback.",
       "Your boundaries feel firm and human rather than defensive.",
+      "Their follow-up questions are about how to help, not why you're asking.",
+      "They offer more than you asked for, because they understand the need.",
     ],
     adjust: [
       "They start arguing with your reason ('Well, you could check totals at five'): you gave a negotiable excuse instead of your real boundary.",
       "You hear yourself stacking three reasons: stop immediately, keep only the strongest one.",
       "The reason sounded fake or circular: swap it for the honest truth or drop the 'because' entirely.",
+      "They offer an alternative that suits your reason but not your ask: say which part is fixed.",
+      "Your reason sounds like an excuse: make it specific, like a time or a number.",
+      "You keep adding 'and also' to the reason: stop at the first one.",
     ],
   },
   drill: [
@@ -296,6 +366,8 @@ export const TC133: CardData = {
     "Was it short (one clean clause) rather than a long defensive story?",
     "Did I stop after one reason instead of stacking three?",
     "Did it avoid giving a boundary-pusher an excuse to debate?",
+    "Did the reason explain why this matters to the request, not just to my mood?",
+    "Could they check or picture the reason if they wanted to?",
   ],
   example: {
     without: [
@@ -359,12 +431,24 @@ export const TC133: CardData = {
       title: "Stop talking",
       body: "Never tack on extra excuses. Let the single real reason stand.",
     },
+    {
+      step: "4",
+      title: "Match the reason to the request",
+      body: "Pick a reason about time, cost or the job itself. It should make sense to them, not just to you.",
+    },
+    {
+      step: "5",
+      title: "Check it landed",
+      body: "If they say 'oh right' or start helping, you're done. If they push back, repeat the limit calmly without adding a new reason.",
+    },
   ],
   liveThreadClues: [
     "You are about to send a bare deadline or format request by text.",
     "Someone looks puzzled or annoyed by why you asked for something.",
     "You're asking for confirmation in writing and want zero awkwardness.",
     "You catch yourself typing three excuses after saying 'no'.",
+    "You notice you're about to type 'ASAP' with no explanation.",
+    "Someone has said 'why?' or pulled a face at your last request.",
   ],
   depthDial: [
     {
@@ -416,6 +500,23 @@ export const TC133: CardData = {
       better:
         '"Could you send that in writing by two so neither of us misremembers next month?"',
     },
+    {
+      mistake: "A reason about feelings, not the job",
+      soundsLike: '"Can you send it by three because I\'m stressed?"',
+      better: '"Can you send it by three because I need an hour to check it?"',
+    },
+    {
+      mistake: "A reason that opens a debate",
+      soundsLike: "\"I can't come because I'm tired.\"",
+      better:
+        "Say what you're doing instead: \"I'm staying in tonight so I'm fresh for the early start.\"",
+    },
+    {
+      mistake: "Burying the ask",
+      soundsLike:
+        '"Because the printer needs a day and the launch is Friday, so, yeah, could you maybe do it by Thursday?"',
+      better: '"Could you do it by Thursday because the printer needs a day?"',
+    },
   ],
   recoveryPhrases: [
     "Actually, you don't need my life story, the short reason is I'm double-booked.",
@@ -423,6 +524,8 @@ export const TC133: CardData = {
     "Let me put that shorter: I need it by three so I can check it before four.",
     "I skipped the context earlier, basically it saves us both doing the work twice.",
     "Anyway, short version is Saturday's already locked in for family.",
+    "I should have said why. It's so the shop can hold the order.",
+    "That sounded blunt, let me add the reason. I need it by noon because the courier leaves at one.",
   ],
   bestRecoveryLine:
     "Sorry, I asked without saying why. It's just so we can lock the booking in before five.",
@@ -455,6 +558,15 @@ export const TC133: CardData = {
         '"I can\'t join the extra call, though I can send my notes by eleven."',
       ],
     },
+    {
+      label: "Because bridge then thanks",
+      sequence:
+        "TC133 The plain 'because' bridge, then TC018 Specific appreciation",
+      example: [
+        '"Could you send the draft by three because I need an hour to check the numbers?"',
+        '"Thanks for getting it through so early, it meant I could catch the typo."',
+      ],
+    },
   ],
   relatedTechniques: [
     {
@@ -476,6 +588,16 @@ export const TC133: CardData = {
       id: "TC102",
       reason:
         "Positive no says no while protecting a genuine priority; TC133 expresses that priority in one clear clause.",
+    },
+    {
+      id: "TC068",
+      reason:
+        "Specific ask pins down the exact thing and time before the reason goes on top.",
+    },
+    {
+      id: "TC094",
+      reason:
+        "Bounded request keeps the size and end point clear alongside your one reason.",
     },
   ],
 };

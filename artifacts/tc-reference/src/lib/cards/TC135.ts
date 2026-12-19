@@ -62,6 +62,7 @@ export const TC135: CardData = {
     "Not hiding the risks of acting while hyping the risks of waiting.",
     "Not lecturing someone on what they 'obviously' should fear.",
     "Not pretending doing nothing has zero cost when it quietly leaks time, money or goodwill.",
+    "Not a list of pros and cons dumped on someone who just wanted an opinion.",
   ],
   overview: {
     coreFormula: [
@@ -81,6 +82,7 @@ export const TC135: CardData = {
       "Making balanced decisions at work without hype or doom",
       "De-escalating dramatic pitches back to realistic trade-offs",
       "Avoiding status-quo drift when 'doing nothing' still makes a choice",
+      "Helping a friend decide whether to book the repair or live with it a bit longer",
     ],
   },
   notFor: [
@@ -88,6 +90,8 @@ export const TC135: CardData = {
     "You're trying to scare someone into an impulse decision.",
     "They haven't asked for input and are just venting.",
     "There is an actual immediate safety issue—act directly instead of weighing columns.",
+    "Someone has already decided and just wants support following through.",
+    "You don't actually know the cost of either side and would be guessing.",
   ],
   phraseBank: [
     {
@@ -103,6 +107,8 @@ export const TC135: CardData = {
         "Fixing it today takes twenty minutes, leaving it costs us every week.",
         "There's a hassle in changing, and a quiet cost in staying as we are.",
         "Moving earlier saves a rush later, waiting just pushes the pile into next week.",
+        "Neither choice is free, so let's look at what each one actually costs.",
+        "Leaving it costs a little each week, while fixing it costs a bit once.",
       ],
     },
     {
@@ -118,6 +124,8 @@ export const TC135: CardData = {
         "Book the check-up now for half an hour's hassle, rather than guessing all month.",
         "Sorting the spare key today saves getting locked out in the rain later.",
         "Cleaning the gutters before winter takes an hour now, versus a leaked ceiling in July.",
+        "Booking early costs a bit more now, though the good rooms go fast.",
+        "Having the talk now is awkward, and not having it keeps the awkwardness going.",
       ],
     },
     {
@@ -132,6 +140,8 @@ export const TC135: CardData = {
         "Hiring temp help costs more this fortnight, though missing the delivery costs more by month-end.",
         "Running a tiny trial costs two days, while staying stuck in debate costs another quarter.",
         "Simplifying the form takes an afternoon, while keeping it messy loses half our replies.",
+        "Switching suppliers is a headache this month, though the current delays cost us on every order.",
+        "Training the new person takes a week, and doing it ourselves keeps eating our Fridays.",
       ],
     },
     {
@@ -146,6 +156,8 @@ export const TC135: CardData = {
         "Compare one awkward week of switching against twelve more weeks of the same bottleneck.",
         "What's the real price of leaving this untouched till next year?",
         "Both choices have a price tag, which one would you rather pay?",
+        "What does it cost us if nothing changes by June?",
+        "Staying put is a choice too, so what are we choosing?",
       ],
     },
     {
@@ -159,6 +171,7 @@ export const TC135: CardData = {
         "I overstated the downside there. Realistically it's a bit of extra hassle if we wait, not the end of the world.",
         "Fair point, I skipped the hassle of switching. Let's put that in the column too.",
         "Let me tone that down. It's a minor leak if we wait, not an emergency.",
+        "That was more worry than the facts support, so let me put it plainly.",
       ],
     },
     {
@@ -172,6 +185,21 @@ export const TC135: CardData = {
         "I don't want to rush you, and I want us clear-eyed that waiting three months changes what options are left.",
         "We can absorb a predictable cost this week, or gamble on a bigger cleanup later.",
         "Let's weigh the real disruption of acting against the steady drag of leaving it alone.",
+        "Both paths have a cost, so which one is easier to live with?",
+      ],
+    },
+    {
+      id: "around-the-house",
+      label: "Around the house",
+      tag: "Everyday upkeep and money decisions",
+      tone: "Warm",
+      phrases: [
+        "Getting the roof checked costs a few hundred now, while ignoring it can cost thousands later.",
+        "Switching power providers takes an hour of paperwork, and staying put means paying more every month.",
+        "Starting the garden clean-up now means one sore Saturday, while leaving it means a whole season of weeds.",
+        "Booking the plumber costs a morning off, and waiting means the drip gets worse.",
+        "Cooking in bulk on Sunday takes two hours, and skipping it costs us every weeknight.",
+        "Having the budget chat is awkward for an hour, and avoiding it keeps us guessing all year.",
       ],
     },
   ],
@@ -201,6 +229,17 @@ export const TC135: CardData = {
       phrase:
         "Fair point, that upfront setup takes real time. Let's weigh that fairly against staying as-is.",
     },
+    {
+      condition: "A friend keeps saying 'I'll sort it later' about a small job",
+      action: "Name what waiting quietly costs, in plain terms.",
+      phrase: "Later is fine, it just adds a bit more each week it sits there.",
+    },
+    {
+      condition: "You're pitching a change and only listing the benefits",
+      action: "Add the real effort or cost of switching.",
+      phrase:
+        "To be fair, the switch takes a week of effort before it pays off.",
+    },
   ],
   ladder: [
     {
@@ -217,6 +256,11 @@ export const TC135: CardData = {
       weak: "You're just lazy if you don't service the car.",
       better: "You should get the car serviced.",
       best: "Sorting the car service now is an annoying bill, though breaking down on the highway is way worse.",
+    },
+    {
+      weak: "If we don't fix this now, it's going to be a disaster.",
+      better: "We should fix this now before it gets worse.",
+      best: "Fixing it now takes an afternoon, and leaving it costs a few bookings every month.",
     },
   ],
   scenarios: [
@@ -250,6 +294,12 @@ export const TC135: CardData = {
       phrase:
         "I made that sound dramatic. Realistically, waiting just means a busier October, not a disaster.",
     },
+    {
+      situation: "Deciding whether to replace an ageing appliance",
+      move: "Compare the cost now with the repair bills that keep coming.",
+      phrase:
+        "Replacing it costs a chunk today, though keeping it means another repair bill every few months.",
+    },
   ],
   calibration: {
     working: [
@@ -257,11 +307,16 @@ export const TC135: CardData = {
       "The debate shifts from fear to weighing real numbers or time.",
       "People trust your judgement because you didn't hide the cost of changing.",
       "Someone decides calmly rather than feeling pushed.",
+      "They ask a practical question like 'How long would the switch take?'",
+      "They name a cost on their side that you missed.",
     ],
     adjust: [
       "They accuse you of fearmongering: dial back the downside immediately and state it plainly.",
       "They shut down: you stacked too much risk at once; let them breathe and ask what worries them.",
       "You hid a real cost of your proposal: put it on the table with TC125.",
+      "They go quiet after the cost of waiting: you may have laid it on too heavy, so check how it's landing.",
+      "They say 'you always do this': you've used the same urgency too often, so stick to facts and vary your examples.",
+      "The two columns are wildly uneven: add real numbers or drop the weaker point.",
     ],
   },
   drill: [
@@ -306,6 +361,8 @@ export const TC135: CardData = {
     "Did I avoid scare tactics and fake urgency?",
     "Did I leave the final weighing-up with them?",
     "If I overstated a risk, did I dial it back honestly?",
+    "Did I put roughly equal care into describing both columns?",
+    "Did I use real numbers or times where I had them?",
   ],
   example: {
     without: [
@@ -366,12 +423,24 @@ export const TC135: CardData = {
       title: "Hand the choice back",
       body: "Ask which trade-off sits better with them, and scale back immediately if anything sounded overstated.",
     },
+    {
+      step: "4",
+      title: "Use real numbers or time",
+      body: "Say 'one afternoon' or 'about five bookings a month' where you can. Vague costs sound like scare tactics.",
+    },
+    {
+      step: "5",
+      title: "Check it sounds fair",
+      body: "Ask if you've missed a cost on either side. If they add one, put it straight into the column.",
+    },
   ],
   liveThreadClues: [
     "Someone is procrastinating on a ten-minute task that's dragging out for months.",
     "A group treats 'waiting for more info' as having zero cost.",
     "You hear yourself tempting to exaggerate a risk to force action.",
     "Two valid options sit deadlocked between comfort now and payoff later.",
+    "A job has been 'next week's problem' for a month.",
+    "Someone says 'it's not that bad' about a cost that keeps repeating.",
   ],
   depthDial: [
     {
@@ -421,6 +490,22 @@ export const TC135: CardData = {
       soundsLike: '"Obviously only an idiot would wait."',
       better: '"Which trade-off sits better from your side?"',
     },
+    {
+      mistake: "Lopsided columns",
+      soundsLike:
+        "A whole paragraph on the cost of waiting and half a line on the cost of acting.",
+      better: "Give each side about the same attention.",
+    },
+    {
+      mistake: "Vague costs",
+      soundsLike: '"It\'ll cost us big time."',
+      better: '"It\'ll cost us about two hours every week."',
+    },
+    {
+      mistake: "Turning it into a verdict",
+      soundsLike: '"So obviously you have to do it now."',
+      better: '"Which one sits better with you?"',
+    },
   ],
   recoveryPhrases: [
     "I overstated the downside there. Realistically it's a bit of extra hassle if we wait, not the end of the world.",
@@ -428,6 +513,8 @@ export const TC135: CardData = {
     "I only talked up the downside there. Let's look fairly at the upside too.",
     "Fair point, I skipped the hassle of switching. Let's put that in the column as well.",
     "Ignore the urgency, let's look calmly at both sides.",
+    "Let me put that more fairly. Both options cost us something.",
+    "I only gave you half the picture, so here's what switching costs as well.",
   ],
   bestRecoveryLine:
     "I overstated the downside there. Realistically it's a bit of extra hassle if we wait, not the end of the world.",
@@ -460,6 +547,14 @@ export const TC135: CardData = {
         '"One busy afternoon now gives you Fridays back, versus staying stuck as-is."',
       ],
     },
+    {
+      label: "Balanced stakes then small ask",
+      sequence: "TC135 Balanced stakes framing, then TC019 Small ask",
+      example: [
+        '"The switch costs an afternoon, and staying put costs us a little every week."',
+        '"Could we just block out Thursday morning and see how it goes?"',
+      ],
+    },
   ],
   relatedTechniques: [
     {
@@ -481,6 +576,16 @@ export const TC135: CardData = {
       id: "TC134",
       reason:
         "Discover their criteria first reveals which gains and costs actually matter to the listener.",
+    },
+    {
+      id: "TC083",
+      reason:
+        "Ask what would make it workable helps them find a way to cut the cost of acting.",
+    },
+    {
+      id: "TC094",
+      reason:
+        "Bounded request turns the weighing-up into one small, time-limited step.",
     },
   ],
 };

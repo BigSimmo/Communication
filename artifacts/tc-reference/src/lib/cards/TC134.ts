@@ -61,6 +61,7 @@ export const TC134: CardData = {
     "Not ignoring your own constraints and becoming a doormat.",
     "Not asking twenty questions before giving a simple opinion when they just asked for your take.",
     "Not interrogating a guarded person without sharing anything from your own side.",
+    "Not a stalling tactic when someone needs a quick answer.",
   ],
   overview: {
     coreFormula: [
@@ -80,6 +81,7 @@ export const TC134: CardData = {
       "Finding out whether someone cares more about cost, speed or ease",
       "Repairing a conversation where you jumped straight into pitching too soon",
       "Joint decisions where guessing wrong wastes hours of prep",
+      "Helping someone choose a gift, a phone plan or a holiday without guessing",
     ],
   },
   notFor: [
@@ -87,6 +89,8 @@ export const TC134: CardData = {
     "The criteria are already obvious (e.g. an urgent deadline).",
     "You already have one option only and can't adapt it anyway.",
     "They are venting emotionally and don't want decision-making yet (TC090).",
+    "They've given you a clear brief and just want you to get on with it.",
+    "You're short on time and a quick guess is good enough, like picking a spot for lunch.",
   ],
   phraseBank: [
     {
@@ -102,6 +106,8 @@ export const TC134: CardData = {
         "What's the main thing you're weighing up right now?",
         "What would make this an easy yes from your side?",
         "What matters most to protect before we pick an option?",
+        "What would you be happy with at the end of this?",
+        "Which matters more to you here, getting it done or getting it right?",
       ],
     },
     {
@@ -117,6 +123,8 @@ export const TC134: CardData = {
         "Do you want something quick tonight, or somewhere we can sit and catch up properly?",
         "What would make Saturday feel like a real break for both of us?",
         "Are you keen to stay close to home tonight or happy to drive a bit?",
+        "What's the vibe you're after for the long weekend?",
+        "What would make the family dinner easy for you?",
       ],
     },
     {
@@ -131,6 +139,8 @@ export const TC134: CardData = {
         "Between turnaround time and extra detail, which one wins for Friday?",
         "To save us building the wrong draft, what's top of your list for this?",
         "On my side I'm watching timing, what's the biggest factor on yours?",
+        "What would the client need to see to feel comfortable with this?",
+        "What would make this a good week for your team?",
       ],
     },
     {
@@ -145,6 +155,8 @@ export const TC134: CardData = {
         "If we have to trade polish for Friday's date, which way do you lean?",
         "What's the one dealbreaker I should design around?",
         "Give me your top two priorities and I'll tailor the options to match.",
+        "If you had to drop one thing, what would go first?",
+        "What's non-negotiable and what's flexible here?",
       ],
     },
     {
@@ -158,6 +170,7 @@ export const TC134: CardData = {
         "I jumped straight to solutions before asking what actually matters to you. What does a good result look like here?",
         "Hold on, I'm guessing your priorities instead of asking. What matters most here?",
         "Scratch my first suggestion, tell me what would actually make your week easier.",
+        "I got ahead of myself there. Before we go further, what are you hoping for?",
       ],
     },
     {
@@ -171,6 +184,21 @@ export const TC134: CardData = {
         "I'd rather put both our must-haves on the table early so we don't talk past each other.",
         "What would give you enough confidence to sign off without feeling rushed?",
         "If this fell short in six months, what's the main thing that would annoy you?",
+        "I'm happy to share what's driving us if you tell me what's driving you.",
+      ],
+    },
+    {
+      id: "buying-booking",
+      label: "Buying and booking",
+      tag: "Choosing something for or with someone",
+      tone: "Warm",
+      phrases: [
+        "Before I recommend a plan, what do you mostly use your phone for?",
+        "Is it more about the price or about not having to think about it again?",
+        "What would your ideal trip look like, relaxed or packed with things to do?",
+        "How much do you want to handle yourself versus having someone else sort it?",
+        "Is there anything you've tried before that you'd rather not repeat?",
+        "What would make you walk away happy from this booking?",
       ],
     },
   ],
@@ -197,6 +225,16 @@ export const TC134: CardData = {
       phrase:
         "I jumped straight to solutions before asking what actually matters to you. What does a good result look like here?",
     },
+    {
+      condition: "You're helping someone choose a gift, a phone or a holiday",
+      action: "Ask what they'd use it for before recommending anything.",
+      phrase: "What are you mostly going to use it for?",
+    },
+    {
+      condition: "They give a vague answer like 'something nice'",
+      action: "Offer two concrete contrasts to react to.",
+      phrase: "Would you lean more towards relaxed or more towards busy?",
+    },
   ],
   ladder: [
     {
@@ -213,6 +251,11 @@ export const TC134: CardData = {
       weak: "So what are your top pain points today?",
       better: "What do you want out of this?",
       best: "To save us building the wrong draft, what does a good result look like on your side?",
+    },
+    {
+      weak: "What's your budget? What's your timeline? What's your goal?",
+      better: "What are you hoping to get out of this?",
+      best: "If this goes really well, what's the main thing you'd notice?",
     },
   ],
   scenarios: [
@@ -245,6 +288,12 @@ export const TC134: CardData = {
       phrase:
         "On our side timing is tightest, so before I suggest anything, what's tightest on yours?",
     },
+    {
+      situation: "Helping a relative pick a new phone plan",
+      move: "Ask what they actually do with it before suggesting anything.",
+      phrase:
+        "What do you mostly use your phone for, calls, photos or the footy scores?",
+    },
   ],
   calibration: {
     working: [
@@ -252,11 +301,16 @@ export const TC134: CardData = {
       "Your next suggestion gets an instant 'Yes, that's exactly what I meant.'",
       "You skip building whole options they never wanted.",
       "The tone stays collaborative rather than salesy.",
+      "They start the next sentence with 'The main thing is'.",
+      "They correct your guess helpfully, such as 'No, it's more about time than money'.",
     ],
     adjust: [
       "They look wary ('Why are you asking?'): share your own constraint and reason plainly.",
       "They seem irritated ('Just tell me your idea'): give one concise option immediately.",
       "You asked four discovery questions without offering anything: offer a clear concrete suggestion right now.",
+      "They say 'I don't mind' to everything: offer two simple options and ask which feels closer.",
+      "They give you a list of ten priorities: ask which one they'd keep if they could only keep one.",
+      "You use their words but still pitch your original: tailor it properly or say why it can't change.",
     ],
   },
   drill: [
@@ -301,6 +355,8 @@ export const TC134: CardData = {
     "Did I keep it to one or two natural questions instead of a sales script?",
     "Did I share my own context or constraints openly if trust was guarded?",
     "Did I actually adapt my suggestion to what they told me?",
+    "Did I ask about outcomes before details like cost or dates?",
+    "Did I check back that I'd understood what they said mattered most?",
   ],
   example: {
     without: [
@@ -363,12 +419,30 @@ export const TC134: CardData = {
       title: "Tailor your option to what they named",
       body: "Connect your proposal directly back to the exact criterion they just gave you.",
     },
+    {
+      step: "4",
+      title: "Check you've got it right",
+      body: "Say back the one or two things they named and ask if that's right before you propose anything.",
+      examples: [
+        {
+          label: "Check",
+          text: '"So speed matters most, then price. Have I got that right?"',
+        },
+      ],
+    },
+    {
+      step: "5",
+      title: "Show how your option meets it",
+      body: "Link your suggestion to their words so they can see you listened.",
+    },
   ],
   liveThreadClues: [
     "You are about to suggest a venue, plan, quote, or draft.",
     "Someone looks lukewarm about options you've already offered.",
     "Two people are proposing different solutions without saying why.",
     "You realise you're guessing whether they want speed, budget, or polish.",
+    "Someone says 'I'm not sure what I want' and then lists what they don't like.",
+    "You're about to compare features nobody asked about.",
   ],
   depthDial: [
     {
@@ -421,6 +495,23 @@ export const TC134: CardData = {
       better:
         "If they want you to decide, offer one crisp pick with an easy out.",
     },
+    {
+      mistake: "Asking too abstractly",
+      soundsLike: '"What are your strategic objectives for this year?"',
+      better: '"What would a good result look like by Christmas?"',
+    },
+    {
+      mistake: "Collecting criteria and then ignoring them",
+      soundsLike:
+        "They say price matters most and you recommend the premium one without comment.",
+      better:
+        "Say how the option fits, or flag openly that it costs more and why.",
+    },
+    {
+      mistake: "Making them guess your question",
+      soundsLike: '"So, what are your parameters?"',
+      better: '"What matters most to you here?"',
+    },
   ],
   recoveryPhrases: [
     "I jumped straight to solutions before asking what actually matters to you. What does a good result look like here?",
@@ -428,6 +519,8 @@ export const TC134: CardData = {
     "Forget what I just suggested for a second. What are you really trying to get out of this?",
     "I'm guessing your priorities instead of asking, tell me what matters most here.",
     "Let's back up. What's the one thing this really needs to nail?",
+    "Let me back up. What would make this a good outcome for you?",
+    "I assumed what you wanted, so can you tell me the main thing you're after?",
   ],
   bestRecoveryLine:
     "I jumped straight to solutions before asking what actually matters to you. What does a good result look like here?",
@@ -459,6 +552,14 @@ export const TC134: CardData = {
         '"If we sort the errands tonight, tomorrow morning is completely free."',
       ],
     },
+    {
+      label: "Criteria then summary check",
+      sequence: "TC134 Discover their criteria first, then TC011 Summary check",
+      example: [
+        '"What matters most to you in this?"',
+        '"So speed matters most, then price, and the extras can wait. Have I got that right?"',
+      ],
+    },
   ],
   relatedTechniques: [
     {
@@ -485,6 +586,11 @@ export const TC134: CardData = {
       id: "TC083",
       reason:
         "Ask what would make it workable rescues a rejected proposal; TC134 prevents pitching the wrong proposal in the first place.",
+    },
+    {
+      id: "TC011",
+      reason:
+        "Summary check confirms you've heard their criteria right before you propose anything.",
     },
   ],
 };

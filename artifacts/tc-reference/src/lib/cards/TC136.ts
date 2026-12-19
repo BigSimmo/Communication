@@ -63,6 +63,7 @@ export const TC136: CardData = {
     "Not inventing fake testimonials or exaggerating 'loads of people'.",
     "Not highlighting bad behaviour norms ('everyone hates doing this')—that normalises the bad habit (Schultz et al., 2007).",
     "Not dismissing genuine differences in their setup.",
+    "Not name-dropping impressive people to win the point.",
   ],
   overview: {
     coreFormula: [
@@ -82,6 +83,7 @@ export const TC136: CardData = {
       "Sharing a practical proof point from a similar team, neighbour or mate",
       "Recommending a tradesperson, doctor, or method you know worked in the same spot",
       "Helping a cautious group start with a low-risk trial",
+      "Making a new routine feel ordinary for a family or flatmates",
     ],
   },
   notFor: [
@@ -89,6 +91,8 @@ export const TC136: CardData = {
     "The peer's situation is genuinely too different from theirs.",
     "They already feel compared unfavourably to other people.",
     "You're tempted to cite how common a bad habit is ('everyone slacks off').",
+    "You'd need to stretch the facts to make the example fit.",
+    "It's a personal call where other people's choices shouldn't count, like how someone raises their kids.",
   ],
   phraseBank: [
     {
@@ -104,6 +108,8 @@ export const TC136: CardData = {
         "A friend with two young kids tried Sunday prep and got their evenings back.",
         "A few crews switched to a five-minute morning check and cut callbacks straight away.",
         "Two of our neighbours booked the bulk green-waste skip together and halved the cost.",
+        "Another family on our street tried a bin roster and it stopped the arguments.",
+        "A couple of the other dads started carpooling to training and it saved everyone a trip.",
       ],
     },
     {
@@ -119,6 +125,8 @@ export const TC136: CardData = {
         "Couple of friends in the same boat swapped to fortnightly calls and stayed way closer.",
         "A few neighbours started sharing the big ladder instead of everyone buying one.",
         "Two friends of ours started setting a hard finish time for midweek dinners and still catch up twice as often.",
+        "Two of my friends felt shy about asking too, and the host was happy to help.",
+        "A mate of mine tried the same thing and said the first week was the hardest.",
       ],
     },
     {
@@ -133,6 +141,8 @@ export const TC136: CardData = {
         "The Adelaide office piloted a single-page checklist for two weeks and stuck with it.",
         "Two project leads with similar deadlines switched to a shared Tuesday doc and halved email clutter.",
         "Another small team tried sending a rough dot-point outline first and got faster sign-off.",
+        "The accounts team tried a short stand-up on Mondays and said it cut the emails.",
+        "Another team our size moved to a shared calendar and stopped double-booking.",
       ],
     },
     {
@@ -147,6 +157,8 @@ export const TC136: CardData = {
         "This isn't theory, the depot down the road ran it all winter without a single miss.",
         "Our last three events used that exact timeline and finished right on ten.",
         "Two households on our street split the bulk delivery and cut the fee in half.",
+        "Two other offices with the same setup ran it for a month without a hitch.",
+        "The café next door switched to this and their queue got shorter.",
       ],
     },
     {
@@ -160,6 +172,7 @@ export const TC136: CardData = {
         "I didn't mean you have to copy what they did, just sharing it in case a real example helps.",
         "Don't take that as 'everyone else does it' pressure, it's only useful if your setup matches.",
         "That might sound like I'm comparing you to them, sorry. Purely an optional idea.",
+        "Take it or leave it, it's just something that worked for a team like ours.",
       ],
     },
     {
@@ -173,6 +186,20 @@ export const TC136: CardData = {
         "Only two peer groups have tried it so far, and both kept it running after the first month.",
         "I don't want to overstate how common it is, just share that two similar setups saw fewer errors with it.",
         "It won't suit every group, though the teams facing this exact bottleneck got good mileage from a short pilot.",
+        "I've only seen it work in two places, so I wouldn't promise it'll fit yours.",
+      ],
+    },
+    {
+      id: "neighbours-clubs",
+      label: "Neighbours and clubs",
+      tag: "Local examples that ring true",
+      tone: "Warm",
+      phrases: [
+        "The footy club down the road started a rotating canteen roster and the same three people stopped doing it all.",
+        "Our street's group chat started a tool library and nobody's bought a drill since.",
+        "Another school group tried a shared pick-up roster and halved the driving.",
+        "The bowls club switched to online sign-ups and stopped chasing people by phone.",
+        "A couple of houses nearby went halves on a skip bin and it cost each of them far less.",
       ],
     },
   ],
@@ -202,6 +229,17 @@ export const TC136: CardData = {
       phrase:
         "Most of the crew have started confirming by three, which makes the morning smoother.",
     },
+    {
+      condition: "Someone is nervous about being the first to try something",
+      action: "Share one similar person who went first and how it went.",
+      phrase:
+        "A mate of mine went first on this and said it was easier than he expected.",
+    },
+    {
+      condition: "They ask 'Does it actually work?'",
+      action: "Give one specific, true example with the result.",
+      phrase: "The team upstairs ran it for a month and kept it.",
+    },
   ],
   ladder: [
     {
@@ -218,6 +256,11 @@ export const TC136: CardData = {
       weak: "Don't be silly, heaps of people ask that.",
       better: "It's a normal question.",
       best: "Don't feel weird asking, two of the other parents already checked the same thing.",
+    },
+    {
+      weak: "Everybody switches to this eventually, so you'll have to as well.",
+      better: "Lots of people have switched to this.",
+      best: "Two other teams our size switched last year, and both said the first fortnight was the bumpy bit.",
     },
   ],
   scenarios: [
@@ -251,17 +294,29 @@ export const TC136: CardData = {
       phrase:
         "Fair call, your setup's different from theirs. Ignore that if it doesn't fit.",
     },
+    {
+      situation: "Encouraging a mate to ask for a refund or exchange",
+      move: "Share a real example of someone similar doing the same.",
+      phrase:
+        "My sister asked for an exchange last month and the shop didn't blink, so it's worth a go.",
+    },
   ],
   calibration: {
     working: [
       "They ask practical follow-up questions about how the peer set it up.",
       "Embarrassment or hesitation visibly eases.",
       "They agree to test a small trial version.",
+      "They ask for the peer's contact or how they set it up.",
+      "They say 'That's like us'.",
+      "They stop justifying why they haven't tried it.",
     ],
     adjust: [
       "They say 'Well we aren't the Perth team!': drop the example at once and listen to what's unique about theirs.",
       "It sounded like herd pressure: add 'Totally optional if your setup differs.'",
       "You cited a bad-behaviour norm ('nobody replies on time'): reframe around the people doing what works.",
+      "They say they don't know those people: pick someone closer to their situation or drop the example.",
+      "They answer 'That wouldn't work here': ask what's different about their setup before you push.",
+      "You're reaching for a number you can't back up: describe what you actually saw.",
     ],
   },
   drill: [
@@ -306,6 +361,8 @@ export const TC136: CardData = {
     "Was the peer genuinely similar to the person I'm talking to?",
     "Did I avoid highlighting negative behaviour norms (no boomerang)?",
     "Did I leave them genuinely free to decide it doesn't fit their setup?",
+    "Could I name the peer and say roughly when it happened?",
+    "Did the example match their situation, not just mine?",
   ],
   example: {
     without: [
@@ -366,12 +423,24 @@ export const TC136: CardData = {
       title: "Leave room if their setup differs",
       body: "Make clear it's an option, not a rule to copy.",
     },
+    {
+      step: "4",
+      title: "Invite their own read",
+      body: "Ask whether it sounds like it would suit their setup and let them name any differences.",
+    },
+    {
+      step: "5",
+      title: "Offer a way to try it",
+      body: "Suggest a short trial or one small step so they're not being asked to copy anyone wholesale.",
+    },
   ],
   liveThreadClues: [
     "Someone hesitates because an approach sounds unfamiliar or risky.",
     "A friend feels embarrassed about a completely normal question.",
     "You know a similar mate, neighbour or team who solved this exact snag.",
     "You catch yourself about to complain that 'everyone does it wrong'.",
+    "Someone says 'I don't want to be the first.'",
+    "You catch yourself saying 'everyone knows' about something nobody has checked.",
   ],
   depthDial: [
     {
@@ -422,6 +491,23 @@ export const TC136: CardData = {
         "Insisting it'll work identically when their constraints differ.",
       better: "Acknowledge where their setup is unique.",
     },
+    {
+      mistake: "Stretching one example into a trend",
+      soundsLike: '"People are switching all over town."',
+      better: '"Two places I know of switched, and both stuck with it."',
+    },
+    {
+      mistake: "Picking a peer they envy",
+      soundsLike: '"The top performer in your office does it this way."',
+      better:
+        "Pick someone in a similar spot, not someone they compare themselves to.",
+    },
+    {
+      mistake: "Using it to shut down their concerns",
+      soundsLike: '"Nobody else has a problem with it."',
+      better:
+        '"Fair concern. What would need to be different for it to work for you?"',
+    },
   ],
   recoveryPhrases: [
     "I didn't mean you have to copy what they did, just sharing it in case a real example helps.",
@@ -429,6 +515,8 @@ export const TC136: CardData = {
     "Don't take that as 'everyone else does it' pressure, it's only useful if it fits your week.",
     "That sounded like I was comparing you to them, sorry. Purely an optional thought.",
     "Forget what they did, let's design around what actually works for you.",
+    "Sorry, that came out like everyone's doing it. It's really just one example.",
+    "Ignore the comparison, what matters is whether it suits you.",
   ],
   bestRecoveryLine:
     "I didn't mean you have to copy what they did, just sharing it in case a real example helps.",
@@ -457,6 +545,14 @@ export const TC136: CardData = {
         '"Two of the other parents already asked the exact same thing."',
       ],
     },
+    {
+      label: "Peer precedent then small ask",
+      sequence: "TC136 Grounded peer precedent, then TC019 Small ask",
+      example: [
+        '"Another small team tried it for two weeks and kept it."',
+        '"Would you be up for trialling it just on Tuesday?"',
+      ],
+    },
   ],
   relatedTechniques: [
     {
@@ -478,6 +574,16 @@ export const TC136: CardData = {
       id: "TC125",
       reason:
         "Pre-emptive self-critique pairs well when sharing a peer trial—honest about limits and realistic results.",
+    },
+    {
+      id: "TC019",
+      reason:
+        "Small ask follows naturally once a similar peer has made the idea feel ordinary.",
+    },
+    {
+      id: "TC094",
+      reason:
+        "Bounded request keeps the trial small enough that trying it feels easy.",
     },
   ],
 };

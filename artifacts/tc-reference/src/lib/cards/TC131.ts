@@ -61,6 +61,7 @@ export const TC131: CardData = {
     "Not twisting every normal question backwards just to sound clever.",
     "Not fake politeness when you won't actually accept a no.",
     "Not passive-aggressive hinting disguised as a question.",
+    "Not a way to make someone feel they've let you down when they decline.",
   ],
   overview: {
     coreFormula: [
@@ -80,6 +81,7 @@ export const TC131: CardData = {
       "Testing if an option has any dealbreakers before pitching it hard",
       "Checking cleanly on a stalled thread or unanswered message without guilt",
       "Inviting friends or family when you want zero obligation",
+      "Asking a neighbour or relative for a favour they might find hard to refuse",
     ],
   },
   notFor: [
@@ -87,6 +89,8 @@ export const TC131: CardData = {
     "You're trying to guilt someone who stopped replying.",
     "There is a hard deadline or rule where 'no' isn't actually on the table.",
     "The wording turns into a confusing double negative.",
+    "The person has already said yes and you're just double-checking out of nerves.",
+    "It's a formal request where the details need to be stated clearly and in writing.",
   ],
   phraseBank: [
     {
@@ -102,6 +106,8 @@ export const TC131: CardData = {
         "Bad moment to grab you for two minutes?",
         "Does it hurt if we test it on Monday first?",
         "Is Thursday off the table, or still workable?",
+        "Is it a bad idea to meet a bit earlier?",
+        "Would it be too much to ask for a quick look today?",
       ],
     },
     {
@@ -117,6 +123,8 @@ export const TC131: CardData = {
         "Any drama if we push Friday's coffee to next week?",
         "Would it bug you if I ducked out around nine tonight?",
         "Would it ruin the plan if we kept it to a quick lunch?",
+        "Would it be a letdown if I skipped the second round?",
+        "Any reason we shouldn't just order in tonight?",
       ],
     },
     {
@@ -131,6 +139,8 @@ export const TC131: CardData = {
         "Have I got the wrong end of the stick on the deadline?",
         "Would it mess up your afternoon if we moved the catch-up by half an hour?",
         "Would it break anything if we trimmed the update to one page?",
+        "Is it a stretch to get this to me by Wednesday?",
+        "Would it be out of line to loop Sam in early?",
       ],
     },
     {
@@ -145,6 +155,8 @@ export const TC131: CardData = {
         "Does it still make sense to hold Tuesday, or should we free it up?",
         "Would it be easier if we closed this out for this quarter?",
         "Is this still a priority for you, or has something bigger jumped ahead?",
+        "Would it be better if I left this with you for a bit?",
+        "Should I stop chasing this one for now?",
       ],
     },
     {
@@ -158,6 +170,7 @@ export const TC131: CardData = {
         "I don't want to trap you into a yes, tell me honestly if it's a bad week.",
         "Let me ask that normally. Does Thursday work, or better to leave it till next week?",
         "Ignore my clunky phrasing, no pressure at all if it doesn't fit.",
+        "That was a clumsy question, let me flip it. Is Wednesday easier?",
       ],
     },
     {
@@ -171,6 +184,34 @@ export const TC131: CardData = {
         "Would stepping back to a small pilot feel safer from your side?",
         "Is there anything about this timing that puts your team in a bind?",
         "Would you rather hold off on deciding until Friday's figures land?",
+        "Would it be a problem if I checked in again after the long weekend?",
+      ],
+    },
+    {
+      id: "texts-calls",
+      label: "By text and phone",
+      tag: "Easy outs on a screen",
+      tone: "Quick",
+      phrases: [
+        "Is it a bad time to ring, or should I text instead?",
+        "Would it be annoying if I called you after work?",
+        "Any problem if I leave this as a voicemail?",
+        "Would you rather I sent this in writing so you can look at it later?",
+        "Is it too early to chase this up, or have I got the timing wrong?",
+        "Would it be a hassle to reply with just a yes or no either way?",
+      ],
+    },
+    {
+      id: "family-favours",
+      label: "With family and neighbours",
+      tag: "Favours that are easy to decline",
+      tone: "Warm",
+      phrases: [
+        "Would it be a pain if we did Christmas lunch at ours this year?",
+        "Would it be a bother to grab my mail on Thursday while I'm away?",
+        "Is it too much to ask you to mind the dog on Saturday?",
+        "Would it be a nuisance if I borrowed the ladder for an hour?",
+        "Any chance Sunday is already full, or could we pop round for a cuppa?",
       ],
     },
   ],
@@ -197,6 +238,18 @@ export const TC131: CardData = {
       action: "Keep it brief and honour the time limit you promised.",
       phrase: "Great, I'll keep this to two minutes.",
     },
+    {
+      condition: "You're asking a neighbour or friend for a favour",
+      action: "Make 'no' easy so the favour is genuinely optional.",
+      phrase:
+        "Would it be a bother to take the bins out on Thursday while I'm away?",
+    },
+    {
+      condition: "You need an answer from a group and nobody is replying",
+      action: "Ask whether the plan has dropped off their list.",
+      phrase:
+        "Is this plan off the table for most of you, or just waiting on dates?",
+    },
   ],
   ladder: [
     {
@@ -213,6 +266,11 @@ export const TC131: CardData = {
       weak: "You're okay if I bring someone along, right?",
       better: "Can I bring a mate?",
       best: "Is it a hassle if I bring a mate along?",
+    },
+    {
+      weak: "You'll have time to look at this today, won't you?",
+      better: "Can you look at this today?",
+      best: "Would it be a stretch to look at this today, or is tomorrow better?",
     },
   ],
   scenarios: [
@@ -243,6 +301,12 @@ export const TC131: CardData = {
       move: "Make the lighter version safe to endorse.",
       phrase: "Would you be against sending just the dot points first?",
     },
+    {
+      situation: "Asking a neighbour to keep an eye on the house",
+      move: "Make it easy to say it's inconvenient.",
+      phrase:
+        "Would it be a hassle to grab my mail on Thursday while I'm away?",
+    },
   ],
   calibration: {
     working: [
@@ -250,11 +314,16 @@ export const TC131: CardData = {
       "Stalled messages get a fast, friendly reply instead of silence.",
       "People flag real objections early rather than nodding politely.",
       "Nobody feels cornered into fake agreement.",
+      "They say 'Actually, yes, it is a bit tight' and then offer a better time themselves.",
+      "People answer in one line instead of leaving you on read.",
     ],
     adjust: [
       "They look confused by a double negative: re-ask in plain positive English.",
       "They bristle at 'given up on...': drop textbook templates completely.",
       "You catch yourself using it to guilt-trip: state what you actually need directly.",
+      "They answer 'no' when they meant yes: the question was confusing, so re-ask it in plain positive form.",
+      "They reply 'no problem' to a chase and still do nothing: ask for a specific date instead (TC068).",
+      "You feel irritated by a 'no': thank them for the honest answer and move on.",
     ],
   },
   drill: [
@@ -299,6 +368,8 @@ export const TC131: CardData = {
     "Did I avoid manipulative 'Have you given up on...' guilt traps?",
     "Was saying 'no' truly safe and welcomed if they needed it?",
     "Did I keep the grammar simple with zero confusing double negatives?",
+    "If they said no, did I thank them and move on without sighing?",
+    "Did I use it only where the other person genuinely had room to decline?",
   ],
   example: {
     without: [
@@ -356,12 +427,25 @@ export const TC131: CardData = {
       title: "Honour either answer immediately",
       body: "If they say it's a bad time or want to drop it, accept warmly on the spot.",
     },
+    {
+      step: "4",
+      title: "Listen for what the answer means",
+      body: "A 'no' to a no-oriented question usually means go ahead. If it's unclear, check once with a plain follow-up.",
+      examples: [{ label: "Check", text: '"So Thursday is fine?"' }],
+    },
+    {
+      step: "5",
+      title: "Follow through on what they said",
+      body: "Do what you promised: keep it to two minutes, move the time or free the slot. Respecting the answer is what makes people honest with you next time.",
+    },
   ],
   liveThreadClues: [
     "Someone looks harried when you walk up to ask for a minute.",
     "A friend or coworker has left a plan sitting on 'maybe' for days.",
     "You want to float a smaller or shifted plan without guilt.",
     "People seem hesitant to say what's wrong with a proposal.",
+    "A reply is overdue and you're tempted to send a third nudge.",
+    "You're about to ask a favour from someone who finds it hard to say no.",
   ],
   depthDial: [
     {
@@ -408,6 +492,23 @@ export const TC131: CardData = {
       soundsLike: '"Would you hate it if I passed the salt?"',
       better: "Save it for moments with real social friction or time pressure.",
     },
+    {
+      mistake: "Misreading the answer",
+      soundsLike:
+        "They say 'No, go ahead' and you hear a refusal and walk off.",
+      better: '"Sorry, so that\'s fine to go ahead?"',
+    },
+    {
+      mistake: "Sulking at a no",
+      soundsLike: '"Fine. Forget I asked."',
+      better: '"No worries, thanks for being straight with me."',
+    },
+    {
+      mistake: "Firing several in a row",
+      soundsLike:
+        '"Bad time? Too much? Too soon? Any objection to any of this?"',
+      better: "Ask one clear question, then wait for the answer.",
+    },
   ],
   recoveryPhrases: [
     "Let me ask that normally. Does Thursday work, or better to leave it till next week?",
@@ -415,6 +516,8 @@ export const TC131: CardData = {
     "Skip the polite wording, if Tuesday doesn't suit, just say.",
     "I don't want to corner you into a yes, tell me honestly if it's a bad week.",
     "Ignore my clunky wording, totally fine either way.",
+    "Let me flip that round. Is Wednesday easier for you?",
+    "Sorry, I made that sound more complicated than it is. Does Friday work?",
   ],
   bestRecoveryLine:
     "Let me ask that normally. Does Thursday work, or better to leave it till next week?",
@@ -444,6 +547,14 @@ export const TC131: CardData = {
         '"Totally your call if you\'d rather wait till next month."',
       ],
     },
+    {
+      label: "No-oriented check then specific ask",
+      sequence: "TC131 No-oriented phrasing, then TC068 Specific ask",
+      example: [
+        '"Is now a terrible time for a quick question?"',
+        '"Could you send me the final numbers by Thursday midday?"',
+      ],
+    },
   ],
   relatedTechniques: [
     {
@@ -465,6 +576,16 @@ export const TC131: CardData = {
       id: "TC124",
       reason:
         "Calibrated 'how' and 'what' questions explore the real constraint once someone says 'actually, yeah, that's tight'.",
+    },
+    {
+      id: "TC068",
+      reason:
+        "Specific ask names the exact thing and time once they've said it's a good moment.",
+    },
+    {
+      id: "TC072",
+      reason:
+        "Low-pressure invitation suits social plans where no-oriented wording keeps things easy.",
     },
   ],
 };

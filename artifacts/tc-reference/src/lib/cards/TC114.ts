@@ -58,6 +58,7 @@ export const TC114: CardData = {
     "It is not holding your breath or turning stone-faced while listening.",
     "It is not policing subtle neurodivergent movement that helps you focus quietly.",
     "It is not banning expressive hand gestures when you are actually explaining something (use TC119 Natural open gestures for that).",
+    "It is not hiding your feelings, since you can still look interested and warm.",
   ],
   overview: {
     coreFormula: [
@@ -78,6 +79,7 @@ export const TC114: CardData = {
       "Replacing rapid 'yep-yep-yep' head nodding with calm attention.",
       "Standing to make a short point or toast without swaying side to side.",
       "Staying grounded during banter, teasing, or an indirect dig.",
+      "Sitting through a long meeting or family dinner without fidgeting.",
     ],
   },
   notFor: [
@@ -85,6 +87,8 @@ export const TC114: CardData = {
     "Casual banter where a stiff, motionless posture makes you look tense.",
     "Long meetings where discreet quiet movement (shifting weight or holding a pen calmly) keeps you comfortable.",
     "Any moment where forced stillness makes you hold your breath.",
+    "A long flight or train seat where shifting around is simply needed to stay comfortable.",
+    "Dancing, sport or any activity where movement is the point.",
   ],
   phraseBank: [
     {
@@ -99,6 +103,8 @@ export const TC114: CardData = {
         "Makes sense, carry on.",
         "Okay, I follow.",
         "Go ahead.",
+        "Mm, I hear you.",
+        "Fair enough, go on.",
       ],
     },
     {
@@ -113,6 +119,8 @@ export const TC114: CardData = {
         "I'm glad you brought this up, go ahead.",
         "No rush, I'm right here.",
         "Tell me the rest of how that played out.",
+        "Take as long as you need.",
+        "I'm happy to sit with this for a bit.",
       ],
     },
     {
@@ -127,6 +135,8 @@ export const TC114: CardData = {
         "Thanks for telling me straight. Give me an example so I've got it right.",
         "Let's take a steady look at the options.",
         "I appreciate the honest read on this.",
+        "Let's walk through it step by step.",
+        "Thanks, I'd like to take that in before I respond.",
       ],
     },
     {
@@ -140,6 +150,8 @@ export const TC114: CardData = {
         "Let's keep this simple and clear.",
         "That's not a change we can make today.",
         "I hear you, and my answer stays no.",
+        "I'm not changing the plan today.",
+        "That's a firm no from me, but I'm happy to explain.",
       ],
     },
     {
@@ -153,6 +165,8 @@ export const TC114: CardData = {
         "Didn't mean to look impatient there, I'm listening.",
         "Sorry, was tapping my foot out of habit. Keep going.",
         "Let me put my mug down so I'm not fiddling while you talk.",
+        "Sorry, I was bouncing my leg, I'll stop.",
+        "Apologies for the tapping, carry on.",
       ],
     },
     {
@@ -166,6 +180,8 @@ export const TC114: CardData = {
         "Let's stay steady and sort out the facts first.",
         "I'm not going anywhere, let's talk it through.",
         "Give me one beat to take that in cleanly.",
+        "I want to take this in properly before I answer.",
+        "Let me think about that for a moment.",
       ],
     },
     {
@@ -179,6 +195,21 @@ export const TC114: CardData = {
         "One thing I want to leave with the room.",
         "Really appreciate the work everyone put into this.",
         "Let's keep the focus on Friday's deadline.",
+        "Thanks, everyone, I'll keep this brief.",
+        "Here's what I'd like us to do next.",
+      ],
+    },
+    {
+      id: "family-friends",
+      label: "With family",
+      tag: "Settled and unhurried at home",
+      tone: "Warm",
+      phrases: [
+        "Come and sit down, Dad, I'm not going anywhere.",
+        "Take your time, love, there's no hurry.",
+        "I'll put the phone away and just listen.",
+        "Let's sit on the couch and have a proper chat.",
+        "Okay, tell me the whole story.",
       ],
     },
   ],
@@ -209,6 +240,17 @@ export const TC114: CardData = {
       phrase:
         "I'm fidgeting because I've had too much coffee, not because I'm rushing you.",
     },
+    {
+      condition: "You feel your leg bouncing under the table",
+      action: "Press both feet flat on the floor and let your knees soften.",
+      phrase: "Sorry, I was bouncing my leg, I'll stop.",
+    },
+    {
+      condition: "Someone makes a sharp remark and your hands tighten",
+      action:
+        "Open your hands, take one breath, and answer at your normal pace.",
+      phrase: "Let me think about that for a moment.",
+    },
   ],
   ladder: [
     {
@@ -225,6 +267,11 @@ export const TC114: CardData = {
       weak: "Frozen upright like a statue without breathing or blinking.",
       better: "Relaxed posture with occasional quiet fidget.",
       best: '"Take your time, I\'m not rushing off."',
+    },
+    {
+      weak: "Rocks from heel to toe while giving an update.",
+      better: '"Sorry, I\'m restless today." (still rocking)',
+      best: "\"Here's what I'd like us to do next.\"",
     },
   ],
   scenarios: [
@@ -254,17 +301,28 @@ export const TC114: CardData = {
       move: "Set the pen down cleanly and own it in five words if anyone glanced.",
       phrase: "Sorry for clicking that pen, carry on.",
     },
+    {
+      situation: "Waiting in a lobby before a meeting",
+      move: "Keep your hands resting and your feet planted instead of pacing or checking your phone over and over.",
+      phrase: "Thanks, I'm happy to wait.",
+    },
   ],
   calibration: {
     working: [
       "The other person slows down and feels less rushed to finish.",
       "Your voice sounds steadier because your breathing isn't jangled by restless movement.",
       "Hard points land with calm weight without needing louder volume.",
+      "People finish their whole sentence without you jumping in.",
+      "You feel less jumpy inside, because slower movement settles your breathing.",
+      "Colleagues bring you harder topics because you look steady.",
     ],
     adjust: [
       "You feel locked up or rigid: drop your shoulders on an exhale and soften your knees.",
       "The other person looks unsure if you're taking it in: add one slow nod or 'Yeah, got it.'",
       "You are explaining a spatial or two-part idea: bring in natural open gestures (TC119) while you speak, then rest again.",
+      "You feel stiff after a long meeting: shift your weight gently every few minutes rather than freezing.",
+      "People think you're not interested: add a slow nod and a small murmur like mm (TC033).",
+      "Your hands go to your pockets or crossed arms and look closed: rest them on the table or let them hang loosely.",
     ],
   },
   drill: [
@@ -309,6 +367,8 @@ export const TC114: CardData = {
     "Did I keep my breathing relaxed so stillness didn't turn rigid?",
     "Did I slow rapid nodding down to calm, attentive nods?",
     "Did I let natural gestures return when explaining ideas, then rest when listening?",
+    "Did I allow small natural movements, like a blink, a breath or one slow nod?",
+    "Did I notice my main fidget early and set it down?",
   ],
   example: {
     without: [
@@ -363,13 +423,21 @@ export const TC114: CardData = {
       title: "Trade rapid nodding for one unhurried nod",
       body: "Keep breathing steadily and acknowledge with one slow nod every few sentences rather than rapid bobbing.",
       examples: [
-        { label: "Steady cue", text: '"Keep going, I\'m listening."' },
+        {
+          label: "Steady cue",
+          text: '"Keep going, I\'m listening."',
+        },
       ],
     },
     {
       step: "4",
       title: "Hold quiet on your key sentence",
       body: "Keep hands calm on the main decision or boundary, then resume natural movement once the exchange flows again.",
+    },
+    {
+      step: "5",
+      title: "Release gently after the moment",
+      body: "Once the tough moment passes, let your shoulders and hands loosen so that stillness doesn't turn into tension.",
     },
   ],
   liveThreadClues: [
@@ -378,6 +446,7 @@ export const TC114: CardData = {
     "You are nodding very fast while waiting for your turn to talk.",
     "You are standing to speak and feel yourself swaying side to side.",
     "Banter or a sharp comment comes your way and you want to stay unflustered.",
+    "You feel your face and shoulders tightening as someone speaks bluntly.",
   ],
   depthDial: [
     {
@@ -394,6 +463,11 @@ export const TC114: CardData = {
       depth: "Anchored delivery",
       useWhen: "Making a firm boundary or hard call",
       phrase: '"No, I can\'t sign off on that as it sits."',
+    },
+    {
+      depth: "Standing and speaking",
+      useWhen: "A short speech or update on your feet",
+      phrase: '"Thanks, everyone, I\'ll keep this brief."',
     },
   ],
   commonMistakes: [
@@ -419,6 +493,23 @@ export const TC114: CardData = {
       soundsLike: "Twisting paperclips, snapping pens, spinning rings.",
       better: "Leave props on the table and rest hands openly.",
     },
+    {
+      mistake: "Folded arms as a stillness shortcut",
+      soundsLike: "Crossing your arms tightly to stop your hands moving.",
+      better: "Rest your hands on the table or loosely at your sides.",
+    },
+    {
+      mistake: "Frozen face",
+      soundsLike:
+        "No blinking or expression while someone shares something tricky.",
+      better: "Keep your face soft and let small expressions through.",
+    },
+    {
+      mistake: "Fidgeting with your phone instead",
+      soundsLike: "Spinning your phone or checking it under the table.",
+      better:
+        "Place it face down and out of reach before the conversation starts.",
+    },
   ],
   recoveryPhrases: [
     "I'm fidgeting because I've had too much coffee, not because I'm rushing you.",
@@ -426,6 +517,8 @@ export const TC114: CardData = {
     "Didn't mean to look impatient there, I'm listening.",
     "Sorry, was tapping my foot out of habit. Keep going.",
     "Let me put my mug down so I'm not fiddling while you talk.",
+    "That was my restless leg, nothing to do with you. Keep going.",
+    "I'm just shifting my chair, and I'm listening to every word.",
   ],
   bestRecoveryLine: "Sorry for clicking that pen, carry on.",
   chains: [
@@ -444,6 +537,23 @@ export const TC114: CardData = {
       example: [
         '"Fair call, I definitely earned that one."',
         '"Anyway, back to Friday\'s plan."',
+      ],
+    },
+    {
+      label: "Calm under a dig",
+      sequence: "Calm stillness, then fogging",
+      example: [
+        '"That\'s fair, I can see why it looks that way."',
+        '"Anyway, what do we still need to sort for Friday?"',
+      ],
+    },
+    {
+      label: "Standing to speak",
+      sequence:
+        "Grounded posture reset, calm stillness, then downward inflection",
+      example: [
+        '"Thanks, everyone, I\'ll keep this brief."',
+        '"The deadline is the end of the month."',
       ],
     },
   ],
@@ -467,6 +577,16 @@ export const TC114: CardData = {
       id: "TC103",
       reason:
         "TC103 Receive feedback well benefits hugely from TC114 because quiet hands keep defensiveness out of your body language.",
+    },
+    {
+      id: "TC033",
+      reason:
+        "TC033 Minimal encouragers give you a small sound to use instead of rapid nodding.",
+    },
+    {
+      id: "TC107",
+      reason:
+        "TC107 Fogging and broken record gives your steady body a calm line to match when someone pushes.",
     },
   ],
 };

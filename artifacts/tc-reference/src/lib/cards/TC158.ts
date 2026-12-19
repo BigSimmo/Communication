@@ -87,6 +87,7 @@ export const TC158: CardData = {
     "When the other person already started talking about something pressing",
     "Overcomplicating a two-second hello while passing in a corridor",
     "Treating every social moment like a podcast interview",
+    "Someone with headphones on, in a hurry, or clearly on their way somewhere.",
   ],
   phraseBank: [
     {
@@ -101,6 +102,7 @@ export const TC158: CardData = {
         "Have you read or watched anything decent lately? I'm out of ideas.",
         "Long week, or actually a decent one?",
         "Any fun plans coming up this weekend, or pure couch time?",
+        "Anything good on the telly lately, or have you given up on it?",
       ],
     },
     {
@@ -115,6 +117,7 @@ export const TC158: CardData = {
         "What's something small that made your week unexpectedly better?",
         "If you had a totally free Saturday tomorrow, where would you head?",
         "What brought a smile to your face this week, work or otherwise?",
+        "What's been your favourite meal out this year so far?",
       ],
     },
     {
@@ -129,6 +132,7 @@ export const TC158: CardData = {
         "What are you looking forward to once Friday rolls around?",
         "Is this your quiet morning or straight into back-to-back calls?",
         "Have you found a good lunch spot near the new office yet?",
+        "Did you get a proper break over the weekend, or was it all errands?",
       ],
     },
     {
@@ -142,6 +146,7 @@ export const TC158: CardData = {
         "What's everyone obsessed with at the moment that I completely missed?",
         "Did anything genuinely surprise you this week?",
         "What's your current go-to coffee or tea order when you need a reset?",
+        "What's one thing you're looking forward to this month, big or small?",
       ],
     },
     {
@@ -155,6 +160,7 @@ export const TC158: CardData = {
         "Have you met many people here yet, or are you scoping out the room like me?",
         "What's the best thing you have heard from someone here tonight?",
         "How did you first get into this area in the first place?",
+        "What's something you've learned recently that you've enjoyed?",
       ],
     },
     {
@@ -168,6 +174,20 @@ export const TC158: CardData = {
         "Wait, let me actually pause and say hi properly. Good to see you.",
         "No need to rack your brain. How has the week treated you overall?",
         "Sorry, sounding like a game-show host there. Grabbing a drink?",
+        "That question was a bit random. How are you actually finding the evening?",
+      ],
+    },
+    {
+      id: "neighbours-local",
+      label: "Neighbours, shops & school gates",
+      tag: "Everyday places, easy answers",
+      tone: "Warm",
+      phrases: [
+        "Have you found a better bakery than the one on the corner, or is that still the winner?",
+        "Is that your dog? He looks like he runs this park. What's his name?",
+        "Do you reckon we'll ever get a decent summer this year, or is it going to be wet again?",
+        "Have you tried the new place that opened by the station yet?",
+        "What's the best thing your kids have brought home from school this term?",
       ],
     },
   ],
@@ -204,6 +224,13 @@ export const TC158: CardData = {
       phrase:
         "Sorry, sounding like a game-show host there. How has the week treated you overall?",
     },
+    {
+      condition:
+        "You're with a neighbour, a dog walker or another parent you see often",
+      action:
+        "Ask about something you can both see, like the dog, the weather or the local shops.",
+      phrase: "Have you tried the new place that opened by the station yet?",
+    },
   ],
   ladder: [
     {
@@ -220,6 +247,11 @@ export const TC158: CardData = {
       weak: '"If you could have dinner with anyone dead or alive, who would it be?"',
       better: '"Do you know the hosts?"',
       best: '"How do you know the hosts, or did you just follow the food?"',
+    },
+    {
+      weak: '"Nice weather, isn\'t it?" (said to the same person every morning)',
+      better: '"How\'s your week going?"',
+      best: '"Have you found a better bakery than the one on the corner, or is that still the winner?"',
     },
   ],
   scenarios: [
@@ -264,12 +296,16 @@ export const TC158: CardData = {
       "Their answer gives you two or three natural follow-up threads.",
       "Both of you laugh or lean in within the first twenty seconds.",
       "They ask a genuine question back right away.",
+      "They add a small story or a name, such as the dog, the cafe or the weekend plan.",
+      "The chat runs for an extra minute or two without either of you trying.",
     ],
     adjust: [
       "They look tired or blank: offer a simple two-option prompt like 'Long week, or decent one?'",
       "You hear yourself sounding overly quirky: drop back to plain everyday warmth.",
       "They give a tiny detail: follow THAT thread instead of asking another unrelated opener.",
       "They seem flat or preoccupied: skip playful prompts and offer calm warmth.",
+      "They answer in two words and look away: take the hint, smile and let them go.",
+      "You keep asking the same question to the same person: find a new angle or ask about a different part of their week.",
     ],
   },
   drill: [
@@ -315,6 +351,7 @@ export const TC158: CardData = {
     "Did I avoid weird gimmick or trivia questions?",
     "Did I actually listen and follow their answer instead of firing another opener?",
     "Did I match the mood of the moment?",
+    "Did I pick something that works with the setting, rather than a question I've used all week?",
   ],
   example: {
     without: [
@@ -399,12 +436,20 @@ export const TC158: CardData = {
       phrase:
         "I'm trying to skip the usual 'what do you do' loop. What have you enjoyed working on lately?",
     },
+    {
+      depth: "Local light",
+      useWhen:
+        "you're chatting with neighbours, shopkeepers or parents at the school gate",
+      phrase: "Have you tried the new place that opened by the station yet?",
+    },
   ],
   liveThreadClues: [
     "Someone answers 'Good, busy' in flat autopilot.",
     "Two people stand silently by the drinks waiting for a topic.",
     "Every intro at an event starts with job titles and stiff nods.",
     "You realise you have had the exact same surface chat three weeks running.",
+    'You\'ve said "Busy?" to the same acquaintance three weeks in a row',
+    "A friend glances at their phone, which tends to mean the chat has gone flat",
   ],
   commonMistakes: [
     {
@@ -434,6 +479,17 @@ export const TC158: CardData = {
       soundsLike: "Waiting for your turn while they answer your question.",
       better: "Follow up on one specific word from what they just said.",
     },
+    {
+      mistake: "Opening with a complaint",
+      soundsLike: '"Isn\'t this queue ridiculous? I hate this place."',
+      better: '"Have you tried the new place that opened by the station yet?"',
+    },
+    {
+      mistake: "Using the same opener on everyone",
+      soundsLike: '"How\'s the week going?" to every single person.',
+      better:
+        "Pick something specific, like the dog, the shirt or the shop, for each person.",
+    },
   ],
   recoveryPhrases: [
     "Sorry, sounding like a game-show host there. How has the week treated you overall?",
@@ -441,6 +497,8 @@ export const TC158: CardData = {
     "Haha, ignore the random question, it has been a long afternoon. How is your day actually going?",
     "No need to rack your brain. Grabbing a coffee?",
     "Wait, let me actually pause and say hi properly. Good to see you.",
+    "That question was a bit random. How are you actually finding the evening?",
+    "Ignore me, I'm on autopilot. How's your day been?",
   ],
   bestRecoveryLine:
     "No need to rack your brain. How has the week treated you overall?",
@@ -506,6 +564,11 @@ export const TC158: CardData = {
       id: "TC159",
       reason:
         "When a lively opener turns into a great chat, follow up effortlessly the next day with TC159.",
+    },
+    {
+      id: "TC154",
+      reason:
+        "Warm introductions are the natural next step once a lively opener gets two groups of people chatting.",
     },
   ],
 };

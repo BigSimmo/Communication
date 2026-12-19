@@ -58,6 +58,7 @@ export const TC144: CardData = {
     "Not counter-attacking ('Well you forgot last week!').",
     "Not apologising just to keep the peace when the facts aren't yours.",
     "Not dumping ten defensive screenshots in a panic.",
+    "Not going silent and letting the blame stand.",
   ],
   overview: {
     coreFormula: [
@@ -78,12 +79,16 @@ export const TC144: CardData = {
       "Receiving a heated email pinning someone else's miss on you",
       "Mixed-fault situations where you own 10% and they claim 100%",
       "Resisting the urge to say 'sorry' just to make conflict stop",
+      "A group chat where someone names you for a missed task that was never yours",
     ],
   },
   notFor: [
     "Moments where you actually did drop the ball (use TC101)",
     "Physical or verbal abuse where leaving or getting help is required",
     "High-stakes formal disputes needing written records rather than live debate",
+    "When you're not sure what happened: check the facts first before you say anything.",
+    "A friendly joke about a small slip, where laughing along is the better move.",
+    "Feedback you asked for, where listening comes first (TC103).",
   ],
   phraseBank: [
     {
@@ -98,6 +103,8 @@ export const TC144: CardData = {
         "Happy to help sort it, though I didn't change those numbers.",
         "Just so we're working off the same facts, I sent the draft on Monday and flagged the missing sign-off.",
         "Looking at the email, I flagged that risk on Tuesday.",
+        "Can we pull up the email thread and check who sent what?",
+        "Let's look at the dates so we're all working from the same page.",
       ],
     },
     {
@@ -110,6 +117,8 @@ export const TC144: CardData = {
         "I think there's a mix-up, I wasn't copied in.",
         "Just checking, that one wasn't with me.",
         "Hold on, let's look at what actually happened.",
+        "I think that one landed with someone else. Let me check.",
+        "That wasn't on my list. Who had it?",
       ],
     },
     {
@@ -122,6 +131,8 @@ export const TC144: CardData = {
         "Makes sense you're annoyed it slipped. Let's look at what actually happened.",
         "I'm not brushing off the problem, I just don't own that piece.",
         "I understand why the delay is annoying. Let's sort the next step calmly.",
+        "I can see why you're frustrated. Let's work out what happened.",
+        "That sounds like a stressful week, and I want to help fix it.",
       ],
     },
     {
@@ -134,6 +145,7 @@ export const TC144: CardData = {
         "I could have flagged it earlier, fair point, though I didn't make the call.",
         "I'll take the communication gap, not the budget error.",
         "Fair point that I replied late. The pricing change itself wasn't mine.",
+        "I should have checked in sooner, and I'll own that bit.",
       ],
     },
     {
@@ -146,6 +158,8 @@ export const TC144: CardData = {
         "Let's separate sorting the fix from blaming the wrong person.",
         "That piece sat outside my remit, let's check who signed it off.",
         "I didn't make that call. Here's what I can help with today.",
+        "That decision wasn't mine, so I can't answer for it. I can help work out who can.",
+        "I'm not the right person to blame for that, though I'm happy to help fix it.",
       ],
     },
     {
@@ -157,6 +171,7 @@ export const TC144: CardData = {
         "I'm happy to help solve this, not to wear blame for a decision I wasn't part of.",
         "I'm not going to accept responsibility for something I didn't touch.",
         "Let's take twenty minutes if this is getting heated, then look at the timeline calmly.",
+        "I'll keep helping, though I won't accept the blame for something I wasn't part of.",
       ],
     },
     {
@@ -168,6 +183,20 @@ export const TC144: CardData = {
         "I got defensive because that felt unfair. Let's look at the facts calmly.",
         "Wait, I just apologised to end the row, though that actually wasn't my piece.",
         "I got defensive because that landed unfairly. Let's check what actually happened.",
+        "I raised my voice there and I'm sorry. Let's go back to the facts.",
+      ],
+    },
+    {
+      id: "home_and_friends",
+      label: "At home and with friends",
+      tag: "Plans that went wrong and who gets the blame",
+      tone: "Warm",
+      phrases: [
+        "I know the weekend didn't go to plan. Let's work out what happened without pointing fingers.",
+        "I didn't book that one, but I can see it's annoying. What would help now?",
+        "I'm happy to sort it out, I just want us to agree on who did what first.",
+        "You sound really stressed. Can we take a breath and go through it together?",
+        "I'll apologise for the bit that was mine. The rest I'd like us to check.",
       ],
     },
   ],
@@ -203,6 +232,13 @@ export const TC144: CardData = {
       phrase:
         "Wait, I just apologised to end the row, though that actually wasn't my piece.",
     },
+    {
+      condition: "The blame arrives in writing with several people copied in",
+      action:
+        "Reply with dated facts only, short and neutral, and offer a quick call.",
+      phrase:
+        "Thanks for raising this. For the record, I sent the draft on Monday, and I'm happy to jump on a call to sort the next step.",
+    },
   ],
   ladder: [
     {
@@ -219,6 +255,11 @@ export const TC144: CardData = {
       weak: '"Fine, whatever, blame me for everything like always."',
       better: "\"I don't think that's fair.\"",
       best: "\"I'm happy to help solve this, not to wear blame for a decision I wasn't part of.\"",
+    },
+    {
+      weak: '"It\'s not my fault, it was obviously someone else, go and ask them!"',
+      better: '"That wasn\'t me, to be honest."',
+      best: "\"I can see why you're frustrated. I didn't make that call, so let's find out who did and fix it.\"",
     },
   ],
   scenarios: [
@@ -254,6 +295,13 @@ export const TC144: CardData = {
       phrase:
         "Wait, I just apologised to end the row, though that actually wasn't my piece.",
     },
+    {
+      situation:
+        "A family member blames you for arriving late when someone else changed the plan",
+      move: "Stay calm, lay out the sequence and offer to help with what's next.",
+      phrase:
+        "I know it's frustrating. The time changed after I'd left, so let's work out how to make up the delay.",
+    },
   ],
   calibration: {
     working: [
@@ -261,11 +309,16 @@ export const TC144: CardData = {
       "Volume in the room drops and focus shifts to facts or fixes.",
       "Others check the timeline instead of piling on.",
       "You didn't swallow false blame or turn it into a finger-pointing brawl.",
+      "The accuser slows down and starts checking the facts with you.",
+      "You feel steady afterwards rather than shaky or guilty.",
     ],
     adjust: [
       "They escalate into personal attacks: call a break (TC105) or switch to written BIFF (TC066).",
       "You actually DID make a real mistake: stop defending and use TC101.",
       "You feel your speed rising: force a two-second exhale before answering.",
+      "They talk over you: wait for a breath and repeat the one fact calmly.",
+      "You over-explained with a long list: choose one fact and stop.",
+      "You were partly responsible and skipped over it: own that bit first (TC101).",
     ],
   },
   drill: [
@@ -311,6 +364,7 @@ export const TC144: CardData = {
     "Did I avoid falsely apologising just to end the tension?",
     "Did I stick to verifiable facts (dates, notes, emails)?",
     "Did I own any genuine small slice that actually was mine?",
+    "Did I offer to help fix the problem, not only defend myself?",
   ],
   example: {
     without: [
@@ -380,12 +434,25 @@ export const TC144: CardData = {
       title: "Pivot to solving or hold a boundary",
       body: "Offer to help fix what needs fixing without accepting false guilt, or cap repeated scapegoating firmly.",
     },
+    {
+      step: "5",
+      title: "Close the loop on the fix",
+      body: "Once the heat drops, agree who will do what by when so the problem gets fixed and the blame doesn't come back.",
+      examples: [
+        {
+          label: "Say",
+          text: "\"Let's confirm who's checking the figures and have an answer by Thursday.\"",
+        },
+      ],
+    },
   ],
   liveThreadClues: [
     "'You always drop the ball on this'",
     "Being blamed in front of a group or manager",
     "Urge to say sorry just to end the tension",
     "Spike in heart rate and urge to point fingers back",
+    "A message that starts with 'Why didn't you' and copies in other people",
+    "Someone saying 'again' about something that was never yours",
   ],
   depthDial: [
     {
@@ -434,11 +501,30 @@ export const TC144: CardData = {
       soundsLike: '"Technically nobody told me..." when it was your job',
       better: "Switch to TC101 and own it cleanly.",
     },
+    {
+      mistake: "Accepting the blame to end the row",
+      soundsLike: '"Fine, it was me, can we just move on?"',
+      better: "\"I'll own my part. The rest I'd like us to check.\"",
+    },
+    {
+      mistake: "Going quiet and sulking",
+      soundsLike: "Saying nothing and letting the blame sit.",
+      better: "\"I'd like to check the timeline so we're clear.\"",
+    },
+    {
+      mistake: "Making it personal",
+      soundsLike: '"You\'re always blaming everyone else."',
+      better: '"Let\'s focus on what happened with this one."',
+    },
   ],
   recoveryPhrases: [
     "I got defensive because that felt unfair. Let's look at the facts calmly.",
     "Wait, I just apologised to end the row, though that actually wasn't my piece.",
     "I got defensive because that landed unfairly. Let's check what actually happened.",
+    "I snapped there and that wasn't helpful. Let's look at the dates together.",
+    "I apologised too quickly before. Let me explain what actually happened.",
+    "Sorry for the sharp tone. I do want to help sort this out.",
+    "I got a bit defensive then. Can we go through the email thread together?",
   ],
   bestRecoveryLine:
     "I got defensive because that landed unfairly. Let's check what actually happened.",
@@ -461,6 +547,24 @@ export const TC144: CardData = {
         "\"I'm happy to help fix it, and I'm not wearing blame for a call I didn't make.\"",
       ],
     },
+    {
+      label: "Steadiness then clarify the objection",
+      sequence:
+        "Steadiness under unfair blame (TC144), then clarify objection (TC069)",
+      example: [
+        '"I can see this has caused a real headache."',
+        '"Which part of the delay is the biggest problem for you right now?"',
+      ],
+    },
+    {
+      label: "Steadiness then own your slice",
+      sequence:
+        "Steadiness under unfair blame (TC144), then effective apology (TC101)",
+      example: [
+        '"Just to keep the facts straight, I didn\'t change those numbers."',
+        '"I did reply late, and I\'m sorry for that part."',
+      ],
+    },
   ],
   relatedTechniques: [
     {
@@ -481,6 +585,16 @@ export const TC144: CardData = {
     {
       id: "TC101",
       reason: "Effective apology: use whenever the mistake actually IS yours.",
+    },
+    {
+      id: "TC060",
+      reason:
+        "Positive assumption: check for an honest mix-up before you assume bad intent.",
+    },
+    {
+      id: "TC014",
+      reason:
+        "Validate the concern: acknowledge their stress without accepting their version of events.",
     },
   ],
 };

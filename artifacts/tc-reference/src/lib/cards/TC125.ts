@@ -68,6 +68,7 @@ export const TC125: CardData = {
     "Not a ten-minute apology that talks everyone out of a solid plan.",
     "Not hiding a major problem behind a tiny throwaway flaw.",
     "Not dodging real accountability when you've made a mistake.",
+    "Not a way to fish for reassurance, as in \"I'm probably wrong, aren't I?\"",
   ],
   overview: {
     coreFormula: [
@@ -88,6 +89,7 @@ export const TC125: CardData = {
       "Inviting friends or family to something with a known hassle (drive, cost, timing)",
       "Sharing a rough early draft so people critique the right part",
       "Building credibility when you are clearly biased towards your own idea",
+      "Asking a mate or neighbour for help with a job that you know is a bit of a slog.",
     ],
   },
   notFor: [
@@ -96,6 +98,7 @@ export const TC125: CardData = {
     "The catch is a minor detail nobody cares about and raising it only wastes time.",
     "Your idea genuinely has a fatal flaw that needs fixing before you pitch it.",
     "You're already feeling shaky and talking yourself down out of habit.",
+    "You're talking to someone who is already fed up and a long list of snags would only add to it.",
   ],
   phraseBank: [
     {
@@ -111,6 +114,7 @@ export const TC125: CardData = {
         "I know this asks a bit of extra prep upfront so the rest of the week runs smoothly.",
         "It won't win any beauty awards, though it solves the mess tonight.",
         "It takes ten minutes longer to set up, then saves an hour every Friday.",
+        "Heads up, it's a bit fiddly to set up, though it only takes one go.",
       ],
     },
     {
@@ -126,6 +130,7 @@ export const TC125: CardData = {
         "Parking around there is average, though we can take one car and split a taxi home.",
         "It's a bit early on a Sunday, though we'll be done by eleven.",
         "The walk up is steep, though the view at the top makes up for it.",
+        "It's a bit of a squeeze for six of us, though the courtyard is lovely.",
       ],
     },
     {
@@ -140,6 +145,7 @@ export const TC125: CardData = {
         "The risk is two teams needing the same room on Tuesday, so I've flagged a backup.",
         "The draft is light on final numbers, though the structure is ready to test.",
         "This takes two extra hours on Thursday so nobody's scrambling on Friday.",
+        "The limit here is budget, so I've kept it to the essentials.",
       ],
     },
     {
@@ -154,6 +160,7 @@ export const TC125: CardData = {
         "The trade-off is less choice on dates, in exchange for locking it in early.",
         "You'll lose a bit of flexibility here, in return for half the admin.",
         "The snag is we need an answer by noon, otherwise we wait a month.",
+        "This is quicker, not cheaper, so it suits the tight deadline.",
       ],
     },
     {
@@ -167,6 +174,7 @@ export const TC125: CardData = {
         "Let me be clearer. There's one real snag, and here's how we cover it.",
         "I sounded like I was talking us out of it. The catch is small compared to what it saves.",
         "Hold on, I made that sound worse than it is. Here's how we keep the risk small.",
+        "I'm making it sound worse than it is, the catch is small and I can cover it.",
       ],
     },
     {
@@ -180,6 +188,20 @@ export const TC125: CardData = {
         "If I were on your side of the call, I'd worry about turnaround time too, so we built in a buffer.",
         "The elephant in the room is last quarter's delay, and here's what we changed so it doesn't repeat.",
         "I won't pretend this works for every edge case, though it handles ninety percent cleanly.",
+        "I know the last rollout dragged on, so I've built in a week of slack this time.",
+      ],
+    },
+    {
+      id: "home-neighbours",
+      label: "Home and neighbours",
+      tag: "Renovations, rosters and favours",
+      tone: "Warm",
+      phrases: [
+        "The catch with the new roster is Wednesdays are tighter, though the weekends get easier.",
+        "Fair warning, the fence job will be noisy for a day, then it's done.",
+        "I know it's a Saturday morning ask, so say no if it doesn't suit.",
+        "The downside of the earlier pickup is a rushed breakfast, though we're home by three.",
+        "It's not a fancy plan, though it keeps the cost under what we spent last year.",
       ],
     },
   ],
@@ -207,6 +229,21 @@ export const TC125: CardData = {
       action: "Keep going calmly and ask what else worries them.",
       phrase: "That's the main catch I can see. What else looks shaky to you?",
     },
+    {
+      condition: "You're not sure the flaw is big enough to mention",
+      action:
+        "Ask yourself if they would be annoyed to find it out later. If yes, name it now.",
+      phrase:
+        "One thing worth knowing before you decide, it runs a bit over budget.",
+    },
+    {
+      condition:
+        "They look sceptical before you have said any of the downsides",
+      action:
+        "Name the likely objection yourself in one sentence, then give your answer to it.",
+      phrase:
+        "You're probably thinking it's too pricey, so here's why the numbers still work.",
+    },
   ],
   ladder: [
     {
@@ -223,6 +260,11 @@ export const TC125: CardData = {
       weak: "I'm terrible at this, it's probably rubbish, sorry.",
       better: "It's still a rough draft.",
       best: "It's a first pass so the wording's plain, though the numbers are checked.",
+    },
+    {
+      weak: "It's perfect, you'll love it, and there's honestly nothing to worry about.",
+      better: "There are one or two small things, but nothing major.",
+      best: '"The only real catch is the early start, though it means we beat the traffic both ways."',
     },
   ],
   scenarios: [
@@ -256,6 +298,13 @@ export const TC125: CardData = {
       phrase:
         "You'll remember last month's mix-up. Here's the check we added so it doesn't happen again.",
     },
+    {
+      situation:
+        "Asking a flatmate to swap the bathroom clean for a different day",
+      move: "Name the inconvenience for them and offer something in return.",
+      phrase:
+        "I know swapping to Sunday cuts into your morning, so I'll do the bins next week to even it out.",
+    },
   ],
   calibration: {
     working: [
@@ -264,12 +313,15 @@ export const TC125: CardData = {
       "They say 'Fair enough' or 'Yeah, that was my main worry.'",
       "The room spends less time poking holes in minor details.",
       "They trust your upside claims more because you didn't hide the cost.",
+      'They ask a practical follow-up like "How would that work?" and not "Why would we do that?"',
     ],
     adjust: [
       "They say 'Well if it has all those problems, why do it?': you named flaws without mitigation (O'Keefe 1999 failure mode).",
       "You hear yourself apologising for the whole idea: cut back to one catch and one fix.",
       "They look alarmed by a flaw you thought was small: pause and ask what worries them most.",
       "It sounded like a humblebrag: swap it for a real trade-off.",
+      "You keep naming the same flaw in every pitch: save it for the times it's actually the main snag.",
+      "They seem more worried afterwards: shrink the flaw to its real size and say what you've already done about it.",
     ],
   },
   drill: [
@@ -315,6 +367,7 @@ export const TC125: CardData = {
     "Did I keep it to one short line instead of talking myself out of it?",
     "Did I invite their view afterwards without getting defensive?",
     "Did the idea actually deserve pitching, flaws and all?",
+    "Did I say the downside once, then move on to the fix?",
   ],
   example: {
     without: [
@@ -360,8 +413,14 @@ export const TC125: CardData = {
       title: "Spot the catch they'll see anyway",
       body: "Pick the single real downside a sharp listener will notice first (cost, timing, effort, rough edges).",
       examples: [
-        { label: "Cost", text: '"It costs a bit more upfront."' },
-        { label: "Timing", text: '"Week one will feel busy."' },
+        {
+          label: "Cost",
+          text: '"It costs a bit more upfront."',
+        },
+        {
+          label: "Timing",
+          text: '"Week one will feel busy."',
+        },
       ],
     },
     {
@@ -389,6 +448,17 @@ export const TC125: CardData = {
       title: "Check what else they spot",
       body: "Hand the room a calm opening to raise any other concern.",
     },
+    {
+      step: "5",
+      title: "Follow through on the fix",
+      body: "If you said you'd cover the catch, do it and mention it afterwards, so the next pitch is believed more easily.",
+      examples: [
+        {
+          label: "Follow-up",
+          text: '"Quick update, the backup room is booked, so Tuesday is sorted."',
+        },
+      ],
+    },
   ],
   liveThreadClues: [
     "You are about to pitch an idea with an obvious snag.",
@@ -396,6 +466,7 @@ export const TC125: CardData = {
     "You catch yourself polishing over a real cost.",
     "Someone is leaning back waiting to poke a hole.",
     "You're asking a favour you know is slightly inconvenient.",
+    "You can already picture the question they're about to ask.",
   ],
   depthDial: [
     {
@@ -448,6 +519,18 @@ export const TC125: CardData = {
       soundsLike: "Calling your own broken promise 'just a little catch'.",
       better: "If you let someone down, own it plainly with TC101.",
     },
+    {
+      mistake: "Naming the flaw after they've found it",
+      soundsLike: '"Oh, yes, that\'s true, I should have mentioned that."',
+      better:
+        "Raise it first, in your own words, so it reads as honesty and not as being caught out.",
+    },
+    {
+      mistake: "Hiding the fix",
+      soundsLike: "\"There's a catch, but I'll leave it with you.\"",
+      better:
+        "Pair every catch with what you will do about it or why it is worth it.",
+    },
   ],
   recoveryPhrases: [
     "I probably talked down my own point there. The catch is real, though here's why I still think it's worth doing.",
@@ -455,6 +538,8 @@ export const TC125: CardData = {
     "Let me put that fairly. There's one snag, and here's how we keep it small.",
     "That sounded more doubtful than I actually am. Here's why it still holds.",
     "I glossed over the tricky part earlier, let's look at it squarely.",
+    "I should have raised that earlier, here's what I'd do about it.",
+    "That sounded like I was backing out, I'm still keen, the catch is just a small one.",
   ],
   bestRecoveryLine:
     "I probably talked down my own point there. The catch is real, though here's why I still think it's worth doing.",
@@ -487,6 +572,14 @@ export const TC125: CardData = {
         '"Tell me honestly where you think it breaks down."',
       ],
     },
+    {
+      label: "Self-critique then a clean ask",
+      sequence: "Pre-emptive self-critique, then clean request",
+      example: [
+        "\"It's a short-notice ask, and I know that's a hassle.\"",
+        '"Could you cover the Thursday opening, just this once?"',
+      ],
+    },
   ],
   relatedTechniques: [
     {
@@ -513,6 +606,11 @@ export const TC125: CardData = {
       id: "TC077",
       reason:
         "Agreement before disagreement aligns with their point first; TC125 puts your own idea's weak spot out before they have to.",
+    },
+    {
+      id: "TC019",
+      reason:
+        "TC019 Small ask works alongside TC125 when the honest catch is that you are asking for something that takes their time.",
     },
   ],
 };

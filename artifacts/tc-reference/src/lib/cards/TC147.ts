@@ -85,6 +85,8 @@ export const TC147: CardData = {
     "An urgent safety or time-critical moment where a story slows down action.",
     "They are distressed and need empathy or listening before your story.",
     "Your anecdote is an outlier that contradicts the real numbers.",
+    "A group where the last story is still fresh, so another one would feel repetitive.",
+    "A farewell or celebration where someone else should be the centre of attention.",
   ],
   phraseBank: [
     {
@@ -98,6 +100,8 @@ export const TC147: CardData = {
         "Halfway through the school run, the dog jumped out at the traffic lights.",
         "I learned this the hard way during a ten-minute lift ride with the wrong folder.",
         "Sunday morning, six am, and the smoke alarm went off over burnt toast.",
+        "Friday night, the footy on, and the dog had just eaten the last of the pavlova.",
+        "The tram doors closed on my bag and the driver waved cheerfully as it pulled out.",
       ],
     },
     {
@@ -111,6 +115,8 @@ export const TC147: CardData = {
         "Last Friday at closing time, Dad stayed an extra hour just to help a stranger jump-start a ute.",
         "On my first morning in Perth, a neighbour I'd never met handed me two cold waters over the fence.",
         "Every Saturday rain or shine, you'd see her at the oval before anyone else had unlocked the shed.",
+        "At the school fete, Nan outsold everyone with a single tray of lamingtons.",
+        "When I rang to say I'd missed my flight, Mum had already made up the spare room.",
       ],
     },
     {
@@ -124,6 +130,8 @@ export const TC147: CardData = {
         "Yesterday afternoon, a customer rang three times before anyone noticed her order was sitting in drafts.",
         "Two weeks back, our cleanest build still broke because nobody checked the power plug.",
         "Before we added that one-line checklist, I spent twenty minutes hunting for keys every Monday.",
+        "On Monday morning the printer jammed, and four of us stood around it for twenty minutes before anyone checked the paper tray.",
+        "Last month a client waited an hour in reception because the visitor sign-in was blank.",
       ],
     },
     {
@@ -137,6 +145,8 @@ export const TC147: CardData = {
         "Once you see that happen twice, you stop trusting memory and write it down.",
         "That's the whole trap I want us to avoid next week.",
         "Same thing applies here: one check upfront saves an hour later.",
+        "That's why I'm asking for one extra check before we send anything out.",
+        "So that's what a missing label costs us: half a morning.",
       ],
     },
     {
@@ -149,6 +159,7 @@ export const TC147: CardData = {
         "Wait, I'm giving you the long version. Picture Tuesday morning at the front counter.",
         "Hold on, the quick version is what happened at the gate yesterday.",
         "Let me jump straight to the part that actually matters.",
+        "Skip my warm-up, the main bit is what happened at the counter.",
       ],
     },
     {
@@ -161,6 +172,19 @@ export const TC147: CardData = {
         "At four pm on Friday, the whole team was still waiting on one unconfirmed address.",
         "Last winter, one missed gutter check turned into water coming through the bedroom ceiling.",
         "In that ten-minute delay, three families drove across town for an appointment that had moved.",
+        "Two weeks ago, a deadline moved by a day and nobody told the night crew until nine pm.",
+      ],
+    },
+    {
+      id: "messages-voice",
+      label: "Messages and voice notes",
+      tag: "Hooks that work without a face",
+      tone: "Quick",
+      phrases: [
+        "Picture this: I'm standing in the hardware aisle holding the wrong size screws. Anyway, can you check the measurements?",
+        "Short story: the lift stopped between floors with my lunch in the other hand. So I'm working from the ground floor today.",
+        "Quick scene for context: Thursday, five to nine, and the van was still in the driveway. That's why I need the key tonight.",
+        "Tuesday arvo, the venue rang to say our booking had vanished. Can we confirm the hall in writing?",
       ],
     },
   ],
@@ -195,6 +219,12 @@ export const TC147: CardData = {
       phrase:
         "Anyway, the point is one quick text upfront saves everyone waiting.",
     },
+    {
+      condition: "The other person is short on time and wants the answer",
+      action:
+        "Give the answer first and offer the scene afterwards if they want it.",
+      phrase: "Short answer is Thursday. I'll tell you why over a coffee.",
+    },
   ],
   ladder: [
     {
@@ -214,6 +244,12 @@ export const TC147: CardData = {
       better:
         '"I lost all my holiday photos once when my phone died, so now I back them up."',
       best: '"Two minutes after we landed in Bali, my phone slid off the café table into a bucket of mop water. Everything from the last three years vanished in one splash."',
+    },
+    {
+      weak: '"I think it\'s important to double-check things because mistakes can easily happen when people are busy."',
+      better:
+        '"We once sent the wrong file to a client because we didn\'t check."',
+      best: "\"Friday at ten past five, the client opened a quote with last year's prices in it. That's why one of us reads every quote before it goes out now.\"",
     },
   ],
   scenarios: [
@@ -247,6 +283,12 @@ export const TC147: CardData = {
       phrase:
         "Yesterday afternoon, a customer rang three times before anyone noticed her order was sitting in drafts. Here's a two-minute fix.",
     },
+    {
+      situation: "Persuading a housemate to pay a bill on time",
+      move: "Open with the one moment the late payment caused a problem, then make the ask.",
+      phrase:
+        "Last month the power company sent a disconnection notice on a Friday evening. Can we set the bill up to pay automatically?",
+    },
   ],
   calibration: {
     working: [
@@ -255,6 +297,7 @@ export const TC147: CardData = {
       "When you land the point right after, nobody argues the obvious lesson.",
       "The whole hook plus point takes under twenty seconds.",
       "Listeners ask a follow-up about the moment or run with the takeaway.",
+      "Your listener repeats the point back in their own words.",
     ],
     adjust: [
       "Their eyes glaze over: your setup ran too long before the concrete detail.",
@@ -262,6 +305,8 @@ export const TC147: CardData = {
       "They push back with 'yeah, well that was one weird day': pair your scene with the broader pattern.",
       "They look impatient: drop the story and switch straight to BLUF.",
       "Someone was hurt in the moment you described: check tone and keep focus on fixing the snag, not mocking anyone.",
+      "The scene is vivid but the point is missing: finish with one plain sentence that ties them together.",
+      "You've told the same story to three different people: swap in a fresh one for each setting.",
     ],
   },
   drill: [
@@ -307,6 +352,7 @@ export const TC147: CardData = {
     "Did the hook stay around ten to fifteen seconds?",
     "Did the point right after match the real evidence, not exaggerate an outlier?",
     "Did I leave room for the other person to respond instead of launching into a monologue?",
+    "Did I stop talking after the point instead of adding a second story?",
   ],
   example: {
     without: [
@@ -396,6 +442,7 @@ export const TC147: CardData = {
     "You're about to give a toast or intro and only have generic adjectives",
     "Someone dismisses a practical safeguard as 'extra admin'",
     "You want a coffee story to land in twenty seconds instead of two minutes",
+    "The group looks sceptical about a new rule and you can think of one real moment that proves it",
   ],
   depthDial: [
     {
@@ -415,6 +462,12 @@ export const TC147: CardData = {
       useWhen: "convincing a group to adopt a small habit or rule",
       phrase:
         "Yesterday afternoon, a customer rang three times before anyone noticed her order was sitting in drafts. Adding one morning check fixes that in two minutes.",
+    },
+    {
+      depth: "Longer toast",
+      useWhen: "you have a minute or two at a farewell or celebration",
+      phrase:
+        "The first week I started here, Sam walked me to the kitchen and made me a coffee before I'd asked. That's the person we're thanking today.",
     },
   ],
   commonMistakes: [
@@ -448,6 +501,19 @@ export const TC147: CardData = {
       better:
         "Stay with their story first (TC002); save your hook for your own turn.",
     },
+    {
+      mistake: "Making yourself the hero",
+      soundsLike:
+        "Telling a scene where you were the only one who spotted the problem.",
+      better: '"We all missed it, and that\'s why we check now."',
+    },
+    {
+      mistake: "Picking a scene that doesn't match the point",
+      soundsLike:
+        '"I once got lost on holiday, so we need a new filing system."',
+      better:
+        "\"Last Tuesday we couldn't find the form for forty minutes, so I'd like one shared folder.\"",
+    },
   ],
   recoveryPhrases: [
     "Let me skip the setup. Here's the actual moment.",
@@ -455,6 +521,8 @@ export const TC147: CardData = {
     "Hold on, the quick version is what happened at the gate yesterday.",
     "Let me jump straight to the part that actually matters.",
     "Anyway, the point is one quick check upfront saves everyone waiting.",
+    "Sorry, that took too long. Here's the point in one line.",
+    "Let me tighten that up. The scene is the short version, the point is the checklist.",
   ],
   bestRecoveryLine: "Let me skip the setup. Here's the actual moment.",
   chains: [
@@ -483,6 +551,14 @@ export const TC147: CardData = {
         '"Slow down on the last line: that\'s why cold starters save your night."',
       ],
     },
+    {
+      label: "Hook, then specific appreciation",
+      sequence: "TC147 Drop-in story hook, then TC018 Specific appreciation",
+      example: [
+        '"The first time I met Sam, she was trying to fit a bookcase into a hatchback."',
+        '"Thanks for always turning up with a spare pair of hands."',
+      ],
+    },
   ],
   relatedTechniques: [
     {
@@ -509,6 +585,11 @@ export const TC147: CardData = {
       id: "TC115",
       reason:
         "Vocal pace and contrast helps the scene move briskly and the landing sentence hit clearly.",
+    },
+    {
+      id: "TC018",
+      reason:
+        "Specific appreciation: after your scene, name exactly what the person did well.",
     },
   ],
 };

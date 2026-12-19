@@ -58,6 +58,7 @@ export const TC152: CardData = {
     "Not writing three paragraphs of 'Hope this finds you well!' before a simple ask.",
     "Not faking cheerfulness when you're actually delivering a firm boundary (use BIFF TC066 or DEAR MAN TC095).",
     "Not hiding an urgent ask under 'no rush whenever!' when you actually need it by three.",
+    "Not adding warmth that contradicts your meaning, like a cheerful note on a message that really is a firm no.",
   ],
   overview: {
     coreFormula: [
@@ -83,6 +84,9 @@ export const TC152: CardData = {
     "Hostile or high-conflict threads where civil containment matters more than warmth (use BIFF TC066).",
     "Complex or sensitive disagreements that should move off text onto a quick phone call.",
     "Emergency messages where speed and clarity come first.",
+    "A formal notice, contract or complaint where plain wording matters more than warmth.",
+    "A thread where the other person has asked you to keep things brief and factual.",
+    "Anything with a legal or financial deadline where a warm cue might blur the date.",
   ],
   phraseBank: [
     {
@@ -96,6 +100,8 @@ export const TC152: CardData = {
         "Thanks heaps, I'll look at it tonight.",
         "Beauty, see you at ten!",
         "All good my end, thanks for checking.",
+        "Perfect, thanks for the quick turnaround.",
+        "Cheers for letting me know, that helps heaps.",
       ],
     },
     {
@@ -109,6 +115,8 @@ export const TC152: CardData = {
         "Hey Sam, totally fine either way, could you send the invoice when you get a sec?",
         "Thinking of you today, no need to reply straight away.",
         "Awesome work on that, really took the pressure off this arvo.",
+        "No stress if you can't make it, just wanted to check you had the details.",
+        "Hope the week's treating you well. Just a quick one about Sunday.",
       ],
     },
     {
@@ -122,6 +130,8 @@ export const TC152: CardData = {
         "Appreciate the heads-up! Leave it with me and I'll sort it tomorrow.",
         "Good spot. Mind updating the date on page two so it matches?",
         "Totally understand the delay. Thanks for letting me know early.",
+        "Thanks for the update. I'll have a look this arvo and come back to you by five.",
+        "Great work on this. Could you add the total at the bottom before it goes out?",
       ],
     },
     {
@@ -134,6 +144,8 @@ export const TC152: CardData = {
         "Need a quick yes or no on Saturday by five if that's okay.",
         "Can we hold off sending that till tomorrow morning? Thanks for waiting.",
         "Quick favour: mind grabbing milk on the way home? Appreciate it.",
+        "Could I get the final numbers by Thursday, please? Thanks for sorting it.",
+        "Can you confirm the time by tonight? I'll book the table once I hear.",
       ],
     },
     {
@@ -146,6 +158,8 @@ export const TC152: CardData = {
         "Reading that back, it sounded grumpier than I meant. Thanks for sending it over.",
         "Just clarifying tone, not annoyed at all, just typing with one hand!",
         "Quick call instead? Easier than going back and forth over text.",
+        "Ignore the tone of my last message, I was typing on the run. Thanks for your help.",
+        "That came across shorter than I meant. I really do appreciate you sorting it.",
       ],
     },
     {
@@ -158,6 +172,21 @@ export const TC152: CardData = {
         "I want to be clear and kind here: I can't make Saturday, though I'd love to catch up Tuesday.",
         "Happy to jump on a two-minute call if that's easier than reading tone over text.",
         "Appreciate your patience on this while I double-check the numbers.",
+        "Just so it doesn't read the wrong way, I'm happy with the work and only want to adjust one thing.",
+        "This is easier to explain out loud, so can I ring you for a couple of minutes this arvo?",
+      ],
+    },
+    {
+      id: "group-chats",
+      label: "Group chats & family threads",
+      tag: "Keeping a busy thread friendly",
+      tone: "Quick",
+      phrases: [
+        "Thanks all, that's sorted. I'll pop the final plan in here tonight.",
+        "Late reply from me, sorry! Saturday works for us.",
+        "Quick one for the group, no rush: could everyone let me know if they're bringing anyone?",
+        "Love that idea, Mum. Can you let us know what to bring?",
+        "Thanks for waiting on me, team. I'm in for the 6pm one.",
       ],
     },
   ],
@@ -185,6 +214,19 @@ export const TC152: CardData = {
       phrase:
         "Happy to jump on a two-minute call if that's easier than reading tone over text.",
     },
+    {
+      condition: "You're replying in a group chat with a lot of people reading",
+      action: "Add one friendly word and keep the content short and clear.",
+      phrase:
+        "Thanks all, that's sorted. I'll pop the final plan in here tonight.",
+    },
+    {
+      condition: "You're sending feedback on someone's work by message",
+      action:
+        "Open with one genuine positive, then make the single change request.",
+      phrase:
+        "Great work on this. Could you add the total at the bottom before it goes out?",
+    },
   ],
   ladder: [
     {
@@ -201,6 +243,11 @@ export const TC152: CardData = {
       weak: '"Can\'t do Saturday. Busy."',
       better: '"Sorry, I can\'t do Saturday."',
       best: '"Can\'t make Saturday unfortunately, flat out with family stuff. Hope you guys have a great night!"',
+    },
+    {
+      weak: '"Not coming."',
+      better: '"Sorry, I can\'t make it."',
+      best: '"Sorry, I can\'t make it this time, but have a ripper night. Catch you at the next one?"',
     },
   ],
   scenarios: [
@@ -233,6 +280,12 @@ export const TC152: CardData = {
       phrase:
         "Quick favour: mind grabbing milk on the way home? Appreciate it.",
     },
+    {
+      situation: "A busy family group chat with plans flying around",
+      move: "Keep your reply short but add a warm thank-you or plain friendly word.",
+      phrase:
+        "Thanks all, that's sorted. I'll pop the final plan in here tonight.",
+    },
   ],
   calibration: {
     working: [
@@ -240,12 +293,17 @@ export const TC152: CardData = {
       "Nobody asks 'Are you mad at me?' after a busy afternoon.",
       "Your messages stay short and scannable while still feeling like you.",
       "Small tweaks get fixed quickly without bruised feelings.",
+      "The other person replies with a friendly emoji or a quick thanks of their own.",
+      "You notice fewer follow-up questions asking what you meant.",
     ],
     adjust: [
       "Every sentence ends with '!!' or 'haha': dial back to one simple thanks or warm opener.",
       "You said 'no rush' when you actually needed it today: drop the fake chill and give the real time warmly.",
       "They still sound guarded or misread you: stop texting and offer a two-minute voice call.",
       "You're apologising excessively for normal short messages: use 'Thanks for waiting' instead of 'So sorry.'",
+      "They go quiet after your message: send a short, light follow-up (TC159) rather than a longer explanation.",
+      "Your warm cue starts to sound the same every time: vary it with a specific thanks (TC018).",
+      'You keep adding "sorry" to everything: drop it and thank them instead.',
     ],
   },
   drill: [
@@ -291,6 +349,7 @@ export const TC152: CardData = {
     "Did I avoid faking 'no rush' when there actually is a real deadline?",
     "Did I keep it concise instead of stuffing in fake exclamation-mark theatre?",
     "If the topic is loaded, would a two-minute phone call be kinder than text?",
+    "Did I read it once more as the other person, on a phone, a bit tired?",
   ],
   example: {
     without: [
@@ -356,6 +415,11 @@ export const TC152: CardData = {
       title: "Know when to switch to voice",
       body: "If a thread starts feeling tense or taking four clarifications, pick up the phone or send a voice note.",
     },
+    {
+      step: "5",
+      title: "Check how it landed",
+      body: "Watch the reply. If they answer in the same warm register, you got it right. If they sound stiff, try a voice note or a short call next time.",
+    },
   ],
   liveThreadClues: [
     "You typed a one-word reply like 'Fine', 'Noted', or 'K'",
@@ -363,6 +427,7 @@ export const TC152: CardData = {
     "You're texting while walking or stressed and cutting every extra word",
     "You're asking for a tweak right after someone sent work they tried hard on",
     "A quick text thread suddenly feels oddly stiff",
+    "The other person usually sends long messages and you've been replying with single words",
   ],
   depthDial: [
     {
@@ -381,6 +446,12 @@ export const TC152: CardData = {
       useWhen: "you have to reply briefly on a chaotic day",
       phrase:
         "Sorry for the short reply, flat out today, will read properly tonight!",
+    },
+    {
+      depth: "Group-chat sparkle",
+      useWhen: "you're answering a thread with lots of people watching",
+      phrase:
+        "Thanks all, that's sorted. I'll pop the final plan in here tonight.",
     },
   ],
   commonMistakes: [
@@ -407,6 +478,25 @@ export const TC152: CardData = {
       better:
         '"Sorry, that sounded abrupt. Easier to chat for two mins if you\'re free?"',
     },
+    {
+      mistake: "Sounding warm only when you want something",
+      soundsLike:
+        "Friendly chat for the first line, then a blunt demand at the end.",
+      better:
+        '"Thanks for sorting that. Could you send the final copy by Thursday?"',
+    },
+    {
+      mistake: "Replying with a single thumbs up to a long message",
+      soundsLike:
+        "A thumbs-up emoji after someone has written three careful paragraphs.",
+      better:
+        '"Thanks for explaining all that. Makes sense, and I\'ll get back to you tomorrow."',
+    },
+    {
+      mistake: "Copying your own friendly line every time",
+      soundsLike: '"Hope you\'re well!" at the start of every single message.',
+      better: '"Thanks for the quick reply on Tuesday. Here\'s the next bit."',
+    },
   ],
   recoveryPhrases: [
     "Sorry, that last text sounded super abrupt! Just rushing out the door, all good my end.",
@@ -414,6 +504,8 @@ export const TC152: CardData = {
     "Just clarifying tone, not annoyed at all, just typing with one hand!",
     "Quick call instead? Easier than going back and forth over text.",
     "Texting feels flat for this, so just saying up front I'm really grateful you flagged it.",
+    "Ignore the tone of my last message, I was typing on the run. Thanks for your help.",
+    "That came across shorter than I meant. I really do appreciate you sorting it.",
   ],
   bestRecoveryLine:
     "Sorry, that last text sounded super abrupt! Just rushing out the door, all good my end.",
@@ -442,6 +534,14 @@ export const TC152: CardData = {
         '"Flagging early: the part\'s delayed till Thursday, happy to refund or hold till then."',
       ],
     },
+    {
+      label: "Warm tone, then specific thanks",
+      sequence: "TC152 Warm digital tone, then TC018 Specific appreciation",
+      example: [
+        '"Thanks for sorting that quickly."',
+        '"The way you pulled the dates into one list saved me a whole job."',
+      ],
+    },
   ],
   relatedTechniques: [
     {
@@ -468,6 +568,11 @@ export const TC152: CardData = {
       id: "TC159",
       reason:
         "The effortless next-day follow-up uses warm digital tone to keep a new social connection light and easy.",
+    },
+    {
+      id: "TC151",
+      reason:
+        "Landing the plane gives a message a clear next step, and warm tone keeps that step friendly.",
     },
   ],
 };

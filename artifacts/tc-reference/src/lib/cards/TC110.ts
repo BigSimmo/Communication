@@ -63,6 +63,7 @@ export const TC110: CardData = {
     "It is not erasing natural Australian rising tone from casual chats or genuine questions.",
     "It is not dropping pitch so sharply that you sound angry or cold.",
     "It is not adding extra words: it is a tiny pitch settle on the final two syllables.",
+    "It is not a judgement on anyone's natural accent or a rule for how other people should speak.",
   ],
   overview: {
     coreFormula: [
@@ -92,6 +93,7 @@ export const TC110: CardData = {
     "You are already feeling angry, and a hard downward snap would sound hostile.",
     "Casual banter where light Aussie rising inflection is keeping the mood relaxed.",
     "You haven't decided what you actually mean yet.",
+    "You are reading out a list, where a rising tone between items tells listeners there is more to come.",
   ],
   phraseBank: [
     {
@@ -106,6 +108,8 @@ export const TC110: CardData = {
         "Sorted, I'll send that through now.",
         "That works for me.",
         "See you out front at six.",
+        "Cheers, that's all sorted.",
+        "Righto, I'll see you Monday.",
       ],
     },
     {
@@ -120,6 +124,8 @@ export const TC110: CardData = {
         "Lovely to finally put a face to the name.",
         "Grab a seat, I'll put the kettle on.",
         "Really glad you could make it tonight.",
+        "Thanks for having us over.",
+        "It was great to see everyone.",
       ],
     },
     {
@@ -134,6 +140,8 @@ export const TC110: CardData = {
         "We'll review the numbers again on Thursday morning.",
         "The quote covers parts and labour.",
         "I'd recommend waiting until the test results land.",
+        "The deadline is the end of the month.",
+        "I'll send the summary through by three.",
       ],
     },
     {
@@ -148,6 +156,8 @@ export const TC110: CardData = {
         "I'm heading off at five tonight.",
         "We're sticking with the original date.",
         "Short answer is no, thanks for asking though.",
+        "I'm not available on Friday.",
+        "The answer is yes, with one condition.",
       ],
     },
     {
@@ -161,6 +171,8 @@ export const TC110: CardData = {
         "Sorry, I hedged that a second ago. I'd hold off.",
         "Let me say that cleanly: the price is three hundred.",
         "I sounded unsure there, though I'm actually keen.",
+        "I'm sure about this one, so let me say it again.",
+        "Let me finish that sentence properly: we go with option two.",
       ],
     },
     {
@@ -174,6 +186,8 @@ export const TC110: CardData = {
         "That's not something I'm willing to agree to.",
         "I hear your view, and my decision stays the same.",
         "This needs to wait until Monday.",
+        "That is my final position.",
+        "We won't be proceeding this quarter.",
       ],
     },
     {
@@ -187,6 +201,21 @@ export const TC110: CardData = {
         "Let's grab the corner table outside.",
         "I'll bring a salad for Sunday lunch.",
         "Catch you at training next week.",
+        "My name's Dev, I live next door.",
+        "I'm heading home after this one.",
+      ],
+    },
+    {
+      id: "voice-notes",
+      label: "Voice notes and calls",
+      tag: "Landing it with no body language",
+      tone: "Quick",
+      phrases: [
+        "Hi, it's Sam. I'll be there at six.",
+        "Just a quick one to say the parcel arrived.",
+        "Ring me back when you're free, there's no rush.",
+        "Hey, it's me, running ten minutes late.",
+        "Thanks for the call, I'll confirm by tomorrow.",
       ],
     },
   ],
@@ -218,6 +247,12 @@ export const TC110: CardData = {
         "Say your name at steady volume with a clean settle on your surname or greeting.",
       phrase: "Hi, I'm Alex, good to meet you.",
     },
+    {
+      condition: "You replay a voice note and the last line sounds unsure",
+      action:
+        "Re-record only the final sentence and settle the last two words.",
+      phrase: "I'll be there at six.",
+    },
   ],
   ladder: [
     {
@@ -239,6 +274,11 @@ export const TC110: CardData = {
       weak: '"So the quote is around four hundred?"',
       better: '"The quote is four hundred."',
       best: '"The quote is four hundred, parts and labour included."',
+    },
+    {
+      weak: '"We could maybe do the invoice on Friday, or something?"',
+      better: '"We could do the invoice on Friday."',
+      best: '"The invoice goes out Friday."',
     },
   ],
   scenarios: [
@@ -272,6 +312,11 @@ export const TC110: CardData = {
       move: "Repeat only the decision cleanly instead of adding excuses.",
       phrase: "To be clear, we're not ready to sign off today.",
     },
+    {
+      situation: "Leaving a voice note or phone message",
+      move: "Say the key detail slowly, settle the last two words, then stop rather than trailing off.",
+      phrase: "Hi, it's Sam. I'll be there at six.",
+    },
   ],
   calibration: {
     working: [
@@ -280,12 +325,16 @@ export const TC110: CardData = {
       "Clients or colleagues accept your price or timeframe without haggling by default.",
       "Your own voice feels steadier and less breathless at the end of sentences.",
       "You need fewer follow-up clarifications to prove you meant no.",
+      "Voice notes and phone messages get a clear reply instead of a follow-up asking what you meant.",
     ],
     adjust: [
       "People go quiet or ask if you're annoyed: ease the drop and soften your face.",
       "You sound like a newsreader to yourself: only drop the key sentence, not casual chat.",
       "Your voice cracks or drops into harsh throat fry: take a slightly deeper breath first.",
       "You notice you dropped down on an actual question and closed them off: lift lightly on real questions.",
+      "People repeat your answer back to check: your drop may be too soft, so finish the last word with a touch more air and volume.",
+      "Friends think you're annoyed: add a small smile on the last word and keep your eyebrows relaxed.",
+      "You sound flat on the phone: put more warmth into the first half, then settle only the final words (TC118).",
     ],
   },
   drill: [
@@ -331,6 +380,7 @@ export const TC110: CardData = {
     "Did I close my mouth cleanly after the final word instead of tacking on 'maybe'?",
     "Did I still let genuine questions rise naturally so people felt invited in?",
     "Did the sentence land as decided without sounding angry?",
+    "Did I stop speaking after the last word instead of filling the gap?",
   ],
   example: {
     without: [
@@ -394,14 +444,31 @@ export const TC110: CardData = {
       title: "Settle gently on the final two syllables",
       body: "Imagine placing a glass squarely on a table on the last word instead of tossing it upward.",
       examples: [
-        { label: "Rising (hears as unsure)", text: '"Four thousand?"' },
-        { label: "Settled (hears as clear)", text: '"Four thousand."' },
+        {
+          label: "Rising (hears as unsure)",
+          text: '"Four thousand?"',
+        },
+        {
+          label: "Settled (hears as clear)",
+          text: '"Four thousand."',
+        },
       ],
     },
     {
       step: "4",
       title: "Hold half a beat after the finish",
       body: "Close your mouth for half a second so you don't tack on 'yeah?' or 'if that makes sense?' and undo the landing.",
+    },
+    {
+      step: "5",
+      title: "Check it landed",
+      body: "Notice whether they respond to the decision itself or ask you to confirm it. If they re-check, restate once cleanly and keep your face warm.",
+      examples: [
+        {
+          label: "Restate once",
+          text: '"To be clear, we hold until Thursday."',
+        },
+      ],
     },
   ],
   liveThreadClues: [
@@ -410,6 +477,7 @@ export const TC110: CardData = {
     "You are saying no or setting a practical limit.",
     "People keep treating your clear decisions as open suggestions.",
     "You hear yourself adding 'if that's okay?' at the end of a settled point.",
+    "You are leaving a voice note or about to ring someone to confirm a plan.",
   ],
   depthDial: [
     {
@@ -426,6 +494,12 @@ export const TC110: CardData = {
       depth: "Firm limit",
       useWhen: "Handling pushback or saying no clearly",
       phrase: '"That doesn\'t work for me this week."',
+    },
+    {
+      depth: "Phone and voice note",
+      useWhen:
+        "No face to soften the message, so the ending carries the meaning",
+      phrase: "\"Hi, it's Sam. I'll be there at six.\"",
     },
   ],
   commonMistakes: [
@@ -455,6 +529,18 @@ export const TC110: CardData = {
       better:
         "Pair downward pitch with warm vocal baseline (TC028) and relaxed shoulders.",
     },
+    {
+      mistake: "Settling after every item in a list",
+      soundsLike:
+        '"We need milk. Eggs. Bread." (every item sounds like the end)',
+      better: "Lift lightly between items and settle only on the last one.",
+    },
+    {
+      mistake: "Fading volume with the drop",
+      soundsLike:
+        "The last two words shrink to a mumble and the point disappears.",
+      better: "Keep your volume steady and let only the pitch settle.",
+    },
   ],
   recoveryPhrases: [
     "Let me put that more plainly: I can't make Saturday.",
@@ -462,6 +548,8 @@ export const TC110: CardData = {
     "Sorry, I hedged that a second ago. I'd hold off.",
     "Let me say that cleanly: the price is three hundred.",
     "Thanks for checking with me, though.",
+    "Let me say that again properly: Thursday works for me.",
+    "Sorry, that came out like a question. It's a yes from me.",
   ],
   bestRecoveryLine: "Let me put that more plainly: I can't make Saturday.",
   chains: [
@@ -489,6 +577,14 @@ export const TC110: CardData = {
         '"Have you been to one of these before?"',
       ],
     },
+    {
+      label: "Voice note close",
+      sequence: "Contextual opener, downward inflection, then a clean stop",
+      example: [
+        '"Hi, it\'s Sam, just confirming dinner."',
+        '"I\'ll see you at six."',
+      ],
+    },
   ],
   relatedTechniques: [
     {
@@ -510,6 +606,16 @@ export const TC110: CardData = {
       id: "TC102",
       reason:
         "TC102 Positive no gives you the structure of a clear refusal; downward inflection delivers the 'no' cleanly.",
+    },
+    {
+      id: "TC107",
+      reason:
+        "TC107 Fogging and broken record gives you a calm way to repeat a settled answer when someone keeps pushing.",
+    },
+    {
+      id: "TC115",
+      reason:
+        "TC115 Vocal pace and contrast slows the key line so the settled ending stands out.",
     },
   ],
 };

@@ -58,6 +58,7 @@ export const TC150: CardData = {
     "Not forcing an introvert to perform when they genuinely just want to listen.",
     "Not asking 'Any thoughts?' while already closing your notebook to move on.",
     "Not rescuing someone who was already mid-sentence and interrupted (that's TC071).",
+    "Not putting someone on display at a family event so everyone turns to look at them.",
   ],
   overview: {
     coreFormula: [
@@ -77,12 +78,16 @@ export const TC150: CardData = {
       "Welcoming a new person or junior member into an established group",
       "Noticing someone who started to speak earlier and got steamrolled",
       "Group chats where half the group hasn't weighed in yet",
+      "Mixed-age family catch-ups where grandparents or teenagers rarely get a gap",
     ],
   },
   notFor: [
     "Someone is visibly tired, upset, or quietly opting out on purpose.",
     "A confidential or sensitive personal topic that belongs one-on-one later.",
     "You already have ten seconds left and just want to look polite without actually listening.",
+    "A person who has said they'd rather just listen today. Respect that and check in privately later.",
+    "A very short chat where inviting more voices would only drag things out.",
+    "Someone who is mid-task or reading something. Wait for a natural pause first.",
   ],
   phraseBank: [
     {
@@ -96,6 +101,8 @@ export const TC150: CardData = {
         "Sam, you've been quiet on this. Any thoughts, or happy just to listen?",
         "I haven't heard your take yet, Alex. Keen to weigh in, or happy to pass?",
         "No pressure to have a take, just wanted to make sure there was space if you did.",
+        "Mum, you've been busy plating up. Want to weigh in on where we go for the birthday?",
+        "Any votes from the other end of the table before we book?",
       ],
     },
     {
@@ -109,6 +116,8 @@ export const TC150: CardData = {
         "Priya, you leaned in a sec ago. Did you want to jump in?",
         "Happy for anyone to pass, just checking if we missed a voice.",
         "Let's pause for five seconds in case someone else wants a turn.",
+        "Anyone else got a view before we pick?",
+        "Room for one more opinion here if anyone's got one.",
       ],
     },
     {
@@ -122,6 +131,8 @@ export const TC150: CardData = {
         "Priya, you started saying something a minute ago before we got sidetracked. Still want to throw that in?",
         "For those who joined recently, does any of this feel clunky from the outside?",
         "Happy to give folks ten seconds to read, or drop thoughts in the chat if you'd rather not jump on mic.",
+        "Before we move to the next item, has everyone had a chance to say their piece?",
+        "Tom, you know the supplier side. Anything we should watch for, or all good from your end?",
       ],
     },
     {
@@ -134,6 +145,8 @@ export const TC150: CardData = {
         "Pat, did you see any snags on the draft, or happy with how it sits?",
         "Sam, want to jump in on the timing bit, or good for us to move on?",
         "Alex, anything from your side before we call it, or happy to pass?",
+        "Mel, would a Friday arvo suit you for the working bee, or is it tight?",
+        "Chris, one thing from your side on the budget, or happy for us to go ahead?",
       ],
     },
     {
@@ -146,6 +159,8 @@ export const TC150: CardData = {
         "Sorry, didn't mean to put you on the spot. Totally fine to pass.",
         "No rush at all. Feel free to flick me a message after if anything pops up.",
         "All good, let's keep rolling and sing out if anything changes.",
+        "That was a bit sudden of me. Take your time, or we can chat after.",
+        "No worries if you'd rather think about it first. I'll check back with you tomorrow.",
       ],
     },
     {
@@ -158,6 +173,21 @@ export const TC150: CardData = {
         "Give Sam ten seconds to finish that thought, then we'll come straight back to you.",
         "Before we move on, I want to make sure we actually heard Priya's concern.",
         "Let's slow down for one beat so everyone who wants a say gets one.",
+        "Let's hold the vote for a minute so Alex can finish what they were saying.",
+        "I'd hate to lock this in before we've heard from everyone, so let's give it another minute.",
+      ],
+    },
+    {
+      id: "messages-chats",
+      label: "Group chats & messages",
+      tag: "Opening the door in writing",
+      tone: "Quick",
+      phrases: [
+        "We've had a few votes on the date already. Anyone who hasn't weighed in, no stress, just shout if Saturday doesn't work.",
+        "Jo, I think you had a view on the venue earlier. Keen to hear it if you're up for sharing.",
+        "Happy to hear from anyone who's been reading along but hasn't replied yet.",
+        "Before I book, a quick thumbs up or down from everyone would be great. A short reply is fine.",
+        "Sam, no pressure to reply in here. Feel free to message me directly if that's easier.",
       ],
     },
   ],
@@ -186,6 +216,21 @@ export const TC150: CardData = {
       phrase:
         "Sorry, didn't mean to put you on the spot. Totally fine to pass.",
     },
+    {
+      condition:
+        "A group chat has gone quiet from half the members while a few keep replying",
+      action:
+        "Ask for a quick reply from everyone, with short answers welcome.",
+      phrase:
+        "Before I book, a quick thumbs up or down from everyone would be great. A short reply is fine.",
+    },
+    {
+      condition:
+        "Someone you've invited keeps saying they're fine but looks like they have more to say",
+      action: "Offer a later, more private way in rather than pushing now.",
+      phrase:
+        "No worries if you'd rather think about it first. I'll check back with you tomorrow.",
+    },
   ],
   ladder: [
     {
@@ -202,6 +247,11 @@ export const TC150: CardData = {
       weak: '"New person, tell the whole group what we\'re doing wrong!"',
       better: '"You\'re new here, what do you think?"',
       best: '"Since you joined last month, does any of this sound confusing from the outside? Totally fine if it\'s all clear."',
+    },
+    {
+      weak: '"Hello? Is anyone else even awake in this chat?"',
+      better: '"Does anyone else have a view on the date?"',
+      best: "\"We've had a few votes on the date already. Anyone who hasn't weighed in, no stress, just shout if Saturday doesn't work.\"",
     },
   ],
   scenarios: [
@@ -234,6 +284,12 @@ export const TC150: CardData = {
       move: "Hold the floor calmly for them without scolding the interrupter.",
       phrase: "Hold on a sec, let's hear the end of Jess's point first.",
     },
+    {
+      situation: "A group chat where only three people are replying",
+      move: "Invite the silent members with a short, easy reply option.",
+      phrase:
+        "Happy to hear from anyone who's been reading along but hasn't replied yet.",
+    },
   ],
   calibration: {
     working: [
@@ -241,12 +297,17 @@ export const TC150: CardData = {
       "Other quieter members start speaking up without needing a direct prompt.",
       "If they pass, they still look relaxed and included rather than singled out.",
       "Group decisions improve because hidden snags come out before you commit.",
+      "A quiet person gives a short, relaxed answer, even if it's only a thumbs up.",
+      "The louder members visibly slow down and leave a gap without being told to.",
     ],
     adjust: [
       "They freeze or shrink back: drop the spotlight immediately ('totally fine to pass') and check in one-on-one later if needed.",
       "The fast talkers jump straight back in: hold the floor calmly ('Hold on, let Jess finish') so the invite stays real.",
       "You're calling on the same quiet person every ten minutes: rotate or use the open group check.",
       "They clearly prefer writing or one-on-one chats: let them weigh in by text after.",
+      "Nobody replies after you open the door: try a narrower, easier question next time (TC013).",
+      "The group chat stays silent: message one person directly with a specific question instead.",
+      "They answer but sound flat: ask a short follow-up later (TC001) so it doesn't feel like a test.",
     ],
   },
   drill: [
@@ -292,6 +353,7 @@ export const TC150: CardData = {
     "Did I include a genuine, guilt-free pass option?",
     "Did I actually pause long enough for a quiet person to jump in?",
     "Did I protect their turn if fast talkers tried to cut across?",
+    "Did I leave the pass genuinely easy, with no follow-up pressure afterwards?",
   ],
   example: {
     without: [
@@ -377,6 +439,7 @@ export const TC150: CardData = {
     "You're about to lock in a group plan and half the table hasn't spoken",
     "A new or junior person keeps glancing up without finding an entry gap",
     "A video call has silent boxes while two people debate",
+    "Someone keeps nodding along but hasn't said a word in the last fifteen minutes",
   ],
   depthDial: [
     {
@@ -396,6 +459,12 @@ export const TC150: CardData = {
       useWhen: "a fast talker cuts straight across a quiet voice",
       phrase:
         "Hold on a sec, let's hear the end of Sam's point first, then we'll come straight back to you.",
+    },
+    {
+      depth: "Group-chat nudge",
+      useWhen: "a message thread has only a few active voices",
+      phrase:
+        "Happy to hear from anyone who's been reading along but hasn't replied yet.",
     },
   ],
   commonMistakes: [
@@ -422,6 +491,22 @@ export const TC150: CardData = {
       better:
         '"Feel free to pass now and flick me a text after if something comes up."',
     },
+    {
+      mistake: "Naming and shaming the silence",
+      soundsLike: '"Half of you haven\'t answered. Come on, people."',
+      better:
+        '"No stress if you\'re still thinking. A thumbs up is plenty for now."',
+    },
+    {
+      mistake: "Inviting with a big open question",
+      soundsLike: '"Anyone got thoughts on the whole year?"',
+      better: '"Does the Saturday start time work for you, or is it tight?"',
+    },
+    {
+      mistake: "Always asking the same person",
+      soundsLike: '"Sam, what do you reckon?" (for the fifth time tonight)',
+      better: '"Anyone who hasn\'t weighed in yet, keen to hear from you."',
+    },
   ],
   recoveryPhrases: [
     "Zero pressure to answer on the spot. Happy to come back to you or move on.",
@@ -429,6 +514,8 @@ export const TC150: CardData = {
     "No rush at all. Feel free to flick me a message after if anything pops up.",
     "All good, let's keep rolling and sing out if anything changes.",
     "Hold on a sec, let's hear the end of that point before we move on.",
+    "That was a bit sudden of me. Take your time, or we can chat after.",
+    "No worries if you'd rather think about it first. I'll check back with you tomorrow.",
   ],
   bestRecoveryLine:
     "Sorry, didn't mean to put you on the spot. Totally fine to pass.",
@@ -458,6 +545,14 @@ export const TC150: CardData = {
         "\"Great, so we're going with 7:30 and Sam's bringing the key.\"",
       ],
     },
+    {
+      label: "Bring in, then thank",
+      sequence: "TC150 Bringing quiet voices in, then TC152 Warm digital tone",
+      example: [
+        '"Jo, I think you had a view on the venue earlier. Keen to hear it if you\'re up for sharing."',
+        "\"Thanks Jo, that's really helpful. I hadn't thought about parking.\"",
+      ],
+    },
   ],
   relatedTechniques: [
     {
@@ -484,6 +579,11 @@ export const TC150: CardData = {
       id: "TC151",
       reason:
         "Landing the plane closes the group decision cleanly once quiet voices have had a fair chance to weigh in.",
+    },
+    {
+      id: "TC001",
+      reason:
+        "Live thread follow-ups let you pick up the thing a quiet person says once they do step in.",
     },
   ],
 };

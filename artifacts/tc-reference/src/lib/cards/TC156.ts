@@ -87,6 +87,7 @@ export const TC156: CardData = {
     "Jokes tied to someone else's genuine embarrassment or sore spot",
     "Formal briefings or delicate conflict repair where lightness feels dismissive",
     "Running the same callback into the ground all afternoon",
+    "Someone who hasn't yet seen the funny side of what happened. Wait until they bring it up.",
   ],
   phraseBank: [
     {
@@ -101,6 +102,7 @@ export const TC156: CardData = {
         "I still think about your rule on never trusting a quiet Tuesday.",
         "At least nobody brought an unlabelled salad this time.",
         "Wait, don't tell me you parked in the mystery loading zone again.",
+        "I'll be good this time. No detours via the pie shop.",
       ],
     },
     {
@@ -115,6 +117,7 @@ export const TC156: CardData = {
         "Notice I didn't even try to give directions this time. Growth.",
         "Honestly, after the flat-pack saga, this looks easy.",
         "You have officially earned a gold star for remembering the umbrella today.",
+        "I'm still not over how serious you got about the last tin of biscuits.",
       ],
     },
     {
@@ -129,6 +132,7 @@ export const TC156: CardData = {
         "Fair warning for the table, Tom's banned from picking the shortcut after last summer.",
         "For context, Maya's version of a 'quick five-kilometre stroll' usually involves a mountain.",
         "Let's just say Dan has history with self-assembly bookshelves.",
+        "For anyone wondering, we once spent forty minutes looking for a car that was parked right in front of us.",
       ],
     },
     {
@@ -142,6 +146,7 @@ export const TC156: CardData = {
         "We survived the great calendar clash of October, we can survive this.",
         "Before we jump in, is the coffee machine behaving this morning?",
         "I actually remembered to attach the file on the first email this time.",
+        "Right, who's brave enough to try the new meeting room chairs again?",
       ],
     },
     {
@@ -155,6 +160,7 @@ export const TC156: CardData = {
         "Confirmed, the barista still spells my name like a Wi-Fi password.",
         "Thinking of your Tuesday rule right now as my inbox explodes.",
         "Saw this and immediately heard your voice in my head.",
+        "Walked past a bakery and thought of your pie review. Still the harshest critic in town.",
       ],
     },
     {
@@ -168,6 +174,20 @@ export const TC156: CardData = {
         "Sorry, bad timing for a joke there. Tell me properly what happened.",
         "Okay, too niche, my fault. Moving right along.",
         "I teased you about that earlier, though honestly you handled it better than I'd have.",
+        "Ha, that one only works if you were there. Let me skip it.",
+      ],
+    },
+    {
+      id: "family-neighbours",
+      label: "Family, neighbours & the street",
+      tag: "Gentle, shared-history humour",
+      tone: "Warm",
+      phrases: [
+        "Dad, I'll keep the barbecue tongs away from you this time.",
+        "I've left the wheelie bins exactly where you like them, no questions asked.",
+        "Mum, I'll try not to ask you how the smart speaker works again.",
+        "I see the lemon tree is still winning the neighbourhood arms race.",
+        "Don't worry, I've labelled the leftovers properly after last time.",
       ],
     },
   ],
@@ -199,6 +219,13 @@ export const TC156: CardData = {
       action: "Let it rest so it stays fresh next month.",
       phrase: "Fair point, let me retire that joke while I'm ahead.",
     },
+    {
+      condition:
+        "You're with family or neighbours and a familiar, gentle running joke fits the moment",
+      action:
+        "Use it with a smile and aim the joke at yourself or the situation.",
+      phrase: "Dad, I'll keep the barbecue tongs away from you this time.",
+    },
   ],
   ladder: [
     {
@@ -215,6 +242,11 @@ export const TC156: CardData = {
       weak: 'Dragging up a tense fight awkwardly: "Remember how wrong you were last month?"',
       better: '"Glad today went smoother than last month."',
       best: '"We survived the great calendar clash of October, we can survive this."',
+    },
+    {
+      weak: '"Remember when you got totally lost last time? Hopeless."',
+      better: '"Hope you didn\'t get lost this time!"',
+      best: '"I\'ve brought a printed map this time, just in case we need to relive the great detour."',
     },
   ],
   scenarios: [
@@ -257,12 +289,16 @@ export const TC156: CardData = {
       "Onlookers look amused and included rather than left out.",
       "The atmosphere warms up in two seconds without derailing the talk.",
       "Both of you move easily onward right after.",
+      "They add their own twist on the joke, which tells you it's shared and not just yours.",
+      "The mood lifts a notch without the main topic being derailed.",
     ],
     adjust: [
       "Newcomers look blank: translate the backstory in one line right away.",
       "They look tense or tired: stop joking and switch to genuine warmth.",
       "You only ever tease them, never yourself: flip the target or share the laugh.",
       "You have used the same bit repeatedly: let it rest for a few weeks.",
+      "They give a quick polite smile and nothing more: let the joke go and ask something real (TC158).",
+      "The joke gets longer each time you tell it: trim it back to a few words.",
     ],
   },
   drill: [
@@ -308,6 +344,7 @@ export const TC156: CardData = {
     "If anyone else is listening, did I translate it cleanly so nobody feels left out?",
     "Is it brief enough that it does not hijack the chat?",
     "Did I stop before beating the joke to death?",
+    "Would they enjoy this callback if they heard it from somebody else?",
   ],
   example: {
     without: [
@@ -392,12 +429,19 @@ export const TC156: CardData = {
       phrase:
         "I teased you about that earlier, though honestly you handled it better than I'd have.",
     },
+    {
+      depth: "Family-table callback",
+      useWhen: "a gentle, well-loved family joke fits the setting",
+      phrase: "Mum, I'll try not to ask you how the smart speaker works again.",
+    },
   ],
   liveThreadClues: [
     "Someone mentions a funny mishap from earlier in the day.",
     "An ordinary hiccup mirrors an ongoing joke between friends.",
     "Two people share a grin in front of a third person who looks puzzled.",
     "A conversation feels slightly stiff when both people already get on well.",
+    "A friend has just repeated the line you both laughed at last time",
+    "A small mishap is happening right now that matches an old story",
   ],
   commonMistakes: [
     {
@@ -432,6 +476,18 @@ export const TC156: CardData = {
       better:
         "Use a clear callback bridge (TC078) for serious unresolved threads.",
     },
+    {
+      mistake: "Callbacks to somebody's money, looks or job",
+      soundsLike:
+        "A joke about how little someone earns, or how they look in a photo.",
+      better: '"Look at us, actually arriving on time for once."',
+    },
+    {
+      mistake: "Letting the joke become the conversation",
+      soundsLike: 'Five minutes of "Remember when?" and no real questions.',
+      better:
+        '"No promises it beats the airport coffee, though. How\'s work been?"',
+    },
   ],
   recoveryPhrases: [
     "Wait, let me fill everyone else in so that actually makes sense.",
@@ -440,6 +496,7 @@ export const TC156: CardData = {
     "Fair point, let me retire that joke while I'm ahead.",
     "I teased you about that earlier, though honestly you handled it better than I'd have.",
     "Didn't mean to make anyone feel out of the loop there. Long story short, we got lost on foot.",
+    "Ha, that one only works if you were there. Let me skip it.",
   ],
   bestRecoveryLine:
     "Wait, let me fill everyone else in so that actually makes sense.",
@@ -506,6 +563,11 @@ export const TC156: CardData = {
       id: "TC159",
       reason:
         "A tiny callback from yesterday's chat makes a next-day follow-up text feel natural and personal.",
+    },
+    {
+      id: "TC158",
+      reason:
+        "Lively everyday openers give you a fresh, friendly line once a callback has run its course.",
     },
   ],
 };

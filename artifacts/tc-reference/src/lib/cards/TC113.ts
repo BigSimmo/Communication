@@ -58,6 +58,7 @@ export const TC113: CardData = {
     "It is not plastering on a flight-attendant grin before you have even looked at their face.",
     "It is not smiling when someone is delivering bad news or looking upset.",
     "It is not forcing a big toothy grin when a relaxed half-smile fits better.",
+    "It is not a rule that everyone should smile all the time, since some people have a quieter, more serious natural face.",
   ],
   overview: {
     coreFormula: [
@@ -78,6 +79,7 @@ export const TC113: CardData = {
       "Turning your video camera on at the start of an online call.",
       "Breaking the habit of flashing a nervous automatic grin at everyone.",
       "Greeting hospitality staff, receptionists, and neighbours like real people.",
+      "Opening your front door to a visitor or a delivery.",
     ],
   },
   notFor: [
@@ -85,6 +87,8 @@ export const TC113: CardData = {
     "Crowded rush where you are squeezing past strangers and a quick nod is enough.",
     "When a delay over one second would look like you forgot who they are or are judging them.",
     "High-conflict moments where smiling reads as smug or dismissive.",
+    "A formal moment where the tone is serious, such as hearing a tough decision, where a steady face fits better.",
+    "A quick passing nod in a corridor, where a half-second look would feel like a stare.",
   ],
   phraseBank: [
     {
@@ -99,6 +103,8 @@ export const TC113: CardData = {
         "Hey, how's your morning?",
         "Good to catch you.",
         "Afternoon, how's it going?",
+        "Hey you, how's the week treating you?",
+        "Oh, hello, good to see you.",
       ],
     },
     {
@@ -113,6 +119,8 @@ export const TC113: CardData = {
         "Lovely to see you again.",
         "Look who it is, grab a seat.",
         "So good to catch up properly.",
+        "Well hello, it's been ages.",
+        "I was hoping you'd be here tonight.",
       ],
     },
     {
@@ -127,6 +135,8 @@ export const TC113: CardData = {
         "Good to put a face to the emails.",
         "Welcome in, thanks for coming over.",
         "Morning all, good to see everyone.",
+        "Good to see you again, thanks for coming in.",
+        "Welcome, please come through.",
       ],
     },
     {
@@ -140,6 +150,8 @@ export const TC113: CardData = {
         "Hey, I'm Alex, I work on the design side.",
         "Good to meet you, shall we grab that table?",
         "Hi, I'm Jordan, nice to meet you.",
+        "Hi, I'm Lee, I'll be running the session.",
+        "Hello, I'm from the accounts team, good to meet you.",
       ],
     },
     {
@@ -153,6 +165,8 @@ export const TC113: CardData = {
         "Excuse my concentration face, good to see you.",
         "Took me a second to switch out of work brain, hey.",
         "Sorry, was miles away in thought there. How are you going?",
+        "Sorry, I was somewhere else for a second. Lovely to see you.",
+        "Apologies for the blank look, I was reading a message.",
       ],
     },
     {
@@ -166,6 +180,8 @@ export const TC113: CardData = {
         "Nice to meet the whole panel today.",
         "Good to see you again, thanks for setting this up.",
         "Appreciate the warm welcome.",
+        "Good morning, I'm glad we could all meet.",
+        "Thanks for the opportunity to be here today.",
       ],
     },
     {
@@ -179,6 +195,21 @@ export const TC113: CardData = {
         "Afternoon, could I grab a flat white when you're ready, thanks.",
         "Thanks very much, have a good arvo.",
         "Hey neighbour, lovely weather for it.",
+        "Morning, how's the day treating you?",
+        "Thanks, mate, have a good one.",
+      ],
+    },
+    {
+      id: "family-friends",
+      label: "Family and friends",
+      tag: "Greeting people you love",
+      tone: "Warm",
+      phrases: [
+        "Hey Dad, look at you, come in.",
+        "There's my favourite cousin.",
+        "Hey, you made it, I was just about to ring.",
+        "Oh, you've had a haircut, it looks great.",
+        "Come here, it's been too long.",
       ],
     },
   ],
@@ -205,6 +236,18 @@ export const TC113: CardData = {
         "Look at the camera lens for half a second as video connects, then smile.",
       phrase: "Morning, thanks for hopping on the call.",
     },
+    {
+      condition: "A friend you haven't seen for months walks in",
+      action:
+        "Let your face open as you recognise them, then step forward and greet them.",
+      phrase: "There you are, it's been far too long.",
+    },
+    {
+      condition: "You are greeting a group, not one person",
+      action:
+        "Meet one pair of eyes, let the smile settle, then sweep gently across the group.",
+      phrase: "Morning all, good to see everyone.",
+    },
   ],
   ladder: [
     {
@@ -221,6 +264,11 @@ export const TC113: CardData = {
       weak: "Blank stare for three seconds before greeting, making them wonder if you're annoyed.",
       better: "Instant tight grin from nervousness.",
       best: '"There you are, glad you made it."',
+    },
+    {
+      weak: "A wide smile locked on while scrolling through your phone.",
+      better: '"Hi there." (smiling, glancing up)',
+      best: '"Hi, good to see you again, how was the weekend?"',
     },
   ],
   scenarios: [
@@ -249,17 +297,28 @@ export const TC113: CardData = {
       move: "Look up from your phone, meet the barista's eyes for half a beat, then smile easily.",
       phrase: "Morning, how's your day shaping up?",
     },
+    {
+      situation: "Passing a neighbour on the street",
+      move: "Look up from your phone, hold their eyes for half a beat, then smile and say g'day.",
+      phrase: "Morning, how's the garden coming along?",
+    },
   ],
   calibration: {
     working: [
       "The other person's shoulders drop and they smile back genuinely.",
       "Greetings feel personal rather than brisk or transactional.",
       "You feel less need to keep grinning nervously through the whole chat.",
+      "People return your smile with a real one instead of a polite flicker.",
+      "Your cheeks stop aching after a long social event, because you are not holding a fixed grin.",
+      "Introductions feel less rehearsed because you are reacting to the person instead of performing.",
     ],
     adjust: [
       "They look hesitant in the first second: shorten the delay to a fraction of a second.",
       "Your smile feels tight around your jaw: drop your shoulders and use a smaller, softer smile.",
       "The topic is heavy or sad: keep your face warm and steady without forcing a smile.",
+      "Your face looks flat after the beat: bring the smile in a fraction earlier and let your eyebrows lift slightly.",
+      "You forget to smile at all: set a simple cue, such as the moment you say their name.",
+      "You are wearing a mask or glasses and the smile is hidden: let your eyes crinkle and put the smile in your voice (TC118).",
     ],
   },
   drill: [
@@ -304,6 +363,8 @@ export const TC113: CardData = {
     "Was the beat brief (around half a second) rather than an awkward cold stare?",
     "Did the smile reach my eyes naturally rather than staying tight on my mouth?",
     "Did I skip the smile when someone brought serious or bad news?",
+    "Did I let the smile fade naturally instead of holding it frozen?",
+    "Did I match the size of my smile to the moment?",
   ],
   example: {
     without: [
@@ -352,13 +413,33 @@ export const TC113: CardData = {
       step: "2",
       title: "Meet their eyes for half a second",
       body: "Pause for a fraction of a second in quiet recognition as your eyes meet.",
-      examples: [{ label: "Cue", text: "Eye contact first, smile second." }],
+      examples: [
+        {
+          label: "Cue",
+          text: "Eye contact first, smile second.",
+        },
+      ],
     },
     {
       step: "3",
       title: "Let a natural smile arrive and greet",
       body: "Let the smile reach your eyes easily as you deliver a short, warm greeting.",
-      examples: [{ label: "Warm", text: '"There you are, glad you made it."' }],
+      examples: [
+        {
+          label: "Warm",
+          text: '"There you are, glad you made it."',
+        },
+      ],
+    },
+    {
+      step: "4",
+      title: "Match the size to the moment",
+      body: "Use a small smile for colleagues and a bigger one for close friends. Let it ease off as you start talking.",
+    },
+    {
+      step: "5",
+      title: "Check it landed",
+      body: "Look for a returning smile or a loosening in their shoulders. If they look unsure, shorten the pause next time.",
     },
   ],
   liveThreadClues: [
@@ -366,6 +447,8 @@ export const TC113: CardData = {
     "You are about to turn your camera on at the start of a video call.",
     "You catch yourself beaming a nervous grin before even making eye contact.",
     "Someone catches your eye across a dinner table or café.",
+    "You are about to open the door to a visitor or a delivery.",
+    "You notice you smile automatically whenever you feel nervous.",
   ],
   depthDial: [
     {
@@ -383,6 +466,11 @@ export const TC113: CardData = {
       depth: "Sober / neutral",
       useWhen: "Someone arrives upset, flat, or with serious news",
       phrase: '"Hey, rough morning? Come sit down."',
+    },
+    {
+      depth: "Group arrival",
+      useWhen: "Greeting several people at once, such as at a team lunch",
+      phrase: '"Hey everyone, glad you could make it."',
     },
   ],
   commonMistakes: [
@@ -402,6 +490,28 @@ export const TC113: CardData = {
       soundsLike: "Bright smile while someone says their week fell apart.",
       better: "Drop the smile and offer calm, sober attention.",
     },
+    {
+      mistake: "Smiling with only the mouth",
+      soundsLike: "A tight, fixed smile while the eyes stay flat.",
+      better: "Look at them first so the smile reaches your eyes.",
+    },
+    {
+      mistake: "Holding the smile too long",
+      soundsLike:
+        "A frozen grin that stays on after they have finished speaking.",
+      better: "Let it ease off naturally once the greeting is done.",
+    },
+    {
+      mistake: "Skipping the beat on video",
+      soundsLike: "Unmuting with a grin already on before anyone has appeared.",
+      better: "Look at the lens, wait half a beat, then smile as faces appear.",
+    },
+    {
+      mistake: "Over-smiling to cover nerves",
+      soundsLike:
+        "Beaming constantly and laughing at everything to fill the gap.",
+      better: "Take one slow breath and use a smaller, steadier smile.",
+    },
   ],
   recoveryPhrases: [
     "Sorry, I had my serious thinking face on there.",
@@ -409,6 +519,8 @@ export const TC113: CardData = {
     "Excuse my concentration face, good to see you.",
     "Took me a second to switch out of work brain, hey.",
     "Sorry, was miles away in thought there. How are you going?",
+    "Sorry, I was away with the fairies for a second. Good to see you.",
+    "I'm a bit slow this morning, but lovely to see you.",
   ],
   bestRecoveryLine: "Sorry, I had my serious thinking face on there.",
   chains: [
@@ -428,6 +540,19 @@ export const TC113: CardData = {
         '"There you are, come grab a spot."',
         '"Have you met Priya? She\'s just moved down from Brisbane."',
       ],
+    },
+    {
+      label: "Warm welcome at home",
+      sequence: "Delayed smile, then specific appreciation",
+      example: [
+        '"There you are, glad you made it."',
+        '"Thanks for coming all this way."',
+      ],
+    },
+    {
+      label: "Team lunch",
+      sequence: "Delayed smile, then name and detail memory",
+      example: ['"Hey Sam, good to see you again."', '"How did the move go?"'],
     },
   ],
   relatedTechniques: [
@@ -450,6 +575,16 @@ export const TC113: CardData = {
       id: "TC010",
       reason:
         "TC010 Warm presence is the full unhurried manner that carries forward once the greeting has landed.",
+    },
+    {
+      id: "TC118",
+      reason:
+        "TC118 Warm vocal resonance puts the smile into your voice, so a video or phone greeting still sounds warm.",
+    },
+    {
+      id: "TC032",
+      reason:
+        "TC032 Name and detail memory gives your recognition beat something specific to follow it.",
     },
   ],
 };

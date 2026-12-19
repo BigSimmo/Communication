@@ -67,6 +67,7 @@ export const TC127: CardData = {
     "Not stretching one comparison across ten minutes until it breaks.",
     "Not using a loaded metaphor to smuggle in an unfair assumption.",
     "Not mixing three unrelated images in the same breath.",
+    "Not a comparison so far-fetched that the listener has to work out the link first.",
   ],
   overview: {
     coreFormula: [
@@ -86,6 +87,7 @@ export const TC127: CardData = {
       "Showing why rushing order or skipping prep backfires",
       "Diffusing blame by comparing a snag to a physical system",
       "Making trade-offs concrete without getting bogged down in jargon",
+      "Helping a mate or relative picture how a bill, a loan or a schedule really adds up.",
     ],
   },
   notFor: [
@@ -94,6 +96,7 @@ export const TC127: CardData = {
     "They are already annoyed and a cute comparison will feel flippant.",
     "You have to explain the analogy itself for it to make sense.",
     "A technical or legal precision requirement means literal language is safer.",
+    "The other person has already said they understand and just wants to move on.",
   ],
   phraseBank: [
     {
@@ -109,6 +112,7 @@ export const TC127: CardData = {
         "Right now we're arguing about the furniture before measuring the room.",
         "It's like buying tyres before checking if the car starts.",
         "Think of it like a spare tyre, you hope you don't need it, though you're rapt when you do.",
+        "It's a bit like reversing into a tight spot, you go slow and check the mirrors.",
       ],
     },
     {
@@ -124,6 +128,8 @@ export const TC127: CardData = {
         "Saving a bit of buffer in the week is like leaving a spare twenty in your wallet.",
         "Think of sleep like paying down a tab before interest kicks in.",
         "Trying to rush a friendship is like pulling on a plant to make it grow faster.",
+        "Rest is like topping up the car with fuel, you can't skip it and expect the trip to work.",
+        "A good routine is like a well-stocked pantry, dinner's easy when it's sorted.",
       ],
     },
     {
@@ -138,6 +144,7 @@ export const TC127: CardData = {
         "It's a rough pencil sketch first, not the final concrete pour.",
         "Skipping the dry run is like opening the doors before testing the lights.",
         "It's like labelling boxes before the move so you're not opening twenty to find the kettle.",
+        "Handing over without notes is like leaving a recipe off a casserole you made for someone else.",
       ],
     },
     {
@@ -152,6 +159,7 @@ export const TC127: CardData = {
         "Speeding up the middle step while the start is broken is just driving faster down the wrong road.",
         "Fixing the wording before agreeing the decision is rearranging chairs on a wet deck.",
         "Splitting attention five ways is like watering five lawns with one short hose.",
+        "Saying yes to everything is like trying to fit three people into a two-seater.",
       ],
     },
     {
@@ -165,6 +173,7 @@ export const TC127: CardData = {
         "Don't get stuck on my car comparison, the real point is timing.",
         "Fair point, the two aren't quite the same. Here's the plain version.",
         "Forget the kitchen example, basically we just need to check the dates first.",
+        "That image was more confusing than helpful, so here's the straight version.",
       ],
     },
     {
@@ -178,6 +187,20 @@ export const TC127: CardData = {
         "Think of this review like a pre-flight check, we're not doubting the pilot, we're keeping the trip safe.",
         "It's not personal criticism, it's just checking the brakes before a steep hill.",
         "Even a great builder gets a second pair of eyes on the measurements before cutting timber.",
+        "It's like an extra pair of eyes when you reverse the trailer, it keeps everyone's job easier.",
+      ],
+    },
+    {
+      id: "money-home",
+      label: "Money and home",
+      tag: "Bills, budgets and household jobs",
+      tone: "Warm",
+      phrases: [
+        "A budget is like a map, it doesn't stop you taking a detour, it just shows you where you are.",
+        "Letting the bills pile up is like letting the washing go, it gets harder to face every day.",
+        "Saving a little each week is like filling a rain tank, you barely notice it until the dry season.",
+        "Doing the dishes as you go is like mowing a bit each weekend instead of tackling a jungle.",
+        "A rainy-day fund is like a spare key under the pot plant, you're glad it's there when you're locked out.",
       ],
     },
   ],
@@ -204,6 +227,20 @@ export const TC127: CardData = {
       action: "Skip clever comparisons and speak plainly.",
       phrase: "Plainly put, I'm worried we're rushing past the main catch.",
     },
+    {
+      condition:
+        "You are explaining something to a person who has no background in it",
+      action:
+        "Ask what they already know well, then choose a picture from their world, not yours.",
+      phrase:
+        "You cook a lot, so think of it like prepping the ingredients before you turn the stove on.",
+    },
+    {
+      condition: "They repeat your analogy back slightly wrong",
+      action: "Correct the detail gently in plain words and move on.",
+      phrase:
+        "Close, the tricky bit is more that the second step can't start until the first is done.",
+    },
   ],
   ladder: [
     {
@@ -220,6 +257,11 @@ export const TC127: CardData = {
       weak: "You're taking on way too much without recharging.",
       better: "You need to rest or you'll burn out.",
       best: "Think of energy like a phone battery, you can't run maps all day on ten percent.",
+    },
+    {
+      weak: "We need to leverage synergies across the value chain before we scale the offering.",
+      better: "We should get the basics right before we grow.",
+      best: "\"It's like learning to walk before you run, so let's get the first step solid.\"",
     },
   ],
   scenarios: [
@@ -252,6 +294,12 @@ export const TC127: CardData = {
       phrase:
         "Adding another meeting without dropping one is just cramming more gear into an already full boot.",
     },
+    {
+      situation: "Telling a mate why you can't keep saying yes to extra shifts",
+      move: "Use a simple everyday picture for capacity, then stop.",
+      phrase:
+        "It's like a cup that's already full, topping it up just spills over the sides.",
+    },
   ],
   calibration: {
     working: [
@@ -259,12 +307,16 @@ export const TC127: CardData = {
       "They reuse your image to explain their own side.",
       "A defensive debate softens because the picture feels neutral.",
       "They grasp the order of steps without needing a second explanation.",
+      "They ask a sharper question afterwards because the picture gave them something to build on.",
+      "You get a laugh of recognition, and the tension in the conversation eases.",
     ],
     adjust: [
       "They nitpick why the analogy isn't exact: drop it at once and go literal.",
       "They look blank: your comparison was too niche, switch to plain words.",
       "They look irritated: drop the playful image and acknowledge their concern directly.",
       "You're explaining the analogy longer than the point itself: stop and say it straight.",
+      "They ask what the image has to do with it: skip it and give the plain version in one sentence.",
+      "They add their own image that points the other way: agree it's a fair picture and compare the details.",
     ],
   },
   drill: [
@@ -310,6 +362,7 @@ export const TC127: CardData = {
     "Did I keep it to one sentence and one image?",
     "Did I drop it fast instead of arguing over the metaphor itself?",
     "Did I avoid tired corporate or sports clichés?",
+    "Did I choose something from their world, not just mine?",
   ],
   example: {
     without: [
@@ -375,12 +428,36 @@ export const TC127: CardData = {
       title: "Say it in one line, then go literal",
       body: "Land the image, state the real point in plain words if needed, and drop the metaphor immediately if they nitpick it.",
     },
+    {
+      step: "4",
+      title: "Check it fits",
+      body: "Ask a quick question to see if the picture clarified things, and be ready to swap it for a plain explanation if it didn't.",
+      examples: [
+        {
+          label: "Check",
+          text: '"Does that make sense, or should I say it more simply?"',
+        },
+      ],
+    },
+    {
+      step: "5",
+      title: "Tie it back to the decision",
+      body: "After the image lands, link it straight back to what you need to decide or do, so the picture earns its place.",
+      examples: [
+        {
+          label: "Tie back",
+          text: '"So, can we agree the dates before anyone starts the slides?"',
+        },
+      ],
+    },
   ],
   liveThreadClues: [
     "People look blank at a technical or abstract explanation.",
     "You hear yourself repeating the same logic in slightly different words.",
     "Someone wants to polish details before the basic plan is agreed.",
     "Someone feels blamed by a normal checking step.",
+    'They say "I just don\'t get why it matters" about a step or a rule.',
+    "You are on your second or third explanation and the same blank look is still there.",
   ],
   depthDial: [
     {
@@ -437,6 +514,20 @@ export const TC127: CardData = {
       soundsLike: '"Let\'s hit a home run and move the needle."',
       better: "Use concrete everyday images people actually say out loud.",
     },
+    {
+      mistake: "Using an image from your own hobby",
+      soundsLike:
+        "Explaining a spreadsheet using offside rules in a sport they don't follow.",
+      better:
+        "Pick something most people do, like cooking, driving, shopping or packing a bag.",
+    },
+    {
+      mistake: "Using an analogy to win",
+      soundsLike:
+        "\"Well, it's like you wouldn't leave the house without shoes, would you?\"",
+      better:
+        "Use a picture to explain, not to trap, and let them draw their own conclusion.",
+    },
   ],
   recoveryPhrases: [
     "Fair point, that comparison doesn't quite fit. Plainly put, I think we should agree the order first.",
@@ -444,6 +535,8 @@ export const TC127: CardData = {
     "Forget my car example, here's the literal version.",
     "That sounded a bit glib, sorry. Let me say it straight.",
     "Skip the metaphor, the real issue is just timing.",
+    "That picture isn't helping, let me just say it directly.",
+    "Never mind the comparison, the point is we need to do the first step first.",
   ],
   bestRecoveryLine:
     "Fair point, that comparison doesn't quite fit. Plainly put, I think we should agree the order first.",
@@ -475,6 +568,14 @@ export const TC127: CardData = {
         '"Happy to swap one out if you prefer, your call."',
       ],
     },
+    {
+      label: "Picture then check",
+      sequence: "Everyday analogy, then summary check",
+      example: [
+        '"It\'s like checking the oven is on before you put the tray in."',
+        '"So we confirm the booking first, then send the invites. Does that sound right?"',
+      ],
+    },
   ],
   relatedTechniques: [
     {
@@ -496,6 +597,16 @@ export const TC127: CardData = {
       id: "TC129",
       reason:
         "Side-by-side problem framing turns blame into a shared puzzle, often helped by a neutral physical analogy.",
+    },
+    {
+      id: "TC011",
+      reason:
+        "TC011 Summary check confirms the picture landed the way you meant it.",
+    },
+    {
+      id: "TC149",
+      reason:
+        "TC149 Light signposting tells the listener where the comparison is heading, so the image is easy to follow.",
     },
   ],
 };

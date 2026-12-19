@@ -61,6 +61,7 @@ export const TC122: CardData = {
     "It is not booming at pub volume inside a quiet café or small meeting room.",
     "It is not squeezing your throat louder without taking a proper breath.",
     "It is not forcing lower warmth without audibility (TC118 covers timbre; TC122 covers reach).",
+    "It is not speaking at the same loud level to every person in every room.",
   ],
   overview: {
     coreFormula: [
@@ -81,12 +82,16 @@ export const TC122: CardData = {
       "Speaking clearly across a boardroom, classroom, or open-plan office.",
       "Being heard cleanly when wearing a mask or speaking outdoors.",
       "Asking for someone's attention in a busy room without sounding frantic.",
+      "Getting your answer heard at a family lunch with the telly on in the background.",
     ],
   },
   notFor: [
     "Quiet one-on-one chats in intimate cafés or libraries where softer volume fits.",
     "Confidential or sensitive conversations where nearby people shouldn't overhear.",
     "When you already have a sore or strained vocal cord (get closer or use a mic instead).",
+    "A room where someone is concentrating or resting and quiet voices are the polite choice.",
+    "Phone calls on a good line, where a normal conversational voice already carries.",
+    "Moments when moving closer to the person would solve the problem more simply.",
   ],
   phraseBank: [
     {
@@ -101,6 +106,7 @@ export const TC122: CardData = {
         "Quick check down the back.",
         "Right, let's get started.",
         "Hold on, one quick detail.",
+        "One sec, can everyone hear me back there?",
       ],
     },
     {
@@ -115,6 +121,7 @@ export const TC122: CardData = {
         "Cheers everyone, glad you could make it tonight.",
         "Actually, we tried that last month and it saved us half a day.",
         "Let's pull up another chair at this end so we can all hear.",
+        "Lean in, mate, it's louder than I expected in here.",
       ],
     },
     {
@@ -129,6 +136,7 @@ export const TC122: CardData = {
         "Can the people at the far end see that slide alright?",
         "Let's pause for thirty seconds and make sure everyone's on the same page.",
         "Here is the main call from this morning's review.",
+        "I'll repeat that for the back of the room so nobody misses it.",
       ],
     },
     {
@@ -142,6 +150,7 @@ export const TC122: CardData = {
         "Let's take one voice at a time so everyone catches it.",
         "Hang on a sec, I wasn't quite done with that point.",
         "Stop there for a second, this part affects Tuesday's roster.",
+        "Let me say that again so the whole table catches it.",
       ],
     },
     {
@@ -155,6 +164,7 @@ export const TC122: CardData = {
         "Mumbled the end of that sentence, Thursday at ten.",
         "Loud room tonight, let me repeat the address.",
         "Sorry, forgot my voice carries in small rooms, let me dial it down.",
+        "I dropped off at the end there, the time is half past two.",
       ],
     },
     {
@@ -168,6 +178,7 @@ export const TC122: CardData = {
         "Listen up for thirty seconds, we need everyone clear on tomorrow's start.",
         "I'd like to raise a quick toast to Sam and Priya.",
         "This change matters for everyone on shift tomorrow.",
+        "I'd like everyone to hear this part, so I'll take it slowly.",
       ],
     },
     {
@@ -181,6 +192,20 @@ export const TC122: CardData = {
         "Everyone gather in a little closer so I don't have to shout.",
         "Meeting at the front gate at four sharp.",
         "Grab your gear, we're moving to the sheltered bay.",
+        "Stand a bit closer, the wind keeps taking my words.",
+      ],
+    },
+    {
+      id: "family-home",
+      label: "Family / home",
+      tag: "Big tables, busy kitchens and the telly on",
+      tone: "Warm",
+      phrases: [
+        "Dinner's ready, everyone to the table!",
+        "Can someone turn the telly down a bit so we can hear Nan?",
+        "Righto, listen up, who's picking up the kids on Thursday?",
+        "I'll say it again so everyone gets it, the party starts at six.",
+        "Come into the kitchen, it's too noisy out the back for me to explain.",
       ],
     },
   ],
@@ -210,6 +235,19 @@ export const TC122: CardData = {
       action: "Drop volume down immediately with a light self-correction.",
       phrase: "Whoa, came out way louder than I meant in this quiet room.",
     },
+    {
+      condition:
+        "You are speaking to a group in a hall or large meeting room with no microphone",
+      action:
+        "Stand where most people can see you, aim at the person in the back row, and slow your pace slightly.",
+      phrase: "Can everyone in the back row hear me alright?",
+    },
+    {
+      condition: "Your voice is already tired from a long day of talking",
+      action:
+        "Move closer to people, ask for a quieter spot, or use a short written note instead of pushing harder.",
+      phrase: "Let's move over here, it's easier to talk without shouting.",
+    },
   ],
   ladder: [
     {
@@ -226,6 +264,11 @@ export const TC122: CardData = {
       weak: "Shouts harshly from a tight throat to cut through noise.",
       better: "Speaks fast and high to be heard.",
       best: '"Quick check before we move on."',
+    },
+    {
+      weak: "Speaks quietly to the middle of the table, then repeats the same words louder and angrier when nobody responds.",
+      better: "Raises their volume but keeps staring at the plate.",
+      best: '"Can I just say one thing about Saturday? Everyone\'s at the barbecue from midday."',
     },
   ],
   scenarios: [
@@ -257,17 +300,29 @@ export const TC122: CardData = {
       move: "Drop down immediately with a quick grin.",
       phrase: "Whoa, came out way louder than I meant in this quiet room.",
     },
+    {
+      situation:
+        "Giving directions to a group at a busy car park before a bushwalk",
+      move: "Step onto the kerb so people can see you, aim your voice at the back of the group, and keep the instructions short.",
+      phrase: "Meet at the red gate at nine, and bring a hat.",
+    },
   ],
   calibration: {
     working: [
       "People at the far end of the table respond straight away without squinting or leaning forward.",
       "Nobody asks 'Sorry, missed that last word?'",
       "Your throat feels relaxed rather than scratchy after an evening out.",
+      "People at the far end start answering your question without asking you to repeat it.",
+      "You finish a long day of talking with your voice still comfortable.",
+      "Your last words of each sentence are as clear as your first.",
     ],
     adjust: [
       "Your voice sounds sharp or high: lower your pitch back to normal and support from a deeper breath instead of squeezing your throat.",
       "People nearby pull back slightly: check whether the room got quiet and dial your reach down a notch.",
       "Your voice gets hoarse quickly: reduce background noise or gather people closer rather than shouting over a speaker.",
+      "People keep leaning in even though you feel loud: check you are not racing, then slow down a little (TC115).",
+      "Your voice cracks near the end of long sentences: break them into two shorter ones and take an easy breath between.",
+      "The room feels tense when you speak: soften your face and tone, so the volume reads as friendly (TC118).",
     ],
   },
   drill: [
@@ -312,6 +367,8 @@ export const TC122: CardData = {
     "Did I aim my voice toward the person furthest away rather than down at my plate?",
     "Did I keep steady clarity right through the final word of the sentence?",
     "Did I match the room size rather than booming in a quiet space or straining in a loud pub?",
+    "Did I take a breath before long sentences, rather than pushing on empty?",
+    "Did I check with one quick glance that the people at the far end were following?",
   ],
   example: {
     without: [
@@ -372,12 +429,36 @@ export const TC122: CardData = {
       title: "Crisp endings, zero shouting",
       body: "Articulate consonants cleanly and carry breath right through the final word without pushing pitch up.",
     },
+    {
+      step: "4",
+      title: "Check who caught it",
+      body: "Watch the far end of the table for a nod, a reply or a blank look. If you see a blank look, repeat the key detail once, a little slower, instead of louder.",
+      examples: [
+        {
+          label: "Check",
+          text: '"Did everyone catch the time?"',
+        },
+      ],
+    },
+    {
+      step: "5",
+      title: "Change the setting if you can",
+      body: "If you are straining, fix the room rather than your throat by moving people closer, turning the music down or stepping somewhere quieter.",
+      examples: [
+        {
+          label: "Reset",
+          text: "\"Let's step outside for a sec so I don't have to shout.\"",
+        },
+      ],
+    },
   ],
   liveThreadClues: [
     "People keep asking 'Sorry, what was that?'",
     "You get talked over at a noisy pub table or long boardroom table.",
     "Your volume fades away on the last three words of every sentence.",
     "You are speaking through a mask, outdoors, or across an open room.",
+    "People at the end of the table keep cupping an ear or leaning forward.",
+    "You notice your voice feels raspy halfway through a noisy evening.",
   ],
   depthDial: [
     {
@@ -394,6 +475,12 @@ export const TC122: CardData = {
       depth: "Noisy room / large space",
       useWhen: "Busy pub, outdoor briefing, or large hall",
       phrase: '"Can you hear me alright down that end?"',
+    },
+    {
+      depth: "Whole-room call",
+      useWhen:
+        "You need an entire hall or sports club to hear one short message",
+      phrase: '"Righto everyone, quick announcement, the raffle is at seven."',
     },
   ],
   commonMistakes: [
@@ -416,6 +503,29 @@ export const TC122: CardData = {
       better:
         "Match volume to the furthest listener you actually need to reach.",
     },
+    {
+      mistake: "Pushing volume instead of moving closer",
+      soundsLike: "Shouting across a loud pub at someone two metres away.",
+      better:
+        "Step in a little, speak clearly at normal strength and save your voice.",
+    },
+    {
+      mistake: "Rushing to be heard",
+      soundsLike: "Talking faster and higher because the room is noisy.",
+      better: "Slow down slightly and let each word land.",
+    },
+    {
+      mistake: "Speaking to your phone or laptop",
+      soundsLike:
+        "Reading out the agenda with your head down, so the room hears half of it.",
+      better: "Look up every sentence or two and aim at the furthest person.",
+    },
+    {
+      mistake: "Only fixing the first sentence",
+      soundsLike: "A strong opening that fades away by the third line.",
+      better:
+        "Keep your breath support steady through the whole answer, especially the ending.",
+    },
   ],
   recoveryPhrases: [
     "Bit quiet over here, let me say that again clearly.",
@@ -423,6 +533,8 @@ export const TC122: CardData = {
     "Mumbled the end of that sentence, Thursday at ten.",
     "Loud room tonight, let me repeat the address.",
     "Sorry, forgot my voice carries in small rooms, let me dial it down.",
+    "Sorry, let me say that again so it carries.",
+    "That came out too loud for this room, I'll bring it down.",
   ],
   bestRecoveryLine: "Bit quiet over here, let me say that again clearly.",
   chains: [
@@ -442,6 +554,23 @@ export const TC122: CardData = {
       example: [
         '"Hold on, let me finish that thought."',
         '"Actually, we tried that last month and it saved us half a day."',
+      ],
+    },
+    {
+      label: "Cutting through a noisy room",
+      sequence: "Steady voice projection, strategic pause, then BLUF",
+      example: [
+        '"Can I get everyone\'s attention for ten seconds?"',
+        '"The start time has moved to nine, please let your team know."',
+      ],
+    },
+    {
+      label: "Fixing a mumble",
+      sequence:
+        "Grounded posture reset, steady voice projection, then looping for understanding",
+      example: [
+        '"Let me say that again, clearly this time."',
+        '"So the order is cut off at four, does that work for you?"',
       ],
     },
   ],
@@ -465,6 +594,16 @@ export const TC122: CardData = {
       id: "TC123",
       reason:
         "TC123 Grounded posture reset opens your ribcage so you have enough air to project cleanly.",
+    },
+    {
+      id: "TC115",
+      reason:
+        "TC115 Vocal pace and contrast keeps your reach from turning into rushing or one flat volume.",
+    },
+    {
+      id: "TC029",
+      reason:
+        "TC029 Strategic silence gives a noisy room a moment to settle before your key line.",
     },
   ],
 };

@@ -61,6 +61,7 @@ export const TC115: CardData = {
     "It is not an emergency brake when you're flustered under attack (that is TC031 Slow down under pressure).",
     "It is not theatrical keynote drama at a Friday pub table.",
     "It is not racing through everything at double speed so nobody catches the takeaway.",
+    "It is not talking down to anyone, since the slow part is for emphasis, not for people who can't follow.",
   ],
   overview: {
     coreFormula: [
@@ -81,6 +82,7 @@ export const TC115: CardData = {
       "Waking up a flat meeting by signalling clearly what is context vs what matters.",
       "Leaving voice notes that people actually finish listening to.",
       "Explaining trade-offs cleanly in a pitch or presentation.",
+      "Briefing a team before a busy shift or event.",
     ],
   },
   notFor: [
@@ -88,6 +90,8 @@ export const TC115: CardData = {
     "Delivering urgent safety instructions where every word must be crisp and unhurried.",
     "Someone is distressed and needs quiet presence rather than lively storytelling.",
     "You haven't worked out what the one main takeaway actually is.",
+    "A quick yes or no that needs no setup.",
+    "Very short exchanges at a counter where speed is part of the courtesy.",
   ],
   phraseBank: [
     {
@@ -102,6 +106,8 @@ export const TC115: CardData = {
         "The short of it is the train stopped twice.",
         "Wait till you hear the ending.",
         "Two-second backdrop, then the real news.",
+        "Here's the quick version.",
+        "Right, so here's what happened.",
       ],
     },
     {
@@ -116,6 +122,8 @@ export const TC115: CardData = {
         "Best part of the whole weekend was Sunday arvo.",
         "I thought the trip was cooked, until we found that little bakery.",
         "Honestly, that's the part I didn't see coming.",
+        "I'll skip the boring part and get to the good bit.",
+        "You'll love what happened next.",
       ],
     },
     {
@@ -130,6 +138,8 @@ export const TC115: CardData = {
         "Most of the report looks normal. One line jumps out.",
         "We tried both routes, and option B saved half a day.",
         "Let me give you the quick context, then the exact call.",
+        "I'll keep the background brief, then spend our time on the decision.",
+        "Three points, and the second one is the big one.",
       ],
     },
     {
@@ -143,6 +153,8 @@ export const TC115: CardData = {
         "Forget the rest for a second, this is the key bit.",
         "Here's the part we can't afford to miss.",
         "Plain takeaway: we need another week.",
+        "Bottom line first, details after.",
+        "One thing matters here, and it's the date.",
       ],
     },
     {
@@ -156,6 +168,8 @@ export const TC115: CardData = {
         "Got bogged down in the backstory there. Here's the punchline.",
         "That all sounded the same level, let me flag the one bit that counts.",
         "Sorry, sped right past the important number. It was fourteen percent.",
+        "I've been going too fast, let me slow down for the important part.",
+        "Sorry, I buried the main point. It's this.",
       ],
     },
     {
@@ -169,6 +183,8 @@ export const TC115: CardData = {
         "We have two roads here, and only one keeps us under budget.",
         "Let me say this next sentence plainly because it changes the plan.",
         "Before we vote, look closely at the second line.",
+        "Let me pause on this one, because it affects everyone.",
+        "If you remember one thing from today, make it this.",
       ],
     },
     {
@@ -182,6 +198,21 @@ export const TC115: CardData = {
         "Ten seconds of context, then the ask.",
         "Rough morning sorting deliveries, good news is the order's on the truck.",
         "Give me thirty seconds, the key bit's at the end.",
+        "Hey, quick one, the time's at the end.",
+        "I'll be brief, the bit you need is coming up.",
+      ],
+    },
+    {
+      id: "family-stories",
+      label: "Family and friends",
+      tag: "Telling a story at the table",
+      tone: "Warm",
+      phrases: [
+        "Mum, you'll never guess who I ran into at the shops.",
+        "So the kids are in the back seat, and suddenly it goes quiet.",
+        "We nearly gave up, and then the door opened.",
+        "Anyway, the best bit was the dog.",
+        "And here's the funny part, it was the wrong house.",
       ],
     },
   ],
@@ -210,6 +241,18 @@ export const TC115: CardData = {
         "Breeze the minor one, then slow down sharply on the real distinction.",
       phrase: "We have two roads here, and only one keeps us under budget.",
     },
+    {
+      condition:
+        "You are about to tell a long story and can't see where it is going",
+      action: "Pick the punchline first, then trim the setup to two sentences.",
+      phrase: "Long story short, we got there in the end.",
+    },
+    {
+      condition: "Someone interrupts during your setup",
+      action:
+        "Let them in, then return to your point and slow down for the crux.",
+      phrase: "Good question, and that leads to the main point.",
+    },
   ],
   ladder: [
     {
@@ -227,6 +270,11 @@ export const TC115: CardData = {
       better:
         "Says 'This number is important' while keeping the same fast pace.",
       best: '"Lots of noise in the report, one number actually matters."',
+    },
+    {
+      weak: "Slows right down for the weather and the traffic, then speeds past the invitation.",
+      better: '"Sorry, let me go back to the invitation."',
+      best: "\"We're having a barbecue on Saturday at two, and I'd love you to come.\"",
     },
   ],
   scenarios: [
@@ -257,17 +305,28 @@ export const TC115: CardData = {
       phrase:
         "Sorry, sped right past the important number. It was fourteen percent.",
     },
+    {
+      situation: "Explaining a change to the team in a short stand-up",
+      move: "Name the old plan quickly, then slow down on what is different.",
+      phrase: "Most of this stays the same, and one thing is different.",
+    },
   ],
   calibration: {
     working: [
       "People look up and lean in right when you slow down for the key line.",
       "Listeners repeat back or laugh at the exact line you slowed down for.",
       "Stories feel tighter because you naturally skate over boring setup.",
+      "People ask follow-up questions about the exact point you slowed down on.",
+      "You feel less rushed, because you only have to slow down once or twice in a story.",
+      "Your voice notes get replies like got it instead of what was the question?",
     ],
     adjust: [
       "It sounds like a dramatic TED talk: keep the slower bit subtle, just 15 to 20 percent slower.",
       "You forgot where the key line was and slowed down randomly: decide the crux before you start.",
       "People seem rattled or hurried: cut the brisk setup shorter and get straight to the main point.",
+      "The slow part sounds like a lecture: shorten it to the key phrase only, a handful of words.",
+      "People can't tell when you've finished the setup: add a half-beat pause before the slow line.",
+      "You speed up again halfway through the crux: breathe before the sentence and finish the last word cleanly.",
     ],
   },
   drill: [
@@ -312,6 +371,8 @@ export const TC115: CardData = {
     "Did I pause briefly and slow down noticeably on the sentence that mattered?",
     "Did the shift sound natural and conversational rather than theatrical?",
     "Did I return to a comfortable pace once the key line landed?",
+    "Did I choose the key line before I started speaking?",
+    "Did I keep the slow section short enough that it didn't turn into a lecture?",
   ],
   example: {
     without: [
@@ -383,12 +444,19 @@ export const TC115: CardData = {
       title: "Return to normal speed",
       body: "Resume an easy everyday pace straight after so it stays conversational.",
     },
+    {
+      step: "5",
+      title: "Check it with your ear",
+      body: "Record a short clip and listen back. If the key line stands out even when you aren't paying attention, the contrast is working.",
+    },
   ],
   liveThreadClues: [
     "You are telling a story at dinner and feel people's attention drifting.",
     "You have a three-minute work update with one key decision buried inside.",
     "You notice your voice sounding flat or samey across a long explanation.",
     "You are about to record a voice note or pitch an idea.",
+    "You are about to say a number or date that people need to remember.",
+    "Someone asks what the main thing was after you have been talking for a while.",
   ],
   depthDial: [
     {
@@ -405,6 +473,11 @@ export const TC115: CardData = {
       depth: "Present / pitch",
       useWhen: "Group talk, proposal, or structured walkthrough",
       phrase: '"Lots of noise in the report, one number actually matters."',
+    },
+    {
+      depth: "Voice note",
+      useWhen: "Audio where the listener can't ask questions",
+      phrase: '"Hey, quick one, the time\'s at the end."',
     },
   ],
   commonMistakes: [
@@ -426,6 +499,27 @@ export const TC115: CardData = {
         "Whispering or pausing three seconds before ordinary updates.",
       better: "Keep the shift modest and natural.",
     },
+    {
+      mistake: "Slowing the wrong line",
+      soundsLike: "Dragging out the street name and rushing the date.",
+      better: "Decide the crux first, then slow down only on that.",
+    },
+    {
+      mistake: "Speeding up with nerves",
+      soundsLike:
+        "Tripping over words because the pace climbs through the whole talk.",
+      better: "Take one breath before the crux and settle your pace.",
+    },
+    {
+      mistake: "Dropping volume on the key line",
+      soundsLike: "The important sentence fades into a mumble.",
+      better: "Keep your volume steady and slow the pace instead.",
+    },
+    {
+      mistake: "Over-explaining the slow line",
+      soundsLike: "Repeating the key sentence three times in different words.",
+      better: "Say it once, pause, and let it land.",
+    },
   ],
   recoveryPhrases: [
     "I'm rattling through the details there. The main bit is this.",
@@ -433,6 +527,8 @@ export const TC115: CardData = {
     "Got bogged down in the backstory there. Here's the punchline.",
     "That all sounded the same level, let me flag the one bit that counts.",
     "Sorry, sped right past the important number. It was fourteen percent.",
+    "Let me say that bit again, because it's the important one.",
+    "I zipped past the date, so here it is again: the twelfth.",
   ],
   bestRecoveryLine:
     "I'm rattling through the details there. The main bit is this.",
@@ -453,6 +549,22 @@ export const TC115: CardData = {
       example: [
         '"Two quick updates, and one decision we need today."',
         '"The surprise was cost dropped by a third."',
+      ],
+    },
+    {
+      label: "Voice note",
+      sequence: "Vocal pace and contrast, then a clean silent beat",
+      example: [
+        '"Quick one, the time\'s at the end."',
+        '"Thursday, ten o\'clock, out the front."',
+      ],
+    },
+    {
+      label: "Pitch to a group",
+      sequence: "Vocal pace and contrast, then future pacing",
+      example: [
+        '"The old way took three weeks, and this takes one."',
+        '"By Christmas, we could have it running smoothly."',
       ],
     },
   ],
@@ -476,6 +588,16 @@ export const TC115: CardData = {
       id: "TC130",
       reason:
         "TC130 Spoken rhythm and contrast shapes the wording of your key sentence to match the vocal contrast of TC115.",
+    },
+    {
+      id: "TC110",
+      reason:
+        "TC110 Downward inflection settles the last two words of your slow crux so it sounds decided.",
+    },
+    {
+      id: "TC126",
+      reason:
+        "TC126 Micro-story framing gives your fast setup and slow crux a story shape to sit in.",
     },
   ],
 };

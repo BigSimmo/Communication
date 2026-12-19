@@ -58,6 +58,7 @@ export const TC120: CardData = {
     "It is not physically grabbing a passer-by by the sleeve to yank them into your circle.",
     "It is not popping open a confidential one-on-one workplace or personal conversation.",
     "It is not turning your back on the person already speaking to you.",
+    "It is not widening the circle so far that nobody can hear the story being told.",
   ],
   overview: {
     coreFormula: [
@@ -77,12 +78,17 @@ export const TC120: CardData = {
       "Making space at a backyard BBQ, wedding drinks, or community event.",
       "Noticing someone hovering two metres away holding a drink and opening a wedge cleanly.",
       "Standing huddles near an office kitchen or hallway.",
+      "Hosting mates at your place so nobody ends up stuck on the edge of the kitchen.",
+      "Chatting with another parent at the school gate or the footy sideline.",
     ],
   },
   notFor: [
     "Confidential performance, HR, medical, or personal chats where privacy is essential.",
     "When your current partner is upset and clearly needs one-on-one focus.",
     "Narrow doorways or busy footpaths where widening the circle blocks traffic.",
+    "A tense disagreement between two people, where an audience would only make it harder.",
+    "When someone has just pulled you aside and asked for a quiet word.",
+    "Cramped spots like a lift, a servo queue or a packed tram aisle where there is no room to step back.",
   ],
   phraseBank: [
     {
@@ -97,6 +103,7 @@ export const TC120: CardData = {
         "Jump on in.",
         "Plenty of room here.",
         "Come grab a corner.",
+        "Room for one more here.",
       ],
     },
     {
@@ -111,6 +118,7 @@ export const TC120: CardData = {
         "Come join us, we were just debating the best coffee near the office.",
         "There's a spare spot right here, how's your night going?",
         "Good to see you, pull up a chair.",
+        "Come and say g'day, we've saved you a spot.",
       ],
     },
     {
@@ -125,6 +133,7 @@ export const TC120: CardData = {
         "Come join us, we were just talking about next month's conference.",
         "Good timing, we wanted a fresh view on the booking system.",
         "Pull in for a sec, we're just wrapping up this update.",
+        "Come in closer, we're just sorting out who covers Thursday.",
       ],
     },
     {
@@ -138,6 +147,7 @@ export const TC120: CardData = {
         "Step on in, we've plenty of space.",
         "Come over here out of the walkway.",
         "Join us for a minute before heading off.",
+        "You're welcome to join, we're only talking about the weekend.",
       ],
     },
     {
@@ -177,6 +187,20 @@ export const TC120: CardData = {
         "We can easily squeeze one more around this end.",
         "Come sit on the shady side with us.",
         "Here, pull my chair around a bit so you're in the mix.",
+        "Shuffle along, mate, let's get you a seat in the shade.",
+      ],
+    },
+    {
+      id: "school-sideline",
+      label: "Sideline / school gate",
+      tag: "Chats with parents, neighbours and club regulars",
+      tone: "Warm",
+      phrases: [
+        "Come over and stand with us, we're out of the wind here.",
+        "Hey, you're Maddie's mum, aren't you? Come and join us.",
+        "We were just saying the canteen roster needs a refresh, what do you reckon?",
+        "Step in a bit, there's room on this side of the fence.",
+        "Good to see you, we've been chatting about the end-of-year BBQ.",
       ],
     },
   ],
@@ -209,6 +233,21 @@ export const TC120: CardData = {
         "Keep your backs toward the busy corner or step into a quiet booth intentionally.",
       phrase: "Let's grab two minutes in the quiet room for this one.",
     },
+    {
+      condition:
+        "Someone walks up behind you while you are facing a colleague in the office kitchen",
+      action:
+        "Turn your front foot toward them, open your shoulder a little, and include them with a nod and a short topic.",
+      phrase:
+        "Hey, come in, we were just talking about the new coffee machine.",
+    },
+    {
+      condition:
+        "The circle has grown to six or seven people and the back half can't hear",
+      action:
+        "Let it split naturally into two smaller groups, angling each one so it still has an opening.",
+      phrase: "Let's make two groups so everyone can actually hear each other.",
+    },
   ],
   ladder: [
     {
@@ -227,6 +266,12 @@ export const TC120: CardData = {
       weak: "Forms a tight ring blocking the kitchen doorway.",
       better: "Steps half an inch aside without changing angle.",
       best: '"Sorry, we\'d completely boxed the walkway off there. Come on through."',
+    },
+    {
+      weak: "Keeps talking with shoulders squared while a neighbour waits at the edge of the circle.",
+      better:
+        'Says "Oh, hi" but doesn\'t move, so the neighbour stays on the outside.',
+      best: '"Come on in, we were just talking about the street party. Do you reckon the council will close the road?"',
     },
   ],
   scenarios: [
@@ -257,17 +302,29 @@ export const TC120: CardData = {
       move: "Open the stance during the story, then introduce them with one shared thread at the pause.",
       phrase: "Hey, good timing, have you met Priya?",
     },
+    {
+      situation:
+        "Standing with another parent at the footy sideline when a new family arrives",
+      move: "Step back half a pace, angle your feet toward the newcomers, and bring them in with a shared thread.",
+      phrase: "Come and stand with us, we're out of the wind here.",
+    },
   ],
   calibration: {
     working: [
       "Newcomers step straight into the gap without awkwardly hovering or apologising.",
       "New hires or shy guests stay engaged instead of drifting to the bar alone.",
       "Circles around you stay loose and easy for people to join and leave.",
+      "The person who was hovering ends up speaking within a minute or two.",
+      "The group's shape changes without anyone announcing it, and people drift in and out easily.",
+      "Your current speaker keeps their rhythm and doesn't seem to notice the shift.",
     ],
     adjust: [
       "They still hesitate outside the ring: step back a full half-step and catch their eye warmly.",
       "Your current partner felt cut off: finish listening to their sentence first while opening your outer shoulder quietly.",
       "The topic suddenly turns sensitive or private: move smoothly to a quieter two-person spot.",
+      "Nobody has joined after a minute: check that your feet and shoulders really are angled outward, not just your head.",
+      "The newcomer joins but sits silent: hand them one easy question about the topic (TC150).",
+      "The circle keeps drifting into the walkway: shift the whole group one step toward the wall.",
     ],
   },
   drill: [
@@ -312,6 +369,8 @@ export const TC120: CardData = {
     "Did I step back half a pace when someone approached the circle?",
     "Did I give a brief one-line context so the newcomer could join the topic easily?",
     "Did I stay attentive to my current speaker rather than abandoning them mid-sentence?",
+    "Did I check that the circle still had a visible gap, not just a friendly face?",
+    "Did I avoid pulling anyone into a conversation that needed to stay between two people?",
   ],
   example: {
     without: [
@@ -371,12 +430,36 @@ export const TC120: CardData = {
         },
       ],
     },
+    {
+      step: "4",
+      title: "Check it landed",
+      body: "After the invite, glance at where the newcomer is standing. If they are still on the edge, shuffle one more step and offer them the next turn to speak.",
+      examples: [
+        {
+          label: "Follow-up",
+          text: '"What do you reckon, Alex? You\'ve been to that place before."',
+        },
+      ],
+    },
+    {
+      step: "5",
+      title: "Let them choose their depth",
+      body: "Some people only want to stand and listen for a few minutes. Keep the gap open and let them join in at their own pace.",
+      examples: [
+        {
+          label: "No pressure",
+          text: '"Stay as long as you like, we\'re only chatting."',
+        },
+      ],
+    },
   ],
   liveThreadClues: [
     "You and one other person are standing face-to-face in a crowded room.",
     "Someone is hovering near your group holding a drink looking for a way in.",
     "You are standing shoulder-to-shoulder at a BBQ or after-work drinks.",
     "A new team member is lingering on the edge of a huddle.",
+    "Someone keeps glancing at your group while pretending to check their phone.",
+    "A guest has been standing alone near the snacks for a few minutes.",
   ],
   depthDial: [
     {
@@ -394,6 +477,12 @@ export const TC120: CardData = {
       useWhen: "Bringing a newcomer straight into the conversation",
       phrase:
         '"Hey Alex, come on in, we were just talking about weekend spots."',
+    },
+    {
+      depth: "Full welcome",
+      useWhen:
+        "A new person arrives at a casual event and clearly knows nobody",
+      phrase: '"So glad you made it, come and meet everyone here."',
     },
   ],
   commonMistakes: [
@@ -417,6 +506,33 @@ export const TC120: CardData = {
         "Waving someone into a delicate personal or performance talk.",
       better: "Take private chats to a quiet corner or room.",
     },
+    {
+      mistake: "Opening only your head",
+      soundsLike:
+        'Smiling and saying "Hi!" while your feet and shoulders still face your partner.',
+      better:
+        "Turn your front foot outward as well, so your whole body says there is room.",
+    },
+    {
+      mistake: "Interrupting the story to make room",
+      soundsLike:
+        "Stopping your friend mid-sentence to wave someone over loudly.",
+      better:
+        "Open your stance quietly, then invite the newcomer when there is a natural gap.",
+    },
+    {
+      mistake: "Making the newcomer perform",
+      soundsLike: '"Everyone, this is Jo, Jo, tell us about yourself!"',
+      better:
+        "Give them a simple thread to pick up, like what the group was just talking about.",
+    },
+    {
+      mistake: "Closing back up straight away",
+      soundsLike:
+        "Drifting back to chest-to-chest the moment the newcomer has joined.",
+      better:
+        "Keep the V-angle for the whole chat so the next person can step in too.",
+    },
   ],
   recoveryPhrases: [
     "Sorry, we'd completely boxed the walkway off there. Come on through.",
@@ -424,6 +540,8 @@ export const TC120: CardData = {
     "Our bad, total closed circle there, come join us.",
     "Sorry, didn't see you standing behind us, jump right in.",
     "Let's shuffle back a step so everyone can fit.",
+    "Oops, we've built a wall here, come on in.",
+    "Sorry, we got deep in the chat, there's plenty of room.",
   ],
   bestRecoveryLine:
     "Didn't mean to freeze you out, we were facing the wrong way.",
@@ -442,6 +560,24 @@ export const TC120: CardData = {
       example: [
         '"Come grab a spot, we\'re just comparing notes on the roster."',
         "\"Sam, how's Tuesday looking from your side, no stress if you haven't checked yet?\"",
+      ],
+    },
+    {
+      label: "Easing a shy guest in",
+      sequence:
+        "Open group stance, warm eye contact, then bringing quiet voices in",
+      example: [
+        '"Come on over, there\'s a spot right here."',
+        "\"We were just swapping holiday plans. Where's the best place you've been?\"",
+      ],
+    },
+    {
+      label: "Opening a work mixer",
+      sequence:
+        "Arrival presence, open group stance, then lively everyday openers",
+      example: [
+        '"Jump in, we\'re just trading weekend plans."',
+        '"Did you get out anywhere nice over the break?"',
       ],
     },
   ],
@@ -465,6 +601,16 @@ export const TC120: CardData = {
       id: "TC113",
       reason:
         "TC113 The delayed smile greets an approaching guest warmly as you step back half a pace.",
+    },
+    {
+      id: "TC112",
+      reason:
+        "TC112 Warm eye contact tells the hoverer you have seen them, which makes the open stance feel like a real invitation.",
+    },
+    {
+      id: "TC158",
+      reason:
+        "TC158 Lively everyday openers gives you an easy first line once the newcomer has stepped into the circle.",
     },
   ],
 };

@@ -58,6 +58,7 @@ export const TC130: CardData = {
     "Not rhyming slogans or clever wordplay that hides thin thinking.",
     "Not physical pause mechanics (see Voice / Presence for pace and silence).",
     "Not repeating catchphrases when people need honest detail.",
+    "Not a replacement for answering the actual question first.",
   ],
   overview: {
     coreFormula: [
@@ -77,6 +78,7 @@ export const TC130: CardData = {
       "Cutting padded rambling down to one memorable contrast",
       "Summarising three options cleanly in a meeting or family chat",
       "Writing short messages or openers that read effortlessly",
+      "Replying to a long group chat with one clear takeaway",
     ],
   },
   notFor: [
@@ -84,6 +86,8 @@ export const TC130: CardData = {
     "You haven't got the facts straight yet—rhythm never replaces substance.",
     "You're in a casual chat where polished phrasing would sound rehearsed.",
     "They asked a straightforward factual question that just needs a number.",
+    "The other person is mid-story and needs you to listen, not wrap things up with a neat line.",
+    "The trade-off isn't real, so a tidy contrast would force a false choice.",
   ],
   phraseBank: [
     {
@@ -99,6 +103,8 @@ export const TC130: CardData = {
         "Less noise, clearer next step.",
         "Short list, clean finish.",
         "Smaller scope, cleaner finish.",
+        "Not more effort, better aim.",
+        "Talk less, decide sooner.",
       ],
     },
     {
@@ -114,6 +120,8 @@ export const TC130: CardData = {
         "Better a quick plain yes today than a messy maybe all week.",
         "Two calm hours together beat a whole weekend rushing about.",
         "A good rough draft today beats a spotless one next month.",
+        "A short walk beats a long argument.",
+        "Keep it kind, keep it brief.",
       ],
     },
     {
@@ -128,6 +136,8 @@ export const TC130: CardData = {
         "Keep the draft short, keep the decision obvious, keep Friday clear.",
         "Don't add another layer, remove the step nobody reads.",
         "One shared page, one set of numbers, one afternoon check-in.",
+        "Bring the question, skip the speech.",
+        "Short agenda, real decisions, home by five.",
       ],
     },
     {
@@ -142,6 +152,7 @@ export const TC130: CardData = {
         "Clear is kind. Hinting isn't.",
         "Agree the goal first, argue the detail later.",
         "Fix the leak today, repaint the wall next week.",
+        "Ask once. Wait. Then decide.",
       ],
     },
     {
@@ -155,6 +166,8 @@ export const TC130: CardData = {
         "Let me drop the polish and just tell you what's happening.",
         "That came out sounding like a slogan. Plainly, I just think one clear person on each job beats three vague ones.",
         "Skip the tidy wording, basically we just need a firm date.",
+        "I'm talking like a poster again, so here's the simple version.",
+        "Okay, that was a bit too neat. The plain version is we need a firm date.",
       ],
     },
     {
@@ -168,6 +181,22 @@ export const TC130: CardData = {
         "Give people the bad news plain, give them the plan straight after.",
         "Hold the line on safety, stay flexible on style.",
         "Own the miss once, fix the habit twice.",
+        "Say sorry once, then fix the thing.",
+        "Take the slower route today and save yourself the week.",
+      ],
+    },
+    {
+      id: "messages-calls",
+      label: "Messages and calls",
+      tag: "Short lines that read well",
+      tone: "Quick",
+      phrases: [
+        "Short version: not tonight, yes Saturday.",
+        "Running late, not lost. Back in ten.",
+        "Quick update: one job done, two to go, nothing stuck.",
+        "Happy to help, just not today.",
+        "Plain answer: yes to the plan, no to the Friday date.",
+        "Not urgent, just worth a look before Thursday.",
       ],
     },
   ],
@@ -193,6 +222,17 @@ export const TC130: CardData = {
       action: "Land on one short five-word sentence and stop.",
       phrase: "Less noise, clearer next step.",
     },
+    {
+      condition:
+        "You're about to send a long text explaining a simple decision",
+      action: "Write the contrast first, then delete everything after it.",
+      phrase: "Not tonight, but yes to Saturday.",
+    },
+    {
+      condition: "Your update covers three separate options",
+      action: "Give each option one short clause in the same shape.",
+      phrase: "The first was fast, the second was cheap, the third was ready.",
+    },
   ],
   ladder: [
     {
@@ -209,6 +249,11 @@ export const TC130: CardData = {
       weak: "If we don't spend a little bit of time checking right now it might create big headaches by the end of the week.",
       better: "Checking now saves time on Friday.",
       best: "We can spend ten minutes checking this now, or two hours fixing it Friday.",
+    },
+    {
+      weak: "I was kind of thinking maybe we could possibly look at doing fewer meetings and having people just own things more, if that works for everyone?",
+      better: "Let's have fewer meetings and give people clearer ownership.",
+      best: "Fewer meetings, clearer owners.",
     },
   ],
   scenarios: [
@@ -240,6 +285,11 @@ export const TC130: CardData = {
       move: "Keep the rhythm warm and human, never slick.",
       phrase: "I'd rather have one honest hour than three distracted ones.",
     },
+    {
+      situation: "Replying to a long group chat about weekend plans",
+      move: "Give one short contrast that settles it.",
+      phrase: "Let's keep Saturday for the beach and Sunday for doing nothing.",
+    },
   ],
   calibration: {
     working: [
@@ -247,11 +297,16 @@ export const TC130: CardData = {
       "Heads nod cleanly right at the end of the line instead of asking 'So what are we doing?'",
       "The room moves straight from talk to action.",
       "You don't have to re-explain the same priority twice.",
+      "A colleague quotes your line back in their own words later in the week.",
+      "You finish speaking and the silence feels comfortable, not awkward.",
     ],
     adjust: [
       "People smile wryly or tease you for sounding like a TED talk: drop the polish immediately.",
       "Someone asks 'Yeah, okay, what does that look like in practice?': add concrete detail, not another slogan.",
       "You hear yourself stacking three punchy lines in a row: slow down and talk normally.",
+      "People look blank after a neat line: swap the contrast for one plain example.",
+      "You notice every sentence ends on a punchline: save the rhythm for the one point that matters.",
+      "Someone answers with a slogan of their own: you've started a quote contest, so go back to ordinary talk (TC091).",
     ],
   },
   drill: [
@@ -296,6 +351,8 @@ export const TC130: CardData = {
     "Did I pair real substance rather than clever wordplay?",
     "Did I stop cleanly at the end instead of padding it?",
     "Did I use rhythm once on the key takeaway rather than every sentence?",
+    "Did I pick the one point worth shaping instead of polishing everything?",
+    "Could I say the line at normal coffee-table pace without it sounding staged?",
   ],
   example: {
     without: [
@@ -361,12 +418,24 @@ export const TC130: CardData = {
       title: "Keep the ending short and concrete",
       body: "Use plain nouns and verbs, stop right after the last word, and drop the rhythm immediately if it ever feels slick.",
     },
+    {
+      step: "4",
+      title: "Say it once at normal pace",
+      body: "Read it aloud at coffee-table speed. If it sounds like a poster, swap in the words you'd use with a mate.",
+    },
+    {
+      step: "5",
+      title: "Check it landed",
+      body: "Watch whether they repeat it or act on it. If they ask what it means in practice, give one concrete example instead of another slogan.",
+    },
   ],
   liveThreadClues: [
     "You have a great point buried under padded qualifiers.",
     "People keep nodding politely without actually changing anything.",
     "You want a priority or trade-off to be remembered after the call.",
     "You are comparing three messy options in a row.",
+    "You've explained the background twice and still haven't said the point.",
+    "People ask 'so what's the plan?' straight after your update.",
   ],
   depthDial: [
     {
@@ -416,6 +485,24 @@ export const TC130: CardData = {
       soundsLike: "A snappy line with zero numbers or examples behind it.",
       better: "Show the real facts first, then land with a clean contrast.",
     },
+    {
+      mistake: "Rhyming for effect",
+      soundsLike: '"Less stress, more success, that\'s the process."',
+      better: '"Fewer tasks, finished properly."',
+    },
+    {
+      mistake: "Unbalanced halves",
+      soundsLike:
+        '"We need fewer meetings and, you know, to just be a lot clearer with everybody about things."',
+      better: '"Fewer meetings, clearer owners."',
+    },
+    {
+      mistake: "Dodging a direct question",
+      soundsLike:
+        'They ask "Which date?" and you answer "Simple beats clever."',
+      better:
+        'Answer first ("Friday, because the supplier closes at four"), then add the line if it helps.',
+    },
   ],
   recoveryPhrases: [
     "That came out sounding like a slogan. Plainly, I just think one clear person on each job beats three vague ones.",
@@ -423,6 +510,8 @@ export const TC130: CardData = {
     "Never mind the tidy line, here's the messy reality.",
     "Let me say that like a normal person: we just need to check the dates first.",
     "Ignore the catchphrase, what actually matters is Friday's cutoff.",
+    "Let me say that without the flourish: I'd like one person to own it.",
+    "I'm sounding like a poster again, so plainly, I just want the date locked in.",
   ],
   bestRecoveryLine:
     "That came out sounding like a slogan. Plainly, I just think one clear person on each job beats three vague ones.",
@@ -455,6 +544,14 @@ export const TC130: CardData = {
         '"So Sam checks the totals by three, and I\'ll send at four. Sound right?"',
       ],
     },
+    {
+      label: "Rhythm then check-in",
+      sequence: "TC130 Spoken rhythm and contrast, then TC011 Summary check",
+      example: [
+        '"Not more meetings, one owner per job."',
+        '"So Sam owns the roster and I own the quotes. Have I got that right?"',
+      ],
+    },
   ],
   relatedTechniques: [
     {
@@ -481,6 +578,11 @@ export const TC130: CardData = {
       id: "TC151",
       reason:
         "Landing the plane closes a conversation with concrete actions after your key takeaway lands.",
+    },
+    {
+      id: "TC088",
+      reason:
+        "One-screen message keeps written versions short enough for the same clean rhythm.",
     },
   ],
 };

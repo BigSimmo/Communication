@@ -67,6 +67,7 @@ export const TC121: CardData = {
     "It is not announcing tiny internal butterflies that nobody in the room even noticed.",
     "It is not fishing for reassurance or sympathy before you start.",
     "It is not an excuse for skipping basic preparation.",
+    "It is not using a joke to avoid saying anything real about the moment.",
   ],
   overview: {
     coreFormula: [
@@ -87,6 +88,7 @@ export const TC121: CardData = {
       "Dropping your notes or losing your place in an interview.",
       "Catching yourself talking faster from adrenaline and wanting one light reset.",
       "Warming up an audience who can see you're slightly keyed up because you care.",
+      "Starting a team meeting where you are the one presenting for the first time.",
     ],
   },
   notFor: [
@@ -94,6 +96,8 @@ export const TC121: CardData = {
     "Moments where you caused genuine harm or missed a real commitment (use TC101 Effective apology).",
     "Skipping preparation and trying to joke your way through blank facts (use TC145 Confident 'I don't know').",
     "Crisis or emergency instructions where calm direction is the sole focus.",
+    "Moments when the room is waiting for a serious answer and a light line would sound dismissive.",
+    "A wobble that has already passed, where bringing it up again only draws attention back to it.",
   ],
   phraseBank: [
     {
@@ -108,6 +112,7 @@ export const TC121: CardData = {
         "Give me half a tick, just catching my breath.",
         "Brain skipped a beat, here we go.",
         "Tiny sip of water, then straight into it.",
+        "Sorry, lost the thread for a second, here it is.",
       ],
     },
     {
@@ -122,6 +127,7 @@ export const TC121: CardData = {
         "Good to see everyone, let me shake off the first-minute rush.",
         "Bit of dry mouth on the opener there. Huge thanks to everyone who pulled tonight together.",
         "Heart's racing a touch because I care about this crew, so bear with me.",
+        "Bit of a flutter on that first line, I'm glad it's you lot I'm talking to.",
       ],
     },
     {
@@ -136,6 +142,7 @@ export const TC121: CardData = {
         "Bit of adrenaline on the opener, here are the three numbers that matter.",
         "Let me grab the exact wording from my notes so I get it right.",
         "Good question, let me take two seconds to pull the pieces together.",
+        "Let me gather my thoughts on that for a second.",
       ],
     },
     {
@@ -149,6 +156,7 @@ export const TC121: CardData = {
         "Brain just skipped a beat there, anyway, the main point is we need another week.",
         "Let's rewind five seconds and say that plainly.",
         "Hold on, I mixed up the two dates. Thursday is the deadline.",
+        "Voice cracked there, give me a moment and I'll carry on.",
       ],
     },
     {
@@ -162,6 +170,7 @@ export const TC121: CardData = {
         "Came out faster than my brain could keep up. Let me slow down.",
         "Dropped my cards there, give me two seconds to stack them back up.",
         "Rushed the start of that answer, here's the short version.",
+        "I got ahead of myself, let me back up to the start.",
       ],
     },
     {
@@ -175,6 +184,7 @@ export const TC121: CardData = {
         "I want to give you the accurate figure, not a rushed guess.",
         "Give me one moment to check my notes, then I'll walk through the options.",
         "Let me pause for a beat so I don't rush past the main point.",
+        "I'll take a breath here, because I want this next part to be clear.",
       ],
     },
     {
@@ -188,6 +198,19 @@ export const TC121: CardData = {
         "Name went right out of my head for a second, good to see you.",
         "First big chat all week, bear with me while the gears warm up.",
         "Funny how my brain blanks the second everyone looks up.",
+      ],
+    },
+    {
+      id: "calls-messages",
+      label: "Calls and video",
+      tag: "Stumbles on a call, a video chat or a voice message",
+      tone: "Professional",
+      phrases: [
+        "Sorry, I talked over you there, go ahead.",
+        "My brain froze for a second, can you ask that again?",
+        "Bit of a stumble on my end, let me start that sentence again.",
+        "Give me a moment, I've lost my place in my notes.",
+        "Sorry, that came out jumbled, here's the simple version.",
       ],
     },
   ],
@@ -218,6 +241,19 @@ export const TC121: CardData = {
       action: "Stay calm, check your note openly, and land the real point.",
       phrase: "Give me a second to find the exact figure rather than guess.",
     },
+    {
+      condition: "You lose your place in your notes halfway through a point",
+      action:
+        "Pause, look down openly, find the line, and say one short sentence before you carry on.",
+      phrase: "Give me a moment, I've lost my place in my notes.",
+    },
+    {
+      condition:
+        "Your hands are shaking slightly while you hold a glass or a page",
+      action:
+        "Say nothing about it, rest the page on the lectern or put the glass down, and keep going.",
+      phrase: "Here's the first thing I wanted to cover.",
+    },
   ],
   ladder: [
     {
@@ -234,6 +270,11 @@ export const TC121: CardData = {
       weak: "Talks faster and faster after stumbling on one word.",
       better: "Rushes past the mistake awkwardly.",
       best: '"Words got ahead of me there, take two."',
+    },
+    {
+      weak: "Laughs nervously, apologises three times and rushes through the rest of the talk.",
+      better: 'Says "Sorry, nerves" once, then carries on in a quick monotone.',
+      best: '"Bit of a flutter on that first line. Right, here\'s the main thing I wanted to cover."',
     },
   ],
   scenarios: [
@@ -264,17 +305,30 @@ export const TC121: CardData = {
       phrase:
         "Talked myself into a knot on that one. Simple version is we need an extra week.",
     },
+    {
+      situation:
+        "Your voice goes croaky the moment you stand up to speak at a farewell",
+      move: "Pause, take a sip of water, give one light line and go straight to the first thing you planned to say.",
+      phrase:
+        "Dry mouth, give me a second. Now, where was I? Right, we'll all miss Dave's coffee runs.",
+    },
   ],
   calibration: {
     working: [
       "The room relaxes, chuckles warmly, and leans right back in.",
       "Your own shoulders drop as soon as you stop trying to hide a normal human wobble.",
       "Listeners remember your real point rather than the half-second stumble.",
+      "The room softens after your one-liner and listeners lean in instead of looking away.",
+      "Your pace settles within the next sentence because you stopped fighting the wobble.",
+      "Colleagues mention your point afterwards, not the stumble.",
     ],
     adjust: [
       "You notice you're repeating self-deprecating disclaimers: cut it to one line max and return straight to substance.",
       "You named nerves when nobody even noticed a wobble: save the line only for visible catches or blanks.",
       "Your material feels shaky too: use TC145 ('I don't know yet') rather than joking past a real knowledge gap.",
+      "Your light line keeps turning into a longer joke: cut it to five words and return to the point.",
+      "The wobble keeps coming back: take one proper pause and breath after the line, not straight into the next sentence (TC035).",
+      "You still feel flustered after naming it: slow your pace for the next two sentences (TC031).",
     ],
   },
   drill: [
@@ -319,6 +373,8 @@ export const TC121: CardData = {
     "When a wobble was visible, did I keep ownership to one light, matter-of-fact line?",
     "Did I avoid fishing for sympathy ('I'm terrible at this')?",
     "Did I move straight back into prepared substance right after?",
+    "Did I use the same short line for the wobble, rather than a new apology each time?",
+    "Did I check that the room had really noticed before I said anything about it?",
   ],
   example: {
     without: [
@@ -375,7 +431,10 @@ export const TC121: CardData = {
       title: "Own visible wobbles in one light line",
       body: "If your voice catches, notes scatter, or a word vanishes, drop one calm line with a relaxed smile.",
       examples: [
-        { label: "Light", text: '"Words got ahead of me there, take two."' },
+        {
+          label: "Light",
+          text: '"Words got ahead of me there, take two."',
+        },
       ],
     },
     {
@@ -383,12 +442,25 @@ export const TC121: CardData = {
       title: "Move straight back to substance",
       body: "Take one breath or sip of water and deliver your next clear sentence without lingering.",
     },
+    {
+      step: "5",
+      title: "Check it settled",
+      body: "After your next sentence, notice whether your pace and voice have steadied. If not, pause once more rather than apologising again.",
+      examples: [
+        {
+          label: "Second reset",
+          text: '"One more breath, then I\'ll finish this point."',
+        },
+      ],
+    },
   ],
   liveThreadClues: [
     "Your voice wobbles in the first ten seconds of a speech, toast, or pitch.",
     "You drop your notes or mix up a slide mid-talk.",
     "Your face flushes when suddenly put on the spot.",
     "You feel the urge to say 'Sorry, I'm so bad at this' before you even start.",
+    "You feel your face heating up as everyone turns to look at you.",
+    "You start speaking faster than you planned in the opening line.",
   ],
   depthDial: [
     {
@@ -407,6 +479,13 @@ export const TC121: CardData = {
       useWhen: "Big wedding toast, interview, or tough room",
       phrase:
         '"Bit of adrenaline kicking in, bear with me for two seconds. Here\'s what I wanted to share."',
+    },
+    {
+      depth: "Full reset",
+      useWhen:
+        "You have lost your place entirely and need a few seconds to recover",
+      phrase:
+        '"Give me a moment, I want to get this right, then I\'ll carry on."',
     },
   ],
   commonMistakes: [
@@ -427,6 +506,30 @@ export const TC121: CardData = {
       soundsLike: '"Haha so nervous, haven\'t actually read the brief."',
       better: "Prepare the crux, and own gaps cleanly with TC145 if needed.",
     },
+    {
+      mistake: "Apologising to the whole room",
+      soundsLike: '"Sorry, sorry, I know I\'m taking forever."',
+      better: '"Give me a second." Then carry on with the next point.',
+    },
+    {
+      mistake: "Laughing it off and rushing",
+      soundsLike:
+        "A quick nervous laugh followed by a faster, quieter delivery.",
+      better: "One light line, a proper breath, and your normal pace.",
+    },
+    {
+      mistake: "Waiting for reassurance",
+      soundsLike: '"Was that okay?" straight after the stumble.',
+      better:
+        "Carry on, and let the room tell you through their faces and nods.",
+    },
+    {
+      mistake: "Reusing the same joke every time",
+      soundsLike:
+        'Always opening with "I hate public speaking" in front of the same team.',
+      better:
+        "Keep a few plain lines in your pocket and use whichever matches the moment.",
+    },
   ],
   recoveryPhrases: [
     "Bear with me a sec, dry mouth.",
@@ -434,6 +537,8 @@ export const TC121: CardData = {
     "Blanked for a moment, back with you.",
     "Got a bit flustered there. What I actually wanted to say is this.",
     "Talked myself into a knot on that one. Simple version is we need an extra week.",
+    "Let me restart that point cleanly.",
+    "Hold on, I jumbled that sentence, here it is again.",
   ],
   bestRecoveryLine: "Words got ahead of me there, take two.",
   chains: [
@@ -452,6 +557,23 @@ export const TC121: CardData = {
       example: [
         '"Let me take one breath and answer that cleanly."',
         '"My main pick would be the second option because of turnaround time."',
+      ],
+    },
+    {
+      label: "Meeting stumble",
+      sequence: "Owning nerves lightly, strategic pause, then BLUF",
+      example: [
+        '"Bit of a flutter on that first line."',
+        '"Bottom line, we need the extra week to get it right."',
+      ],
+    },
+    {
+      label: "Moving on from a fumble",
+      sequence:
+        "Owning nerves lightly, shaking off a social slip, then warm vocal baseline",
+      example: [
+        '"Words tied themselves in a knot there."',
+        '"Anyway, the good news is the delivery is on track."',
       ],
     },
   ],
@@ -475,6 +597,16 @@ export const TC121: CardData = {
       id: "TC155",
       reason:
         "TC155 Calibrated vulnerability shares steady honesty in 1-on-1 connection without asking others to rescue you.",
+    },
+    {
+      id: "TC031",
+      reason:
+        "TC031 Slow down under pressure steadies the pace of your next sentences once the light line is out.",
+    },
+    {
+      id: "TC145",
+      reason:
+        'TC145 Confident "I don\'t know" covers the case where the blank is about the facts, not the nerves.',
     },
   ],
 };

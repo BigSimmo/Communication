@@ -63,6 +63,7 @@ export const TC111: CardData = {
     "It is not puffing out your chest or putting on fake dominance.",
     "It is not silently rehearsing a speech while ignoring the person standing right in front of you.",
     "It is not a slow-motion walk when someone is waiting on you urgently.",
+    "It is not an excuse to turn up late on purpose.",
   ],
   overview: {
     coreFormula: [
@@ -90,6 +91,8 @@ export const TC111: CardData = {
     "Blocking a narrow doorway or lift exit while people are trying to get past.",
     "A quick dash back into a room to grab keys you forgot two seconds ago.",
     "Using an arrival pause to look aloof or make people wait on you.",
+    "A crowded lift or train door where you would be the one holding everyone up.",
+    "You are so late that a quick apology and getting seated matter more than any pause.",
   ],
   phraseBank: [
     {
@@ -104,6 +107,8 @@ export const TC111: CardData = {
         "Afternoon, good to catch you.",
         "Hey, I'm here.",
         "Morning, hope I didn't miss much.",
+        "G'day all.",
+        "Hey, hope I'm not holding you up.",
       ],
     },
     {
@@ -118,6 +123,8 @@ export const TC111: CardData = {
         "Great turnout tonight, how's your week been?",
         "Hey, good to see you. Grabbed a decent table.",
         "Thanks for saving me a seat.",
+        "Hey, you look well, how's the family?",
+        "Great to be here, thanks for having me.",
       ],
     },
     {
@@ -132,6 +139,8 @@ export const TC111: CardData = {
         "Thanks for jumping on, can everyone hear me alright?",
         "Good to meet you properly, thanks for having me in.",
         "Happy to kick off whenever suits.",
+        "Good morning, I've got the agenda here whenever you're ready.",
+        "Thanks for waiting, shall we begin?",
       ],
     },
     {
@@ -145,6 +154,8 @@ export const TC111: CardData = {
         "Ready to start when you are.",
         "Let's jump into the first item.",
         "Hi, I'm Sam, booked for the two o'clock slot.",
+        "Hi, I'm here for the ten o'clock.",
+        "I'm a few minutes behind, so I'll catch up as we go.",
       ],
     },
     {
@@ -158,6 +169,8 @@ export const TC111: CardData = {
         "Just came straight out of another call, give me one sec to switch gears.",
         "Sorry, left my brain on the bus. How are you going?",
         "Had a hectic run getting here, glad to sit down now.",
+        "Sorry, I came in at a hundred miles an hour. Hello properly.",
+        "Give me a moment, I'm still in transit mode.",
       ],
     },
     {
@@ -171,6 +184,8 @@ export const TC111: CardData = {
         "Good to meet you all, looking forward to this.",
         "Thanks for fitting this in, let's get straight to the main issue.",
         "Appreciate you making the time to talk this through.",
+        "Good morning, thank you for seeing me today.",
+        "Hello everyone, I'm Sam and I'm glad to be here.",
       ],
     },
     {
@@ -184,6 +199,21 @@ export const TC111: CardData = {
         "Hi, it's Sam here, good to catch you.",
         "Thanks for waiting a tick, I'm all set now.",
         "Good to see you on screen, how's things this week?",
+        "Can everyone see and hear me okay?",
+        "Hi folks, I'll stay on mute until we start.",
+      ],
+    },
+    {
+      id: "family-neighbours",
+      label: "Family and neighbours",
+      tag: "Walking into someone's home or backyard",
+      tone: "Warm",
+      phrases: [
+        "Hi Mum, I'm here, where do you want me?",
+        "Hey mate, sorry for the wait, just parked.",
+        "Morning, thought I'd pop in and say g'day.",
+        "Hello everyone, I brought a plate.",
+        "G'day, am I right to come through?",
       ],
     },
   ],
@@ -217,6 +247,18 @@ export const TC111: CardData = {
       action: "Sit upright, exhale once, look at the camera lens, then unmute.",
       phrase: "Morning all, ready when you are.",
     },
+    {
+      condition:
+        "You reach the door with your heart still racing from the walk",
+      action: "Step to one side, take a slow exhale, then go in.",
+      phrase: "Hey everyone, good to see you.",
+    },
+    {
+      condition: "You walk in and everyone is already deep in conversation",
+      action:
+        "Pause near the edge, wait for a natural gap, then greet the nearest person quietly.",
+      phrase: "Morning, don't let me interrupt, I'll just slip in here.",
+    },
   ],
   ladder: [
     {
@@ -233,6 +275,11 @@ export const TC111: CardData = {
       weak: "Clicks Join while still typing, starts speaking half-muted with camera tilted.",
       better: '"Sorry, was on mute, morning everyone."',
       best: '"Hey everyone, good morning."',
+    },
+    {
+      weak: "Bursts in mid-sentence, still telling the room about a parking drama.",
+      better: '"Sorry, parking was a nightmare. Morning everyone."',
+      best: '"Morning, good to be here. Where would you like me?"',
     },
   ],
   scenarios: [
@@ -261,6 +308,11 @@ export const TC111: CardData = {
       move: "Pause two seconds before clicking Join, plant feet, exhale, and look near the lens.",
       phrase: "Thanks for making time today. Where are we up to?",
     },
+    {
+      situation: "Arriving at a family barbecue or a mate's place",
+      move: "Keep your phone in your pocket, exhale at the gate, and greet the host before the food.",
+      phrase: "Hey, thanks for having us. What can I carry in?",
+    },
   ],
   calibration: {
     working: [
@@ -268,11 +320,16 @@ export const TC111: CardData = {
       "You spot who is in the room and where an open space is within two seconds.",
       "Your first greeting comes out clear and unhurried rather than breathless.",
       "You drop straight into the conversation instead of spending two minutes explaining traffic.",
+      "You notice your own breathing has slowed within a few seconds of walking in.",
+      "The first few minutes of the meeting feel calmer for everyone, not just you.",
     ],
     adjust: [
       "You are blocking a doorway or hallway: step two paces inside to a quiet edge before pausing.",
       "You feel stiff or self-conscious standing at the door: keep the pause to one natural breath while looking relaxed.",
       "People look puzzled why you stopped: smile lightly and walk smoothly toward the nearest person.",
+      "Your mind is still on the last task: take the exhale and name one thing you can see in the room.",
+      "You feel awkward arriving first: settle near a seat and ask the host where to put things instead of hovering.",
+      "Your shoulders stay up around your ears: drop them on the exhale and unclench your jaw (TC123).",
     ],
   },
   drill: [
@@ -318,6 +375,7 @@ export const TC111: CardData = {
     "Did I look up at faces before speaking?",
     "Did I avoid bringing a flustered commute story into the first 10 seconds?",
     "Did I avoid blocking a busy doorway while pausing?",
+    "Did I greet someone with eye contact within the first few seconds?",
   ],
   example: {
     without: [
@@ -373,13 +431,21 @@ export const TC111: CardData = {
       title: "Look up and take in the room",
       body: "Lift your gaze from the floor or your notes and notice who is already there.",
       examples: [
-        { label: "Greeting", text: '"Hey everyone, good to see you."' },
+        {
+          label: "Greeting",
+          text: '"Hey everyone, good to see you."',
+        },
       ],
     },
     {
       step: "4",
       title: "Walk and speak at an even pace",
       body: "Move smoothly to your seat or group, and deliver one relaxed opener before checking logistics.",
+    },
+    {
+      step: "5",
+      title: "Check how the room lands",
+      body: "Notice whether people look up and respond easily. If you still feel rushed, take one more slow breath as you settle into your seat.",
     },
   ],
   liveThreadClues: [
@@ -388,6 +454,7 @@ export const TC111: CardData = {
     "You are about to click 'Join' on a video call.",
     "You are arriving a couple of minutes late and feel rushed.",
     "You are still looking at your phone as you walk up to a group.",
+    "You have just come off a stressful drive, train ride or run of back-to-back calls.",
   ],
   depthDial: [
     {
@@ -404,6 +471,11 @@ export const TC111: CardData = {
       depth: "High-stakes or late arrival",
       useWhen: "Job interview, tough room, or arriving a few minutes behind",
       phrase: '"Sorry I\'m late, straight into it."',
+    },
+    {
+      depth: "Call or video join",
+      useWhen: "Joining straight after other work",
+      phrase: '"Morning everyone, thanks for waiting."',
     },
   ],
   commonMistakes: [
@@ -429,6 +501,22 @@ export const TC111: CardData = {
       soundsLike: "Standing at attention scanning the room like a bouncer.",
       better: "Soften your face, exhale, and smile lightly as you walk in.",
     },
+    {
+      mistake: "Over-apologising on arrival",
+      soundsLike:
+        '"Sorry, so sorry, I\'m the worst, the train was late and then the lift broke."',
+      better: "Apologise once in a few words and move on.",
+    },
+    {
+      mistake: "Scanning past the person greeting you",
+      soundsLike: "Looking over their shoulder to see who else is in the room.",
+      better: "Greet the person in front of you first, then take in the room.",
+    },
+    {
+      mistake: "Unloading gear before saying hello",
+      soundsLike: "Dumping bags and coats on the table while you greet people.",
+      better: "Say a quick hello first, then set your things down.",
+    },
   ],
   recoveryPhrases: [
     "Came in a bit hot from the train, give me two seconds to catch my breath.",
@@ -436,6 +524,8 @@ export const TC111: CardData = {
     "Just came straight out of another call, give me one sec to switch gears.",
     "Sorry, left my brain on the bus. How are you going?",
     "Had a hectic run getting here, glad to sit down now.",
+    "Sorry, I'm still half on the way here. Give me a moment to land.",
+    "Let me start again, hello everyone, good to see you.",
   ],
   bestRecoveryLine:
     "Sorry for the rushed entrance, good to see you properly now.",
@@ -456,6 +546,22 @@ export const TC111: CardData = {
       example: [
         '"Morning all, ready when you are."',
         '"I\'ve got two quick updates and one call we need to make today."',
+      ],
+    },
+    {
+      label: "Thanks for waiting",
+      sequence: "Arrival presence, then specific appreciation",
+      example: [
+        '"Morning all, thanks for waiting."',
+        '"I appreciate you holding the start for me."',
+      ],
+    },
+    {
+      label: "Call opener",
+      sequence: "Arrival presence, warm vocal baseline, then contextual opener",
+      example: [
+        '"Morning all, thanks for waiting a tick."',
+        '"How was the long weekend for everyone?"',
       ],
     },
   ],
@@ -479,6 +585,16 @@ export const TC111: CardData = {
       id: "TC024",
       reason:
         "TC024 Warm opening gives you natural first lines right after your threshold pause.",
+    },
+    {
+      id: "TC112",
+      reason:
+        "TC112 Warm eye contact is how you take in faces once you have looked up.",
+    },
+    {
+      id: "TC114",
+      reason:
+        "TC114 Calm stillness keeps your body quiet after you sit, so the settled arrival lasts.",
     },
   ],
 };

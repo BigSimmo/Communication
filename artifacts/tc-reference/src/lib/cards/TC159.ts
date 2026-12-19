@@ -87,6 +87,7 @@ export const TC159: CardData = {
     "Sending messages at midnight when a morning text lands much warmer",
     "Chasing someone three times after they gave a polite short reply",
     "Replacing an honest apology when yesterday's catch-up actually went sideways",
+    "Someone who told you they prefer to keep things brief. Respect that and leave it there.",
   ],
   phraseBank: [
     {
@@ -101,6 +102,7 @@ export const TC159: CardData = {
         "Hey, nice running into you at the workshop. Here's the cafe name I couldn't remember: Little Sisto in Doubleview.",
         "Still laughing about the dog story from yesterday. Let's grab a coffee properly next month.",
         "Lovely meeting you at Sam's dinner. Enjoy the rest of your week.",
+        "Good to meet you at the market this morning. I'll flick you that stall name once I find it.",
       ],
     },
     {
@@ -115,6 +117,7 @@ export const TC159: CardData = {
         "Here's the link to that trail near Pemberton we talked about. Zero rush, just wanted to drop it while I remembered.",
         "You made that whole table much more fun last night. Next coffee is on me.",
         "Good luck with the house inspection today. No need to text back, just sending good vibes.",
+        "Thanks for having us over last night. The kids are still talking about your dog.",
       ],
     },
     {
@@ -128,6 +131,7 @@ export const TC159: CardData = {
         "Really appreciated our coffee catch-up yesterday. Good luck with Monday's rollout.",
         "Nice meeting you in person at last after months on video calls. Let's grab another lunch next quarter.",
         "Dropped the checklist link here while it was fresh. Thanks again for the honest chat yesterday.",
+        "Thanks for the chat at the end of the meeting. I'll send through that template this arvo, no need to reply.",
       ],
     },
     {
@@ -141,6 +145,7 @@ export const TC159: CardData = {
         "Here's the plumber's number I mentioned at dinner. Hope it saves you a headache.",
         "Sending the photo from the walk as promised. Thanks for a great morning.",
         "Tracked down that dumpling spot name: Juicy Bao on William Street. Speak soon.",
+        "Here's the recipe I promised from last night. Let me know how it turns out.",
       ],
     },
     {
@@ -154,6 +159,7 @@ export const TC159: CardData = {
         "Good luck with the big move this week. Ping me once the boxes are unpacked and I'll bring coffee.",
         "Thank you for yesterday's lunch, I left feeling way lighter. Speak soon.",
         "Hope the Sunday recovery went well. Good meeting you properly.",
+        "It was great to see you yesterday. Let's do it again when things calm down, no rush.",
       ],
     },
     {
@@ -166,6 +172,20 @@ export const TC159: CardData = {
         "A few days late with this, though really loved catching up at the barbecue.",
         "Realised I never sent that link I promised last week. Better late than never, no reply needed.",
         "Sorry, completely flat out since Thursday, just wanted to say thanks again for a great chat.",
+        "I know it's been a week, but I wanted to say I really enjoyed our chat. Hope you're going well.",
+      ],
+    },
+    {
+      id: "neighbours-clubs",
+      label: "Neighbours, clubs & school gates",
+      tag: "Light follow-ups for people you'll keep seeing",
+      tone: "Warm",
+      phrases: [
+        "Nice to meet you at the working bee yesterday. I'll bring the spare shovel on Saturday.",
+        "Good chat at pickup today. I'll text you the name of that tutor I mentioned.",
+        "Thanks for showing me around the club yesterday. Hope to see you at training on Thursday.",
+        "Lovely talking to you at the street barbecue. If you're ever short of tomatoes, we've got far too many.",
+        "It was nice chatting at the fete. Here's the number of the electrician I mentioned, no need to reply.",
       ],
     },
   ],
@@ -204,6 +224,13 @@ export const TC159: CardData = {
       phrase:
         "Meant to message this a few days ago! Here's that recipe from Saturday, hope the week has been kind.",
     },
+    {
+      condition:
+        "You met someone at a club, school gate or street event and will see them again",
+      action: "Send a light note that keeps the next meeting easy.",
+      phrase:
+        "Thanks for showing me around the club yesterday. Hope to see you at training on Thursday.",
+    },
   ],
   ladder: [
     {
@@ -220,6 +247,11 @@ export const TC159: CardData = {
       weak: "Writing three long paragraphs analysing the conversation and asking for five coffee dates.",
       better: '"Want to get coffee Tuesday at 10?"',
       best: '"Still laughing about the dog story from yesterday. Let\'s grab a coffee properly next month."',
+    },
+    {
+      weak: "(Sees them at pickup three weeks later and says nothing about the earlier chat.)",
+      better: '"Hey, nice chatting at the fete the other day."',
+      best: '"It was nice chatting at the fete. Here\'s the number of the electrician I mentioned, no need to reply."',
     },
   ],
   scenarios: [
@@ -268,12 +300,16 @@ export const TC159: CardData = {
       "Or they drop a heart reaction and pick the thread back up next week with zero weirdness.",
       "Setting up the next coffee or catch-up later feels natural, not cold.",
       "You stop second-guessing whether people enjoyed talking to you.",
+      "The next time you see them, there's an easy opening line already waiting.",
+      "They send back something small, like a photo, a link or a joke, and the chat starts rolling again.",
     ],
     adjust: [
       "You catch yourself adding a hidden favour ask: strip the ask out and keep this pure warmth.",
       "Your message hits four sentences or more: cut it down to two short lines.",
       "They give a brief 'Thanks!' with no question: accept it gracefully and do not double-text.",
       "You forgot yesterday's promise until Tuesday: send it lightly anyway without over-apologising.",
+      "No reply comes and you feel uneasy: leave it, since the follow-up was already a gift (TC152).",
+      "You're drafting for ages: send a two-line version now and skip the polish.",
     ],
   },
   drill: [
@@ -319,6 +355,7 @@ export const TC159: CardData = {
     "Is it brief, two or three sentences at most?",
     "Did I remove reply pressure and hidden favours?",
     "Did I leave it cleanly at one message without chasing?",
+    "Is the detail I mentioned something they'd be glad I remembered?",
   ],
   example: {
     without: [
@@ -404,12 +441,21 @@ export const TC159: CardData = {
       phrase:
         "Really good catching up yesterday. Loved hearing how the new place is coming together. Chat soon.",
     },
+    {
+      depth: "Neighbourly note",
+      useWhen:
+        "you'll keep running into them at a club, school or on the street",
+      phrase:
+        "Nice to meet you at the working bee yesterday. I'll bring the spare shovel on Saturday.",
+    },
   ],
   liveThreadClues: [
     "You say 'I will text you that place tomorrow' while wrapping up.",
     "You leave a dinner thinking 'I really liked talking to them'.",
     "You swap numbers with someone new and usually forget what to say first.",
     "Someone mentioned a nerve-wracking trip or event happening the next morning.",
+    "You have a half-written message sitting in your drafts from yesterday's catch-up",
+    "You promised to find the name of a place, a tradie or a book, and the thought is still with you",
   ],
   commonMistakes: [
     {
@@ -445,6 +491,18 @@ export const TC159: CardData = {
       soundsLike: '"When are you free? Monday? Wednesday? Friday?"',
       better: '"Whenever life calms down in May, let\'s grab a walk."',
     },
+    {
+      mistake: "Following up with something that creates work for them",
+      soundsLike: '"Great chat. Could you send me a list of those contacts?"',
+      better:
+        '"Great chat. Here\'s the contact I mentioned, no need to reply."',
+    },
+    {
+      mistake: "Sending the same text to everyone you met",
+      soundsLike: '"Great to meet you all!" to five people in one message.',
+      better:
+        "A separate two-line note to each person that names something from their chat.",
+    },
   ],
   recoveryPhrases: [
     "Meant to message this a few days ago! Here's that recipe from Saturday, hope the week has been kind.",
@@ -452,6 +510,8 @@ export const TC159: CardData = {
     "Realised I never sent that link I promised last week. Better late than never, no reply needed.",
     "Sorry, completely flat out since Thursday, just wanted to say thanks again for a great chat.",
     "No pressure at all to reply to my earlier message, just saw this and thought of your dog story.",
+    "I know it's been a week, but I wanted to say I really enjoyed our chat. Hope you're going well.",
+    "Better late than never, I enjoyed yesterday's catch-up and wanted you to know.",
   ],
   bestRecoveryLine:
     "Realised I never sent that link I promised last week. Better late than never, no reply needed.",
@@ -518,6 +578,11 @@ export const TC159: CardData = {
       id: "TC156",
       reason:
         "A light callback (TC156) from yesterday's laughs gives your next-day follow-up text instant warmth.",
+    },
+    {
+      id: "TC158",
+      reason:
+        "Lively everyday openers start the chat that a next-day follow-up then keeps alive.",
     },
   ],
 };

@@ -58,6 +58,7 @@ export const TC141: CardData = {
     "Not laughing maniacally or putting yourself down to cover embarrassment.",
     "Not bringing up the stumble twenty minutes later to apologise again.",
     "Not ignoring a real spill or mess you need to help clean up.",
+    "Not fishing for reassurance with 'Was that terrible?'",
   ],
   overview: {
     coreFormula: [
@@ -78,12 +79,16 @@ export const TC141: CardData = {
       "Spilling a bit of water or knocking a glass on a table",
       "Waving back at someone who was waving behind you",
       "Recovering cleanly without cringing for the rest of the night",
+      "Fumbling a word on a call and recovering without fuss",
     ],
   },
   notFor: [
     "Genuine mistakes causing real harm or broken trust (use TC101)",
     "Offensive remarks that need real accountability",
     "Safety or clinical errors",
+    "Someone who has asked you to take a mistake seriously, like a missed pickup or a lost key.",
+    "Formal speeches where a clear corrected line matters more than a quip.",
+    "A slip that touched on something personal about the other person, which calls for a proper sorry (TC101).",
   ],
   phraseBank: [
     {
@@ -97,6 +102,8 @@ export const TC141: CardData = {
         "I know we met at Sam's, refresh my memory on your name?",
         "I've got your face, lost your name for a second, remind me?",
         "Say your name once more so I lock it in properly?",
+        "Sorry, your name's gone clean out of my head. Remind me?",
+        "I'm usually better with names than this. What was it again?",
       ],
     },
     {
@@ -111,6 +118,8 @@ export const TC141: CardData = {
         "Words went sideways there. Basically, I'd hold off until Friday.",
         "Sorry, Thursday, not Tuesday. So how did the call go?",
         "Take two on that line.",
+        "That came out in the wrong order. Let me run it again.",
+        "I tripped over my own tongue there. Where was I?",
       ],
     },
     {
@@ -124,6 +133,9 @@ export const TC141: CardData = {
         "I'll grab a napkin in a sec. You were telling me about the trip?",
         "Just testing gravity. Carry on.",
         "Thought they were waving at me, clearly my ego talking. How've you been?",
+        "That was graceful. Anyway, you were saying?",
+        "I've got it, one sec. Keep going, I'm listening.",
+        "Oops, the table moved. Anyway, how did the interview go?",
       ],
     },
     {
@@ -137,6 +149,8 @@ export const TC141: CardData = {
         "Wrong slide for a moment, here's the numbers page we want.",
         "Lost my thread for half a beat. The main takeaway is Friday's timeline.",
         "Let me say that more cleanly: we're recommending the two-week trial.",
+        "Apologies, I've lost my place. Give me a second to find it.",
+        "Let me rephrase that so it's clearer.",
       ],
     },
     {
@@ -149,6 +163,7 @@ export const TC141: CardData = {
         "Ignore that slip, back to the budget.",
         "Scratch that last bit, here's the plan.",
         "That didn't come out right, let's stick with the earlier option.",
+        "My mistake, I meant Friday.",
       ],
     },
     {
@@ -161,6 +176,7 @@ export const TC141: CardData = {
         "Ignore the clumsy start, tell me how your week's been.",
         "Alright, I'm dwelling on that more than you are. Back to your story.",
         "Enough about my clumsy hands, how did your weekend go?",
+        "I'll stop going on about that. Tell me about your day.",
       ],
     },
     {
@@ -172,6 +188,20 @@ export const TC141: CardData = {
         "Take a breath with me for a second, let me restate that cleanly.",
         "Let me check my notes for one beat so I give you the exact figure.",
         "That sentence got tangled. Here is the clear answer.",
+        "Let me pause there and restate that properly.",
+      ],
+    },
+    {
+      id: "messages_calls",
+      label: "Messages and calls",
+      tag: "Typos, mute fails and wrong chats",
+      tone: "Quick",
+      phrases: [
+        "Typo, I meant Thursday!",
+        "Autocorrect strikes again. I meant to say see you at six.",
+        "Sorry, wrong chat. Anyway, are you free Saturday?",
+        "Mute fail, I was talking to myself for a minute there. Can you hear me now?",
+        "Sorry, I talked over you then. Go ahead.",
       ],
     },
   ],
@@ -200,6 +230,16 @@ export const TC141: CardData = {
       phrase:
         "I'm sorry, that was on me. Let me grab some cloths and clean that up.",
     },
+    {
+      condition: "A slip happens on a call or in a message thread",
+      action: "Correct it in one short line and carry on with the content.",
+      phrase: "Typo, I meant Thursday. See you then.",
+    },
+    {
+      condition: "Someone kindly says don't worry about it",
+      action: "Take them at their word, say thanks and move on.",
+      phrase: "Thanks, appreciate that. So, how's the new place?",
+    },
   ],
   ladder: [
     {
@@ -216,6 +256,11 @@ export const TC141: CardData = {
       weak: "(Freezes red-faced after knocking over an empty glass)",
       better: '"Whoops, sorry about that."',
       best: '"Smooth as ever. Right, where were we?"',
+    },
+    {
+      weak: "\"I can't believe I just did that, this is so embarrassing, I'm going to go and hide.\"",
+      better: '"Oops, sorry about that."',
+      best: '"Well, that\'s my party trick for the night. Now, what were you saying about the trip?"',
     },
   ],
   scenarios: [
@@ -247,6 +292,12 @@ export const TC141: CardData = {
       move: "Exhale, name the pause calmly, and pick up cleanly.",
       phrase: "Brain went blank for a second there. Let's pick up at step two.",
     },
+    {
+      situation: "Calling a colleague by the wrong name in a meeting",
+      move: "Correct it once in a light tone and carry on.",
+      phrase:
+        "Wrong name, sorry about that. Right, what I wanted to ask you was about Friday.",
+    },
   ],
   calibration: {
     working: [
@@ -254,11 +305,16 @@ export const TC141: CardData = {
       "The conversation picks right back up without awkwardness.",
       "Your heart rate settles instead of spiralling.",
       "Nobody has to spend energy reassuring or comforting you.",
+      "You feel the heat in your face fade within a few seconds.",
+      "People respond to what you say next, not to the slip.",
     ],
     adjust: [
       "They look annoyed or inconvenienced (e.g. spilled drink on their shirt): stop joking and offer real help (TC101).",
       "You catch yourself bringing up the slip ten minutes later: stop, it's already over.",
       "You're putting yourself down ('I'm so hopeless'): swap self-insult for a neutral reset.",
+      "The room goes quiet and stays quiet: ask a plain question to get things moving again.",
+      "You laughed too loudly and it came across as nervous: aim for a small smile and a normal voice.",
+      "You keep replaying it later: it was a tiny moment, so let it go (TC121 for nerves).",
     ],
   },
   drill: [
@@ -303,6 +359,8 @@ export const TC141: CardData = {
     "Did I skip putting myself down ('I'm so awkward')?",
     "Did I keep the focus on the other person within five seconds?",
     "If someone was actually inconvenienced, did I switch to a real fix?",
+    "Did I keep my voice at its normal pace and volume?",
+    "Did I let it go afterwards instead of bringing it up again later?",
   ],
   example: {
     without: [
@@ -354,8 +412,14 @@ export const TC141: CardData = {
       title: "Acknowledge once in five words or less",
       body: "Use a light, ordinary reset rather than a dramatic speech.",
       examples: [
-        { label: "Verbal", text: '"Let me try that sentence in English."' },
-        { label: "Physical", text: '"Smooth as ever. Right, where were we?"' },
+        {
+          label: "Verbal",
+          text: '"Let me try that sentence in English."',
+        },
+        {
+          label: "Physical",
+          text: '"Smooth as ever. Right, where were we?"',
+        },
       ],
     },
     {
@@ -380,6 +444,7 @@ export const TC141: CardData = {
     "Spilling coffee or knocking a glass",
     "Waving at someone waving behind you",
     "Cringing hours later about a minor blip",
+    "The urge to explain the slip to everyone who saw it",
   ],
   depthDial: [
     {
@@ -426,12 +491,31 @@ export const TC141: CardData = {
       better:
         '"I\'m sorry, that was on me. Let me grab some cloths and sort that."',
     },
+    {
+      mistake: "Overexplaining the slip",
+      soundsLike:
+        '"I\'d only had one coffee and I was thinking about the other thing and then I said it."',
+      better: '"Take two on that line."',
+    },
+    {
+      mistake: "Fishing for reassurance",
+      soundsLike: '"Was that awful? Tell me that wasn\'t awful."',
+      better: '"Right, where were we?"',
+    },
+    {
+      mistake: "Loud, nervous laughing",
+      soundsLike: "Cackling for ten seconds while everyone waits.",
+      better: '"Anyway, back to the budget."',
+    },
   ],
   recoveryPhrases: [
     "Alright, I'm making a bigger deal of that than you are. Moving on.",
     "Ignore the clumsy start, tell me how your week's been.",
     "Alright, I'm dwelling on that more than you are. Back to your story.",
     "Enough about my clumsy hands, how did your weekend go?",
+    "Sorry, I keep going on about that. Back to you.",
+    "I made that bigger than it was. Let's carry on.",
+    "Ignore my fumbling, I'd love to hear the rest of your story.",
   ],
   bestRecoveryLine:
     "Alright, I'm dwelling on that more than you are. Back to your story.",
@@ -452,6 +536,24 @@ export const TC141: CardData = {
       example: [
         '"Brain went blank for a second there. Let\'s pick up at step two."',
         '"Big crowd today, give me one breath and we\'ll dive right in."',
+      ],
+    },
+    {
+      label: "Slip into comment-before-question",
+      sequence:
+        "Shaking off a social slip (TC141), then comment-before-question (TC003)",
+      example: [
+        '"Smooth as ever. Right, where were we?"',
+        '"That coffee smells amazing. Is it from the new place on the corner?"',
+      ],
+    },
+    {
+      label: "Slip into specific appreciation",
+      sequence:
+        "Shaking off a social slip (TC141), then specific appreciation (TC018)",
+      example: [
+        '"My mind just blanked on your name, sorry, remind me?"',
+        '"Thanks for waiting. I really appreciated you saving me a seat."',
       ],
     },
   ],
@@ -475,6 +577,16 @@ export const TC141: CardData = {
       id: "TC138",
       reason:
         "Playful banter deflection: handle mates' ribbing if they tease you about the slip.",
+    },
+    {
+      id: "TC003",
+      reason:
+        "Comment-before-question: after the reset, a quick comment moves the chat on naturally.",
+    },
+    {
+      id: "TC116",
+      reason:
+        "Clean silent beat: a calm pause beats filler words when you stumble.",
     },
   ],
 };

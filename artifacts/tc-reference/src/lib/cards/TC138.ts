@@ -57,6 +57,7 @@ export const TC138: CardData = {
     "Not trying to out-roast the other person in front of a crowd.",
     "Not laughing along when a joke actually crosses your line.",
     "Not swallowing barbed digs disguised as 'only joking' (switch to TC140 if it repeats).",
+    "Not a performance where you have to be funnier than the person teasing.",
   ],
   overview: {
     coreFormula: [
@@ -77,6 +78,7 @@ export const TC138: CardData = {
       "Early-stage dates where playful teasing tests warmth and ease",
       "Groups watching to see whether you stay relaxed under a mild poke",
       "Turning an awkward moment into shared laughter without tension",
+      "Welcoming ribbing at a new workplace or social club without bristling",
     ],
   },
   notFor: [
@@ -84,6 +86,8 @@ export const TC138: CardData = {
     "Power-imbalanced harassment where a direct boundary is needed",
     "Moments where someone is genuinely upset or hurt",
     "Serious feedback or safety conversations",
+    "A topic you've already asked people to leave alone.",
+    "A formal setting where banter would sound out of place, like a client presentation.",
   ],
   phraseBank: [
     {
@@ -98,6 +102,8 @@ export const TC138: CardData = {
         "Yeah, peak form right there.",
         "Honestly, that might be my personal best.",
         "I walked straight into that one.",
+        "Yep, it's a gift, really.",
+        "I'll take that on the chin.",
       ],
     },
     {
@@ -112,6 +118,8 @@ export const TC138: CardData = {
         "Can't even argue with that.",
         "Yeah, fair enough.",
         "Rough, no mercy in this room.",
+        "Ha, fair.",
+        "You've got me.",
       ],
     },
     {
@@ -126,6 +134,7 @@ export const TC138: CardData = {
         "I walked right into that. Moving on, what did you think of the game?",
         "I'll take the hit on that. So how did yesterday go?",
         "Fair hit, still turned up with snacks though. How's work been?",
+        "Fair enough, I did earn that. Now, what are we eating?",
       ],
     },
     {
@@ -139,6 +148,7 @@ export const TC138: CardData = {
         "Fair call, I'll cop that. Now let's look at Friday's schedule.",
         "I'm keeping everyone entertained, clearly. Ready to kick off?",
         "Haha, noted. On the actual numbers though, here's where we sit.",
+        "Guilty, the spreadsheet does have too many tabs. Right, who's got the update?",
       ],
     },
     {
@@ -152,6 +162,7 @@ export const TC138: CardData = {
         "Easy, I'm all good on that topic.",
         "Alright, joke's done its dash. What's next?",
         "I hear you, let's park that one and move on.",
+        "Okay, that one's had its run. What else is on?",
       ],
     },
     {
@@ -165,6 +176,7 @@ export const TC138: CardData = {
         "Sorry, bit tired today, I know you were only stirring.",
         "Came back a bit sharp there, my bad. Carry on.",
         "Let me laugh that one off properly, I walked right into it.",
+        "Ha, sorry, that came out snippier than I meant.",
       ],
     },
     {
@@ -177,6 +189,7 @@ export const TC138: CardData = {
         "Happy to laugh at myself, though let me know if that's actually bugging you.",
         "We can joke about it later, right now let's sort the plan.",
         "I'm all for a stir, just not on that topic today.",
+        "I don't mind a stir, though that particular topic isn't one I'm keen on today.",
       ],
     },
   ],
@@ -206,6 +219,11 @@ export const TC138: CardData = {
       action: "Name it lightly once and reset the room.",
       phrase: "Sorry, bit tired today, I know you were only stirring.",
     },
+    {
+      condition: "Someone teases you in front of people you've just met",
+      action: "Stay relaxed and make a quick joke at your own expense.",
+      phrase: "Yep, that's me, always the last one in the door.",
+    },
   ],
   ladder: [
     {
@@ -222,6 +240,11 @@ export const TC138: CardData = {
       weak: "(Stiff silence and tight jaw while everyone watches)",
       better: '"Okay, can we drop it?"',
       best: '"Alright, I get the joke. Let\'s park that one and move on."',
+    },
+    {
+      weak: '"Oh, so you think you\'re funny, do you?"',
+      better: '"Ha, okay, very good."',
+      best: '"You got me, that\'s a decent one. Anyway, how did the match go?"',
     },
   ],
   scenarios: [
@@ -253,6 +276,11 @@ export const TC138: CardData = {
       move: "Drop the guard and reset in one short line.",
       phrase: "Sorry, bit tired today, I know you were only stirring.",
     },
+    {
+      situation: "Teased about your team losing the footy",
+      move: "Cop it with a grin and turn the question back.",
+      phrase: "Fair enough, we were terrible. How did your lot go?",
+    },
   ],
   calibration: {
     working: [
@@ -261,6 +289,7 @@ export const TC138: CardData = {
       "The person who teased warms up or shifts to real chat.",
       "You feel loose in your shoulders instead of braced.",
       "Nobody feels humiliated or cornered.",
+      "You find yourself laughing properly instead of only for show.",
     ],
     adjust: [
       "They double down with sharper jabs: switch to TC140 to clarify or set a limit.",
@@ -268,6 +297,7 @@ export const TC138: CardData = {
       "The joke touches something genuinely painful: say clearly that topic is off limits.",
       "You accidentally turned it into a roast contest: stop trading shots and pivot.",
       "Someone else in the group is the target: step in and redirect rather than piling on.",
+      "They keep going after you've laughed it off: use a calm cap such as 'Alright, enough of that one'.",
     ],
   },
   drill: [
@@ -313,6 +343,7 @@ export const TC138: CardData = {
     "Did I avoid firing a defensive counter-jab?",
     "Did I pivot smoothly within one breath?",
     "If it crossed a line, did I cap it calmly instead of faking a laugh?",
+    "Did I leave the other person's dignity alone while I was being playful?",
   ],
   example: {
     without: [
@@ -404,6 +435,7 @@ export const TC138: CardData = {
     "'Only joking!' testing your reaction",
     "Friendly ribbing about a minor quirk or mistake",
     "Feeling your jaw tighten over a harmless stir",
+    "The room laughs and then looks at you for your reply.",
   ],
   depthDial: [
     {
@@ -454,6 +486,17 @@ export const TC138: CardData = {
       soundsLike: '"Actually, the train was delayed four minutes and..."',
       better: '"Guilty as charged. Moving on, ready to grab a coffee?"',
     },
+    {
+      mistake: "Joking at someone else's expense",
+      soundsLike: "Turning the joke onto a third person who isn't even there.",
+      better: '"Fair shot, I earned that."',
+    },
+    {
+      mistake: "Over-agreeing for ages",
+      soundsLike:
+        "Keeping the self-mocking going for five minutes until it turns uncomfortable.",
+      better: "One beat of agreement, then pivot.",
+    },
   ],
   recoveryPhrases: [
     "Sorry, bit touchy today, I know you were only stirring.",
@@ -461,6 +504,8 @@ export const TC138: CardData = {
     "Sorry, bit tired today, I know you were only stirring.",
     "Came back a bit sharp there, my bad. Carry on.",
     "Let me laugh that one off properly, I walked right into it.",
+    "Ha, sorry, that came out snippier than I meant.",
+    "I took that too seriously, my bad. Go on, what were you saying?",
   ],
   bestRecoveryLine: "Sorry, bit tired today, I know you were only stirring.",
   chains: [
@@ -491,6 +536,15 @@ export const TC138: CardData = {
         '"I\'m still sticking with my usual order though."',
       ],
     },
+    {
+      label: "Banter then conversation thread",
+      sequence:
+        "Playful banter deflection (TC138), then conversation threading (TC038)",
+      example: [
+        '"Fair shot, I walked straight into that."',
+        '"Speaking of walking in late, how did that trip you mentioned last time go?"',
+      ],
+    },
   ],
   relatedTechniques: [
     {
@@ -517,6 +571,11 @@ export const TC138: CardData = {
       id: "TC156",
       reason:
         "Light inside-joke callbacks: turn shared teasing into warm ongoing rapport.",
+    },
+    {
+      id: "TC038",
+      reason:
+        "Conversation threading helps you pivot off the joke onto something they said earlier.",
     },
   ],
 };
