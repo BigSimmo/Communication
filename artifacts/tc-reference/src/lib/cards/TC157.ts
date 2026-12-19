@@ -87,6 +87,7 @@ export const TC157: CardData = {
     "Passing on words the original speaker meant privately or sarcastically",
     "Inflating ordinary competence when everyone knows something actually went wrong",
     "Performing loyalty to impress a boss or senior gatekeeper",
+    "A conversation where the person present is already feeling overlooked. Praise them directly first (TC018).",
   ],
   phraseBank: [
     {
@@ -101,6 +102,7 @@ export const TC157: CardData = {
         "Dan's really thorough on the detail. Worth asking him before you lock it in.",
         "Chloe always remembers everyone's birthdays without making a song and dance about it.",
         "Sam's quietly one of the easiest people to travel with.",
+        "Josh from next door is great with a drill. Ask him before you hire anyone.",
       ],
     },
     {
@@ -115,6 +117,7 @@ export const TC157: CardData = {
         "Before I forget, Ben said working with you on the draft saved him half a day.",
         "Sarah told me you gave her the best advice about shifting suburbs.",
         "Marcus said your checklist is the only reason Tuesday ran on time.",
+        "Someone at the club mentioned how kind you were to the new players last Saturday.",
       ],
     },
     {
@@ -129,6 +132,7 @@ export const TC157: CardData = {
         "Rachel wrote the clearest summary I have read all month on that issue.",
         "If anyone knows the messy history cleanly without blaming people, it is Tessa.",
         "Devon picked up the new system faster than anyone else I've seen join this year.",
+        "Whenever there's a messy handover, Imogen is the one who sorts it out without fuss.",
       ],
     },
     {
@@ -142,6 +146,7 @@ export const TC157: CardData = {
         "Tariq is the person I trust most when a plan needs a sanity check.",
         "Keira follows through on what she promises, every single time.",
         "Nina explains technical stuff without ever making anyone feel silly.",
+        "If you want a straight answer on the budget, Hamish will give you one.",
       ],
     },
     {
@@ -155,6 +160,7 @@ export const TC157: CardData = {
         "Callum never turns a small favour into a big deal.",
         "Even when things are flat out, Kate still makes time to drop a quick voice note.",
         "Dave is the first person to turn up with a trailer when anyone moves house.",
+        "My sister is the reason Mum's party ran so smoothly. She quietly sorted the whole guest list.",
       ],
     },
     {
@@ -168,6 +174,20 @@ export const TC157: CardData = {
         "Maybe that email came out blunt, though in person she's always generous with her time.",
         "That decision was messy, though Dan genuinely stayed late trying to fix the roster.",
         "Let's be fair, Priya carried most of the boring admin nobody else wanted.",
+        "He was slow to reply, I know, but he also covered two shifts last week without complaining.",
+      ],
+    },
+    {
+      id: "clubs-neighbours",
+      label: "Clubs, school gate & neighbours",
+      tag: "Credit that travels in the community",
+      tone: "Warm",
+      phrases: [
+        "Margie runs the canteen roster almost on her own, and it never gets messed up.",
+        "If you need a hand with the fete, talk to Kev. He turns up early every time.",
+        "The kids at footy all love Coach Sam because he remembers every player's name.",
+        "Our neighbour Ana watered the whole street's pots while we were away, and never mentioned it.",
+        "I heard the new teacher spent her lunch break helping Max with his reading. That's pretty special.",
       ],
     },
   ],
@@ -207,6 +227,12 @@ export const TC157: CardData = {
       phrase:
         "Nadia actually spotted that schedule clash two weeks ago before it bit us.",
     },
+    {
+      condition: "A newcomer to your club or street asks who they can rely on",
+      action: "Name one person and one thing they're reliable for.",
+      phrase:
+        "If you need a hand with the fete, talk to Kev. He turns up early every time.",
+    },
   ],
   ladder: [
     {
@@ -223,6 +249,11 @@ export const TC157: CardData = {
       weak: "Forgetting to pass along nice feedback someone shared about your friend.",
       better: '"Tom mentioned you the other day."',
       best: '"By the way, Tom told me earlier how helpful your notes were last week."',
+    },
+    {
+      weak: '"Oh, she\'s fine, I guess." (said with a shrug about someone who does a lot)',
+      better: '"She does a lot for the club."',
+      best: '"Margie runs the canteen roster almost on her own, and it never gets messed up."',
     },
   ],
   scenarios: [
@@ -270,12 +301,16 @@ export const TC157: CardData = {
       "People start speaking more generously about others around you.",
       "When word travels back naturally, nobody feels manipulated.",
       "Friends and colleagues feel safer knowing you protect their good name.",
+      "The listener repeats or remembers the detail and shows interest in the absent person.",
+      "The other person says something kind about the absent person too, and the mood lifts.",
     ],
     adjust: [
       "It sounds sycophantic or over-hyped: drop adjectives and name one concrete action.",
       "Someone gets defensive because they felt compared: refocus strictly on the absent person.",
       "You are only praising high-status people: notice the quiet people doing steady work too.",
       "The person present has a real grievance: hear their concern first instead of steamrolling it with praise.",
+      "They look sceptical: make the praise smaller and more factual, and cut the adjectives.",
+      "You've praised the same person three times in one day: mix it up and notice someone else.",
     ],
   },
   drill: [
@@ -321,6 +356,7 @@ export const TC157: CardData = {
     "Am I making sure not to put down anyone present by comparison?",
     "If relaying someone else's praise, is it accurate and respectful?",
     "Did I say it plainly and move on without fishing for credit?",
+    "Would I be happy if this exact sentence got back to the person I'm talking about?",
   ],
   example: {
     without: [
@@ -407,12 +443,21 @@ export const TC157: CardData = {
       phrase:
         "That bit was frustrating, though to his credit he did flag the delay early.",
     },
+    {
+      depth: "Community credit",
+      useWhen:
+        "an unsung helper in your club, street or school is being overlooked",
+      phrase:
+        "Margie runs the canteen roster almost on her own, and it never gets messed up.",
+    },
   ],
   liveThreadClues: [
     "Someone mentions they are about to work with or meet a friend of yours.",
     "A group thanks the organiser when someone quieter did half the work.",
     "A friend asks whether anyone noticed their quiet effort last week.",
     "A conversation drifts toward grousing about someone who is not there.",
+    "Someone has just thanked you for something that you know was done mostly by somebody else",
+    "A neighbour or club helper has been quietly doing the same job for months",
   ],
   commonMistakes: [
     {
@@ -445,6 +490,19 @@ export const TC157: CardData = {
         "Sharing someone's private struggle just to admire how resilient they are.",
       better: "Stick strictly to public actions and everyday habits.",
     },
+    {
+      mistake: "Saving praise for funerals and farewells",
+      soundsLike:
+        "Saying lovely things about someone only when they're leaving the job.",
+      better:
+        '"Before the end-of-year rush, I wanted to say Leo has been the steady one this term."',
+    },
+    {
+      mistake: "Rating people against each other",
+      soundsLike: '"Jess is much better than Tom at following up."',
+      better:
+        '"Jess is brilliant at following up. She\'s never once forgotten."',
+    },
   ],
   recoveryPhrases: [
     "To be fair, I sounded more critical than I meant there. She genuinely put huge care into the setup.",
@@ -452,6 +510,8 @@ export const TC157: CardData = {
     "Anyway, Tom specifically wanted me to pass on how helpful those notes were.",
     "Wait, I should also say Liam sorted half of that before any of us arrived.",
     "I don't mean to compare anyone, I just meant Priya's checklist made life easier.",
+    "I think I made that sound bigger than it was. The simple version is that she did it reliably.",
+    "Sorry, I rattled on there. The main thing is that Kev always turns up early.",
   ],
   bestRecoveryLine:
     "To be fair, I sounded more critical than I meant there. She genuinely put huge care into the setup.",
@@ -517,6 +577,11 @@ export const TC157: CardData = {
       id: "TC142",
       reason:
         "Notice how clean, genuine compliments feel when someone passes behind-the-back praise onto you.",
+    },
+    {
+      id: "TC158",
+      reason:
+        "Lively everyday openers help you bring up a person's good points naturally in friendly small talk.",
     },
   ],
 };

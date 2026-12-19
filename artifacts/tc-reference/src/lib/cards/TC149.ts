@@ -58,6 +58,7 @@ export const TC149: CardData = {
     "Not announcing three parts when you actually have eight.",
     "Not using signposting to stall or dodge a yes-or-no question.",
     "Not needed for a simple one-sentence answer or casual banter.",
+    "Not a way to hold the floor for longer than you need.",
   ],
   overview: {
     coreFormula: [
@@ -83,6 +84,9 @@ export const TC149: CardData = {
     "A single simple question that needs a five-word answer.",
     "Someone who is upset and needs you to listen before you explain anything.",
     "Casual banter or storytelling where giving away the structure spoils the fun.",
+    "Spontaneous banter where a signpost would slow the rhythm.",
+    "A reply that really needs to be one sentence long.",
+    "Bad news that needs a plain headline straight away rather than a preview of parts.",
   ],
   phraseBank: [
     {
@@ -96,6 +100,8 @@ export const TC149: CardData = {
         "First the good news, then the one catch.",
         "Two quick things: Saturday's still on, and I'll bring the esky.",
         "One big question and one tiny logistics check.",
+        "Two things for tomorrow: what time to arrive, and what to bring.",
+        "One yes, one maybe: yes to Saturday, maybe on Sunday.",
       ],
     },
     {
@@ -109,6 +115,8 @@ export const TC149: CardData = {
         "I've got one good update and one small snag to flag.",
         "Before we jump to Saturday, can I flag two quick things about timing?",
         "Only takes twenty seconds: first why we moved it, then the new spot.",
+        "This is quick, I promise. First the date, then the cost.",
+        "I'll be brief. There's the good bit, then the small catch.",
       ],
     },
     {
@@ -122,6 +130,8 @@ export const TC149: CardData = {
         "I'll keep this to three lines: what broke, how we fixed it, and what to watch.",
         "One thing we've already sorted, and one call we still need to make.",
         "First where we landed, then the one catch for next week.",
+        "Two updates: the order has shipped, and the invoice is due Friday.",
+        "Three points, then I'll stop: what we found, what we changed, and what's next.",
       ],
     },
     {
@@ -135,6 +145,8 @@ export const TC149: CardData = {
         "So that's the timing. On cost, it's fifty each.",
         "Last bit: can you text me when you leave?",
         "That's everything from me. What do you reckon?",
+        "That's the cost covered. Now the timing.",
+        "Second point: I need an answer by Wednesday.",
       ],
     },
     {
@@ -147,6 +159,7 @@ export const TC149: CardData = {
         "Let me make that cleaner: first the timing, then the price.",
         "Hold on, I buried the second bit. All I'm really flagging is the date and the fee.",
         "Scratch that order. Start with the short answer, then the one reason.",
+        "Let me tidy that up. There are only two things I need from you.",
       ],
     },
     {
@@ -159,6 +172,19 @@ export const TC149: CardData = {
         "I'll give you the headline first, then the two options we've got.",
         "Quick three-part update so nothing gets lost: where things stand, what we know, and what happens at three.",
         "First the honest limit, then what I can still do today.",
+        "Two things you need to know right now: the flight is delayed, and we've been rebooked for tonight.",
+      ],
+    },
+    {
+      id: "messages-voice",
+      label: "Messages and voice notes",
+      tag: "Maps that work without a face",
+      tone: "Quick",
+      phrases: [
+        "Two quick things in this message: the new time, and the new room.",
+        "Voice note, thirty seconds: first where I am, then what I need.",
+        "Three short bits. One, I'm running late. Two, start without me. Three, save me a seat.",
+        "First question is the date, second is whether you can drive.",
       ],
     },
   ],
@@ -185,6 +211,20 @@ export const TC149: CardData = {
       phrase:
         "Wait, I'm jumping around. Let me make that cleaner: first the timing, then the price.",
     },
+    {
+      condition: "You're leaving a voicemail or voice note",
+      action:
+        "Say how many things you'll cover before you start, and keep to it.",
+      phrase:
+        "Hi, it's quick. Two things: I'll be late, and could you grab the parcel?",
+    },
+    {
+      condition: "Someone cuts in halfway through your list",
+      action:
+        "Answer their question, then say which point you were up to and carry on.",
+      phrase:
+        "Good question, I'll cover that in a sec. First, let me finish the second point.",
+    },
   ],
   ladder: [
     {
@@ -203,6 +243,11 @@ export const TC149: CardData = {
       weak: '"Let me just explain everything that happened at the meeting so you have the full picture..."',
       better: '"A few things came up in the meeting today."',
       best: '"Two things from today\'s meeting: what we locked in, and the one bit still up in the air."',
+    },
+    {
+      weak: "\"So there's a few things, I think, well actually it depends, and then there's also the other thing.\"",
+      better: '"There are a few things to go through."',
+      best: '"Three quick things about the weekend: who\'s driving, what to bring, and when we leave."',
     },
   ],
   scenarios: [
@@ -234,6 +279,13 @@ export const TC149: CardData = {
       phrase:
         "Two things to tell you cleanly: everyone's okay, and the car got a dent.",
     },
+    {
+      situation:
+        "Giving a neighbour instructions to look after your place while you're away",
+      move: "Count the jobs, then go through them in order.",
+      phrase:
+        "Three jobs while we're away: water the pots, bring in the bins, and watch for parcels.",
+    },
   ],
   calibration: {
     working: [
@@ -241,12 +293,16 @@ export const TC149: CardData = {
       "They answer each part in order without saying 'wait, what was the first bit?'",
       "You finish in half the words because the labels keep you on track too.",
       "They look relaxed rather than braced for a long monologue.",
+      "They repeat back both points without asking you to start over.",
+      "They hold their questions until you've covered the list.",
     ],
     adjust: [
       "You said 'two things' and added a third: stop, or own it lightly ('and one tiny bonus').",
       "It sounded like a corporate presentation: shrink the map to five casual words.",
       "They look anxious while you list labels: drop the map and give the headline straight away.",
       "You hear yourself giving sub-points inside point one: jump straight to point two.",
+      "They interrupt after point one: lower the number or shorten each point.",
+      "They forget the last item: put the most important one first or repeat it at the end.",
     ],
   },
   drill: [
@@ -291,6 +347,8 @@ export const TC149: CardData = {
     "Was my signpost under eight casual words, not a stiff agenda speech?",
     "Did I stick to the exact number of points I promised?",
     "If there was urgent or sensitive safety news, did I put reassurance first?",
+    "Did I give the count before the details?",
+    "Did I put the most important point first or last?",
   ],
   example: {
     without: [
@@ -357,12 +415,25 @@ export const TC149: CardData = {
       title: "Hand the floor back",
       body: "End with one short check ('Does that work?' or 'Which bit do you want first?') rather than adding bonus items.",
     },
+    {
+      step: "5",
+      title: "Close the list",
+      body: "Say clearly when you've finished, such as 'That's everything', so listeners know the list is complete.",
+      examples: [
+        {
+          label: "Close",
+          text: '"That\'s both things from me. Does that work?"',
+        },
+      ],
+    },
   ],
   liveThreadClues: [
     "You have two or three separate logistics items to hand over at once",
     "People keep interrupting halfway through because they think you're finished",
     "You're about to share good news that comes with an awkward catch",
     "You catch yourself saying 'oh, and also' three times at the end of a chat",
+    "A friend tapping their watch while you're still adding items",
+    "You've started a sentence without knowing where it will end",
   ],
   depthDial: [
     {
@@ -380,6 +451,12 @@ export const TC149: CardData = {
       useWhen: "summarising an issue cleanly in under 30 seconds",
       phrase:
         "I'll keep this to three lines: what broke, how we fixed it, and what to watch.",
+    },
+    {
+      depth: "Written list",
+      useWhen: "a message needs two or three answers from the reader",
+      phrase:
+        "Two quick questions: can you do Friday, and do you want the early or late session?",
     },
   ],
   commonMistakes: [
@@ -404,6 +481,23 @@ export const TC149: CardData = {
       soundsLike: '"Three administrative points to cover..."',
       better: '"Two things cleanly: everyone\'s okay, and the car got a dent."',
     },
+    {
+      mistake: "Labels that are too long",
+      soundsLike:
+        '"First, the comprehensive overview of the budgetary situation."',
+      better: '"First the budget."',
+    },
+    {
+      mistake: "Forgetting to follow the map",
+      soundsLike: "Promising three things and covering only two.",
+      better: "Tick off each label as you go and finish what you promised.",
+    },
+    {
+      mistake: "Signposting every sentence",
+      soundsLike:
+        "\"Now I'm going to tell you something. Next I'm going to tell you something else.\"",
+      better: '"Two things: the time and the place."',
+    },
   ],
   recoveryPhrases: [
     "Wait, I'm jumping around. There are really just two points here.",
@@ -411,6 +505,8 @@ export const TC149: CardData = {
     "Hold on, I buried the second bit. All I'm really flagging is the date and the fee.",
     "Scratch that order. Start with the short answer, then the one reason.",
     "That was messy. Two things only: we're meeting at seven, and I'm bringing dessert.",
+    "Sorry, that was three things, not two. The third is the bus time.",
+    "I promised two and gave you three. The last one is just a reminder.",
   ],
   bestRecoveryLine:
     "Wait, I'm jumping around. Let me make that cleaner: first the timing, then the price.",
@@ -439,6 +535,14 @@ export const TC149: CardData = {
         "\"We're going with the Saturday camp, and I'll book the sites tonight.\"",
       ],
     },
+    {
+      label: "Signpost, then ask-tell-ask",
+      sequence: "TC149 Light signposting, then TC045 Ask-tell-ask",
+      example: [
+        '"Two things on the new roster: how it works, and what it means for weekends."',
+        '"What have you heard about it so far?"',
+      ],
+    },
   ],
   relatedTechniques: [
     {
@@ -465,6 +569,11 @@ export const TC149: CardData = {
       id: "TC151",
       reason:
         "Landing the plane closes the loop cleanly after you walk through your mapped points.",
+    },
+    {
+      id: "TC045",
+      reason:
+        "Ask-tell-ask: check what they already know before you map the parts.",
     },
   ],
 };

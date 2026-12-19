@@ -63,6 +63,7 @@ export const TC118: CardData = {
     "It is not forcing vocal fry to sound laid-back.",
     "It is not whispering softly when people actually need clear volume (use TC122 for projection).",
     "It is not replacing clear words with smooth vocal tone (remember Mehrabian's limits).",
+    "It is not sounding sleepy or syrupy, since warmth still needs clear words and some energy.",
   ],
   overview: {
     coreFormula: [
@@ -83,6 +84,7 @@ export const TC118: CardData = {
       "Warm greetings at the start of a meeting or dinner.",
       "Delivering a serious message calmly without sounding clipped.",
       "Recovering vocal ease after hours hunched quietly over a keyboard.",
+      "Welcoming guests at the door or on arrival.",
     ],
   },
   notFor: [
@@ -90,6 +92,8 @@ export const TC118: CardData = {
     "Moments when you have a sore throat or laryngitis: rest your voice instead of forcing resonance.",
     "Trying to imitate someone else's lower pitch range.",
     "Singing or theatrical performance techniques that feel odd in normal everyday talk.",
+    "Voice-overs or acting, where trained technique is a different skill.",
+    "A short yes or no answer, where nothing needs warming up.",
   ],
   phraseBank: [
     {
@@ -104,6 +108,8 @@ export const TC118: CardData = {
         "Hi Maya, it's Sam here.",
         "Afternoon, thanks for picking up.",
         "Sounds good, see you at three.",
+        "Hey, thanks for ringing.",
+        "Morning, it's Sam from next door.",
       ],
     },
     {
@@ -118,6 +124,8 @@ export const TC118: CardData = {
         "Lovely to catch up properly.",
         "Pull up a chair, how's your week been?",
         "Thanks for ringing back so quickly.",
+        "It's lovely to hear from you.",
+        "Settle in, there's no rush.",
       ],
     },
     {
@@ -132,6 +140,8 @@ export const TC118: CardData = {
         "I'm calling about Thursday's booking.",
         "Let's walk through the two changes cleanly.",
         "Appreciate everyone making time this morning.",
+        "Good morning, thanks for taking my call.",
+        "Let me run through the schedule.",
       ],
     },
     {
@@ -145,6 +155,8 @@ export const TC118: CardData = {
         "That timeline doesn't work on our side.",
         "Here's what we need before Friday.",
         "My answer is still no, though thanks for checking.",
+        "I can't do Tuesday, but Wednesday works.",
+        "Here's my answer, and I'll explain why.",
       ],
     },
     {
@@ -158,6 +170,8 @@ export const TC118: CardData = {
         "Voice went a bit tight there, let me reset.",
         "Sorry, sounded clipped there on the phone, I meant Tuesday works.",
         "First words out loud today, give me a second to warm up.",
+        "My voice went a bit thin there, let me start again.",
+        "Sorry, I was whispering without meaning to.",
       ],
     },
     {
@@ -171,6 +185,8 @@ export const TC118: CardData = {
         "This matters too much to rush over text.",
         "I hear how serious that was for you.",
         "Let's take the time to get this decision right.",
+        "I'd like to talk this through with you calmly.",
+        "Let's take this one step at a time.",
       ],
     },
     {
@@ -184,6 +200,21 @@ export const TC118: CardData = {
         "Good morning, hope your week's off to a smooth start.",
         "Quick ring to confirm our four o'clock catch-up.",
         "Glad we got a minute on the phone to sort this.",
+        "Hi, it's me, ringing about dinner.",
+        "Hey, just a quick voice note before the weekend.",
+      ],
+    },
+    {
+      id: "family-friends",
+      label: "In person at home",
+      tag: "Warm voice, relaxed breath",
+      tone: "Warm",
+      phrases: [
+        "Come on in, mate, it's cold out there.",
+        "Good to see you, how's the family?",
+        "Take a seat, I'll put the kettle on.",
+        "I'm so glad you rang.",
+        "Sit down and tell me how you're going.",
       ],
     },
   ],
@@ -213,6 +244,18 @@ export const TC118: CardData = {
       action: "Keep the throat open and add steady breath projection (TC122).",
       phrase: "Let's take a look at the next quarter.",
     },
+    {
+      condition: "Your voice goes high and thin when you feel nervous",
+      action:
+        "Let your shoulders drop, breathe out slowly, and start the next sentence on the exhale.",
+      phrase: "Let's take this one step at a time.",
+    },
+    {
+      condition: "You are leaving a voice note and feel yourself rushing",
+      action:
+        "Take one easy breath, smile lightly, and speak at an unhurried pace.",
+      phrase: "Hey, just a quick voice note before the weekend.",
+    },
   ],
   ladder: [
     {
@@ -229,6 +272,11 @@ export const TC118: CardData = {
       weak: "High, tight, apologetic pitch when saying no.",
       better: "Drops volume into a mumble.",
       best: '"No, I won\'t be able to make Thursday."',
+    },
+    {
+      weak: '"Hello? Hi, um, is this a good time?" (tight and mumbled)',
+      better: '"Hi, is this a good time?"',
+      best: '"Hi, it\'s Sam, thanks for taking my call."',
     },
   ],
   scenarios: [
@@ -257,17 +305,28 @@ export const TC118: CardData = {
       move: "Pause, sip water, and reset warmly instead of pushing through a strained throat.",
       phrase: "Hang on, let me grab a sip of water and say that properly.",
     },
+    {
+      situation: "Welcoming a guest at the door",
+      move: "Drop your shoulders, take an easy breath, and greet them on the exhale.",
+      phrase: "Come on in, mate, it's cold out there.",
+    },
   ],
   calibration: {
     working: [
       "Your throat feels completely effortless even after a long conversation.",
       "People don't mistake your calm firmness for tension or irritation.",
       "Phone calls feel warmer without you having to force extra cheer.",
+      "Your voice stays comfortable through a long run of calls.",
+      "People tell you that you sound calm on the phone.",
+      "You stop clearing your throat before every first sentence.",
     ],
     adjust: [
       "Your throat feels sore or tight: you are pushing pitch down manually. Let pitch return to your natural talking range and only relax the jaw.",
       "Your voice goes breathy or quiet: support the breath lightly from your belly/ribs (TC122).",
       "You sound sleepy on a lively topic: keep the open throat while adding crisp consonants and pace contrast (TC115).",
+      "Your voice sounds breathy: bring a little more crispness to your consonants and keep the sound forward (TC122).",
+      "You hear a rumble at the end of lines: raise your pitch a touch and finish each sentence on a full breath.",
+      "Your voice sounds sleepy rather than warm: sit upright and smile lightly before speaking.",
     ],
   },
   drill: [
@@ -312,6 +371,8 @@ export const TC118: CardData = {
     "Did I breathe low from my ribs rather than speaking off shallow chest tension?",
     "Did I keep my natural pitch range instead of forcing an artificial low voice?",
     "Did I drink water or reset lightly if my throat felt croaky?",
+    "Did I take a sip of water before a long stretch of talking?",
+    "Did I smile lightly before speaking so my voice brightened naturally?",
   ],
   example: {
     without: [
@@ -366,8 +427,27 @@ export const TC118: CardData = {
       title: "Speak on easy low breath",
       body: "Let your ribs expand gently as you breathe in, then let the words ride out smoothly without squeezing your throat.",
       examples: [
-        { label: "Natural", text: '"Really good to hear your voice."' },
+        {
+          label: "Natural",
+          text: '"Really good to hear your voice."',
+        },
       ],
+    },
+    {
+      step: "4",
+      title: "Smile lightly before you speak",
+      body: "A small smile lifts your cheeks and brightens your tone without any effort in the throat.",
+      examples: [
+        {
+          label: "Bright start",
+          text: '"Hi, it\'s Sam, thanks for taking my call."',
+        },
+      ],
+    },
+    {
+      step: "5",
+      title: "Check how it sounds",
+      body: "Record a voice note and listen back. If you sound tight, add one more exhale before the first word.",
     },
   ],
   liveThreadClues: [
@@ -375,6 +455,8 @@ export const TC118: CardData = {
     "You are about to make an important phone call after silent screen work.",
     "Your throat tightens just before speaking up in a group.",
     "You notice your voice sounds clipped in audio messages.",
+    "You have just finished a run of back-to-back calls and your voice sounds thin.",
+    "You hear a clipped tone in a message you just recorded.",
   ],
   depthDial: [
     {
@@ -391,6 +473,11 @@ export const TC118: CardData = {
       depth: "Grounded gravity",
       useWhen: "Serious conversation or clear boundary",
       phrase: '"Let\'s sit down and talk this through calmly."',
+    },
+    {
+      depth: "Voice note",
+      useWhen: "Recording audio when tired or short on time",
+      phrase: '"Hey, just a quick voice note before the weekend."',
     },
   ],
   commonMistakes: [
@@ -411,6 +498,27 @@ export const TC118: CardData = {
       soundsLike: "Voice croaking or fading on the final words.",
       better: "Take a quiet easy breath before starting the sentence.",
     },
+    {
+      mistake: "Tight smile voice",
+      soundsLike: "A bright, strained, sing-song tone that sounds rehearsed.",
+      better: "Smile lightly and keep your throat soft.",
+    },
+    {
+      mistake: "Speaking while out of breath",
+      soundsLike: "A shaky voice after rushing to the phone.",
+      better: "Take two slow breaths before picking up or starting.",
+    },
+    {
+      mistake: "Hunching over the desk",
+      soundsLike: "A squashed, flat tone because your chest is collapsed.",
+      better: "Sit tall enough to breathe low and easily.",
+    },
+    {
+      mistake: "Whispering to be gentle",
+      soundsLike:
+        "Dropping so quiet that people have to ask you to repeat yourself.",
+      better: "Stay warm at a normal volume.",
+    },
   ],
   recoveryPhrases: [
     "Excuse the croaky voice, haven't talked all morning.",
@@ -418,6 +526,8 @@ export const TC118: CardData = {
     "Voice went a bit tight there, let me reset.",
     "Sorry, sounded clipped there on the phone, I meant Tuesday works.",
     "First words out loud today, give me a second to warm up.",
+    "Sorry, my voice hasn't woken up yet, let me start again.",
+    "Give me a second, I'll take a breath and say that more clearly.",
   ],
   bestRecoveryLine:
     "Hang on, let me grab a sip of water and say that properly.",
@@ -438,6 +548,22 @@ export const TC118: CardData = {
       example: [
         '"No, I won\'t be able to make Thursday."',
         '"I can do Monday morning instead if that helps."',
+      ],
+    },
+    {
+      label: "Warm callback",
+      sequence: "Warm vocal resonance, then specific appreciation",
+      example: [
+        '"Hi, it\'s Sam, thanks for ringing back."',
+        '"I really appreciate you making time today."',
+      ],
+    },
+    {
+      label: "Steady message",
+      sequence: "Warm vocal resonance, then BLUF",
+      example: [
+        '"Hi, it\'s Alex, quick update on Thursday."',
+        '"We\'re confirmed for three, so please bring the plans."',
       ],
     },
   ],
@@ -461,6 +587,16 @@ export const TC118: CardData = {
       id: "TC123",
       reason:
         "TC123 Grounded posture reset opens your ribcage and drops your shoulders so vocal resonance comes easily.",
+    },
+    {
+      id: "TC115",
+      reason:
+        "TC115 Vocal pace and contrast gives a warm tone some shape so it never sounds sleepy.",
+    },
+    {
+      id: "TC116",
+      reason:
+        "TC116 Clean silent beat keeps filler words out of a relaxed, easy-sounding delivery.",
     },
   ],
 };

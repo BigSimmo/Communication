@@ -63,6 +63,7 @@ export const TC123: CardData = {
     "It is not chasing hormone hacks.",
     "It is not locking your lower back into rigid stiffness.",
     "It is not a threshold arrival ritual (TC111 covers doorway entry; TC123 resets you mid-conversation).",
+    "It is not a long breathing routine that makes the other person wait.",
   ],
   overview: {
     coreFormula: [
@@ -83,12 +84,16 @@ export const TC123: CardData = {
       "Resetting quietly after hard feedback or an unfair dig.",
       "Standing steadily at drinks or a presentation instead of locking one hip.",
       "Dropping neck and shoulder tension before a big phone call.",
+      "Settling yourself before a video call when you've been rushing between tasks.",
     ],
   },
   notFor: [
     "Forcing an upright posture that hurts your back or ignores physical comfort needs.",
     "Performing dominance over someone who is upset or sitting down.",
     "Standing stiffly when leaning in warmly at a café table feels far more natural.",
+    "Moments when moving would interrupt someone who is speaking vulnerably to you.",
+    "Situations where a big visible stretch would pull attention away from the point.",
+    "Replacing a proper break when you are genuinely worn out (TC105 covers stepping away).",
   ],
   phraseBank: [
     {
@@ -103,6 +108,7 @@ export const TC123: CardData = {
         "Okay, let's go.",
         "All set, fire away.",
         "Right, I'm with you.",
+        "Hang on, let me get comfy and we'll go again.",
       ],
     },
     {
@@ -117,6 +123,7 @@ export const TC123: CardData = {
         "Glad we stood up for a walk, needed the fresh air.",
         "Take a seat, no rush at all.",
         "Good to take a breath and talk this through nicely.",
+        "Let me pull my chair in properly, I'm all ears.",
       ],
     },
     {
@@ -131,6 +138,7 @@ export const TC123: CardData = {
         "Let me make sure I've got the numbers straight.",
         "Appreciate the pushback, let's check the second option.",
         "Let's reset and look at what is actually workable.",
+        "Give me a second to settle, then I'll walk you through it.",
       ],
     },
     {
@@ -144,6 +152,7 @@ export const TC123: CardData = {
         "Let's deal with one problem at a time.",
         "Here's what I can commit to by Friday.",
         "That's not accurate, let's check the actual date.",
+        "Let me reset and give you a straight answer.",
       ],
     },
     {
@@ -157,6 +166,7 @@ export const TC123: CardData = {
         "Realised I was hunched and sounding short there, let's start again.",
         "Need a quick stand and stretch before the next item, carry on.",
         "Sorry, shoulders up around my ears today, nothing to do with you.",
+        "I tensed up there, let me take that again properly.",
       ],
     },
     {
@@ -170,6 +180,7 @@ export const TC123: CardData = {
         "Here is my part of it, and here is what needs fixing.",
         "I hear how frustrating that was. Let's map out the fix.",
         "Let's take two seconds so we handle this properly.",
+        "I'll take a moment so I can respond to this properly.",
       ],
     },
     {
@@ -183,6 +194,20 @@ export const TC123: CardData = {
         "Good to catch you face to face.",
         "Let's grab the quiet table out back.",
         "Ready whenever you are.",
+        "Let me find my feet before we dive in.",
+      ],
+    },
+    {
+      id: "home-office",
+      label: "Home office / video",
+      tag: "Resetting on a video call or at a desk",
+      tone: "Professional",
+      phrases: [
+        "One sec, adjusting my chair so I can focus properly.",
+        "Let me move my laptop up so I'm not slouching over it.",
+        "Sorry, I'll just stand for this one, it helps me think.",
+        "Give me ten seconds to get set up before we start.",
+        "Bear with me while I find a better spot to sit.",
       ],
     },
   ],
@@ -214,6 +239,20 @@ export const TC123: CardData = {
       phrase:
         "Been hunched over a screen all morning, nice to stretch out and chat.",
     },
+    {
+      condition:
+        "You notice your jaw is clenched and your shoulders are up while you listen",
+      action:
+        "Let the jaw hang loose, drop the shoulders on one exhale, and relax your hands on your lap.",
+      phrase: "Go on, I'm listening.",
+    },
+    {
+      condition:
+        "You've been sitting for hours and feel foggy before an important chat",
+      action:
+        "Stand, plant both feet, take two slow breaths, and walk to the conversation instead of dragging yourself.",
+      phrase: "Right, let's talk it through.",
+    },
   ],
   ladder: [
     {
@@ -230,6 +269,11 @@ export const TC123: CardData = {
       weak: "Puffed-out chest and stiff chin-up glare.",
       better: "Relaxed torso, though keeps tapping one heel.",
       best: '"Hold on, let\'s slow down and look at the facts."',
+    },
+    {
+      weak: "Stays slumped with crossed arms and replies in a clipped voice to a mate's question.",
+      better: "Sits up suddenly with a loud sigh and rolls their eyes.",
+      best: '"Sorry, let me sit up properly for this. Go on, tell me what happened."',
     },
   ],
   scenarios: [
@@ -260,17 +304,29 @@ export const TC123: CardData = {
       move: "Name the tension simply in one line as you exhale and drop your shoulders.",
       phrase: "Felt myself getting tense there, give me a breath to reset.",
     },
+    {
+      situation:
+        "Standing in a long supermarket queue when a stranger complains loudly to you",
+      move: "Soften your knees, let your shoulders drop and answer in an even voice without squaring off.",
+      phrase: "Yeah, it's slow today. Hopefully they open another register.",
+    },
   ],
   calibration: {
     working: [
       "Your next breath comes deeper and slower without forcing it.",
       "Your voice sounds steadier and less pinched immediately.",
       "You feel grounded enough to stay curious instead of snapping back defensively.",
+      "Your breathing slows without you thinking about it.",
+      "Your reply comes out in a normal, steady voice, not clipped or squeaky.",
+      "The person across from you relaxes because your body looks relaxed.",
     ],
     adjust: [
       "Your lower back feels pinched or stiff: soften your ribcage slightly and don't over-arch.",
       "You look rigid or guarded: drop your shoulders on an exhale and soften your face.",
       "You kept forgetting mid-chat: tie the reset to a concrete trigger like touching a pen or hearing pushback.",
+      "You look stiff or military: soften your knees and let your arms hang loose.",
+      "You keep forgetting to reset: set a trigger, like a call starting or a glass of water on the desk.",
+      "You end up hunched over your screen: raise it to eye level, rather than looking down at it (TC114).",
     ],
   },
   drill: [
@@ -315,6 +371,8 @@ export const TC123: CardData = {
     "Did I lift my ribs lightly enough to give my lungs room without arching stiffly?",
     "Did I drop shoulder tension on an exhale before speaking?",
     "Did the reset look invisible, relaxed, and natural rather than theatrical?",
+    "Did I choose a trigger, like a sip of water or a question, to cue my reset?",
+    "Did I keep listening to the other person while I reset?",
   ],
   example: {
     without: [
@@ -376,12 +434,30 @@ export const TC123: CardData = {
         },
       ],
     },
+    {
+      step: "4",
+      title: "Check your face",
+      body: "Let your forehead and jaw soften too, because a tense face can undo a good posture reset.",
+      examples: [
+        {
+          label: "Face check",
+          text: '"Sorry, I was frowning at my notes. Go on."',
+        },
+      ],
+    },
+    {
+      step: "5",
+      title: "Repeat when it slips",
+      body: "Posture drifts back within minutes. When you catch it, redo the reset quietly without commenting on it.",
+    },
   ],
   liveThreadClues: [
     "You realise mid-meeting you are collapsed over your laptop during pushback.",
     "You are standing awkwardly with all your weight locked on one hip.",
     "Shallow chest breathing kicks in right before you need to speak.",
     "Your shoulders creep toward your ears during a tense phone call.",
+    "You realise you've been holding your breath while someone talks.",
+    "Your replies are coming out short and sharp, and you feel the tension in your neck.",
   ],
   depthDial: [
     {
@@ -398,6 +474,12 @@ export const TC123: CardData = {
       depth: "Pre-conversation reset",
       useWhen: "10 seconds before walking into a tough chat",
       phrase: '"Good, I\'m ready."',
+    },
+    {
+      depth: "Full walk-and-reset",
+      useWhen:
+        "You have a few spare minutes before something important, so you can stand, stretch and breathe",
+      phrase: '"Give me five minutes, then I\'ll be right with you."',
     },
   ],
   commonMistakes: [
@@ -420,6 +502,30 @@ export const TC123: CardData = {
       better:
         "Use a three-second physical reset for breathing ease and composure.",
     },
+    {
+      mistake: "Resetting loudly",
+      soundsLike:
+        "A big sigh, a groan and a dramatic stretch in front of everyone.",
+      better:
+        "Do it quietly, with one slow breath and a small shift of your weight.",
+    },
+    {
+      mistake: "Resetting once and forgetting",
+      soundsLike:
+        "Sitting up at the start of a meeting and slumping again within ten minutes.",
+      better:
+        "Re-check at natural pauses, like when someone else starts talking.",
+    },
+    {
+      mistake: "Over-correcting into a brace",
+      soundsLike: "Pulling shoulders back hard and holding your breath.",
+      better: "Think long and loose, not stiff, with an easy breath out.",
+    },
+    {
+      mistake: "Resetting your body but not your tone",
+      soundsLike: "Sitting tall and then answering in the same sharp voice.",
+      better: "Let the exhale soften your first sentence as well.",
+    },
   ],
   recoveryPhrases: [
     "Felt myself getting tense there, give me a breath to reset.",
@@ -427,6 +533,8 @@ export const TC123: CardData = {
     "Realised I was hunched and sounding short there, let's start again.",
     "Need a quick stand and stretch before the next item, carry on.",
     "Sorry, shoulders up around my ears today, nothing to do with you.",
+    "Let me say that again, more calmly this time.",
+    "Sorry, that came out sharper than I meant.",
   ],
   bestRecoveryLine:
     "Felt myself getting tense there, give me a breath to reset.",
@@ -447,6 +555,23 @@ export const TC123: CardData = {
       example: [
         '"Felt myself getting tense there, give me a breath to reset."',
         '"Anyway, here\'s the main bit I wanted to cover."',
+      ],
+    },
+    {
+      label: "Before a tricky chat",
+      sequence: "Grounded posture reset, arrival presence, then soft start-up",
+      example: [
+        '"Do you have a few minutes? I\'d like to talk about the roster."',
+        '"I wanted to make sure we sort it out before Friday."',
+      ],
+    },
+    {
+      label: "Staying steady under a dig",
+      sequence:
+        "Grounded posture reset, steadiness under unfair blame, then ask-tell-ask",
+      example: [
+        '"I see why that looks like my call. Can I tell you what I knew at the time?"',
+        '"Does that fit with what you saw?"',
       ],
     },
   ],
@@ -470,6 +595,16 @@ export const TC123: CardData = {
       id: "TC031",
       reason:
         "TC031 Slow down under pressure steadies your speaking speed when adrenaline hits; TC123 anchors your body underneath it.",
+    },
+    {
+      id: "TC144",
+      reason:
+        "TC144 Steadiness under unfair blame builds on the calm body that TC123 gives you.",
+    },
+    {
+      id: "TC105",
+      reason:
+        "TC105 Take a break, then repair covers the longer step away when a posture reset alone is not enough.",
     },
   ],
 };

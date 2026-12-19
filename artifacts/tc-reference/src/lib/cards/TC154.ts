@@ -87,6 +87,7 @@ export const TC154: CardData = {
     "Asking for a favour via email intro without double opt-in first",
     "Pulling someone into a crowd when they asked for a quiet five minutes alone",
     "Inflating titles or achievements so the intro feels like a LinkedIn bio read aloud",
+    "A busy moment, such as in the middle of serving food or while someone's on a call.",
   ],
   phraseBank: [
     {
@@ -101,6 +102,7 @@ export const TC154: CardData = {
         "Tom, have you met Chloe? She grew up near your old town in Victoria.",
         "Ben, this is Sarah. Sarah's the friend who runs the Sunday morning swim group.",
         "Maya, meet Lucas. You two have the exact same taste in terrible reality TV.",
+        "Priya, this is my neighbour Ken. Ken's been restoring a ute for two years, and Priya's keen on old cars.",
       ],
     },
     {
@@ -115,6 +117,7 @@ export const TC154: CardData = {
         "Pull up a chair. Nina, this is Callum. Callum knows every quiet beach south of Margaret River.",
         "You two should definitely swap notes. Claire just renovated an old weatherboard too.",
         "Before I run for more ice, meet Owen. He makes the best flat whites in this street.",
+        "Grab a seat, you two. Tess, this is Amir. He's just started at the same school your kids go to.",
       ],
     },
     {
@@ -129,6 +132,7 @@ export const TC154: CardData = {
         "Quick intro in person. Rachel, this is Sam. Sam's taking over the Tuesday roster from next week.",
         "Keira, meet Devon. Devon's our newest joiner on the Melbourne side and used to work in events.",
         "Let me connect you two before the meeting starts. Jonah owns the timeline, and Maya runs the budget.",
+        "Before the session starts, Sandy, meet Greg. Greg's in procurement and can sort that supplier question in two minutes.",
       ],
     },
     {
@@ -143,6 +147,7 @@ export const TC154: CardData = {
         "I've to duck over to the kitchen, so I'll hand the floor over to you two.",
         "I'll let you two take it from here. Speak soon.",
         "Great, you two are off and running. I'll catch up with you both later.",
+        "I'll leave you both to it. I need to check on the barbecue.",
       ],
     },
     {
@@ -157,6 +162,7 @@ export const TC154: CardData = {
         "Hey Jess, hope the week is treating you well. Would you mind if I pass on your details to Alex about the book club?",
         "Linking you two here so you can sort a coffee directly. No need to keep me on the thread.",
         "Putting you two in the same chat because you're both going to the Sydney conference next Friday.",
+        "Happy to introduce you to Lena if you'd like. She did the same course last year. Want me to send her a note first?",
       ],
     },
     {
@@ -171,6 +177,20 @@ export const TC154: CardData = {
         "Let me backtrack and actually introduce you properly. Sam, this is Jordan.",
         "Sorry, I gave zero context there. Tom's the friend who rebuilt that old caravan.",
         "No pressure to talk shop tonight if you're both off the clock, by the way.",
+        "I've mixed up who does what, sorry. Dan's the one who runs the garden group, and Mia's the one who joined last month.",
+      ],
+    },
+    {
+      id: "club-school-street",
+      label: "Clubs, school gates & the street",
+      tag: "Everyday community connections",
+      tone: "Warm",
+      phrases: [
+        "Pat, this is Lou, who's just moved in next door. Lou's got two kids at the primary school as well.",
+        "Have you met Ruth yet? She runs the Saturday morning market stall, and Ruth, Tom is the one who's been fixing the clubhouse roof.",
+        "Kay, come and meet the new coach. Jamie, this is Kay, whose son plays under-twelves.",
+        "Marj, this is Neil. He's just taken over the committee secretary job, so he'll be sending you the newsletter.",
+        "You two have to meet. Fran grows tomatoes in the community garden, and Abdul's been trying to get his to ripen all season.",
       ],
     },
   ],
@@ -206,6 +226,14 @@ export const TC154: CardData = {
       phrase:
         "Forgive me, my brain just blanked for half a second. Can you remind me of your name so I introduce you properly?",
     },
+    {
+      condition:
+        "You're at a club or school gate and a new face is standing on their own",
+      action:
+        "Introduce them to one person who shares their reason for being there.",
+      phrase:
+        "Kay, come and meet the new coach. Jamie, this is Kay, whose son plays under-twelves.",
+    },
   ],
   ladder: [
     {
@@ -222,6 +250,11 @@ export const TC154: CardData = {
       weak: '"This is Dan, he is an absolute genius, literally the smartest person here."',
       better: '"This is Dan, he helps us out with food recommendations."',
       best: '"Mia, this is Dan. Dan\'s the one who found that Vietnamese spot we were raving about."',
+    },
+    {
+      weak: '"This is a friend. Say hi."',
+      better: '"This is Noor, she\'s from my footy club."',
+      best: "\"Noor, this is Craig. Craig's the one who organised the working bee, and Noor's keen to help with the next one.\"",
     },
   ],
   scenarios: [
@@ -268,12 +301,16 @@ export const TC154: CardData = {
       "One picks up the shared hook within two seconds.",
       "Nobody has to scramble for 'So, what do you do?'",
       "Your exit feels natural rather than abrupt.",
+      "They ask each other a follow-up question without waiting for you to prompt it.",
+      "One of them mentions catching up again, or swaps numbers, before you've left.",
     ],
     adjust: [
       "They look blank after your hook: offer one smaller, lighter bridge question before leaving.",
       "One looks shy or overwhelmed: stay for two extra turns until the thread settles.",
       "You nearly shared something too personal: stick strictly to public, low-stakes facts.",
       "Someone hesitates on a digital opt-in request: accept the no gracefully with zero guilt.",
+      "They give polite one-word answers: offer a second small detail they might both enjoy, then step away.",
+      "You've introduced the same two people before: check lightly instead of repeating it (see the repair lines).",
     ],
   },
   drill: [
@@ -319,6 +356,7 @@ export const TC154: CardData = {
     "Did I avoid oversharing private context or embarrassing praise?",
     "Did I ask first before connecting people by email for a favour?",
     "Did I step back cleanly once they started talking?",
+    "Did I check that the detail I shared was fine to mention in front of a new person?",
   ],
   example: {
     without: [
@@ -406,12 +444,20 @@ export const TC154: CardData = {
       phrase:
         "Before I connect you, would you be open to a quick chat with Sam? He's looking at the same kind of career move.",
     },
+    {
+      depth: "Community connector",
+      useWhen: "you're bringing a new neighbour or club member into the group",
+      phrase:
+        "Marj, this is Neil. He's just taken over the committee secretary job, so he'll be sending you the newsletter.",
+    },
   ],
   liveThreadClues: [
     "Someone arrives alone and hovers near the food or doorway.",
     "Two friends mention the same suburb, hobby, or upcoming trip separately.",
     "A newcomer joins a circle and nobody has paused to explain who is who.",
     "A teammate keeps asking a question another colleague solved last month.",
+    "Someone at the school gate or the clubhouse has been standing alone for ten minutes",
+    "You remember two friends saying they wanted to meet someone who does what the other does",
   ],
   commonMistakes: [
     {
@@ -443,6 +489,18 @@ export const TC154: CardData = {
       better:
         '"Forgive me, my brain just blanked for half a second. Can you remind me of your name so I introduce you properly?"',
     },
+    {
+      mistake: "Introducing only one way",
+      soundsLike: '"Everyone, this is Sam." (and nothing about the others)',
+      better:
+        '"Sam, this is Jo and Dev, who run the quiz night. Jo, Dev, Sam\'s just joined the club."',
+    },
+    {
+      mistake: "Giving a hook that's about you",
+      soundsLike: '"This is Priya, she\'s a friend of mine from uni."',
+      better:
+        '"Priya, this is Ben. Ben coaches the same team your nephew plays for."',
+    },
   ],
   recoveryPhrases: [
     "Forgive me, my brain just blanked for half a second. Can you remind me of your name so I introduce you properly?",
@@ -451,6 +509,7 @@ export const TC154: CardData = {
     "No pressure to talk shop tonight if you're both off the clock, by the way.",
     "Actually, you two might already know each other from last summer. Have you met before?",
     "No need to keep me on this email thread once you two sort a time.",
+    "I've mixed up who does what, sorry. Dan's the one who runs the garden group, and Mia's the one who joined last month.",
   ],
   bestRecoveryLine:
     "Forgive me, my brain just blanked for half a second. Can you remind me of your name so I introduce you properly?",
@@ -515,6 +574,11 @@ export const TC154: CardData = {
       id: "TC157",
       reason:
         "Honest behind-the-back praise often prepares the ground cleanly before two people finally meet.",
+    },
+    {
+      id: "TC158",
+      reason:
+        "Lively everyday openers give the two people you've just introduced an easy first line.",
     },
   ],
 };

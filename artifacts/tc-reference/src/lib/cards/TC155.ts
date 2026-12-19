@@ -87,6 +87,7 @@ export const TC155: CardData = {
     "Confessing gaps you were plainly expected to prepare beforehand",
     "Heavy personal distress with an acquaintance or stranger without consent",
     "Performative honesty designed to force closeness quickly",
+    "A formal setting where the group expects you to be the one with the answers.",
   ],
   phraseBank: [
     {
@@ -101,6 +102,7 @@ export const TC155: CardData = {
         "First time I've been to one of these where I don't know anyone. How did you hear about it?",
         "I'm still getting used to how early mornings work in this house.",
         "I'm winging the cooking tonight, so wish me luck.",
+        "I'm a bit rusty at this, so thanks for bearing with me.",
       ],
     },
     {
@@ -115,6 +117,7 @@ export const TC155: CardData = {
         "I used to overthink this stuff way too much until a friend called me out on it.",
         "I had a bumpy start to the week, so a quiet coffee is exactly what I needed.",
         "I'm terrible with faces at first, so give me one pass if I double-check names tonight.",
+        "I'm not usually great at mingling, so I'm sticking close to the snacks and the friendly faces.",
       ],
     },
     {
@@ -129,6 +132,7 @@ export const TC155: CardData = {
         "This bit took me longer than I expected to wrap my head around.",
         "I'm much stronger on the layout than the budget side, so I'd love a second pair of eyes.",
         "I was nervous before presenting that to the wider group, even though we had good data.",
+        "I'm new to this system, so if I ask something obvious, that's why.",
       ],
     },
     {
@@ -142,6 +146,7 @@ export const TC155: CardData = {
         "That conversation threw me a bit earlier, though I'm clear on next steps now.",
         "I've never actually tried that before, so show me how you start.",
         "I'm not naturally brilliant at small talk, so I usually ask about food first.",
+        "I wasn't sure how to put that, so I'll just say it plainly.",
       ],
     },
     {
@@ -155,6 +160,7 @@ export const TC155: CardData = {
         "I know I sounded guarded earlier. I was worried about dropping the ball.",
         "I don't have all the answers yet, and I'd rather tell you plainly than bluff.",
         "To be candid, I found that feedback tough to hear at first, though it helped once I slept on it.",
+        "I'm not sure I'm the best person to judge this one, so I'd value your view before we decide.",
       ],
     },
     {
@@ -168,6 +174,20 @@ export const TC155: CardData = {
         "Let me back up. The main thing is I'm curious what you think of this plan.",
         "No need to reassure me, genuinely. I just wanted to be upfront about where I'm at.",
         "Anyway, enough about my learning curve. How has the new project been treating you?",
+        "That was more than you asked for, sorry. How was your weekend, anyway?",
+      ],
+    },
+    {
+      id: "friends-family",
+      label: "Friends, family & hobbies",
+      tag: "Everyday honesty that keeps things light",
+      tone: "Warm",
+      phrases: [
+        "I've never been much good at the first lap, but I love it once I get going.",
+        "It took me ages to learn that one, and I still muddle it up some days.",
+        "I always feel a bit shy at the start of a new class, so I'm glad you're here.",
+        "Mum, I'm trying a new recipe tonight, and I'm not sure it'll work. Want to taste test?",
+        "I'm a bit behind on my own plans this month, so I'm happy to keep it simple on Saturday.",
       ],
     },
   ],
@@ -204,6 +224,14 @@ export const TC155: CardData = {
       phrase:
         "No need to reassure me, genuinely. I just wanted to be upfront about where I'm at.",
     },
+    {
+      condition:
+        "You're starting a new class, club or team and everyone else looks experienced",
+      action:
+        "Mention one honest, light beginner moment and ask them a question.",
+      phrase:
+        "I always feel a bit shy at the start of a new class, so I'm glad you're here.",
+    },
   ],
   ladder: [
     {
@@ -220,6 +248,11 @@ export const TC155: CardData = {
       weak: "Listing three deep childhood stories within five minutes of meeting someone.",
       better: '"I do not really like parties."',
       best: "\"First time I've been to one of these where I don't know anyone. How did you hear about it?\"",
+    },
+    {
+      weak: "\"I'm hopeless at everything new. You'll all regret having me on the team.\"",
+      better: '"I\'m a bit new to this."',
+      best: "\"I'm new to this, so I'll ask a few basic questions this week. Thanks for the patience.\"",
     },
   ],
   scenarios: [
@@ -266,12 +299,16 @@ export const TC155: CardData = {
       "They reply with a real answer instead of polite autopilot.",
       "The chat stays balanced rather than turning into a rescue session.",
       "People trust your judgement more, not less.",
+      "They share a small honest moment of their own in return, at about the same size.",
+      "The conversation moves more easily after the admission, not more heavily.",
     ],
     adjust: [
       "They look uncomfortable or rush to soothe you: lighten up and hand the ball back.",
       "You notice you are fishing for praise: drop the flaw and say the truth plainly.",
       "You start blaming yourself harshly: state the limit neutrally without insults.",
       "Someone else is in distress: put your story away and listen to theirs.",
+      "They go quiet or change the subject: you shared more than the moment needed, so ask about them (TC001).",
+      "You repeat the same admission to everyone: pick a fresh, true one so it stays natural.",
     ],
   },
   drill: [
@@ -317,6 +354,7 @@ export const TC155: CardData = {
     "Did I state it steadily without begging for reassurance?",
     "Did I leave basic competence intact where it is expected?",
     "Did I return focus easily to them or the shared task?",
+    "Did I keep it to about one sentence before turning outward?",
   ],
   example: {
     without: [
@@ -405,12 +443,20 @@ export const TC155: CardData = {
       phrase:
         "I felt a bit tense walking into this because I care about getting it right between us.",
     },
+    {
+      depth: "Beginner's honesty",
+      useWhen: "you're new to a group, hobby or role",
+      phrase:
+        "I'm new to this, so I'll ask a few basic questions this week. Thanks for the patience.",
+    },
   ],
   liveThreadClues: [
     "Everyone in the chat sounds overly polished and formal.",
     "Someone looks tense about making a beginner mistake.",
     "You catch yourself nodding along to avoid admitting a gap.",
     "A friend asks how you actually are beyond the polite greeting.",
+    "Someone else has just admitted something small, and the chat has become noticeably warmer",
+    "You notice you're about to say \"I'm fine\" on autopilot when something small is actually bugging you",
   ],
   commonMistakes: [
     {
@@ -444,6 +490,19 @@ export const TC155: CardData = {
       better:
         "Listen to them first, and keep your own admission for another turn.",
     },
+    {
+      mistake: "Making the flaw the whole story",
+      soundsLike: "Five minutes about how bad you are at the new job.",
+      better:
+        '"I\'m still finding my feet here. Do you have a favourite shortcut?"',
+    },
+    {
+      mistake: "Sharing something that makes them look after you",
+      soundsLike:
+        "\"I'm in a terrible mood, so please don't ask me anything.\"",
+      better:
+        "\"I'm a bit flat today, but I'd love to hear how your weekend went.\"",
+    },
   ],
   recoveryPhrases: [
     "That sounded heavier than I meant. Anyway, I'm sorting it out and wanted to hear how your week went.",
@@ -452,6 +511,7 @@ export const TC155: CardData = {
     "Anyway, enough about my learning curve. How has the new project been treating you?",
     "Let me back up. The main thing is I'm curious what you think of this plan.",
     "I put that too bluntly. I just meant I'm still getting used to this part.",
+    "That was more than you asked for, sorry. How was your weekend, anyway?",
   ],
   bestRecoveryLine:
     "Sorry, don't feel like you have to fix that. I was just thinking out loud.",
@@ -517,6 +577,11 @@ export const TC155: CardData = {
       id: "TC007",
       reason:
         "Use TC007 to make sure your honest story never overshadows or competes with what the other person just shared.",
+    },
+    {
+      id: "TC158",
+      reason:
+        "Lively everyday openers help you turn the chat outward straight after a small honest line.",
     },
   ],
 };

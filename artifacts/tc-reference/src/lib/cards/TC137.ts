@@ -57,6 +57,7 @@ export const TC137: CardData = {
     "Not manipulative mind games or 'inception' tricks.",
     "Not dropping a grenade and walking away to dodge an honest talk that needs to happen now.",
     "Not pushing for an answer two minutes later after claiming 'no need to decide today'.",
+    "Not a way of winning the argument by waiting them out.",
   ],
   overview: {
     coreFormula: [
@@ -76,6 +77,7 @@ export const TC137: CardData = {
       "Helping a friend notice an option without lecturing or nagging",
       "Stepping back gracefully when you catch yourself pushing too hard today",
       "Leaving a constructive thought with someone stubborn who needs time to own it",
+      "Raising an idea with someone just before a busy week",
     ],
   },
   notFor: [
@@ -83,6 +85,8 @@ export const TC137: CardData = {
     "You're hinting passively about something that deserves a straight honest talk (TC140 / TC074).",
     "You can't let go of needing them to agree with you right now.",
     "They are in distress and need immediate presence, not a clever thought.",
+    "A deadline lands today and a seed would only waste the chance to decide.",
+    "They've asked you directly what you think, so give them a straight answer.",
   ],
   phraseBank: [
     {
@@ -98,6 +102,8 @@ export const TC137: CardData = {
         "Zero rush on this, just putting it on your radar.",
         "Not for today, just something to keep up your sleeve if next week gets busy.",
         "One thought for when things quieten down, zero need to reply now.",
+        "Something to mull over, no answer needed.",
+        "Just leaving that thought with you, no rush.",
       ],
     },
     {
@@ -113,6 +119,8 @@ export const TC137: CardData = {
         "Not trying to tell you what to do, just thought you deserved a real weekend off.",
         "Keep it in mind for next month, zero pressure either way.",
         "No reply needed, just wanted to float a quiet Sunday option whenever you're keen.",
+        "Only mentioning it once, then I'll leave it alone.",
+        "If you ever fancy a change, there's no pressure, I'm just saying it's there.",
       ],
     },
     {
@@ -127,6 +135,8 @@ export const TC137: CardData = {
         "No action needed now, just flagging that option exists if the workload spikes again.",
         "No need to decide in this thread, just wanted that option on the table before Friday.",
         "Keep a four-day trial in the back pocket in case the full rollout feels too heavy.",
+        "Worth keeping in the back of your mind before the next planning round.",
+        "No decision needed, I just wanted it on the radar.",
       ],
     },
     {
@@ -141,6 +151,8 @@ export const TC137: CardData = {
         "I'll leave that thought right there, we don't need to hash it out tonight.",
         "Take a few days with it, and if it still feels wrong on Thursday, we drop it.",
         "Nothing to fix right now, just notice how often that snag pops up this week.",
+        "That's all from me on it, let's leave it there.",
+        "Let's put it down for now and see how the week goes.",
       ],
     },
     {
@@ -154,6 +166,7 @@ export const TC137: CardData = {
         "Actually, no need to decide this right now. Think it over for a few days and we'll pick it up later.",
         "I'm rushing you when this doesn't even start till next month. Mull it over.",
         "Sorry, I kept coming back to it. I'll leave it in your court now.",
+        "I've said enough about that, so I'll let you have a think.",
       ],
     },
     {
@@ -167,6 +180,21 @@ export const TC137: CardData = {
         "No need to respond to this angle today, just worth noting before the contract locks next month.",
         "I won't argue it now. See how the next fortnight goes and we can compare notes then.",
         "Not asking you to change course today, just flagging what I'd try if the bottleneck comes back.",
+        "You know your situation better than I do, so I'll just leave that thought with you.",
+      ],
+    },
+    {
+      id: "seed-messages",
+      label: "Messages and emails",
+      tag: "Light seeds in writing",
+      tone: "Quick",
+      phrases: [
+        "No need to reply to this one, just something to have in your back pocket.",
+        "Don't worry about answering today, I just thought of it and wanted to pass it on.",
+        "Parking this here for when you've got a spare minute, no reply needed.",
+        "One idea for later, only if it's useful. Otherwise ignore it.",
+        "Sending this now so you've got it, with nothing to do until next month.",
+        "Not urgent at all, but when you next plan the trip you might like this one.",
       ],
     },
   ],
@@ -197,6 +225,18 @@ export const TC137: CardData = {
         "Switch topics warmly or wrap up the chat without asking 'So what do you think?'",
       phrase: "Anyway, how did the weekend trip go?",
     },
+    {
+      condition:
+        "You want to float an idea in a group chat without starting a debate",
+      action:
+        "Say it once, say it's optional and don't reply to the reactions.",
+      phrase: "Just an idea for later, no need to reply.",
+    },
+    {
+      condition: "They answer with a quick 'No'",
+      action: "Accept it easily and leave it be.",
+      phrase: "All good, I'll leave it with you.",
+    },
   ],
   ladder: [
     {
@@ -213,6 +253,11 @@ export const TC137: CardData = {
       weak: "Are you sure? What about now? Have you changed your mind yet?",
       better: "Take a little time to decide.",
       best: "I've said my bit, sleep on it for a couple of days and see how it feels.",
+    },
+    {
+      weak: "You should really think about taking a break, you're clearly run off your feet.",
+      better: "Maybe think about having a break soon.",
+      best: "Just a thought for when things ease off, a long weekend away might be nice, no need to decide now.",
     },
   ],
   scenarios: [
@@ -246,17 +291,29 @@ export const TC137: CardData = {
       phrase:
         "You don't have to agree today. Just watch how next week runs and see what you think.",
     },
+    {
+      situation: "A flatmate who hates being told what to do about chores",
+      move: "Float a small idea once and drop it.",
+      phrase:
+        "Just a thought, a shared list on the fridge worked well for my mate, no need to decide now.",
+    },
   ],
   calibration: {
     working: [
       "They relax because the pressure to defend or decide vanishes.",
       "They say 'Yeah, fair enough, I'll think about that' instead of arguing.",
       "A few days later, they bring the idea back up themselves.",
+      "They come back later and ask a question about it.",
+      "The conversation carries on warmly after you've said it.",
+      "They mention the idea to someone else as if it was theirs, and that's fine.",
     ],
     adjust: [
       "They look suspicious ('What are you trying to say?'): drop the hint and state your honest view plainly.",
       "You catch yourself bringing it up again five minutes later: zip it and change the subject.",
       "It was actually an urgent boundary or hurt: speak directly now rather than waiting.",
+      "They take it as a hint about something else: say plainly what you meant.",
+      "You feel the urge to check whether they've thought about it: wait for them to bring it up.",
+      "They shrug it off completely: accept that and let it go rather than planting it again.",
     ],
   },
   drill: [
@@ -301,6 +358,8 @@ export const TC137: CardData = {
     "Did I explicitly remove any pressure to reply or decide today?",
     "Did I actually move on instead of nagging ten minutes later?",
     "Was this genuinely something that could wait rather than an urgent talk?",
+    "Did I say it once, in a relaxed voice, and then change the subject?",
+    "If they brought it up later, did I welcome it without saying 'told you so'?",
   ],
   example: {
     without: [
@@ -361,12 +420,24 @@ export const TC137: CardData = {
       title: "Move on cleanly",
       body: "Shift to the next topic or wrap up warmly—don't bring it back up in the same conversation.",
     },
+    {
+      step: "4",
+      title: "Let it sit",
+      body: "Leave it alone for a few days unless they raise it. Seeds need time, not follow-up.",
+    },
+    {
+      step: "5",
+      title: "Welcome it if it comes back",
+      body: "If they raise it later, respond warmly and let them set the pace, without claiming credit for the idea.",
+    },
   ],
   liveThreadClues: [
     "Someone has strong pride or views and digs in whenever debated.",
     "A decision isn't actually due for days or weeks.",
     "You catch yourself pushing harder while the other person shuts down.",
     "A friend isn't ready for advice right now, yet one gentle angle might help later.",
+    "You've already made the point twice and they've gone quiet.",
+    "The decision is weeks away but the conversation feels tense today.",
   ],
   depthDial: [
     {
@@ -417,6 +488,22 @@ export const TC137: CardData = {
       soundsLike: '"So did you think about my seed yet?"',
       better: "Give real space unless a genuine revisit date was agreed.",
     },
+    {
+      mistake: "Planting it and then watching",
+      soundsLike:
+        'Searching their face and asking "So what do you reckon?" straight after.',
+      better: "Change the subject and let it be.",
+    },
+    {
+      mistake: "Dressing a complaint up as a seed",
+      soundsLike: '"Just a thought, maybe some people should do their share."',
+      better: "Say the real issue plainly with TC074 if it matters.",
+    },
+    {
+      mistake: "Making it too vague",
+      soundsLike: '"Maybe have a think about, you know, things."',
+      better: '"Maybe think about trialling the smaller option next month."',
+    },
   ],
   recoveryPhrases: [
     "Actually, no need to decide this right now. Think it over for a few days and we'll pick it up later.",
@@ -424,6 +511,8 @@ export const TC137: CardData = {
     "Forget answering me now, let it stew for a few days and tell me next week.",
     "I'm rushing you when this doesn't even start till next month. Mull it over.",
     "Sorry, I kept bringing that up, I'll leave it in your court now.",
+    "I'll stop there, that's enough from me on it for today.",
+    "Sorry, I keep circling back. Let's leave it for now.",
   ],
   bestRecoveryLine:
     "Actually, no need to decide this right now. Think it over for a few days and we'll pick it up later.",
@@ -452,6 +541,15 @@ export const TC137: CardData = {
         '"Just keep a two-week pilot in the back pocket if the workload spikes again."',
       ],
     },
+    {
+      label: "Seed then specific ask later",
+      sequence:
+        "TC137 Planting a seed, then (a few days later) TC068 Specific ask",
+      example: [
+        '"No need to decide, just something to keep in mind for next month."',
+        '"If you\'re still keen, could we look at it together on Thursday?"',
+      ],
+    },
   ],
   relatedTechniques: [
     {
@@ -473,6 +571,16 @@ export const TC137: CardData = {
       id: "TC108",
       reason:
         "Graceful exit closes the conversation cleanly right after planting a seed so you don't linger and nag.",
+    },
+    {
+      id: "TC079",
+      reason:
+        "Permission to disagree makes it easy for them to say what they actually think of your idea.",
+    },
+    {
+      id: "TC072",
+      reason:
+        "Low-pressure invitation pairs well when the seed is a suggestion to do something together.",
     },
   ],
 };

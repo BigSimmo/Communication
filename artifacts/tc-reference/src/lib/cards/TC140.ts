@@ -58,6 +58,7 @@ export const TC140: CardData = {
     "Not firing back an equally snide remark.",
     "Not pretending you didn't feel the sting when a pattern repeats.",
     "Not chasing a confession when someone denies the subtext.",
+    "Not agreeing with the dig just to keep the peace.",
   ],
   overview: {
     coreFormula: [
@@ -78,12 +79,16 @@ export const TC140: CardData = {
       "Passive-aggressive emails or Slack messages with pointed CCs",
       "Subtle digs in front of a group where snapping would make you look rattled",
       "Inviting someone who drops hints to put the real issue on the table",
+      "Replying to a pointed group-chat message without answering in kind",
     ],
   },
   notFor: [
     "One-off clumsy phrasing from someone who is simply tired or stressed",
     "Harassment or formal misconduct that needs written documentation",
     "Moments where you are too heated to keep a calm, flat tone",
+    "A friendly tease between mates who both enjoy the banter (use TC138).",
+    "Someone who has already told you plainly what's wrong and needs a real answer, not more questions.",
+    "A group setting where a quiet private word later would land better than a public question.",
   ],
   phraseBank: [
     {
@@ -98,6 +103,8 @@ export const TC140: CardData = {
         "Fair enough, I'll check the notes.",
         "Cheers, all sorted.",
         "Good to know, thanks.",
+        "Noted, thanks. I'll sort it this arvo.",
+        "No worries, I'll keep that in mind.",
       ],
     },
     {
@@ -112,6 +119,8 @@ export const TC140: CardData = {
         "Just checking, is there something about the handover bothering you?",
         "You said 'whatever works', though it feels like something's off. What's the real snag?",
         "Hold on, what did you mean by that?",
+        "That one could go a couple of ways. What were you getting at?",
+        "Can you give me the plain version of that?",
       ],
     },
     {
@@ -126,6 +135,8 @@ export const TC140: CardData = {
         "No need to sugar-coat it. Tell me what's frustrating you.",
         "Sounds like something's bothering you. Want to talk about it?",
         "I'm open to sorting it out if something from earlier annoyed you.",
+        "I'd much rather hear the real thing than guess at it.",
+        "You can tell me straight, I won't take it badly.",
       ],
     },
     {
@@ -139,6 +150,8 @@ export const TC140: CardData = {
         "Just checking we're on the same page: is the Friday deadline still workable for you?",
         "If there's a snag with my part, flag it straight to me so I can fix it.",
         "Thanks for the note. Here's the updated timeline.",
+        "Happy to jump on a quick call if that's easier than going back and forth here.",
+        "Could you tell me which part of the report needs changing so I can sort it today?",
       ],
     },
     {
@@ -151,6 +164,7 @@ export const TC140: CardData = {
         "I'm happy to talk through real concerns, not side digs.",
         "If something's off, tell me plainly. Otherwise let's move on with the plan.",
         "We'll get further talking directly than through hints.",
+        "That's the third comment like that this week. Can we talk about what's behind it?",
       ],
     },
     {
@@ -163,6 +177,20 @@ export const TC140: CardData = {
         "Let's reset. Is something still annoying about yesterday?",
         "Sorry, I got prickly there. Is there something from earlier we should sort out?",
         "I might have misread your tone just then. What did you mean?",
+        "I took that the wrong way earlier. Can we start that chat again?",
+      ],
+    },
+    {
+      id: "home_and_friends",
+      label: "With family and friends",
+      tag: "Cold shoulders and hints at home",
+      tone: "Warm",
+      phrases: [
+        "You've gone a bit quiet since dinner. Anything you want to get off your chest?",
+        "That sounded like there's more to it. I've got time if you want to tell me.",
+        "If I've done something that bugged you, I'd rather know than guess.",
+        "No pressure, though I'm happy to listen whenever you feel like saying it plainly.",
+        "I'll take fine at face value if you like, but I'm here if it's not.",
       ],
     },
   ],
@@ -195,6 +223,13 @@ export const TC140: CardData = {
       phrase:
         "I keep catching side comments about the roster. If there's an issue, bring it straight to me.",
     },
+    {
+      condition: "The dig lands in a group chat with an audience",
+      action:
+        "Reply once to the practical content only, and take the rest to a private message.",
+      phrase:
+        "Thanks for flagging that. I'll message you directly so we can sort it.",
+    },
   ],
   ladder: [
     {
@@ -211,6 +246,11 @@ export const TC140: CardData = {
       weak: '"Fine! Be grumpy then!"',
       better: '"Are you mad at me?"',
       best: "\"If something isn't working for you, I'd rather hear it straight.\"",
+    },
+    {
+      weak: '"Oh, so now you\'re keeping score of when I leave, are you?"',
+      better: '"That seemed like a bit of a dig."',
+      best: '"Sounds like the early finish bothered you. Is there something you need covered?"',
     },
   ],
   scenarios: [
@@ -241,6 +281,13 @@ export const TC140: CardData = {
       phrase:
         "I keep catching side comments about the roster. If there's an issue, bring it straight to me.",
     },
+    {
+      situation:
+        "Sibling says 'Thanks for finally turning up' when you arrive late to a family lunch",
+      move: "Take it lightly, own the lateness and ask if something else is behind it.",
+      phrase:
+        "Sorry I'm late, the traffic was slow. Did something need a hand before I got here?",
+    },
   ],
   calibration: {
     working: [
@@ -249,12 +296,16 @@ export const TC140: CardData = {
       "The temperature stays low instead of turning into a screaming match.",
       "Others in the room see you staying steady and adult.",
       "You move straight back to sorting the actual plan.",
+      "You walk away feeling steady rather than rattled for the rest of the day.",
     ],
     adjust: [
       "They double down on denial ('I didn't say anything!'): stop chasing an admission and switch to BIFF (TC066) or broken record (TC107).",
       "Your voice crept sharp on 'What did you mean?': drop pitch and slow down.",
       "It turns out they were just tired and clumsy: accept the clarification and move on.",
       "The pattern is formal bullying or sabotage: document the facts instead of sparring.",
+      "They roll their eyes and go cold: leave a gap, then offer the straight talk again later (TC146).",
+      "You answered the surface words and the real issue still sits there: ask one clarifying question next time (TC069).",
+      "You find yourself asking 'what did you mean' every time: pick your moments and let the small ones go.",
     ],
   },
   drill: [
@@ -300,6 +351,7 @@ export const TC140: CardData = {
     "Did I starve throwaway snark or invite the real issue plainly?",
     "Did I avoid counter-sarcasm?",
     "Did I drop mind-reading if they denied the subtext?",
+    "Did I decide whether this dig was worth a reply before I opened my mouth?",
   ],
   example: {
     without: [
@@ -353,7 +405,10 @@ export const TC140: CardData = {
       title: "Decide whether to engage",
       body: "If it is a passing acquaintance or trivial snark, starve it with a polite literal reply and move on.",
       examples: [
-        { label: "Literal bypass", text: '"Thanks, I\'ll take it from here."' },
+        {
+          label: "Literal bypass",
+          text: '"Thanks, I\'ll take it from here."',
+        },
       ],
     },
     {
@@ -390,6 +445,7 @@ export const TC140: CardData = {
     "Backhanded praise ('Actually pretty good, for you')",
     "CC'ing managers instead of talking to you",
     "Sighing loudly without speaking",
+    "A 'no worries' message that arrives hours late with no greeting",
   ],
   depthDial: [
     {
@@ -436,12 +492,32 @@ export const TC140: CardData = {
       soundsLike: '"WHAT is THAT supposed to mean?!"',
       better: '"Hold on, what did you mean by that?" (quiet and flat)',
     },
+    {
+      mistake: "Giving the silent treatment back",
+      soundsLike:
+        "Going cold and answering in one word for the rest of the day.",
+      better: '"I\'m not sure how to read that. What did you mean?"',
+    },
+    {
+      mistake: "Asking in front of an audience",
+      soundsLike:
+        '"Everyone heard that. What exactly are you saying about me?"',
+      better: '"Can I grab you for two minutes after this?"',
+    },
+    {
+      mistake: "Defending yourself at length",
+      soundsLike: "A five-minute explanation of why you left at four.",
+      better: '"Happy to run through what\'s done. What do you need from me?"',
+    },
   ],
   recoveryPhrases: [
     "Sorry, I jumped straight to defensive there. What were you actually trying to flag?",
     "Let's reset. Is something still annoying about yesterday?",
     "Sorry, I got prickly there. Is there something from earlier we should sort out?",
     "I might have misread your tone just then. What did you mean?",
+    "I think I took that the wrong way. Can we go back to what you were saying?",
+    "That came out sharper than I meant. What were you trying to flag?",
+    "Sorry, I answered the tone instead of the point. What's the actual problem?",
   ],
   bestRecoveryLine:
     "Sorry, I got prickly there. Is there something from earlier we should sort out?",
@@ -472,6 +548,15 @@ export const TC140: CardData = {
         '"Here are the Friday times, and let me know by three if Thursday suits better."',
       ],
     },
+    {
+      label: "Defuse dig then positive assumption",
+      sequence:
+        "Defusing passive-aggression (TC140), then positive assumption (TC060)",
+      example: [
+        '"Hold on, what did you mean by that?"',
+        "\"I'm guessing you were frustrated about the late notes, and I'd like to fix that.\"",
+      ],
+    },
   ],
   relatedTechniques: [
     {
@@ -493,6 +578,16 @@ export const TC140: CardData = {
       id: "TC066",
       reason:
         "BIFF: keep written replies brief, informative, friendly, and firm when messages turn hostile.",
+    },
+    {
+      id: "TC069",
+      reason:
+        "Clarify objection: ask what the real concern is once the hint is out in the open.",
+    },
+    {
+      id: "TC092",
+      reason:
+        "Face-saving disagreement: raise the issue in a way that lets them keep their dignity.",
     },
   ],
 };

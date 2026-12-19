@@ -89,6 +89,9 @@ export const TC148: CardData = {
     "Two specialists talking quickly in precise shorthand they both share.",
     "Legal, safety, or clinical terms where exact wording is required (use the exact term and add a plain explanation beside it).",
     "Moments where the other person needs empathy before any explanation.",
+    "A group of experts working through a technical decision where the exact term matters.",
+    "Quoting a rule or a contract clause, where you should read it out exactly and then explain it.",
+    "Moments when your words are being minuted and the original wording is needed.",
   ],
   phraseBank: [
     {
@@ -102,6 +105,8 @@ export const TC148: CardData = {
         "In plain terms, the bill goes up twenty bucks a month.",
         "Here's the kitchen-table version: save half, spend half.",
         "Basically, the part's out of stock, so the car won't be ready till Thursday.",
+        "In everyday terms, it means you pay once and it's yours.",
+        "The simple version is the delivery comes Tuesday, not Monday.",
       ],
     },
     {
@@ -115,6 +120,8 @@ export const TC148: CardData = {
         "For anyone new to this, that just means we send the form before midday.",
         "Let me say that back in plain words to check I've got the real trade-off.",
         "I love how simple that actually is once you strip the buzzwords: call them first, book second.",
+        "Can I check I've got this right? So we're choosing between the cheaper plan and the faster one?",
+        "I'm not sure everyone knows that term, so I'll explain it as we go.",
       ],
     },
     {
@@ -128,6 +135,8 @@ export const TC148: CardData = {
         "In practice, who actually clicks send on Tuesday?",
         "Put plainly, we have enough money for the roof or the deck, not both.",
         "Instead of 'explore options', can we name the two prices we're comparing?",
+        "What would that look like on a normal Tuesday?",
+        "When you say scope, do you mean which jobs we do and which we leave?",
       ],
     },
     {
@@ -141,6 +150,8 @@ export const TC148: CardData = {
         "Two things happen if we skip this step: it costs more later, and we lose a week.",
         "If we don't pay by Friday, the booking drops off the list.",
         "I don't know what 'streamline' means here. Which step are we cutting?",
+        "Here's what changes: the meeting moves to nine. Everything else stays the same.",
+        "You have two choices. Pay now and save fifty dollars, or pay on the day.",
       ],
     },
     {
@@ -153,6 +164,7 @@ export const TC148: CardData = {
         "Let me say that again without the work-speak: the plumber can't come till Monday.",
         "I just used three buzzwords in a row. Plainly, it'll cost forty dollars more.",
         "Scrap that phrasing. In real life, it means we leave an hour earlier.",
+        "I'm waffling, so let me start again. We need the form signed by Friday.",
       ],
     },
     {
@@ -165,6 +177,19 @@ export const TC148: CardData = {
         "In everyday words, signing this means you're locked in for twelve months.",
         "Before we agree, let's check what happens in real life if it rains on Saturday.",
         "The official name is a holding fee, and in plain terms it means forty bucks isn't refunded.",
+        "Before you sign, let me say in plain words what you're agreeing to: you pay monthly for two years.",
+      ],
+    },
+    {
+      id: "written-plain",
+      label: "Messages and emails",
+      tag: "Plain words in writing",
+      tone: "Professional",
+      phrases: [
+        "Please send the signed form back by Friday, or the booking will be released.",
+        "Quick update: the part has arrived, and we'll fit it on Wednesday morning.",
+        "To keep this short: we can offer the earlier date, though it costs fifty dollars more.",
+        "If you could reply with a yes or no by Thursday, I can lock in the venue.",
       ],
     },
   ],
@@ -195,6 +220,20 @@ export const TC148: CardData = {
         "Read each sentence aloud and replace any word you wouldn't say at dinner.",
       phrase: "If we don't pay by Friday, the booking drops off the list.",
     },
+    {
+      condition: "Someone asks you to explain a term you used",
+      action: "Thank them for asking and give the plain version straight away.",
+      phrase:
+        "Good question. It just means the money comes out of your account on the first of each month.",
+    },
+    {
+      condition:
+        "You're explaining something to a mixed group where knowledge varies",
+      action:
+        "Start with what changes for them, then add detail for anyone who wants it.",
+      phrase:
+        "The short version is nothing changes for you on Monday. I'm happy to go into detail afterwards.",
+    },
   ],
   ladder: [
     {
@@ -212,6 +251,11 @@ export const TC148: CardData = {
       weak: '"There\'s a non-refundable administrative disbursement if cancellation occurs inside 48 hours."',
       better: '"There\'s an admin fee if you cancel within two days."',
       best: '"If you cancel after Thursday at noon, you still pay the fifty-dollar booking fee."',
+    },
+    {
+      weak: '"The aforementioned remittance must be actioned prior to the commencement of proceedings."',
+      better: '"The payment needs to be made before we start."',
+      best: '"Please pay the deposit by Friday so we can book the builders for Monday."',
     },
   ],
   scenarios: [
@@ -245,6 +289,12 @@ export const TC148: CardData = {
       phrase:
         "When we say 'be more proactive', what's one thing you'd like me to do differently this week?",
     },
+    {
+      situation: "Writing a note to the neighbours about roadworks",
+      move: "Say what happens, where and when, in words they'd use themselves.",
+      phrase:
+        "The road will be closed from Monday to Wednesday, so please park in the side street.",
+    },
   ],
   calibration: {
     working: [
@@ -253,12 +303,15 @@ export const TC148: CardData = {
       "Someone says 'oh, got it, that makes total sense.'",
       "A meeting moves from vague debate to actual choices.",
       "Everyone in the room could repeat the same next step.",
+      "People start answering with specific dates and choices rather than general comments.",
     ],
     adjust: [
       "Someone looks annoyed or corrected: frame your translation as checking your own understanding, not lecturing them.",
       "A technical detail got lost: keep the exact term and put the plain translation beside it.",
       "You still hear vague nouns like 'things', 'stuff', or 'issues': name the exact object and action.",
       "People still hesitate to answer: check whether there's a hidden catch they're worried about.",
+      "People think you're talking down to them: ask them to correct you and treat it as a check (TC045).",
+      "The plain version left out an important condition: add the key catch in one extra sentence.",
     ],
   },
   drill: [
@@ -304,6 +357,7 @@ export const TC148: CardData = {
     "Did I translate acronyms or technical terms instead of hiding behind them?",
     "Did I keep any required technical precision accurate while explaining it plainly?",
     "Does the tone sound warm and respectful, never condescending?",
+    "Did I say who does what and by when?",
   ],
   example: {
     without: [
@@ -354,7 +408,10 @@ export const TC148: CardData = {
       title: "Ask what actually happens",
       body: "Picture the real-world event: who does what, when, and what changes for the listener?",
       examples: [
-        { label: "Fog", text: '"Budgetary constraints apply."' },
+        {
+          label: "Fog",
+          text: '"Budgetary constraints apply."',
+        },
         {
           label: "Real life",
           text: '"We only have fifty bucks left for snacks."',
@@ -389,6 +446,7 @@ export const TC148: CardData = {
     "You hear acronyms flying around a room where someone is new",
     "You catch yourself typing '-tion' nouns or passive voice in a text",
     "Someone replies to your email asking 'So what do you actually need me to do?'",
+    "You catch yourself saying 'going forward' or 'in terms of' three times in one minute",
   ],
   depthDial: [
     {
@@ -407,6 +465,12 @@ export const TC148: CardData = {
       useWhen: "explaining a contract, medical, or policy term accurately",
       phrase:
         "The official name is a holding fee, and in plain terms it means if you cancel after Thursday noon you lose the fifty-dollar deposit.",
+    },
+    {
+      depth: "Written rewrite",
+      useWhen: "you're sending a message or notice that many people will skim",
+      phrase:
+        "Please bring your ID to the front desk on Tuesday, or we can't hand over the keys.",
     },
   ],
   commonMistakes: [
@@ -431,6 +495,23 @@ export const TC148: CardData = {
       soundsLike: '"The booking was inadvertently omitted."',
       better: '"I forgot to send the booking email, and I\'ve sent it now."',
     },
+    {
+      mistake: "Using a metaphor that adds a new puzzle",
+      soundsLike: '"It\'s basically a Trojan horse for fees."',
+      better:
+        "\"There's a monthly fee that isn't mentioned on the front page.\"",
+    },
+    {
+      mistake: "Translating without checking",
+      soundsLike:
+        "Explaining for five minutes and never asking if it made sense.",
+      better: '"Does that match what you expected?"',
+    },
+    {
+      mistake: "Swapping one buzzword for another",
+      soundsLike: '"We need to action this going forward."',
+      better: '"I\'ll send it on Wednesday."',
+    },
   ],
   recoveryPhrases: [
     "Sorry, that sounded like a policy manual. What I actually mean is we need two volunteers by five.",
@@ -438,6 +519,8 @@ export const TC148: CardData = {
     "I just used three buzzwords in a row. Plainly, it'll cost forty dollars more.",
     "Scrap that phrasing. In real life, it means we leave an hour earlier.",
     "Let me put that back in normal English so we're on the same page.",
+    "Sorry, I used too many buzzwords. Here's the simple version.",
+    "That sounded complicated. All it means is you pay on Friday.",
   ],
   bestRecoveryLine:
     "Let me say that again without the work-speak: the plumber can't come till Monday.",
@@ -466,6 +549,14 @@ export const TC148: CardData = {
         '"Could you send me their names by Thursday noon so I can set them up Friday?"',
       ],
     },
+    {
+      label: "Plain English, then bounded request",
+      sequence: "TC148 Plain-English translation, then TC094 Bounded request",
+      example: [
+        '"In plain terms, we\'re short two people on Saturday."',
+        '"Could you cover a two-hour shift between nine and eleven?"',
+      ],
+    },
   ],
   relatedTechniques: [
     {
@@ -492,6 +583,11 @@ export const TC148: CardData = {
       id: "TC149",
       reason:
         "Light signposting maps the shape of your next 30 seconds before you translate the details.",
+    },
+    {
+      id: "TC094",
+      reason:
+        "Bounded request: pair plain words with a request that has a clear size and end point.",
     },
   ],
 };

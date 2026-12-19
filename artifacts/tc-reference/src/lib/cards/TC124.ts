@@ -63,6 +63,7 @@ export const TC124: CardData = {
     "Not using 'How am I supposed to do that?' in a sarcastic or cornering tone.",
     "Not interrogating someone with five questions in a row.",
     "Not pretending every 'why' question is banned when you're genuinely curious.",
+    "Not a way to make people justify themselves under another name.",
   ],
   overview: {
     coreFormula: [
@@ -82,6 +83,7 @@ export const TC124: CardData = {
       "Working out a snag with a tradesperson, manager or supplier",
       "When a blunt 'why' would sound like an accusation",
       "Unrealistic deadlines or favours where you want them to see the trade-off",
+      "Planning a group trip or birthday where everyone has different limits on time and money.",
     ],
   },
   notFor: [
@@ -90,6 +92,7 @@ export const TC124: CardData = {
     "You already know the constraint and just need to make a call.",
     "Your tone is sharp enough that it sounds sarcastic or cross-examining.",
     "They need a clear answer or boundary from you, not another question.",
+    "Someone is busy or rushing out the door and needs a plain answer first.",
   ],
   phraseBank: [
     {
@@ -105,6 +108,7 @@ export const TC124: CardData = {
         "What part feels tightest?",
         "How can we make that easier?",
         "What needs to happen first?",
+        "What would make that easier?",
       ],
     },
     {
@@ -119,6 +123,8 @@ export const TC124: CardData = {
         "How could I take some of that off your plate?",
         "What would make Saturday work better for both of us?",
         "How are you feeling about how much is on?",
+        "How do you reckon we should tackle the weekend?",
+        "What would help most this week?",
       ],
     },
     {
@@ -133,6 +139,7 @@ export const TC124: CardData = {
         "How would you prefer we split the follow-up?",
         "What are we trying to protect most here?",
         "What would give you enough certainty to sign off?",
+        "What would you need from me to get this over the line?",
       ],
     },
     {
@@ -147,6 +154,7 @@ export const TC124: CardData = {
         "What happens if we leave it till next month?",
         "What's non-negotiable on your side?",
         "How would you juggle both by five today?",
+        "How would you like to handle the overlap on Thursday?",
       ],
     },
     {
@@ -160,6 +168,7 @@ export const TC124: CardData = {
         "I'm not having a go, I'm trying to see what's in the way.",
         "Forget my suggestion for a second. What feels workable to you?",
         "That came out like a test. I genuinely just want your read on the timing.",
+        "I'm asking because I want to help, what's the hardest part for you?",
       ],
     },
     {
@@ -174,6 +183,20 @@ export const TC124: CardData = {
         "What am I missing from your side of the table?",
         "How do we protect the relationship while we sort this out?",
         "What part of this feels unfair from where you're sitting?",
+        "What would a fair middle ground look like to you?",
+      ],
+    },
+    {
+      id: "messages-shops",
+      label: "Messages and shops",
+      tag: "Texts, quotes and customer service",
+      tone: "Quick",
+      phrases: [
+        "Hey, what's the best way to get this sorted by Friday?",
+        "What options do you have for delivery before the weekend?",
+        "How can we fix this without sending it all back?",
+        "What would you recommend if I need it fitted next week?",
+        "Quick one, what do you need from me to book that in?",
       ],
     },
   ],
@@ -202,6 +225,13 @@ export const TC124: CardData = {
       condition: "You've asked two questions in a row",
       action: "Stop questioning, reflect back, and offer your own view.",
       phrase: "Got it, so Friday's tight. Here's what I can do from my end.",
+    },
+    {
+      condition:
+        "They agree to something but you suspect it won't actually happen",
+      action:
+        "Ask how it will fit in with the rest of their week, so the real constraint comes out now.",
+      phrase: "How will that fit in around everything else you've got on?",
     },
   ],
   ladder: [
@@ -253,6 +283,11 @@ export const TC124: CardData = {
       move: "Explore the sticking point without accusing.",
       phrase: "What's getting in the way of sorting this before Sunday?",
     },
+    {
+      situation: "A mate cancels on a group dinner for the third time",
+      move: "Ask what has been getting in the way, not why they keep bailing.",
+      phrase: "What's been making it hard to get to these lately?",
+    },
   ],
   calibration: {
     working: [
@@ -261,6 +296,7 @@ export const TC124: CardData = {
       "They start troubleshooting options alongside you.",
       "You uncover a snag you didn't know existed.",
       "The reply is specific rather than a flat brush-off.",
+      'They start offering options themselves, like "I could do it if..."',
     ],
     adjust: [
       "They answer with one word or tighten up: soften your tone and explain why you're asking.",
@@ -268,6 +304,7 @@ export const TC124: CardData = {
       "You've asked three questions without sharing anything: reflect what you heard and offer a thought.",
       "They look overwhelmed: switch from problem-solving to listening.",
       "They say 'You tell me': share your view first, then ask what they'd tweak.",
+      'They keep saying "I don\'t know": offer two options and ask which is closer (TC034).',
     ],
   },
   drill: [
@@ -313,6 +350,7 @@ export const TC124: CardData = {
     "Did I stop after one question instead of rapid-fire grilling?",
     "Did I pause long enough for them to think?",
     "Did I reflect or share my own constraint once they answered?",
+    "Did I leave the question open enough for them to give a real answer?",
   ],
   example: {
     without: [
@@ -361,8 +399,14 @@ export const TC124: CardData = {
       title: "Pause the reflex 'why'",
       body: "Notice the urge to ask why they're late, why it costs that much, or why it can't be done.",
       examples: [
-        { label: "Skip", text: '"Why can\'t you do Thursday?"' },
-        { label: "Use", text: '"What\'s clashing with Thursday?"' },
+        {
+          label: "Skip",
+          text: '"Why can\'t you do Thursday?"',
+        },
+        {
+          label: "Use",
+          text: '"What\'s clashing with Thursday?"',
+        },
       ],
     },
     {
@@ -389,6 +433,17 @@ export const TC124: CardData = {
       step: "4",
       title: "Stop and listen",
       body: "Wait through the thinking pause. Once they name the constraint, reflect it back and offer a realistic next step.",
+    },
+    {
+      step: "5",
+      title: "Turn the answer into a next step",
+      body: "Once they name the snag, pick one small thing you can both do about it and say it out loud, so the question leads somewhere.",
+      examples: [
+        {
+          label: "Next step",
+          text: '"Right, so if I send the files tonight, can you start first thing?"',
+        },
+      ],
     },
   ],
   liveThreadClues: [
@@ -455,6 +510,19 @@ export const TC124: CardData = {
         "Asking five questions in a row while withholding what you think.",
       better: "Reflect what they say, then share your own constraint plainly.",
     },
+    {
+      mistake: "Answering your own question",
+      soundsLike:
+        '"What\'s the problem, is it the money or the time or are you just tired?"',
+      better: "Ask once and wait for their answer before offering guesses.",
+    },
+    {
+      mistake: "Asking when you've already decided",
+      soundsLike:
+        '"How do you feel about this?" right after announcing the plan is locked in.',
+      better:
+        "Only ask when you are genuinely open to their answer, otherwise just tell them plainly.",
+    },
   ],
   recoveryPhrases: [
     "Sorry, that sounded sharper than I meant. I'm just trying to see how we can make it work.",
@@ -462,6 +530,8 @@ export const TC124: CardData = {
     "I'm not putting you on the spot, I just want to understand the catch.",
     "Forget my question for a second, tell me what would work best for you.",
     "I don't mean to sound like I'm grilling you. Here's why I asked.",
+    "That came out like an interrogation, what I really mean is how can I help?",
+    "Let me try that again, what would work for you?",
   ],
   bestRecoveryLine:
     "Sorry, that sounded sharper than I meant. I'm just trying to see how we can make it work.",
@@ -494,6 +564,15 @@ export const TC124: CardData = {
         '"Happy to bump Tuesday if you prefer, your call."',
       ],
     },
+    {
+      label: "Neighbour or housemate snag",
+      sequence: "Soft start-up, calibrated question, then clean request",
+      example: [
+        '"Hey, I wanted to chat about the bins, have you got a minute?"',
+        '"What would make the Tuesday pickup easier for you?"',
+        '"Could we take turns, starting with me this week?"',
+      ],
+    },
   ],
   relatedTechniques: [
     {
@@ -520,6 +599,11 @@ export const TC124: CardData = {
       id: "TC034",
       reason:
         "Two-option questions narrow choices down when an open 'how' or 'what' gets a blank stare.",
+    },
+    {
+      id: "TC094",
+      reason:
+        "TC094 Bounded request gives the other person a clear, limited ask once the question has shown what they can manage.",
     },
   ],
 };

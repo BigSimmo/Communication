@@ -67,6 +67,7 @@ export const TC112: CardData = {
     "It is not glaring stiffly at someone's forehead or nose bridge like a sales script.",
     "It is not policing neurodivergent people or different cultural gaze norms.",
     "It is not staying locked on their eyes while your mind races: looking away briefly to think is normal.",
+    "It is not a test of honesty, since people look away for all sorts of ordinary reasons.",
   ],
   overview: {
     coreFormula: [
@@ -94,6 +95,8 @@ export const TC112: CardData = {
     "Someone clearly finds direct face-to-face gaze overwhelming: sit side-by-side or at 45 degrees instead.",
     "High conflict where squared-up staring reads as hostility.",
     "Reading notes or numbers accurately: look at the page, then look up to deliver the takeaway.",
+    "A phone call, where no one can see your face and your voice does the work.",
+    "A very noisy place where moving somewhere quieter will help more than any gaze.",
   ],
   phraseBank: [
     {
@@ -108,6 +111,8 @@ export const TC112: CardData = {
         "Right, I'm following.",
         "Carry on, I've got you.",
         "Yep, keep going.",
+        "Mm, go on, I'm here.",
+        "I'm with you, keep going.",
       ],
     },
     {
@@ -122,6 +127,8 @@ export const TC112: CardData = {
         "Nice to catch up face to face for once.",
         "I'm glad we grabbed a quiet corner for this.",
         "Take your time, I'm right here.",
+        "I love hearing about this, tell me more.",
+        "It's nice to just sit and talk.",
       ],
     },
     {
@@ -136,6 +143,8 @@ export const TC112: CardData = {
         "Let me jot this down quickly, then I'm back with you.",
         "Give me one second to check that number, then let's decide.",
         "Good point, let's hear the rest of your take.",
+        "Thanks for walking me through it, that helps.",
+        "Let me look at the figures with you.",
       ],
     },
     {
@@ -149,6 +158,8 @@ export const TC112: CardData = {
         "Let's take a minute without phones.",
         "Say that again straight, I want to get it right.",
         "Let's pause the notes and talk this through.",
+        "I'm giving you my full attention now.",
+        "Let's talk face to face rather than over messages.",
       ],
     },
     {
@@ -162,6 +173,8 @@ export const TC112: CardData = {
         "Sorry, my eyes wandered to my phone there. What did you just say?",
         "Excuse me glancing at my notes, I don't want to miss a detail.",
         "Let me turn my chair properly so I'm not craning over my shoulder.",
+        "Sorry, I was staring at the screen. You have my attention now.",
+        "I tend to look away when I think, and I'm still listening.",
       ],
     },
     {
@@ -175,6 +188,8 @@ export const TC112: CardData = {
         "I want to hear your side properly before I respond.",
         "I'm not brushing this off. Tell me what went wrong.",
         "This matters enough to talk about face to face.",
+        "I'm listening, and I'm not rushing you.",
+        "Take whatever time you need, I'm not going anywhere.",
       ],
     },
     {
@@ -188,6 +203,21 @@ export const TC112: CardData = {
         "Grab a seat next to me while we sort this out.",
         "Easier talking while we walk down to grab a coffee.",
         "Take a breath, we don't have to rush this.",
+        "We can just walk and talk, no pressure.",
+        "Looking out at the water makes this easier, doesn't it?",
+      ],
+    },
+    {
+      id: "at-home",
+      label: "At home",
+      tag: "Kitchen table and couch chats",
+      tone: "Warm",
+      phrases: [
+        "Let me turn the telly off so I can hear you properly.",
+        "Pull up a chair, I'm all yours for ten minutes.",
+        "Hold that thought, I'll just put the dishes down.",
+        "Sorry Mum, go on, I was looking at the pot.",
+        "Sit with me for a minute and tell me about your day.",
       ],
     },
   ],
@@ -225,6 +255,12 @@ export const TC112: CardData = {
         "Blink normally, soften your eyebrows, or glance gently down for a beat.",
       phrase: "No rush, just letting that sink in.",
     },
+    {
+      condition: "They keep looking at the table and glance up less",
+      action:
+        "Match their pace, glance at your cup too, and let them lead the eye contact.",
+      phrase: "No rush at all, take your time.",
+    },
   ],
   ladder: [
     {
@@ -241,6 +277,11 @@ export const TC112: CardData = {
       weak: "Eyes glued to laptop screen throughout a 1-on-1 check-in.",
       better: "Looks up briefly at the start and end.",
       best: '"Hold on, let me close my laptop for this."',
+    },
+    {
+      weak: "Nods along at the screen while typing a reply to someone else.",
+      better: '"Sorry, one sec, finishing this message."',
+      best: '"Give me one second to finish this, then I\'m all yours."',
     },
   ],
   scenarios: [
@@ -270,6 +311,11 @@ export const TC112: CardData = {
       phrase:
         "I'm looking away just because I'm thinking, I'm still right with you.",
     },
+    {
+      situation: "Sitting beside someone in a car or on a train seat",
+      move: "Glance across at natural pauses and let the road or window carry the rest.",
+      phrase: "No pressure to look at me, I'm listening to every word.",
+    },
   ],
   calibration: {
     working: [
@@ -277,11 +323,16 @@ export const TC112: CardData = {
       "Turn-taking feels smooth and unhurried.",
       "Both of you naturally glance away to think and come back smoothly without awkwardness.",
       "People rarely ask 'Are you listening?' or repeat themselves.",
+      "The other person's story gets longer and more detailed as they relax.",
+      "You start noticing small things like their tone and smile, not just the words.",
     ],
     adjust: [
       "They look away sharply or shift back: soften your stare, blink naturally, or sit at a lighter angle.",
       "They trail off mid-sentence because you glanced at a screen: close the lid or put the phone face-down.",
       "You feel yourself squinting or trying too hard to hold eye contact: relax your jaw and look around the eyes gently.",
+      "You feel the urge to stare to prove you're listening: blink normally and nod occasionally instead.",
+      "They keep looking at the floor: angle your chair, sit side by side and let your own gaze rest on the table or view.",
+      "You get pulled in by a busy room: choose the seat facing a wall or window, not the crowd.",
     ],
   },
   drill: [
@@ -327,6 +378,7 @@ export const TC112: CardData = {
     "Did I keep my gaze soft rather than locking into an intense stare?",
     "Did I let myself look away naturally when thinking, then return cleanly?",
     "Did I adapt the intensity (45-degree angle or walking) if direct gaze felt heavy for them?",
+    "Did I notice a moment they looked away and let them?",
   ],
   example: {
     without: [
@@ -392,6 +444,11 @@ export const TC112: CardData = {
       title: "Break gently to think, then return",
       body: "Glance to the side naturally while forming complex thoughts, then bring your eyes back for the main point.",
     },
+    {
+      step: "5",
+      title: "Check the comfort level",
+      body: "Watch for ease: relaxed shoulders and fuller sentences mean it is working. If they tense or glance away more, lower the intensity.",
+    },
   ],
   liveThreadClues: [
     "You catch your eyes flicking to your phone or watch mid-story.",
@@ -399,6 +456,7 @@ export const TC112: CardData = {
     "You are on a video call and realise you've been watching self-view.",
     "Someone seems hesitant or trails off because they think you're distracted.",
     "You notice yourself staring stiffly during a quiet pause.",
+    "You notice someone's sentences getting shorter while you look at your phone.",
   ],
   depthDial: [
     {
@@ -415,6 +473,11 @@ export const TC112: CardData = {
       depth: "Respectful / low-intensity",
       useWhen: "Someone is shy, distressed, or prefers gentler gaze",
       phrase: '"Take your time, I\'m right here."',
+    },
+    {
+      depth: "Group conversation",
+      useWhen: "Round a table with several people",
+      phrase: '"Good point, let\'s hear from everyone."',
     },
   ],
   commonMistakes: [
@@ -440,6 +503,24 @@ export const TC112: CardData = {
       soundsLike: "Eyes anchored in the corner instead of near the camera.",
       better: "Hide self-view and place their window just under the lens.",
     },
+    {
+      mistake: "Only looking up when it's your turn",
+      soundsLike:
+        "Eyes on your phone while they talk, then locked on the moment you start.",
+      better: "Keep a soft gaze while they speak too.",
+    },
+    {
+      mistake: "Fixing on one person in a group",
+      soundsLike:
+        "Talking only to whoever asked, while the others get ignored.",
+      better: "Share glances around the group on each point.",
+    },
+    {
+      mistake: "Glazing over while thinking",
+      soundsLike:
+        "Eyes drifting into space mid-conversation until they ask if you're still there.",
+      better: "Glance to the side, then bring your eyes back for the key line.",
+    },
   ],
   recoveryPhrases: [
     "Sorry, got distracted by the movement behind you. Say that last bit again?",
@@ -447,6 +528,8 @@ export const TC112: CardData = {
     "Sorry, my eyes wandered to my phone there. What did you just say?",
     "Excuse me glancing at my notes, I don't want to miss a detail.",
     "Let me turn my chair properly so I'm not craning over my shoulder.",
+    "Sorry, I was staring into space. Say that part again?",
+    "I was looking at my notes, and you have my full attention now.",
   ],
   bestRecoveryLine:
     "Sorry, got distracted by the movement behind you. Say that last bit again?",
@@ -466,6 +549,22 @@ export const TC112: CardData = {
       example: [
         '"Hey, good to see you."',
         '"Grab a seat, how\'s your week been?"',
+      ],
+    },
+    {
+      label: "Hard conversation",
+      sequence: "Soft start-up, warm eye contact, then reflective listening",
+      example: [
+        '"Can I chat about something that\'s been on my mind?"',
+        '"I\'m listening, go on."',
+      ],
+    },
+    {
+      label: "Video call focus",
+      sequence: "Warm eye contact, minimal encouragers, then summary check",
+      example: [
+        '"Yeah, with you."',
+        '"So the main thing is the delivery date, have I got that right?"',
       ],
     },
   ],
@@ -489,6 +588,16 @@ export const TC112: CardData = {
       id: "TC114",
       reason:
         "TC114 Calm stillness quiets distracting fidgets so your attention looks completely settled.",
+    },
+    {
+      id: "TC033",
+      reason:
+        "TC033 Minimal encouragers give your gaze small sounds to travel with while they talk.",
+    },
+    {
+      id: "TC010",
+      reason:
+        "TC010 Warm presence is the full manner that your gaze sits inside.",
     },
   ],
 };

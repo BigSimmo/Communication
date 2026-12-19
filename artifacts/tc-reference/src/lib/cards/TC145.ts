@@ -58,6 +58,7 @@ export const TC145: CardData = {
     "Not collapsing into 'Sorry, I'm useless, I never know anything.'",
     "Not shrugging off things that were clearly your job to prepare.",
     "Not leaving the question hanging with zero follow-through when an answer is needed.",
+    "Not giving a long speech about all the reasons you don't know.",
   ],
   overview: {
     coreFormula: [
@@ -78,12 +79,16 @@ export const TC145: CardData = {
       "Senior colleagues asking for a live metric you don't have on hand",
       "High-stakes technical, legal, or safety moments where guessing causes harm",
       "Walking back a hasty guess before it turns into misinformation",
+      "Customers or clients asking something outside what you know",
     ],
   },
   notFor: [
     "Pretending not to know to dodge accountability",
     "Light casual trivia where a quick guess is obviously playful",
     "Prepared briefings where you skipped basic reading you owned",
+    "A question you are expected to answer in your role, where you should prepare ahead.",
+    "Moments when the other person just needs a quick rough answer and has said so.",
+    "Situations where handing the question to the right person is better than answering it yourself.",
   ],
   phraseBank: [
     {
@@ -97,6 +102,8 @@ export const TC145: CardData = {
         "Good question, I don't have that number yet.",
         "Honestly, I don't know yet. Here's what I do know: the quote lands tomorrow.",
         "I know the date moved, not why.",
+        "I don't have that to hand. I'll find out and get back to you this arvo.",
+        "That's outside what I know, so I'd rather check than guess.",
       ],
     },
     {
@@ -110,6 +117,8 @@ export const TC145: CardData = {
         "You've got me there, tell me how it works.",
         "I'd be guessing, let's look it up.",
         "No idea honestly, tell me about it.",
+        "I've got no idea, honestly. What do you reckon?",
+        "Never heard of it, but I'd love to. What's it about?",
       ],
     },
     {
@@ -122,6 +131,8 @@ export const TC145: CardData = {
         "Not sure, let me check.",
         "Good catch, I don't know that one.",
         "Honestly, I'd be guessing.",
+        "Not sure, I'll find out.",
+        "I don't know, good question.",
       ],
     },
     {
@@ -135,6 +146,8 @@ export const TC145: CardData = {
         "I know the draft is done, though I don't know if legal signed off yet.",
         "What I can confirm is the Friday launch date, and I'll verify the final headcount right after this.",
         "Not sure off the top of my head, good question. Let me confirm and drop it in the channel.",
+        "I can tell you what happened on our side, but I don't know what the supplier did. I'll ask them.",
+        "The first half I'm confident about, and the second half I need to check.",
       ],
     },
     {
@@ -147,6 +160,7 @@ export const TC145: CardData = {
         "I know the timeline is tight, I don't know the cause yet. I'll update you at four.",
         "I'm about seventy percent sure it's Tuesday, let me confirm before we lock it.",
         "I won't guess on that. Let me check the chart and come straight back.",
+        "I'd rather take a few minutes to confirm than give you the wrong number.",
       ],
     },
     {
@@ -159,6 +173,19 @@ export const TC145: CardData = {
         "Hold on, I'm not completely sure on that part, let me verify.",
         "Actually, let me walk that back, I'm guessing there. Let me check properly.",
         "Wait, I shouldn't guess that figure, let me confirm and ping you.",
+        "I gave you a rough figure before. Let me correct that once I've checked.",
+      ],
+    },
+    {
+      id: "calls_messages",
+      label: "Messages and calls",
+      tag: "Written and phone answers",
+      tone: "Quick",
+      phrases: [
+        "Don't know yet, I'll message you the answer by end of day.",
+        "Good question. I'll check and reply properly in the morning.",
+        "I'm not certain, so I'd rather confirm than send you a guess.",
+        "Let me look into that and come back to you before lunch.",
       ],
     },
   ],
@@ -191,6 +218,14 @@ export const TC145: CardData = {
       phrase:
         "Actually, let me walk that back, I'm guessing there. Let me check properly.",
     },
+    {
+      condition:
+        "Someone asks for your opinion on a topic you know little about",
+      action:
+        "Say you're not the best person to ask and point them to someone who is.",
+      phrase:
+        "That's not my area, so I'd be guessing. Sam would know much better.",
+    },
   ],
   ladder: [
     {
@@ -208,6 +243,11 @@ export const TC145: CardData = {
       weak: "\"Oh god, sorry I don't know, I'm useless today!\"",
       better: '"Sorry, I forgot to check."',
       best: "\"Good question, I don't have that number yet. I'll check and tell you by two.\"",
+    },
+    {
+      weak: '"Er, I think maybe, um, probably around that, I guess?"',
+      better: '"I\'m not totally sure, sorry."',
+      best: '"I don\'t know that one. Let me check and message you this afternoon."',
     },
   ],
   scenarios: [
@@ -241,6 +281,13 @@ export const TC145: CardData = {
       phrase:
         "Actually, let me walk that back, I'm guessing there. Let me check properly.",
     },
+    {
+      situation:
+        "A customer asks if a product comes in another size and you aren't sure",
+      move: "Say you're not certain and offer to find out right now.",
+      phrase:
+        "I'm not sure we stock that size. Let me check the back and come straight back to you.",
+    },
   ],
   calibration: {
     working: [
@@ -248,11 +295,16 @@ export const TC145: CardData = {
       "The room moves straight on without awkward questioning.",
       "You deliver the promised answer on time and build lasting credibility.",
       "People start asking your opinion more because they know you won't bluff.",
+      "Your answers carry more weight because people know you don't bluff.",
+      "Follow-up questions get easier because you've said where your knowledge ends.",
     ],
     adjust: [
       "You actually skipped basic prep you owned: own the miss briefly (TC101) and deliver fast.",
       "Your voice pitched up apologetically at the end: practise downward inflection (TC110).",
       "You said 'I don't know' and left a work ask hanging: always add how and when you'll check.",
+      "You said I don't know and then went quiet: add what you'll do next.",
+      "People look worried about the gap: share the part you do know.",
+      "You keep saying it about things you could easily look up: do a quick check before the meeting.",
     ],
   },
   drill: [
@@ -298,6 +350,7 @@ export const TC145: CardData = {
     "Did I share what I DO know accurately?",
     "Did I state how and when I'll find out (if needed)?",
     "Did I follow through on the check-back?",
+    "Did I keep the gap small and specific rather than sounding like I know nothing?",
   ],
   example: {
     without: [
@@ -372,12 +425,25 @@ export const TC145: CardData = {
       title: "Name the check and follow through",
       body: "Commit to a clear time or method to find out, and actually deliver it.",
     },
+    {
+      step: "5",
+      title: "Close the loop",
+      body: "When you find out, send the answer when you said you would and mention anything that changed from your first guess.",
+      examples: [
+        {
+          label: "Follow up",
+          text: "\"Here's the figure I promised. It's a bit higher than I thought, so I've updated the sheet.\"",
+        },
+      ],
+    },
   ],
   liveThreadClues: [
     "Caught off-guard by a curveball question",
     "Temptation to waffle or invent a number",
     "Saying 'Sorry!' five times for a normal knowledge gap",
     "Dinner-table bluffing that gets awkward later",
+    "A question that starts with 'Surely you'd know'",
+    "A pause where you can feel yourself reaching for a guess",
   ],
   depthDial: [
     {
@@ -426,12 +492,30 @@ export const TC145: CardData = {
       soundsLike: '"No idea!" on the one metric you were asked to bring',
       better: "Own the miss cleanly (TC101) and send it straight after.",
     },
+    {
+      mistake: "Answering a different question",
+      soundsLike: '"What I can tell you is something else entirely."',
+      better: '"I don\'t know that one, though I can tell you the timing."',
+    },
+    {
+      mistake: "Promising and not delivering",
+      soundsLike: '"I\'ll check," and then never replying.',
+      better: "Put a time on it and send the answer when you said you would.",
+    },
+    {
+      mistake: "Guessing to fill a silence",
+      soundsLike: '"Probably about, um, a thousand?"',
+      better: '"I\'d rather check than guess."',
+    },
   ],
   recoveryPhrases: [
     "Actually, let me walk that back, I was guessing there. I'll double-check.",
     "Hold on, I'm not completely sure on that part, let me verify.",
     "Actually, let me walk that back, I'm guessing there. Let me check properly.",
     "Wait, I shouldn't guess that figure, let me confirm and ping you.",
+    "I said I'd get back to you by three and I'm late. Here's what I found.",
+    "I guessed earlier and I got it wrong. Here's the right answer.",
+    "Sorry, I should have said I wasn't sure at the start.",
   ],
   bestRecoveryLine:
     "Actually, let me walk that back, I'm guessing there. Let me check properly.",
@@ -451,6 +535,23 @@ export const TC145: CardData = {
       example: [
         '"I\'ll check the ledger this arvo."',
         '"Just the final total for March, right?"',
+      ],
+    },
+    {
+      label: "Don't know then make them the expert",
+      sequence:
+        "Confident 'I don't know' (TC145), then make them the expert (TC063)",
+      example: [
+        "\"I don't know much about that, so I'd love your take.\"",
+        '"How would you approach it?"',
+      ],
+    },
+    {
+      label: "Don't know then clean request",
+      sequence: "Confident 'I don't know' (TC145), then clean request (TC013)",
+      example: [
+        '"I don\'t have the figure yet."',
+        '"Could you send me the invoice so I can confirm it by three?"',
       ],
     },
   ],
@@ -474,6 +575,16 @@ export const TC145: CardData = {
       id: "TC008",
       reason:
         "No-overexplaining discipline: say you don't know cleanly without waffling around the gap.",
+    },
+    {
+      id: "TC063",
+      reason:
+        "Make them the expert: turn a gap in your knowledge into a chance to learn from them.",
+    },
+    {
+      id: "TC013",
+      reason:
+        "Clean request: ask for the one thing you need to find the answer.",
     },
   ],
 };

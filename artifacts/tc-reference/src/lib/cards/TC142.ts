@@ -58,6 +58,7 @@ export const TC142: CardData = {
     "Not turning it into a hollow reciprocal compliment out of obligation.",
     "Not refusing to credit teammates who genuinely carried part of the work.",
     "Not accepting creepy or boundary-crossing remarks politely just to be nice.",
+    "Not listing everything you did to fish for more praise.",
   ],
   overview: {
     coreFormula: [
@@ -78,12 +79,16 @@ export const TC142: CardData = {
       "Receiving kind words on a date without self-deprecating",
       "Sharing credit cleanly on a group project without erasing your own part",
       "Breaking the habit of arguing when someone says something nice",
+      "Birthday, farewell or award moments when people say nice things in front of a group",
     ],
   },
   notFor: [
     "Compliments that cross a personal or professional boundary",
     "Flattery clearly used to butter you up for an unfair favour",
     "Praise meant solely for someone else's work (give credit straight away)",
+    "A compliment on something you didn't do, where the credit should go to someone else straight away.",
+    "Praise used to pressure you into agreeing to something on the spot.",
+    "A comment that is really a comparison with someone else, which needs a calm clarifying question instead.",
   ],
   phraseBank: [
     {
@@ -98,6 +103,8 @@ export const TC142: CardData = {
         "Thanks so much, made my day.",
         "Thank you, that's really kind of you to say.",
         "Appreciate that, thank you.",
+        "That's so nice of you, thank you.",
+        "Thank you, that's a lovely thing to say.",
       ],
     },
     {
@@ -111,6 +118,8 @@ export const TC142: CardData = {
         "Thank you, glad it helped.",
         "Thanks so much.",
         "Appreciate you saying so.",
+        "Ta, appreciate that.",
+        "Thanks, that's good to hear.",
       ],
     },
     {
@@ -125,6 +134,8 @@ export const TC142: CardData = {
         "Thanks, it's been my favourite project this year.",
         "Thanks, we're really proud of it, Mia pulled the whole data side together.",
         "Thanks, glad that section worked. Did the ending feel clear enough?",
+        "Thank you, it took a few late nights, so it's nice to have it noticed.",
+        "Thanks, I'm pleased with how it turned out.",
       ],
     },
     {
@@ -137,6 +148,8 @@ export const TC142: CardData = {
         "Cheers, appreciate it. Ready to grab a coffee?",
         "Thanks, glad you liked it. What stood out most?",
         "Thank you, really nice of you. How's your week shaping up?",
+        "Thank you, that's kind. Did you get a chance to try the soup?",
+        "Cheers, appreciate it. How did your presentation go?",
       ],
     },
     {
@@ -149,6 +162,7 @@ export const TC142: CardData = {
         "Thanks, I'm proud of how the rollout went.",
         "Appreciate that feedback, thank you.",
         "Thank you. I'll pass that onto the rest of the crew too.",
+        "Thank you, I'm glad the effort showed.",
       ],
     },
     {
@@ -160,6 +174,7 @@ export const TC142: CardData = {
         "Okay, let's get back to the agenda.",
         "Thanks, now let's look at the numbers we need to sign off.",
         "Appreciate it. On the actual proposal though, here's what I can do.",
+        "Thanks. Now, back to what I can offer on the price.",
       ],
     },
     {
@@ -172,6 +187,19 @@ export const TC142: CardData = {
         "Sorry, bad habit of brushing that off. Thank you, I appreciate it.",
         "Wait, let me just say thank you. That really meant a lot.",
         "Sorry, I always try to downplay things. Thank you for saying that.",
+        "Hang on, I brushed that off. Thank you, I really do appreciate it.",
+      ],
+    },
+    {
+      id: "written_thanks",
+      label: "Messages and notes",
+      tag: "When the kind word arrives in writing",
+      tone: "Quick",
+      phrases: [
+        "Thanks so much for the kind note, it made my day.",
+        "Really appreciate you saying that, thank you.",
+        "That's lovely to read. Thank you for taking the time to tell me.",
+        "Thank you, I'll pass that on to the team.",
       ],
     },
   ],
@@ -205,6 +233,12 @@ export const TC142: CardData = {
       action: "Acknowledge minimally and steer straight back to business.",
       phrase: "Okay, let's get back to the agenda.",
     },
+    {
+      condition: "The compliment arrives in writing, by message or email",
+      action:
+        "Reply with a short, warm thank you and skip the long modest reply.",
+      phrase: "Thanks so much for the kind note, it made my day.",
+    },
   ],
   ladder: [
     {
@@ -221,6 +255,11 @@ export const TC142: CardData = {
       weak: '"Nah, I just got lucky, anyone could have done it."',
       better: '"Thanks, the team did everything though."',
       best: '"Appreciate that, Sam and I spent ages tuning that part."',
+    },
+    {
+      weak: '"Oh stop it, you\'re only saying that to be nice."',
+      better: '"Thanks, you too."',
+      best: '"Thank you, that\'s a lovely thing to say."',
     },
   ],
   scenarios: [
@@ -252,6 +291,12 @@ export const TC142: CardData = {
       phrase:
         "Sorry, bad habit of brushing that off. Thank you, I appreciate it.",
     },
+    {
+      situation: "A neighbour says your garden looks great",
+      move: "Smile and say thanks, then share a small detail if it feels natural.",
+      phrase:
+        "Thanks, that's really nice to hear. I've been out there most weekends.",
+    },
   ],
   calibration: {
     working: [
@@ -259,11 +304,16 @@ export const TC142: CardData = {
       "The moment feels warm and unforced instead of awkward.",
       "You don't feel compelled to invent a fake compliment back.",
       "The conversation flows naturally straight into whatever comes next.",
+      "The person gives a small smile and often adds a specific detail.",
+      "You feel comfortable rather than braced for the next compliment.",
     ],
     adjust: [
       "You hear 'but' or 'only' creeping right after 'thanks': stop after 'thank you'.",
       "You bounced praise onto someone else to erase yourself: keep 'I'm glad it helped' alongside team credit.",
       "The praise feels slimy or transactional: steer back to the agenda plainly.",
+      "You said thanks and then listed flaws: end the sentence at thank you.",
+      "You're gushing so much it feels like a performance: trim it to one warm line.",
+      "The same person keeps over-praising and it feels awkward: thank them once, then steer to the topic at hand.",
     ],
   },
   drill: [
@@ -309,6 +359,7 @@ export const TC142: CardData = {
     "Did I let the kind word land instead of rushing past it?",
     "Did I avoid firing back a hollow reciprocal compliment?",
     "If it was team work, did I credit others without erasing myself?",
+    "Did I stop talking once I'd said thank you?",
   ],
   example: {
     without: [
@@ -365,7 +416,10 @@ export const TC142: CardData = {
       title: "Say thank you with no 'but'",
       body: "Deliver one simple line without discounting your effort or arguing.",
       examples: [
-        { label: "Simple", text: '"Thanks, that means a lot."' },
+        {
+          label: "Simple",
+          text: '"Thanks, that means a lot."',
+        },
         {
           label: "With effort",
           text: '"Thanks, I worked hard on that bit, glad it showed."',
@@ -389,6 +443,7 @@ export const TC142: CardData = {
     "Minimising effort when someone praises your work",
     "Looking away quickly after being praised",
     "Adding 'but' right after 'thank you'",
+    "A flush in your cheeks and an urge to change the subject",
   ],
   depthDial: [
     {
@@ -435,12 +490,30 @@ export const TC142: CardData = {
       soundsLike: '"Yeah, I knew I\'d smash it."',
       better: '"Thanks, I put a lot of thought into it, glad it showed."',
     },
+    {
+      mistake: "Deflecting with a joke",
+      soundsLike: '"Ha, even a stopped clock is right twice a day."',
+      better: '"Thanks, that\'s really kind."',
+    },
+    {
+      mistake: "Listing the flaws",
+      soundsLike: '"Thanks, but you should see the mess in the corner."',
+      better: '"Thank you, I\'m glad you like it."',
+    },
+    {
+      mistake: "Waving it off",
+      soundsLike: "Shaking your head and looking at the floor.",
+      better: '"Thanks, I appreciate that."',
+    },
   ],
   recoveryPhrases: [
     "Actually, let me take that properly: thank you, I appreciate it.",
     "Sorry, bad habit of brushing that off. Thank you, I appreciate it.",
     "Wait, let me just say thank you. That really meant a lot.",
     "Sorry, I always try to downplay things. Thank you for saying that.",
+    "Sorry, I talked right over the nice thing you said. Thank you.",
+    "I should have just said thanks. It meant a lot.",
+    "Let me start again. Thank you, that's really kind.",
   ],
   bestRecoveryLine:
     "Sorry, bad habit of brushing that off. Thank you, I appreciate it.",
@@ -461,6 +534,24 @@ export const TC142: CardData = {
       example: [
         '"Thanks, I\'m proud of how the rollout went."',
         '"The team worked hard on the prep, and it\'s great to see it land."',
+      ],
+    },
+    {
+      label: "Accept then comment-before-question",
+      sequence:
+        "Taking a compliment cleanly (TC142), then comment-before-question (TC003)",
+      example: [
+        '"Thanks, that means a lot."',
+        '"I spent most of the weekend on it. What did you make of the second section?"',
+      ],
+    },
+    {
+      label: "Accept then pass the praise on",
+      sequence:
+        "Taking a compliment cleanly (TC142), then behind-the-back praise (TC157)",
+      example: [
+        '"Thank you, I appreciate you saying that."',
+        '"I\'ll make sure the team hears it too, they really earned it."',
       ],
     },
   ],
@@ -484,6 +575,16 @@ export const TC142: CardData = {
       id: "TC113",
       reason:
         "The delayed smile: a half-second warm look before smiling makes your thank-you feel deeply genuine.",
+    },
+    {
+      id: "TC075",
+      reason:
+        "Acknowledge effort: give others the same kind of recognition you just received.",
+    },
+    {
+      id: "TC157",
+      reason:
+        "Behind-the-back praise: pass the kind words on to the people who helped.",
     },
   ],
 };

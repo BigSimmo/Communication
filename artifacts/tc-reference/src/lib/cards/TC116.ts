@@ -63,6 +63,7 @@ export const TC116: CardData = {
     "It is not a 3-second dramatic pause before a simple word (that is TC035 Strategic pause).",
     "It is not handing the listening floor over for 3 to 8 seconds (that is TC029 Strategic silence).",
     "It is not holding your breath awkwardly while hunting for a word.",
+    "It is not a rule against pausing to think, since a quiet beat is part of natural speech.",
   ],
   overview: {
     coreFormula: [
@@ -83,6 +84,7 @@ export const TC116: CardData = {
       "Leaving voice notes that sound crisp instead of cluttered with 'like, basically'.",
       "Buying half a second smoothly when hunting for a name or figure.",
       "Giving a toast or talk where steady phrasing keeps the room engaged.",
+      "Answering a quick question on a call without opening with well, um.",
     ],
   },
   notFor: [
@@ -90,6 +92,8 @@ export const TC116: CardData = {
     "Long voice-search pauses over two seconds where staying silent looks frozen (say 'Give me a sec' instead).",
     "People already feeling anxious about speaking: work on one opener trim first, not every syllable.",
     "Noisy rooms or interruptions where a tiny 'hold on' keeps someone from cutting across you.",
+    "Brainstorming with friends where fast, overlapping chatter is half the fun.",
+    "Reading aloud from a script, where your eyes carry the pacing instead of your lips.",
   ],
   phraseBank: [
     {
@@ -104,6 +108,8 @@ export const TC116: CardData = {
         "Count me in for Saturday.",
         "My pick is the second one.",
         "Fair point, let's switch.",
+        "Yes, Friday suits me.",
+        "I'm in, what time?",
       ],
     },
     {
@@ -118,6 +124,8 @@ export const TC116: CardData = {
         "Give me one second, it'll come back to me.",
         "Great pick-up, here's how I see it.",
         "Bear with me half a tick, just checking the date.",
+        "Let me think, it was somewhere near the river.",
+        "That's a great question, give me a moment.",
       ],
     },
     {
@@ -132,6 +140,8 @@ export const TC116: CardData = {
         "Two options look realistic from here.",
         "The next step is confirming the Thursday booking.",
         "Here's what changed since Tuesday.",
+        "The first item is the budget.",
+        "I'll confirm the details by close of business.",
       ],
     },
     {
@@ -145,6 +155,8 @@ export const TC116: CardData = {
         "That estimate is too low.",
         "We need two extra days on testing.",
         "Let's drop the extra step and keep it simple.",
+        "We need a decision by Wednesday.",
+        "The answer is no for this quarter.",
       ],
     },
     {
@@ -158,6 +170,8 @@ export const TC116: CardData = {
         "That sentence went sideways. Simply put, we need more time.",
         "Brain stalled on the suburb name, it was Fremantle.",
         "Let me start that sentence again cleanly.",
+        "Sorry, I rambled there. The short version is yes.",
+        "Let me try that again in one sentence.",
       ],
     },
     {
@@ -171,6 +185,8 @@ export const TC116: CardData = {
         "Two things made the biggest difference there.",
         "I wouldn't rush that decision before Friday.",
         "Here's why I'd take the safer route.",
+        "My strongest example is the move we ran last spring.",
+        "I'd approach it in two steps.",
       ],
     },
     {
@@ -184,6 +200,21 @@ export const TC116: CardData = {
         "Running ten minutes behind, grab a table and I'll shout coffees.",
         "Just saw your text, yes to Friday night.",
         "Quick question before you leave: do we need extra chairs?",
+        "Hi, it's me, dinner's at seven.",
+        "Just confirming, I'll collect the keys at noon.",
+      ],
+    },
+    {
+      id: "casual-everyday",
+      label: "Casual chats",
+      tag: "Clean and relaxed with friends",
+      tone: "Warm",
+      phrases: [
+        "Honestly, I loved the whole trip.",
+        "We should do it again soon.",
+        "I'll have the fish, thanks.",
+        "That sounds like a great plan.",
+        "Can't wait to see you all on Saturday.",
       ],
     },
   ],
@@ -212,6 +243,25 @@ export const TC116: CardData = {
       action: "Stop, drop a half-second beat, and give the one clean sentence.",
       phrase: "Let me start that sentence again cleanly.",
     },
+    {
+      condition: "You pause for a word and feel yourself reaching for like",
+      action:
+        "Close your lips lightly, breathe out through your nose, and pick the next plain word.",
+      phrase: "We need two options by Friday.",
+    },
+    {
+      condition:
+        "Someone asks a question and you feel pushed to answer instantly",
+      action:
+        "Take a quiet half-second beat, then answer in one clean sentence.",
+      phrase: "Good question. I'd go with the second one.",
+    },
+    {
+      condition: "A filler slips out halfway through a long sentence",
+      action:
+        "Finish the sentence without comment, then trim the opener of the next one.",
+      phrase: "Here's what changed since Tuesday.",
+    },
   ],
   ladder: [
     {
@@ -228,6 +278,11 @@ export const TC116: CardData = {
       weak: '"Uhh, three things, uhh, stood out from, like, the review."',
       better: '"Three things stood out from, uh, the review."',
       best: '"Three things stood out from the review."',
+    },
+    {
+      weak: '"So, like, I was thinking, uh, maybe we could, um, do lunch or something?"',
+      better: '"I was thinking we could do lunch."',
+      best: '"Let\'s do lunch on Thursday."',
     },
   ],
   scenarios: [
@@ -256,17 +311,28 @@ export const TC116: CardData = {
       move: "Unmute, hold half a beat quietly rather than 'uhh, yeah, hi', and land your first phrase cleanly.",
       phrase: "Two options look realistic from here.",
     },
+    {
+      situation: "Ordering at a busy counter",
+      move: "Choose your order before you reach the front, then say it without any um.",
+      phrase: "Could I get a flat white and a ham and cheese toastie, thanks.",
+    },
   ],
   calibration: {
     working: [
       "Your sentences start crisply without 'So, um, yeah' padding.",
       "Listeners stay locked onto your point through short transitions.",
       "You finish voice notes in half the time without sounding rushed.",
+      "You finish answers in fewer words without feeling rushed.",
+      "People nod along instead of glancing at their phones during your updates.",
+      "You catch your own habit quickly, because the quiet beat makes it obvious.",
     ],
     adjust: [
       "You catch yourself freezing silently for 2 to 3 seconds mid-clause: say 'Hold on, word's escaping me' so it stays warm.",
       "You're so focused on catching 'um' that you lose your thread: only trim the opening word and the bridge between sentences.",
       "Someone tries to interrupt during your half-second beat: raise a light relaxed finger or finish on a steady breath.",
+      "Your half-second beat feels huge to you: it sounds much smaller to listeners, so keep it.",
+      "You swap um for ah or you know: close your lips instead of finding another sound.",
+      "Your sentences sound clipped and robotic: keep your normal warm tone and only trim the clutter.",
     ],
   },
   drill: [
@@ -311,6 +377,8 @@ export const TC116: CardData = {
     "Did I swap 'and uhh' bridges for a brief silent breath and full stop?",
     "Did I keep my gaze/posture steady during the half-second beat so I held the floor?",
     "Did I stay relaxed if an occasional natural 'um' still occurred?",
+    "Did I choose my first real word before I started speaking?",
+    "Did I name a longer word search warmly instead of going blank?",
   ],
   example: {
     without: [
@@ -359,7 +427,12 @@ export const TC116: CardData = {
       step: "2",
       title: "Take one quiet breath before starting",
       body: "Let your first syllable be a real word instead of 'So, um, yeah'.",
-      examples: [{ label: "Clean start", text: '"Short answer: yes."' }],
+      examples: [
+        {
+          label: "Clean start",
+          text: '"Short answer: yes."',
+        },
+      ],
     },
     {
       step: "3",
@@ -377,12 +450,19 @@ export const TC116: CardData = {
         },
       ],
     },
+    {
+      step: "5",
+      title: "Review and repeat",
+      body: "Record one short voice note a week. Count the fillers in the first sentence only, and aim for one fewer each time.",
+    },
   ],
   liveThreadClues: [
     "You hear yourself starting answers with 'Yeah, no, um, so'.",
     "You bridge every sentence with 'and uhh' in a meeting or interview.",
     "Your voice notes keep stretching out because of 'like, basically'.",
     "You feel rushed to make noise the millisecond a question ends.",
+    "You are about to answer a question in front of other people.",
+    "You notice like and sort of piling up in your voice notes.",
   ],
   depthDial: [
     {
@@ -399,6 +479,11 @@ export const TC116: CardData = {
       depth: "High-stakes polish",
       useWhen: "Interviews, panels, or key talks",
       phrase: '"The clearest example from last year was the clinic move."',
+    },
+    {
+      depth: "Casual chat",
+      useWhen: "With friends, where only the heaviest clutter needs trimming",
+      phrase: '"I\'m in, what time?"',
     },
   ],
   commonMistakes: [
@@ -418,6 +503,29 @@ export const TC116: CardData = {
       soundsLike: '"Sorry, I keep saying um, sorry."',
       better: "Skip the apology and just deliver the next clean sentence.",
     },
+    {
+      mistake: "Swapping one filler for another",
+      soundsLike: '"Ah, so, you know, I reckon we should wait."',
+      better:
+        "Close your lips for half a second instead of finding a new sound.",
+    },
+    {
+      mistake: "Holding your breath during the beat",
+      soundsLike:
+        "Tense shoulders and a stiff face while you hunt for the word.",
+      better: "Breathe out softly through your nose while you search.",
+    },
+    {
+      mistake: "Looking away in the beat",
+      soundsLike:
+        "Staring at the floor mid-pause, so listeners think you have lost the thread.",
+      better: "Keep soft eye contact so the beat reads as thinking.",
+    },
+    {
+      mistake: "Rushing in to fill every gap",
+      soundsLike: "Starting your answer before the question has finished.",
+      better: "Wait for the full question, then take the quiet beat.",
+    },
   ],
   recoveryPhrases: [
     "Words escaped me for a sec there, what I mean is the roster needs changing.",
@@ -425,6 +533,8 @@ export const TC116: CardData = {
     "That sentence went sideways. Simply put, we need more time.",
     "Brain stalled on the suburb name, it was Fremantle.",
     "Let me start that sentence again cleanly.",
+    "Let me say that without the padding: we need Thursday.",
+    "I got tangled there, so the short version is yes.",
   ],
   bestRecoveryLine: "Let me start that sentence again cleanly.",
   chains: [
@@ -442,6 +552,22 @@ export const TC116: CardData = {
       example: [
         '"No, we shouldn\'t ship that yet."',
         '"The deadline is Friday afternoon."',
+      ],
+    },
+    {
+      label: "Interview answer",
+      sequence: "Clean silent beat, then STAR structure",
+      example: [
+        '"The clearest example from last year was the move we ran."',
+        '"I led the plan, and we finished a week early."',
+      ],
+    },
+    {
+      label: "Voice note ask",
+      sequence: "Clean silent beat, downward inflection, then specific ask",
+      example: [
+        "\"Hi, it's me, dinner's at seven.\"",
+        '"Can you bring the salad?"',
       ],
     },
   ],
@@ -465,6 +591,16 @@ export const TC116: CardData = {
       id: "TC110",
       reason:
         "TC110 Downward inflection closes sentences decisively so you don't trail off into 'um, yeah, so'.",
+    },
+    {
+      id: "TC047",
+      reason:
+        "TC047 STAR gives you a clean structure, so you always know your next real word.",
+    },
+    {
+      id: "TC044",
+      reason:
+        "TC044 BLUF puts the answer first, which removes the warm-up filler at the start.",
     },
   ],
 };

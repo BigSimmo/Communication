@@ -57,6 +57,7 @@ export const TC146: CardData = {
     "Not pretending a serious unresolved hurt never happened (if real repair is needed, use TC101).",
     "Not forcing an instant two-hour catch-up when a tiny hello breaks the ice.",
     "Not chasing twice if someone stays silent and clearly wants space.",
+    "Not testing whether they've missed you with 'I guess you've been busy'.",
   ],
   overview: {
     coreFormula: [
@@ -77,12 +78,16 @@ export const TC146: CardData = {
       "Reaching out to a mentor or colleague after forgetting to reply",
       "Low-pressure coffee catch-ups when life got busy on both sides",
       "Repairing minor relational drift before it hardens into permanent distance",
+      "Getting back in touch after moving house, changing jobs or a busy stretch",
     ],
   },
   notFor: [
     "Cases where someone explicitly asked for space or no contact",
     "Major relational breaches needing a direct apology first (TC101)",
     "Sales or transactional pitches disguised as friendly check-ins",
+    "A contact who has blocked you or clearly stopped replying.",
+    "Someone who needs a proper answer to an unresolved question first, like money you still owe.",
+    "A situation where a mutual friend has asked you to give them time.",
   ],
   phraseBank: [
     {
@@ -97,6 +102,8 @@ export const TC146: CardData = {
         "Random hello, hope work hasn't flattened you this month.",
         "Just saw that band's playing in Perth and thought of you. Hope things are good.",
         "Saw this and thought of you. Hope you're well.",
+        "Hey, I was clearing out my phone and found that photo from the footy trip. Hope you're well.",
+        "Just heard your favourite song on the radio. How are you going?",
       ],
     },
     {
@@ -110,6 +117,8 @@ export const TC146: CardData = {
         "I got in my head a bit after last week. Always appreciate our chats, hope your week's good.",
         "Hey, felt a bit clunky about how I left things Tuesday. Hope your week's going okay.",
         "Left in a bit of a rush last time, hope the rest of your week went smoothly.",
+        "I've been thinking about the other night and wanted to say hi. No need to reply if you're flat out.",
+        "Reckon I got a bit short at the end of that chat. Hope you're all good.",
       ],
     },
     {
@@ -122,6 +131,8 @@ export const TC146: CardData = {
         "No need for a big catch-up, just wanted to say hey. Free for a quick walk next week?",
         "Don't feel like you have to reply today, just wanted to check in.",
         "Been way too long. Coffee next Tuesday or Thursday if you're around?",
+        "No pressure at all, but if you feel like a catch-up I'm free Saturday morning.",
+        "Fancy a quick call on the weekend? No worries if not.",
       ],
     },
     {
@@ -134,6 +145,8 @@ export const TC146: CardData = {
         "Long overdue hello. How's life treating you?",
         "Thought of you today, hope all's well!",
         "Zero need to send an essay back, just saying hi.",
+        "Thinking of you. How's the new job going?",
+        "Hello from my end of the world! Hope things are good with you.",
       ],
     },
     {
@@ -146,6 +159,8 @@ export const TC146: CardData = {
         "Hope your quarter's going well. I'm back in the CBD next week if you're free for a quick coffee, no stress if flat out.",
         "Long overdue note, hope things are running smoothly on your side.",
         "Saw this article and thought of our chat earlier this year. Hope you're well.",
+        "Hope you're travelling well. I'd love to hear how the new project is going when you have a minute.",
+        "I've been meaning to say thanks for your advice last year. How have you been?",
       ],
     },
     {
@@ -157,6 +172,7 @@ export const TC146: CardData = {
         "Missed catching up with you. Free for twenty minutes next week?",
         "I dropped the ball replying last month, would love to catch up properly soon.",
         "Would be great to see you, let me know if next week suits at all.",
+        "I let this slide for too long. Can we catch up soon?",
       ],
     },
     {
@@ -168,6 +184,19 @@ export const TC146: CardData = {
         "Know things got tense last month. I miss talking to you, open to a quick coffee when you're ready.",
         "I'd really like to clear the air when you feel up to it, no rush from my side.",
         "Still care about our friendship, here whenever you feel ready for a chat.",
+        "I've thought a lot about what happened. I'd like to talk it through whenever you feel up to it.",
+      ],
+    },
+    {
+      id: "family_neighbours",
+      label: "Family and neighbours",
+      tag: "Quiet drift closer to home",
+      tone: "Warm",
+      phrases: [
+        "Hi, it's been ages since we had a yarn over the fence. How's everything going?",
+        "Been thinking of you and the kids lately. Hope the school term is treating you well.",
+        "Happy to pop round with a coffee one day if you'd like a chat.",
+        "It's been a while, so I thought I'd say g'day. How's the family?",
       ],
     },
   ],
@@ -204,6 +233,12 @@ export const TC146: CardData = {
       phrase:
         "Ignore the long text, just wanted to say hey and see how you're going.",
     },
+    {
+      condition: "You aren't sure whether they want to hear from you",
+      action: "Keep it very light and leave a gentle, easy way not to reply.",
+      phrase:
+        "No need to reply, just thinking of you. Hope life's treating you well.",
+    },
   ],
   ladder: [
     {
@@ -220,6 +255,11 @@ export const TC146: CardData = {
       weak: '"Did I offend you last Tuesday? You seemed weird when I left and I\'ve been stressing all week!"',
       better: '"Sorry if Tuesday was weird."',
       best: '"Hey, felt a bit clumsy about how Tuesday ended. Hope we\'re all good."',
+    },
+    {
+      weak: '"Hi. Sorry. Long story. Anyway."',
+      better: '"Hey, been a while, hope you\'re good."',
+      best: '"Saw a ute just like yours and thought of you. Hope you\'re going well, would love a quick catch-up when it suits."',
     },
   ],
   scenarios: [
@@ -254,17 +294,29 @@ export const TC146: CardData = {
       phrase:
         "Know things got tense last month. I miss talking to you, open to a quick coffee when you're ready.",
     },
+    {
+      situation: "A friend you haven't heard from since you moved house",
+      move: "Send a small, warm message about something you noticed and ask nothing big.",
+      phrase:
+        "Drove past the old cafe today and thought of you. How's life in the new place?",
+    },
   ],
   calibration: {
     working: [
       "They reply warmly, often relieved you broke the ice.",
       "They match your light tone without rehashing old guilt.",
       "You set up an easy, low-stakes catch-up.",
+      "They reply faster than you expected and sound pleased.",
+      "The next message feels easy rather than stiff.",
+      "You stop dreading the contact and start looking forward to it.",
     ],
     adjust: [
       "They don't reply or give a brief curt reply: respect the space and don't double-text straight away.",
       "They reply saying something from before really did hurt: stop brushing past it and listen or apologise properly (TC101).",
       "You notice three paragraphs in your draft: cut it down to two clean sentences.",
+      "They reply with one word: treat it as a friendly yes and let it settle for a few days.",
+      "They seem cool or distant: give them space and keep a light touch later (TC020).",
+      "You keep over-apologising in follow-ups: stay with warm and light.",
     ],
   },
   drill: [
@@ -310,6 +362,7 @@ export const TC146: CardData = {
     "Is replying effortless (or clearly optional today)?",
     "If serious hurt happened, did I use real accountability (TC101) instead?",
     "Did I actually hit send instead of waiting for a 'perfect' moment?",
+    "Did I match their usual style, whether short and casual or a bit more formal?",
   ],
   example: {
     without: [
@@ -376,12 +429,25 @@ export const TC146: CardData = {
       title: "Add a zero-pressure sign-off and hit send",
       body: "Give them an easy pass or no-rush clause (TC020), then send it immediately.",
     },
+    {
+      step: "5",
+      title: "Let them set the pace",
+      body: "If they reply, match their energy and let them choose how much to share. If they don't, leave it for now and try again lightly in a few weeks.",
+      examples: [
+        {
+          label: "Follow up",
+          text: '"Great to hear from you. Let me know what suits and I\'ll fit in."',
+        },
+      ],
+    },
   ],
   liveThreadClues: [
     "Drafting and deleting a text three times",
     "Opening with 'Sorry I'm the worst...'",
     "A chat that fizzled after a weird remark",
     "Seeing something that genuinely reminds you of someone",
+    "An old photo or song that makes you think of someone",
+    "A friend's name keeps popping up on your phone and you scroll past it",
   ],
   depthDial: [
     {
@@ -430,11 +496,30 @@ export const TC146: CardData = {
       soundsLike: '"Guess you\'re ignoring me then?"',
       better: "Send once warmly, then let them answer in their own time.",
     },
+    {
+      mistake: "Waiting for the perfect moment",
+      soundsLike: "Still drafting the same message three months later.",
+      better: '"Saw this and thought of you. Hope you\'re well."',
+    },
+    {
+      mistake: "Asking a big favour in the first message",
+      soundsLike: '"Hey, long time. Can you help me move on Saturday?"',
+      better: '"Hey, been ages. How are you going?"',
+    },
+    {
+      mistake: "Turning it into an interview",
+      soundsLike: "Firing six questions about their year in one text.",
+      better: "Ask one easy question and wait for the reply.",
+    },
   ],
   recoveryPhrases: [
     "Haha, ignore my essay, just wanted to say hi and hope you're doing well.",
     "No rush on replying at all, hope the week's smooth.",
     "Ignore the long text, just wanted to say hey and see how you're going.",
+    "Sorry, that was a long message. All I really wanted to say was hello.",
+    "I realise I went on a bit. Hope your week's off to a good start.",
+    "No pressure to reply, I just wanted to say hi.",
+    "Ignore my last message if it was too much. It's good to be in touch.",
   ],
   bestRecoveryLine:
     "Ignore the long text, just wanted to say hey and see how you're going.",
@@ -454,6 +539,24 @@ export const TC146: CardData = {
         "Reconnecting after awkwardness or distance (TC146), then low-friction ask (TC020)",
       example: [
         '"Around your end of town Thursday morning if you feel like a quick coffee, zero stress if not."',
+      ],
+    },
+    {
+      label: "Reconnect then lively opener",
+      sequence:
+        "Reconnecting after awkwardness or distance (TC146), then lively everyday openers (TC158)",
+      example: [
+        '"Been way too long. How\'s the new house going?"',
+        '"Did you ever end up getting that garden sorted?"',
+      ],
+    },
+    {
+      label: "Reconnect then specific appreciation",
+      sequence:
+        "Reconnecting after awkwardness or distance (TC146), then specific appreciation (TC018)",
+      example: [
+        '"Hey, I was thinking about how much you helped me last year."',
+        '"Thanks again for that, it made a real difference."',
       ],
     },
   ],
@@ -477,6 +580,16 @@ export const TC146: CardData = {
       id: "TC036",
       reason:
         "Contextual opener: the same in-the-moment lightness when meeting face to face.",
+    },
+    {
+      id: "TC018",
+      reason:
+        "Specific appreciation: a concrete thank you makes a first message feel warm and genuine.",
+    },
+    {
+      id: "TC158",
+      reason:
+        "Lively everyday openers: keep the first catch-up conversation easy and fun.",
     },
   ],
 };

@@ -63,6 +63,7 @@ export const TC151: CardData = {
     "Not rushing past a real objection or unresolved disagreement just to end on time.",
     "Not writing a long formal minutes document after a casual coffee.",
     "Not checking basic comprehension mid-story (that's TC011 Summary check).",
+    "Not turning a friendly chat into a tense list of tasks before anyone has had their coffee.",
   ],
   overview: {
     coreFormula: [
@@ -88,6 +89,9 @@ export const TC151: CardData = {
     "Pure venting or emotional support where no action is wanted yet.",
     "A decision that hasn't actually been reached (don't fake consensus).",
     "Someone who still needs space to push back or think overnight.",
+    "A conversation where people are still working out what they want. Give it more time first.",
+    "A casual catch-up where nobody wants a plan. Leave it open and enjoy it.",
+    "Someone who is clearly rushing to leave. Send a short message afterwards instead.",
   ],
   phraseBank: [
     {
@@ -101,6 +105,8 @@ export const TC151: CardData = {
         "Sounds like we're agreed on the cheaper flights. Want me to grab them after dinner?",
         "To wrap this up: I'll call the plumber tomorrow morning, and you're okay to meet him at ten?",
         "Awesome, so I'll grab drinks, you're on salads, and we meet at five?",
+        "Right, so Sunday lunch at ours, you're bringing dessert, and I'll sort the drinks. Sound fair?",
+        "Let's lock it in before we leave: Friday at six, and I'll text you when I'm on my way.",
       ],
     },
     {
@@ -114,6 +120,8 @@ export const TC151: CardData = {
         "Glad we talked that through. So we're parking the fence till spring, and I'll check the gate latch this weekend.",
         "That felt really clear. I'll message you Thursday night to confirm the lift.",
         "No rush on the rest. Let's just start with Saturday's walk and see how it feels.",
+        "Thanks for talking it through. I'll send the details tonight so we've both got it in writing.",
+        "That was a good catch-up. Can we pencil in the next one for the first weekend of the month?",
       ],
     },
     {
@@ -127,6 +135,8 @@ export const TC151: CardData = {
         "Two minutes left, so let's lock in who's doing what before we jump off.",
         "Looks like we've landed on option B. I'll update the sheet tonight and flick it through.",
         "If nothing changes by Wednesday noon, I'll take that as green light to book.",
+        "Quick recap before we drop off: Jess has the booking, I've got the budget, and we're back together next Wednesday.",
+        "Can I read back what I've got down? Say if I've missed anything.",
       ],
     },
     {
@@ -140,6 +150,8 @@ export const TC151: CardData = {
         "When should we check back on this so it doesn't drift?",
         "Are we actually locked on Tuesday, or still weighing Wednesday?",
         "I'll take the booking. Anything you want from me before then?",
+        "Just so I've got it right, are you collecting the keys, or am I?",
+        "Is Thursday still good for you, or should we pick another day now?",
       ],
     },
     {
@@ -152,6 +164,8 @@ export const TC151: CardData = {
         "Sorry, I jumped to wrapping up before you signed off on that part.",
         "Sounds like we haven't quite settled who's doing Tuesday yet. Should we split it?",
         "Let's not lock a date if Thursday's still tight. Want to sleep on it and text tomorrow?",
+        "I might have rushed that. Is there anything about the plan that doesn't sit right with you?",
+        "Sorry, I assumed you were across the Friday bit. Are you actually free?",
       ],
     },
     {
@@ -164,6 +178,21 @@ export const TC151: CardData = {
         "To be completely clear on the handoff: I'm calling the insurer by three, and I'll text you straight after.",
         "Let's confirm in writing this arvo so nobody has to guess next week.",
         "If anything shifts before Friday morning, let's ping each other straight away.",
+        "I'll send a short summary tonight so we're both working off the same page.",
+        "Because this one matters, can we each say back our part before we hang up?",
+      ],
+    },
+    {
+      id: "calls-messages",
+      label: "Phone calls & messages",
+      tag: "Landing it when you can't see faces",
+      tone: "Professional",
+      phrases: [
+        "Before I let you go, I'll text you the details this arvo and you'll confirm by tomorrow, yeah?",
+        "Good chat. I'll jot this in a message so we've both got the same version.",
+        "Let's finish the call with who's doing what. I'll ring the venue and you'll check numbers?",
+        "To land this one, I'll send the address tonight and you're happy to pick up the cake on the way?",
+        "Last thing before we hang up: when should I follow up if I haven't heard back?",
       ],
     },
   ],
@@ -191,6 +220,19 @@ export const TC151: CardData = {
       phrase:
         "Let's sleep on it, and I'll text you at ten tomorrow to lock it in.",
     },
+    {
+      condition:
+        "A phone call is winding down and nothing has been pinned down",
+      action: "Say the next step out loud and promise a written version.",
+      phrase:
+        "Before I let you go, I'll text you the details this arvo and you'll confirm by tomorrow, yeah?",
+    },
+    {
+      condition: "You're not sure you've got the details right",
+      action: "Read back what you've noted and invite corrections.",
+      phrase:
+        "Can I read back what I've got down? Say if I've missed anything.",
+    },
   ],
   ladder: [
     {
@@ -207,6 +249,11 @@ export const TC151: CardData = {
       weak: '"We\'ll just play the weekend trip by ear."',
       better: '"Let\'s decide on the weekend trip before Friday."',
       best: "\"Sounds like we're leaning toward the coast cabin. I'll check prices tonight and drop them in the chat by eight so we can lock it in tomorrow.\"",
+    },
+    {
+      weak: '"Alright, I\'ll let you go. Talk soon!" (nothing was agreed)',
+      better: '"I\'ll text you the details later."',
+      best: "\"Before I let you go, I'll text you the details this arvo and you'll confirm by tomorrow, yeah?\"",
     },
   ],
   scenarios: [
@@ -239,6 +286,12 @@ export const TC151: CardData = {
       phrase:
         "I loved catching up. Let's put Thursday coffee in the calendar now before we both forget.",
     },
+    {
+      situation: "A phone call to organise something with a relative",
+      move: "Name the next step and when the written follow-up will arrive.",
+      phrase:
+        "Before I let you go, I'll text you the details this arvo and you'll confirm by tomorrow, yeah?",
+    },
   ],
   calibration: {
     working: [
@@ -246,12 +299,17 @@ export const TC151: CardData = {
       "Nobody has to send a 'wait, what did we decide?' text an hour later.",
       "The tone stays warm and collaborative, never bossy.",
       "Things actually happen on the day you named.",
+      "They repeat their part back in their own words, which tells you it has landed.",
+      "The next message between you is about doing the thing, not working out what was decided.",
     ],
     adjust: [
       "Someone says 'yeah, sure' flatly with zero eye contact: check whether they actually have time or secretly disagree.",
       "You're doing all the volunteering yourself: pause and ask what works from their side.",
       "It turns into another ten-minute debate: you closed too early; park the unagreed bit cleanly.",
       "Too many steps got listed: trim back to just the very next action.",
+      'They give a vague "mm, sure": ask which day works for them (TC013) so the answer becomes specific.',
+      "They add a new idea as you wrap up: park it for next time rather than reopening everything.",
+      "Your summary feels like a speech: shorten it to the decision, the name and the day.",
     ],
   },
   drill: [
@@ -297,6 +355,7 @@ export const TC151: CardData = {
     "Is there a concrete day or time attached, not 'soon'?",
     "Did the other person freely agree to their piece?",
     "Do we know when we're checking back if things depend on an outside reply?",
+    "Did I say it in plain words, or could the other person still hear it two ways?",
   ],
   example: {
     without: [
@@ -378,6 +437,7 @@ export const TC151: CardData = {
     "Everyone agrees a job matters, though nobody said 'I'll do it'",
     "You're standing up from coffee with a good plan still unscheduled",
     "You caught yourself thinking 'I hope they remember to book that'",
+    "The conversation keeps circling back to the same question with no answer",
   ],
   depthDial: [
     {
@@ -396,6 +456,12 @@ export const TC151: CardData = {
       useWhen: "closing a group decision with multiple people",
       phrase:
         "Just to land the plane: we're holding the Thursday date, Sam's sending the invite tonight, and we'll review replies on Monday morning.",
+    },
+    {
+      depth: "Phone or message close",
+      useWhen: "you can't see faces and need the details in writing",
+      phrase:
+        "Good chat. I'll jot this in a message so we've both got the same version.",
     },
   ],
   commonMistakes: [
@@ -421,6 +487,26 @@ export const TC151: CardData = {
       soundsLike: '"Okay, Sam you do A, Jess you do B."',
       better: '"I\'ll take A. Jess, are you okay to grab B by Thursday?"',
     },
+    {
+      mistake: "Summarising for too long",
+      soundsLike:
+        "A two-minute recap of everything that was said before anyone says who does what.",
+      better:
+        "\"So it's Saturday at ten, I'll book, and you'll bring the chairs.\"",
+    },
+    {
+      mistake: "Assuming a nod is a yes",
+      soundsLike:
+        "\"Great, you're all good with that\" (to someone who hasn't spoken).",
+      better: '"Does that suit you, or is the timing awkward?"',
+    },
+    {
+      mistake: "Landing it for everyone but yourself",
+      soundsLike:
+        '"Right, Sam does this, Jess does that." (and you do nothing)',
+      better:
+        '"I\'ll take the booking. Sam, can you grab the tables, and Jess the food?"',
+    },
   ],
   recoveryPhrases: [
     "Hang on, you looked unsure there. Are we actually agreed, or do we need five more minutes?",
@@ -428,6 +514,8 @@ export const TC151: CardData = {
     "Sounds like we haven't quite settled who's doing Tuesday yet. Should we split it?",
     "Let's not lock a date if Thursday's still tight. Want to sleep on it and text tomorrow?",
     "Wait, before we hang up, who's actually sending that message?",
+    "I might have rushed that. Is there anything about the plan that doesn't sit right with you?",
+    "Sorry, I assumed you were across the Friday bit. Are you actually free?",
   ],
   bestRecoveryLine:
     "Wait, before we hang up, let's make sure we know who's taking step one.",
@@ -456,6 +544,15 @@ export const TC151: CardData = {
         '"Quick note, thanks for meeting him at ten tomorrow! Plumber\'s locked in."',
       ],
     },
+    {
+      label: "Land, then follow up the next day",
+      sequence:
+        "TC151 Landing the plane, then TC159 The effortless next-day follow-up",
+      example: [
+        "\"So Saturday at ten, and I'll book the court. I'll message you tonight.\"",
+        '"Hey, court\'s booked for ten on Saturday. Do you need anything from me before then?"',
+      ],
+    },
   ],
   relatedTechniques: [
     {
@@ -482,6 +579,11 @@ export const TC151: CardData = {
       id: "TC150",
       reason:
         "Bringing quiet voices in checks that everyone had a fair say before you lock in the landing.",
+    },
+    {
+      id: "TC159",
+      reason:
+        "The effortless next-day follow-up keeps the plan alive after the conversation ends.",
     },
   ],
 };

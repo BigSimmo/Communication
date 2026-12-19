@@ -62,6 +62,7 @@ export const TC117: CardData = {
     "It is not matching shouting with shouting, panic with panic, or sarcasm with sarcasm.",
     "It is not blasting high-energy 'HIIII!' cheer at someone who is visibly exhausted or flat.",
     "It is not faking excitement you don't feel.",
+    "It is not a way to hide your own mood, since you can still be honest about how you feel.",
   ],
   overview: {
     coreFormula: [
@@ -82,6 +83,7 @@ export const TC117: CardData = {
       "Waking up a sluggish Monday-morning meeting gently.",
       "Joining an excited friend's good news without sounding deadpan.",
       "Resetting when you realise you walked into a room way too loud or too flat.",
+      "Settling a tense family dinner by meeting each person's mood first.",
     ],
   },
   notFor: [
@@ -89,6 +91,8 @@ export const TC117: CardData = {
     "Someone yelling abusively: hold steady calm rather than matching their volume.",
     "Manipulating someone's mood while hiding a bad-faith agenda.",
     "Copying someone's accent, slang, or posture habits artificially.",
+    "A group where one loud voice is dominating and matching them would drown out everyone else.",
+    "Someone who has asked you for some space and quiet.",
   ],
   phraseBank: [
     {
@@ -103,6 +107,8 @@ export const TC117: CardData = {
         "Sounds like a big morning.",
         "Busy one out there?",
         "Flat out today?",
+        "Sounds like a tough one.",
+        "Big day ahead?",
       ],
     },
     {
@@ -117,6 +123,8 @@ export const TC117: CardData = {
         "Come sit down, I'll grab you a drink and we can take it easy.",
         "Love seeing you this fired up, what happened?",
         "Long shift? Let's keep tonight easy.",
+        "Tell me everything, I'm all ears.",
+        "You look like you need a cuppa.",
       ],
     },
     {
@@ -131,6 +139,8 @@ export const TC117: CardData = {
         "Got it, this needs sorting today. Here's where we start.",
         "Heavy agenda this morning, let's clear the easy items first.",
         "I see why everyone's keen to get moving, let's lock the order.",
+        "Let's start with what's most pressing.",
+        "Good to see the energy, let's use it well.",
       ],
     },
     {
@@ -144,6 +154,8 @@ export const TC117: CardData = {
         "You're right to flag this fast. Let's look at the numbers.",
         "I hear the urgency, let's take the biggest risk first.",
         "Okay, straight to business: what do you need from us?",
+        "Let's slow it down and take one thing at a time.",
+        "I'm following, what's the first thing you need?",
       ],
     },
     {
@@ -157,6 +169,8 @@ export const TC117: CardData = {
         "I sounded flat a second ago, I actually think that's huge news.",
         "Bit too loud for a quiet morning, let me dial it back.",
         "Sorry, let's drop the tempo a notch and look at this calmly.",
+        "Sorry, I was miles too chirpy for this. How are you really?",
+        "I read that wrong, let me start again.",
       ],
     },
     {
@@ -170,6 +184,8 @@ export const TC117: CardData = {
         "We both want this sorted quickly. Here's the calmest path.",
         "Let's not talk past each other, tell me the urgent piece first.",
         "I'm taking this seriously, let's take one step at a time.",
+        "I can tell this matters, so let's take it carefully.",
+        "Let's keep our voices steady and sort it out.",
       ],
     },
     {
@@ -183,6 +199,21 @@ export const TC117: CardData = {
         "No need to shout over the band, how's your week been?",
         "First time at one of these? Same here.",
         "Easy pace tonight suits me fine.",
+        "No rush at all, we can take it slowly.",
+        "I'm a bit quiet today too, so we'll be fine.",
+      ],
+    },
+    {
+      id: "family-friends",
+      label: "Family and friends",
+      tag: "Meeting a mood at home",
+      tone: "Warm",
+      phrases: [
+        "You've had a big day, haven't you? Come and sit down.",
+        "Wow, that's brilliant news, I'm so happy for you.",
+        "Come on in, the kettle's just boiled.",
+        "Take a breath, then tell me what happened.",
+        "I'll keep the music low, no need to chat.",
       ],
     },
   ],
@@ -220,6 +251,18 @@ export const TC117: CardData = {
       phrase:
         "I get why you're fired up. Here's what we can actually fix today.",
     },
+    {
+      condition: "They are short with you after a long day",
+      action:
+        "Keep your voice low and brief, offer something small, and don't push chatter.",
+      phrase: "Long day? I'll put the kettle on.",
+    },
+    {
+      condition: "The room is buzzing and you feel flat",
+      action:
+        "Lift a notch to meet them, share one genuine comment, then settle into your own pace.",
+      phrase: "Love the energy in here, what's the news?",
+    },
   ],
   ladder: [
     {
@@ -236,6 +279,11 @@ export const TC117: CardData = {
       weak: "Mimicking every arm cross and head tilt visibly.",
       better: "Matching tempo naturally while keeping own posture.",
       best: '"Quiet room today, let\'s kick off with the quick wins."',
+    },
+    {
+      weak: '"Cheer up, it\'s Friday!" (to someone who looks flat)',
+      better: '"Hey, you okay? It\'s been a long week."',
+      best: '"Long week? Let\'s keep tonight low-key."',
     },
   ],
   scenarios: [
@@ -265,17 +313,28 @@ export const TC117: CardData = {
       phrase:
         "Came in way too bouncy there, didn't read the room. How's things actually going?",
     },
+    {
+      situation: "Meeting a friend who has just got great news",
+      move: "Lift your pace and warmth to match theirs on line one, then let them tell the story.",
+      phrase: "That's brilliant, tell me everything.",
+    },
   ],
   calibration: {
     working: [
       "The other person relaxes visibly on your second sentence instead of bracing.",
       "Stressed callers slow down to match your steadier second line.",
       "Quiet people talk more because you didn't overwhelm them on entry.",
+      "The other person's pace slows or lifts to meet yours on the next sentence.",
+      "Conversations reach the real topic in fewer lines because nobody is bracing.",
+      "Friends say you always seem to know what sort of day they've had.",
     ],
     adjust: [
       "They pull back when you match: you overshot or looked like you were mimicking gestures.",
       "You got pulled into their panic and both started rushing: reset with TC031 on line two.",
       "You stayed flat too long and never led upward: bring a touch of clarity or warmth once rapport lands.",
+      "They don't lighten up after your second line: stay with their level a little longer before steering.",
+      "You feel like you're acting: match only the tempo and warmth, not every mannerism.",
+      "A big group has many moods: match the person you're speaking to, then ease the whole table with a calm, warm tone.",
     ],
   },
   drill: [
@@ -320,6 +379,8 @@ export const TC117: CardData = {
     "Did I match their vocal tempo and seriousness rather than copying body movements mechanically?",
     "Did I avoid matching anger or panic?",
     "Did I gently lead the energy where it actually helped once rapport landed?",
+    "Did I match the person in front of me rather than the loudest person in the room?",
+    "Did I stop matching and start leading once they relaxed?",
   ],
   example: {
     without: [
@@ -371,8 +432,14 @@ export const TC117: CardData = {
       title: "Meet within twenty percent on line one",
       body: "Adjust your vocal pace and warmth to acknowledge where they are, while keeping hostility or panic out.",
       examples: [
-        { label: "Match tired", text: '"Rough arvo? Grab a seat, no rush."' },
-        { label: "Match urgent", text: '"I hear how urgent this is."' },
+        {
+          label: "Match tired",
+          text: '"Rough arvo? Grab a seat, no rush."',
+        },
+        {
+          label: "Match urgent",
+          text: '"I hear how urgent this is."',
+        },
       ],
     },
     {
@@ -380,8 +447,21 @@ export const TC117: CardData = {
       title: "Steer one notch where it helps",
       body: "Once they feel heard, shift gently calmer, warmer, or more focused on your second and third lines.",
       examples: [
-        { label: "Lead calm", text: '"Let\'s sort the first step now."' },
+        {
+          label: "Lead calm",
+          text: '"Let\'s sort the first step now."',
+        },
       ],
+    },
+    {
+      step: "4",
+      title: "Check how they respond",
+      body: "Notice whether their pace, shoulders and answers ease. If they tense, drop back and match them for another sentence.",
+    },
+    {
+      step: "5",
+      title: "Hold the lead lightly",
+      body: "Once they have relaxed, keep your own energy steady and let them set the pace for the rest of the chat.",
     },
   ],
   liveThreadClues: [
@@ -389,6 +469,8 @@ export const TC117: CardData = {
     "Someone calls you breathless and stressed about an urgent snag.",
     "A Monday-morning room feels flat and sluggish.",
     "You realise you came in way too loud for a quiet space.",
+    "Your friend's replies are one word and quiet while you are in a chatty mood.",
+    "You have just joined a lively table and feel a step behind the mood.",
   ],
   depthDial: [
     {
@@ -405,6 +487,11 @@ export const TC117: CardData = {
       depth: "Lift gently",
       useWhen: "Flat meeting or quiet dinner table",
       phrase: '"Quiet room today, let\'s kick off with the quick wins."',
+    },
+    {
+      depth: "Match and share joy",
+      useWhen: "Good news, celebrations or shared excitement",
+      phrase: '"That\'s brilliant, tell me everything."',
     },
   ],
   commonMistakes: [
@@ -423,6 +510,27 @@ export const TC117: CardData = {
       soundsLike: "Shouting 'HAPPY FRIDAY!' at someone who barely slept.",
       better: "Meet quietly first, then bring gentle ease.",
     },
+    {
+      mistake: "Fake enthusiasm",
+      soundsLike:
+        "A bright, over-the-top that's amazing when you actually feel flat.",
+      better: "Use a warmer but honest tone, such as that's great to hear.",
+    },
+    {
+      mistake: "Matching and never leading",
+      soundsLike: "Sinking into their gloom for the whole chat.",
+      better: "Meet them first, then nudge one step calmer or warmer.",
+    },
+    {
+      mistake: "Missing a mood shift",
+      soundsLike: "Carrying on at the same pace after they have gone quiet.",
+      better: "Notice the change and soften your pace.",
+    },
+    {
+      mistake: "Comparing your day to theirs",
+      soundsLike: '"You think that\'s bad? You should have seen mine."',
+      better: "Meet their mood first, then ask about their day.",
+    },
   ],
   recoveryPhrases: [
     "Came in way too bouncy there, didn't read the room. How's things actually going?",
@@ -430,6 +538,8 @@ export const TC117: CardData = {
     "I sounded flat a second ago, I actually think that's huge news.",
     "Bit too loud for a quiet morning, let me dial it back.",
     "Sorry, let's drop the tempo a notch and look at this calmly.",
+    "Let me turn the volume down, I can tell it's been a big one.",
+    "I got ahead of you there, and I'm happy to slow down.",
   ],
   bestRecoveryLine:
     "Came in way too bouncy there, didn't read the room. How's things actually going?",
@@ -449,6 +559,22 @@ export const TC117: CardData = {
       example: [
         '"Rough arvo? Grab a seat, no rush."',
         '"Come sit down, I\'ll grab you a drink and we can take it easy."',
+      ],
+    },
+    {
+      label: "Sharing good news",
+      sequence: "Match then lead energy, then active-constructive responding",
+      example: [
+        '"That\'s brilliant, tell me everything."',
+        '"What was the best part of it?"',
+      ],
+    },
+    {
+      label: "Quiet colleague",
+      sequence: "Match then lead energy, then low-pressure invitation",
+      example: [
+        '"Quiet one this morning, I\'m easing in too."',
+        '"Fancy a coffee walk after lunch, no pressure?"',
       ],
     },
   ],
@@ -472,6 +598,16 @@ export const TC117: CardData = {
       id: "TC158",
       reason:
         "TC158 Lively everyday openers works well when you're gently lifting a flat room after meeting their energy.",
+    },
+    {
+      id: "TC016",
+      reason:
+        "TC016 Active-constructive responding is the natural next step when you have matched someone's good news.",
+    },
+    {
+      id: "TC072",
+      reason:
+        "TC072 Low-pressure invitation gives a flat or quiet person an easy way to join in.",
     },
   ],
 };

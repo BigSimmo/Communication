@@ -61,6 +61,7 @@ export const TC132: CardData = {
     "Not bypassing legitimate hurt with hollow big-picture positivity.",
     "Not dodging concrete accountability with grand talk.",
     "Not pretending a major unfairness is 'just a ten-dollar detail'.",
+    "Not a way of ending a conversation before the other person has had their say.",
   ],
   overview: {
     coreFormula: [
@@ -80,6 +81,7 @@ export const TC132: CardData = {
       "Protecting a long-term relationship when both people are tired and prickly",
       "Moving past 'who sent which email' to getting the job out cleanly",
       "Resetting perspective before a sunk-cost argument escalates",
+      "Neighbours or flatmates bickering over small rules and shared spaces",
     ],
   },
   notFor: [
@@ -87,6 +89,8 @@ export const TC132: CardData = {
     "Real harm or a serious boundary breach occurred—accountability comes before big-picture harmony.",
     "It truly IS an important detail (like safety, contract terms, or clear fairness) that shouldn't be glossed over.",
     "You're tired and about to sound preachy or superior.",
+    "You made the mistake and they're waiting for an apology (TC101).",
+    "A decision has a firm deadline and the detail genuinely decides the outcome.",
   ],
   phraseBank: [
     {
@@ -102,6 +106,8 @@ export const TC132: CardData = {
         "Step back a second, what's the main thing we're trying to protect?",
         "Are we arguing over the paint colour while the fence isn't built yet?",
         "Let's lift our eyes off the weeds for ten seconds and check the main aim.",
+        "Does this still matter once the weekend's over?",
+        "Which part of this will we remember in a month?",
       ],
     },
     {
@@ -117,6 +123,8 @@ export const TC132: CardData = {
         "This isn't worth wrecking our Saturday over, let's reset.",
         "I care way more about us being okay than winning this bit.",
         "We're on the same side here, let's not spend our evening nitpicking.",
+        "I'd rather us be fine than me be right about the fridge.",
+        "We've got a long weekend ahead, so let's not spend it cross about the booking.",
       ],
     },
     {
@@ -131,6 +139,8 @@ export const TC132: CardData = {
         "If we protect the relationship with the partner team, the rest is easy to tweak.",
         "What keeps the whole week moving instead of getting stuck on Tuesday's draft?",
         "Stepping up a level, both teams want a smooth launch on Monday.",
+        "Can we agree what good looks like on Friday before we sort the wording?",
+        "We're all after the same thing here, a launch that doesn't need a rewrite.",
       ],
     },
     {
@@ -145,6 +155,7 @@ export const TC132: CardData = {
         "Let's stop defending our first drafts and pick what works best now.",
         "If we were starting fresh today with zero history, which call would we make?",
         "Is this really about the outcome, or just neither of us wanting to back down?",
+        "Whoever wrote the first draft, the question is which one suits the customer best.",
       ],
     },
     {
@@ -158,6 +169,7 @@ export const TC132: CardData = {
         "Sorry, I jumped to the big picture too fast. Tell me what's frustrating right now first.",
         "I didn't mean to talk down to you there. Let's sort the immediate snag first.",
         "Fair call, that felt dismissive. Let me hear the detail that's bothering you.",
+        "I came across a bit lofty there, sorry. Say more about what's bugging you.",
       ],
     },
     {
@@ -171,6 +183,20 @@ export const TC132: CardData = {
         "I hear how frustrating today's miss was. Before we go further, we both want this safe and sustainable long term.",
         "We can stay locked on today's clash, or zoom out to how we want things running by Christmas.",
         "Let's protect the trust we've built over the last year while we sort this single snag.",
+        "We've got a lot of good work behind us, so let's find a way through this one.",
+      ],
+    },
+    {
+      id: "mates-neighbours",
+      label: "Mates and neighbours",
+      tag: "Small spats, long friendships",
+      tone: "Quick",
+      phrases: [
+        "Mate, it's a few fence palings, and we've got years of good chats ahead.",
+        "Let's not let a parking spot turn into a feud.",
+        "We both want the street to feel friendly, so let's find something that suits us both.",
+        "Does the group trip still sound fun if we stop arguing about who books what?",
+        "We'll be laughing about this by next week, so let's sort it nicely now.",
       ],
     },
   ],
@@ -200,6 +226,18 @@ export const TC132: CardData = {
       phrase:
         "If we were starting fresh today with zero history, which call would we make?",
     },
+    {
+      condition: "A group chat is arguing over who said what",
+      action: "Name the shared goal and suggest a fresh start.",
+      phrase: "Forget who said what, we all want a trip that actually happens.",
+    },
+    {
+      condition: "One person keeps replaying an old slight",
+      action:
+        "Acknowledge it once, then ask what would make the next stretch work.",
+      phrase:
+        "I hear that it still bugs you. What would make the next few months easier for both of us?",
+    },
   ],
   ladder: [
     {
@@ -216,6 +254,11 @@ export const TC132: CardData = {
       weak: "You're only mad because you don't want to admit you were wrong.",
       better: "Let's forget who was right.",
       best: "Let's drop the pride piece for two minutes and pick the cleanest option.",
+    },
+    {
+      weak: "Honestly, who cares who bought the wrong thing, it's just a dumb mistake.",
+      better: "It's only a small mistake, so let's move on.",
+      best: "It was an easy mix-up, and I'd rather spend the arvo enjoying the barbie than counting receipts.",
     },
   ],
   scenarios: [
@@ -249,17 +292,29 @@ export const TC132: CardData = {
       phrase:
         "I get why that felt unfair. Looking at the next six months, what outcome leaves us both able to work well together?",
     },
+    {
+      situation: "Flatmates arguing over whose turn it is to clean",
+      move: "Name the shared aim of a home you both like living in.",
+      phrase:
+        "We both want a place that's pleasant to come back to, so what split would feel fair this week?",
+    },
   ],
   calibration: {
     working: [
       "The other person exhales, drops their shoulders, or chuckles at how small the detail was.",
       "Both sides agree easily on the larger goal and compromise quickly on the small stuff.",
       "Voices drop from sharp point-scoring back to conversational warmth.",
+      "They offer their own fix once the pressure comes off.",
+      "The shared goal gets repeated back to you in their words.",
+      "You both laugh a little and the tension drops.",
     ],
     adjust: [
       "They bristle ('Easy for you to say, it's not a small detail to me'): immediately drop the zoom-out and listen to why it stung.",
       "It sounded sanctimonious: drop the lofty tone and admit you were getting prickly too.",
       "There IS a real principle or safety catch inside the detail: zoom back in and respect it.",
+      "They go quiet and short with you: you lifted too fast, so ask what's bugging them right now.",
+      "You catch yourself using 'big picture' to win the point: drop it and ask a real question.",
+      "The bigger goal isn't actually shared: check what each of you wants before you name one.",
     ],
   },
   drill: [
@@ -304,6 +359,8 @@ export const TC132: CardData = {
     "Did my voice sound grounded and warm rather than smug or superior?",
     "Was the detail genuinely minor compared to the shared goal?",
     "Did I avoid hiding real accountability behind big-picture talk?",
+    "Did I name a concrete shared goal instead of a vague ideal?",
+    "Did I include myself in the 'we' rather than pointing at them?",
   ],
   example: {
     without: [
@@ -371,12 +428,24 @@ export const TC132: CardData = {
       title: "Invite a practical move from there",
       body: "Ask what makes sense given that bigger goal, and let the small point go gracefully.",
     },
+    {
+      step: "4",
+      title: "Check they're with you",
+      body: "Watch for loosened shoulders or a smile. If they stay tight, go back to step 1 and let them finish the detail.",
+    },
+    {
+      step: "5",
+      title: "Back up the aim with action",
+      body: "Later in the week, do something that matches the goal you named, like sending the draft early or booking the dinner. It shows the bigger picture wasn't just words.",
+    },
   ],
   liveThreadClues: [
     "Two people are defending pride over a tiny detail nobody else cares about.",
     "Everyone is tired and snapping over minor logistics.",
     "A conversation keeps replaying old emails instead of looking forward.",
     "A small misunderstanding is about to spoil a good evening or partnership.",
+    "Someone says 'it's the principle' about something small.",
+    "The same disagreement has come up three times this month.",
   ],
   depthDial: [
     {
@@ -427,6 +496,22 @@ export const TC132: CardData = {
       better:
         "Name a concrete shared outcome like Friday's launch or Mum's birthday.",
     },
+    {
+      mistake: "Zooming out mid-sentence",
+      soundsLike:
+        '"Yeah, but in the grand scheme of things..." said over the top of them.',
+      better: "Let them finish the sentence, then lift.",
+    },
+    {
+      mistake: "Naming a goal they don't share",
+      soundsLike: '"We both just want this over with, right?"',
+      better: '"What would you like the end result to be?"',
+    },
+    {
+      mistake: "Using the future as a lecture",
+      soundsLike: '"You\'ll thank me in six months."',
+      better: '"I\'d like us to still be working well together in six months."',
+    },
   ],
   recoveryPhrases: [
     "Sorry, I jumped to the big picture too fast. Tell me what's frustrating right now first.",
@@ -434,6 +519,8 @@ export const TC132: CardData = {
     "I didn't mean to brush past why that annoyed you. Let's look at that bit first.",
     "Fair call, that felt dismissive. Tell me what I missed.",
     "Let's not gloss over the real catch here, tell me what needs fixing first.",
+    "I'm not saying it doesn't matter, I just got ahead of myself. What's the bit that's bugging you most?",
+    "You're right, I skipped over the part that mattered to you. Say it again and I'll listen properly.",
   ],
   bestRecoveryLine:
     "Sorry, I jumped to the big picture too fast. Tell me what's frustrating right now first.",
@@ -463,6 +550,14 @@ export const TC132: CardData = {
         '"Since you\'ve said keeping things transparent matters most, how should we share this?"',
       ],
     },
+    {
+      label: "Apology then high road",
+      sequence: "TC101 Effective apology, then TC132 High-road reframing",
+      example: [
+        '"I\'m sorry I sent it without checking with you first."',
+        '"Let\'s focus on getting the client what they need by Friday."',
+      ],
+    },
   ],
   relatedTechniques: [
     {
@@ -484,6 +579,16 @@ export const TC132: CardData = {
       id: "TC105",
       reason:
         "Take a break, then repair cools down a hot clash first when neither person is ready to zoom out yet.",
+    },
+    {
+      id: "TC090",
+      reason:
+        "Do-not-fix-yet discipline holds back the big-picture lift until they've finished with the detail.",
+    },
+    {
+      id: "TC083",
+      reason:
+        "Ask what would make it workable turns the shared goal into a practical next step.",
     },
   ],
 };

@@ -63,6 +63,7 @@ export const TC129: CardData = {
     "Not pretending both sides created an unfair problem equally.",
     "Not vague corporate team-speak ('let's align on synergies').",
     "Not ignoring real feelings while jumping straight to fixing logistics.",
+    "Not an excuse to avoid saying what you personally need or want.",
   ],
   overview: {
     coreFormula: [
@@ -82,6 +83,7 @@ export const TC129: CardData = {
       "Resolving process or deadline snags between two teams at work",
       "Moving past 'who dropped it' to 'how do we fix tomorrow morning'",
       "Sitting literally or metaphorically side by side over a shared document or plan",
+      "Planning a shared holiday, party or move where both people have different must-haves.",
     ],
   },
   notFor: [
@@ -89,6 +91,8 @@ export const TC129: CardData = {
     "A firm personal boundary or safety line is being crossed (TC102).",
     "They are deeply hurt and need their frustration heard before any solving (TC098).",
     "There is a genuine zero-sum clash where pretending 'we want the exact same thing' feels fake.",
+    "They have asked for time alone and a joint sit-down would feel like pressure.",
+    "One person keeps changing the rules and the other keeps absorbing it, so the load is not shared.",
   ],
   phraseBank: [
     {
@@ -104,6 +108,7 @@ export const TC129: CardData = {
         "Hold on, we're fighting each other when the schedule is the real mess.",
         "Let's pull up the list side by side and see what fits.",
         "Let's put the budget beside us and solve it together.",
+        "Let's both look at the roster instead of at each other.",
       ],
     },
     {
@@ -119,6 +124,8 @@ export const TC129: CardData = {
         "I'm on your side here, let's just make this house run easier for both of us.",
         "We're both tired today, let's tackle the easy bit together and leave the rest.",
         "It's not you against me, we're both trying to fit too much into one Saturday.",
+        "We're a good team, it's just the diary that's not cooperating.",
+        "Let's swap sides for a minute and look at this from the kitchen bench together.",
       ],
     },
     {
@@ -133,6 +140,7 @@ export const TC129: CardData = {
         "Right now the process is making both our jobs harder.",
         "Let's put both sets of numbers side by side and see where they drift.",
         "How do we fix the template so neither of us has to chase this next month?",
+        "Let's both look at the handover process and see where it slips.",
       ],
     },
     {
@@ -147,6 +155,7 @@ export const TC129: CardData = {
         "Let's stop arguing about Tuesday and solve what happens at nine tomorrow.",
         "Leave ego out of it for five minutes, what's the cleanest fix?",
         "Look at the constraint itself rather than who called it first.",
+        "I'd rather solve the date than argue about who set it.",
       ],
     },
     {
@@ -160,6 +169,7 @@ export const TC129: CardData = {
         "If I owe an apology for my part, I'll own that. Right now let's sort the fix.",
         "Sorry, I made that sound like you versus me. The real snag is the timing, let's look at that.",
         "I got snappy because I'm stressed at the deadline, not at you.",
+        "I jumped to blaming you, and the real issue is the system we're using.",
       ],
     },
     {
@@ -173,6 +183,20 @@ export const TC129: CardData = {
         "I'm not asking you to drop your concern. Let's put both concerns on the page and work around them.",
         "Neither of us wants this dragged out another month, so what gets us past this bottleneck?",
         "We can disagree on the history and still design a fair rule going forward.",
+        "We don't need to agree on who was right to agree on what happens tomorrow.",
+      ],
+    },
+    {
+      id: "housemates-family",
+      label: "Housemates and family",
+      tag: "Chores, bills and big gatherings",
+      tone: "Warm",
+      phrases: [
+        "Let's grab the rent sheet and look at it together instead of arguing over who owes what.",
+        "Mum's birthday is the hard part here, let's work out the date that fits everyone.",
+        "We both hate the Sunday scramble, so what could we change about the morning?",
+        "The bathroom roster isn't working for any of us, so let's redo it as a team.",
+        "I'd like us both to feel good about the holiday plan, so let's list what matters to each of us.",
       ],
     },
   ],
@@ -201,6 +225,19 @@ export const TC129: CardData = {
       action: "Put the schedule or page between you and look at it together.",
       phrase: "Let's sit on the same side of this bill for five minutes.",
     },
+    {
+      condition: 'You notice yourself saying "you always" or "you never"',
+      action:
+        "Stop mid-sentence and swap it for the specific snag that is causing the problem.",
+      phrase:
+        "Hang on, let me say that better. The problem is the shifts overlap on Thursdays.",
+    },
+    {
+      condition: "They agree it's a shared problem but then offer no ideas",
+      action: "Offer one small suggestion yourself and ask what they'd change.",
+      phrase:
+        "I'm thinking we swap Tuesday and Thursday, what would you tweak?",
+    },
   ],
   ladder: [
     {
@@ -217,6 +254,11 @@ export const TC129: CardData = {
       weak: "You're just being stubborn about quality.",
       better: "I need this done faster.",
       best: "You're protecting quality, I'm protecting the date. How do we hit both?",
+    },
+    {
+      weak: "Why can't you ever be on time for pick-up?",
+      better: "We need to sort out the pick-up times.",
+      best: '"Pick-up clashes with both our meetings, so let\'s look at the diary together and find a time that works."',
     },
   ],
   scenarios: [
@@ -249,6 +291,12 @@ export const TC129: CardData = {
       move: "Invite everyone to look at the sheet together.",
       phrase: "Let's put the bill on the table and look at it side by side.",
     },
+    {
+      situation: "Two housemates disagree about whose turn it is to clean",
+      move: "Put the roster on the table and ask what would make it fairer for both.",
+      phrase:
+        "The roster isn't working for either of us, so let's redo it together.",
+    },
   ],
   calibration: {
     working: [
@@ -256,12 +304,16 @@ export const TC129: CardData = {
       "The other person starts suggesting ways around the snag.",
       "Body language uncrosses or voices drop back to normal volume.",
       "They say 'Yeah, okay, if we move Tuesday...'",
+      'They start using "we" and "us" without you pushing it.',
+      "The conversation becomes about the diary, the budget or the plan, and not about each other.",
     ],
     adjust: [
       "They snap 'No, you caused this!': stop saying 'we' and own your specific part clearly.",
       "They seem flat or cynical: check if they feel treated unfairly before solving.",
       "It sounds like corporate team-speak: drop the slogan and name the exact task.",
       "You're skipping a real emotion: listen first before putting the problem on the table.",
+      "They go quiet and look wary: you may have skipped over their feelings, so ask how it's been for them.",
+      "Only one person is proposing fixes: ask them what they'd change so the plan is shared.",
     ],
   },
   drill: [
@@ -306,6 +358,8 @@ export const TC129: CardData = {
     "Did I name a concrete shared constraint rather than vague 'we' talk?",
     "Did I invite their view on solving it rather than imposing my fix?",
     "Did I address any hurt feelings first if the room was hot?",
+    'Did I use a specific item like the calendar, the bill or the form, not a vague "we"?',
+    "Did I check they were comfortable looking at it together?",
   ],
   example: {
     without: [
@@ -373,12 +427,36 @@ export const TC129: CardData = {
         },
       ],
     },
+    {
+      step: "4",
+      title: "Agree one change you can both live with",
+      body: "Finish with a single small change that both people will do, and say it out loud so there's no confusion later.",
+      examples: [
+        {
+          label: "Agreement",
+          text: "\"So I'll book the car, and you'll check the dates. Does that work for you?\"",
+        },
+      ],
+    },
+    {
+      step: "5",
+      title: "Check back after a few days",
+      body: "A short follow-up shows the plan is shared, and catches small snags before they turn into another argument.",
+      examples: [
+        {
+          label: "Check-in",
+          text: '"How\'s the new roster feeling after the first week?"',
+        },
+      ],
+    },
   ],
   liveThreadClues: [
     "A conversation turns into 'you always' vs 'you never'.",
     "Two people are defending opposite sides of the same deadline or budget.",
     "Everyone is tired and snapping at each other over a logistical mess.",
     "You feel yourself building a case to prove whose fault it was.",
+    "Both of you are talking louder or faster than usual about a bill or a date.",
+    "You've each started listing the things the other has done in the past.",
   ],
   depthDial: [
     {
@@ -428,6 +506,25 @@ export const TC129: CardData = {
         "Pretending you have equal stakes when one person carries all the cost.",
       better: "Name the unequal load plainly first.",
     },
+    {
+      mistake: "Sitting across from each other",
+      soundsLike:
+        'Staring at each other over the table while talking about "the problem".',
+      better: "Sit side by side, or look at the same page, screen or calendar.",
+    },
+    {
+      mistake: "Saying 'we' while sounding cross",
+      soundsLike:
+        '"We really need to be more organised." (said through gritted teeth)',
+      better:
+        'Soften your tone and name the specific snag, like "the Thursday overlap".',
+    },
+    {
+      mistake: "Fixing it all in one sitting",
+      soundsLike:
+        "Trying to sort the whole household budget in a single tense hour.",
+      better: "Pick one thing to sort now and book a time for the rest.",
+    },
   ],
   recoveryPhrases: [
     "Sorry, I made that sound like you versus me. The real snag is the timing, let's look at that.",
@@ -435,6 +532,8 @@ export const TC129: CardData = {
     "I'm not trying to duck my part. Once that's owned, how do we solve tomorrow?",
     "Let's pause the scorekeeping for five minutes and look at the schedule.",
     "I'm stressed at the deadline, not at you. Let's look at it side by side.",
+    "I think I made that sound like it was all on you, let's look at the plan again.",
+    "Let me start over, the problem is the schedule, not either of us.",
   ],
   bestRecoveryLine:
     "Sorry, I made that sound like you versus me. The real snag is the timing, let's look at that.",
@@ -466,6 +565,14 @@ export const TC129: CardData = {
         '"What matters most on your end for next week?"',
       ],
     },
+    {
+      label: "Soft start then side-by-side",
+      sequence: "Soft start-up, then side-by-side problem framing",
+      example: [
+        '"Can we have a quick chat about the weekend? It\'s feeling a bit squeezed."',
+        '"Let\'s put both our lists next to each other and see what fits."',
+      ],
+    },
   ],
   relatedTechniques: [
     {
@@ -492,6 +599,11 @@ export const TC129: CardData = {
       id: "TC101",
       reason:
         "Effective apology owns your mistake cleanly before you ask to solve the problem together.",
+    },
+    {
+      id: "TC104",
+      reason:
+        "TC104 Soft start-up begins the conversation gently, so the side-by-side move feels like an invitation.",
     },
   ],
 };

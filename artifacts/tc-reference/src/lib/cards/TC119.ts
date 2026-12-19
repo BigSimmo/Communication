@@ -63,6 +63,7 @@ export const TC119: CardData = {
     "It is not endless windmill arm-waving when nothing spatial is being explained.",
     "It is not pointing fingers at people's faces.",
     "It is not banning crossed arms when you are cold or comfortable listening.",
+    "It is not a requirement for people who naturally gesture less, since visible and relaxed hands are the goal.",
   ],
   overview: {
     coreFormula: [
@@ -83,6 +84,7 @@ export const TC119: CardData = {
       "Speaking on video calls (keeping gestures high enough to sit naturally in frame).",
       "Breaking the habit of stuffing hands deep into pockets when nervous.",
       "Making directions, layouts, or sizes immediately easy to picture.",
+      "Describing a room layout or a route to a friend.",
     ],
   },
   notFor: [
@@ -90,6 +92,8 @@ export const TC119: CardData = {
     "Tightly packed tables or narrow lifts where wide arm movements bump neighbours.",
     "Using forced palm-up 'tricks' while trying to look open when you actually disagree.",
     "Delivering a quiet one-word answer where gestures would look theatrical.",
+    "Holding a baby, a tray or a hot drink, where your hands are already busy.",
+    "Quiet, heavy topics where large gestures would feel out of place.",
   ],
   phraseBank: [
     {
@@ -104,6 +108,8 @@ export const TC119: CardData = {
         "Three quick things.",
         "Picture it like this.",
         "Right down that end.",
+        "About this much.",
+        "Two ways to do it.",
       ],
     },
     {
@@ -118,6 +124,8 @@ export const TC119: CardData = {
         "Wait till you see how wide that room actually is.",
         "One side was sunny, the other side was blowing a gale.",
         "First we tried the back gate, then walked right around.",
+        "It was a long, winding road.",
+        "Imagine the table stretching right across the room.",
       ],
     },
     {
@@ -132,6 +140,8 @@ export const TC119: CardData = {
         "The first bit covers the budget, the second covers staffing.",
         "From here to Thursday, this is all we need to finish.",
         "Those two pieces fit together like this.",
+        "Let's compare the two proposals side by side.",
+        "We're here now, and the goal is over there.",
       ],
     },
     {
@@ -145,6 +155,8 @@ export const TC119: CardData = {
         "Here is the gap between the two quotes.",
         "This side is fixed, that side has room to move.",
         "One priority today, then everything else waits.",
+        "Pick one: this or that.",
+        "This part is done, and this part isn't.",
       ],
     },
     {
@@ -158,6 +170,8 @@ export const TC119: CardData = {
         "Sorry, nearly took out your water glass there.",
         "Getting animated about traffic again, let me slow down.",
         "Hard to explain without a whiteboard, here's the simple version.",
+        "I'm all over the place with my hands today.",
+        "Sorry, I got carried away with the gestures.",
       ],
     },
     {
@@ -171,6 +185,8 @@ export const TC119: CardData = {
         "On the left is the safe path, on the right is the fast path.",
         "Three results matter most from this trial.",
         "We can close that gap in two straightforward steps.",
+        "Everything we've built leads to this decision.",
+        "Let me show you how the three pieces connect.",
       ],
     },
     {
@@ -184,6 +200,21 @@ export const TC119: CardData = {
         "Half the crew is over here, half is on site.",
         "Put both dates side by side and it's obvious.",
         "Here's how the weekend roster lines up.",
+        "I'll hold it up so you can see the size.",
+        "Three things on my list, counting them off now.",
+      ],
+    },
+    {
+      id: "directions",
+      label: "Directions and layouts",
+      tag: "Showing space with your hands",
+      tone: "Quick",
+      phrases: [
+        "Go straight down here and turn left at the lights.",
+        "The car park is just around the back.",
+        "It's about two metres wide.",
+        "Put the couch against that wall.",
+        "The kitchen is on the left and the bathroom is on the right.",
       ],
     },
   ],
@@ -213,6 +244,18 @@ export const TC119: CardData = {
         "Smile lightly, move the cup an inch aside, and carry straight on.",
       phrase: "Talking with my hands here, nearly knocked my mug over.",
     },
+    {
+      condition:
+        "You are describing something big or small and can't find the words for the size",
+      action: "Show the size with your hands, then say it in a few words.",
+      phrase: "Roughly this big, give or take.",
+    },
+    {
+      condition: "You catch your arms crossed while you explain something",
+      action:
+        "Uncross, let your hands settle at waist height, and start with a count.",
+      phrase: "Three quick things.",
+    },
   ],
   ladder: [
     {
@@ -229,6 +272,11 @@ export const TC119: CardData = {
       weak: "Locked-off arms while describing directions or sizes.",
       better: "Tiny twitch of a finger under the table.",
       best: '"Picture the corner right near the station."',
+    },
+    {
+      weak: "Describes a layout with hands flat on the table the whole time.",
+      better: '"The kitchen is on the left."',
+      best: '"The kitchen is on the left and the bathroom is on the right."',
     },
   ],
   scenarios: [
@@ -257,17 +305,28 @@ export const TC119: CardData = {
       move: "Acknowledge with light ease and stay relaxed.",
       phrase: "Talking with my hands here, nearly knocked my mug over.",
     },
+    {
+      situation: "Telling a story about a big fish or a place you visited",
+      move: "Let your hands show the size and the movement while your voice stays steady.",
+      phrase: "Wait till you hear how big it was.",
+    },
   ],
   calibration: {
     working: [
       "Listeners follow two-part contrasts and steps on the first pass.",
       "Your hands feel natural and unforced, resting easily whenever you stop talking.",
       "People nod along visually when you show scale or separation.",
+      "People ask fewer which-one-do-you-mean questions.",
+      "Your own thinking feels clearer when your hands lay out the pieces.",
+      "You feel less stiff when you speak, whether standing or sitting.",
     ],
     adjust: [
       "You catch yourself gesturing nonstop on filler words: keep hands still until a real count, contrast, or size comes up.",
       "Your gestures feel tiny and cramped near your stomach: give yourself a little more room in the mid-torso zone.",
       "You're gesturing near someone's face across a tiny café table: keep movements compact and open.",
+      "Your hands flap on every word: pick two or three key moments a minute and leave the rest still (TC114).",
+      "Your gestures vanish on video: raise them to chest height inside the frame and sit slightly back.",
+      "You repeat the same gesture every time: let your hands follow the idea, such as wide for big and tight for small.",
     ],
   },
   drill: [
@@ -312,6 +371,8 @@ export const TC119: CardData = {
     "Did my gestures match actual ideas (counts, contrasts, sizes) rather than random flapping?",
     "Did I avoid finger-pointing or rehearsed 'steeple' poses?",
     "Did my hands rest quietly once I handed the turn back?",
+    "Did my hands stay at roughly waist to chest height rather than up near my face?",
+    "Did I let my gestures follow the idea instead of a script?",
   ],
   example: {
     without: [
@@ -361,7 +422,10 @@ export const TC119: CardData = {
       title: "Tie movement to meaning",
       body: "Gesture naturally in the mid-torso zone when counting (1-2-3), separating options, or showing scale.",
       examples: [
-        { label: "Contrast", text: '"We have two main options on the table."' },
+        {
+          label: "Contrast",
+          text: '"We have two main options on the table."',
+        },
       ],
     },
     {
@@ -369,12 +433,24 @@ export const TC119: CardData = {
       title: "Drop back to rest",
       body: "Let your hands return smoothly to your lap, table, or sides when listening (TC114).",
     },
+    {
+      step: "4",
+      title: "Match the size to the room",
+      body: "Use smaller gestures at a café table or on video, and slightly wider ones in a larger room.",
+    },
+    {
+      step: "5",
+      title: "Check how it lands",
+      body: "Watch whether people follow your layout or your count without asking you to repeat it. If they look puzzled, add one clearer gesture.",
+    },
   ],
   liveThreadClues: [
     "Your hands are jammed in your pockets while explaining an idea.",
     "You are describing two options, a timeline, or a physical layout.",
     "Only your disembodied head is visible on a video call.",
     "You feel stiff standing up to tell a story or give an update.",
+    "You are about to describe a size, a route or a place.",
+    "You catch yourself counting points on your fingers under the desk.",
   ],
   depthDial: [
     {
@@ -391,6 +467,11 @@ export const TC119: CardData = {
       depth: "Open room reach",
       useWhen: "Group story, workshop, or presentation",
       phrase: '"Here\'s where the two timelines split."',
+    },
+    {
+      depth: "Seated and small",
+      useWhen: "At a café table or on video, with small hand movements",
+      phrase: '"Roughly this big, give or take."',
     },
   ],
   commonMistakes: [
@@ -410,6 +491,26 @@ export const TC119: CardData = {
       soundsLike: "Hands flying nonstop on filler words.",
       better: "Save gestures for counts, contrasts, and space, then rest.",
     },
+    {
+      mistake: "Gesturing above the shoulders",
+      soundsLike: "Arms flying up near your face while you talk.",
+      better: "Keep movement between waist and chest.",
+    },
+    {
+      mistake: "Pointing at your audience",
+      soundsLike: "A finger aimed at one person while you make a point.",
+      better: "Use an open palm instead.",
+    },
+    {
+      mistake: "Hands too tiny to see",
+      soundsLike: "Twitching fingers near your stomach that nobody can read.",
+      better: "Give the gesture a little more room in the mid-torso zone.",
+    },
+    {
+      mistake: "Gesturing at the wrong moment",
+      soundsLike: "A big wave on a throwaway word like anyway.",
+      better: "Save the gesture for the count, contrast or size.",
+    },
   ],
   recoveryPhrases: [
     "Talking with my hands here, nearly knocked my mug over.",
@@ -417,6 +518,8 @@ export const TC119: CardData = {
     "Sorry, nearly took out your water glass there.",
     "Getting animated about traffic again, let me slow down.",
     "Hard to explain without a whiteboard, here's the simple version.",
+    "Let me put my hands down and say that more simply.",
+    "I'm waving my hands about, sorry, so the short version is two options.",
   ],
   bestRecoveryLine: "Talking with my hands here, nearly knocked my mug over.",
   chains: [
@@ -436,6 +539,24 @@ export const TC119: CardData = {
       example: [
         '"Let\'s keep those two decisions separate."',
         '"What\'s your read on the first one?"',
+      ],
+    },
+    {
+      label: "Story with scale",
+      sequence:
+        "Natural open gestures, micro-story framing, then vocal pace and contrast",
+      example: [
+        '"So the fish was about this long."',
+        '"Then it jumped right off the line."',
+      ],
+    },
+    {
+      label: "Meeting comparison",
+      sequence:
+        "Natural open gestures, side-by-side problem framing, then summary check",
+      example: [
+        '"Here are the two options side by side."',
+        '"So we\'re choosing between speed and cost, have I got that right?"',
       ],
     },
   ],
@@ -459,6 +580,16 @@ export const TC119: CardData = {
       id: "TC148",
       reason:
         "TC148 Plain-English translation simplifies technical wording while TC119 illustrates the shape visually.",
+    },
+    {
+      id: "TC126",
+      reason:
+        "TC126 Micro-story framing gives your gestures a scene to show instead of random movement.",
+    },
+    {
+      id: "TC129",
+      reason:
+        "TC129 Side-by-side problem framing is a natural fit for left-and-right hand placement.",
     },
   ],
 };

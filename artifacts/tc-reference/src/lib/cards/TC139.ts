@@ -58,6 +58,7 @@ export const TC139: CardData = {
     "Not sulking quietly and bringing it up angrily later.",
     "Not monologuing forever once you get the floor back.",
     "Not blocking urgent safety interruptions or quick factual corrections.",
+    "Not a way of keeping the floor for yourself indefinitely.",
   ],
   overview: {
     coreFormula: [
@@ -78,12 +79,16 @@ export const TC139: CardData = {
       "Dinner tables or group catch-ups where louder voices take over",
       "Returning to a point you started before the room jumped ahead",
       "Holding your turn without sounding spiky or apologetic",
+      "Phone or video calls where several people start talking at once",
     ],
   },
   notFor: [
     "Urgent safety or time-critical warnings",
     "When you have already held the floor far longer than others",
     "Helpful clarifying questions that stop you going down the wrong track",
+    "You're the one who has been interrupting others and should be listening.",
+    "The person speaking over you is giving an instruction and your point can wait until after.",
+    "A lively group chat where everyone expects overlap and enjoys it.",
   ],
   phraseBank: [
     {
@@ -98,6 +103,8 @@ export const TC139: CardData = {
         "One quick breath, let me wrap this thought up.",
         "Just one more sentence, then over to you.",
         "Let me finish this thought, then I'm all yours.",
+        "Give me a tick, I'm nearly there.",
+        "Let me get to the end of this and then it's yours.",
       ],
     },
     {
@@ -111,6 +118,8 @@ export const TC139: CardData = {
         "Come straight in right after me, I've got one line left.",
         "Keen to hear your view right after I land this last bit.",
         "Hold that thought, I'll pass straight back to you in a moment.",
+        "I'd love your take, just let me finish this bit first.",
+        "You'll want to hear this next bit, then you can jump in.",
       ],
     },
     {
@@ -124,6 +133,8 @@ export const TC139: CardData = {
         "Before we move on, I've got one quick line left on the earlier point.",
         "Let me jump back to the timeline point I started.",
         "Before we lock that in, let me finish the piece I started.",
+        "Sorry to circle back, there was one more part to that point.",
+        "Going back to the earlier bit for a second, I didn't get to finish.",
       ],
     },
     {
@@ -137,6 +148,8 @@ export const TC139: CardData = {
         "Hang on one moment, let me finish the recommendation so we have the full picture.",
         "I'm nearly done on the timing, then let's hear your read.",
         "Thanks, let's get your view right after I finish this last point.",
+        "Before we move to the next item, could I add the last piece on this one?",
+        "Can I get thirty more seconds on this, then I'll stop?",
       ],
     },
     {
@@ -150,6 +163,7 @@ export const TC139: CardData = {
         "Just wrapping up, go ahead straight after.",
         "Nearly done, ten seconds.",
         "Let me land this last bit.",
+        "Go ahead, then I'll pick it back up.",
       ],
     },
     {
@@ -162,6 +176,8 @@ export const TC139: CardData = {
         "I keep getting cut off before I finish. Give me twenty seconds to land it.",
         "Hold on, I haven't finished speaking yet.",
         "I always wait for your turn. Let me finish mine.",
+        "I'd like to finish my sentence before we move on.",
+        "Let me complete this thought, it's the bit that matters most.",
       ],
     },
     {
@@ -174,6 +190,7 @@ export const TC139: CardData = {
         "Sorry, over to you now, thanks for waiting.",
         "Thanks for holding on. What were you going to add?",
         "Sorry if that sounded blunt, I didn't want to lose the thread. Over to you.",
+        "Thanks for letting me finish. Your turn.",
       ],
     },
   ],
@@ -203,6 +220,12 @@ export const TC139: CardData = {
       action: "Hand back warmly as soon as you finish.",
       phrase: "Thanks for holding on. What were you going to add?",
     },
+    {
+      condition: "Lag on a video call keeps making you talk over each other",
+      action: "Wait for a clear gap and signal your last line.",
+      phrase:
+        "Sorry, the lag's making us talk over each other. Let me finish this bit and then I'll pass to you.",
+    },
   ],
   ladder: [
     {
@@ -219,6 +242,11 @@ export const TC139: CardData = {
       weak: "(Stays quiet the whole meeting, then vents afterwards)",
       better: '"Sorry to interrupt the new topic..."',
       best: '"Can I quickly finish my thought from a minute ago?"',
+    },
+    {
+      weak: '(Laughs awkwardly and says "never mind")',
+      better: '"Sorry, can I just finish?"',
+      best: '"Give me ten seconds to wrap this up, then I\'d love your view."',
     },
   ],
   scenarios: [
@@ -248,6 +276,11 @@ export const TC139: CardData = {
       move: "Drop pitch and set a clean turn boundary.",
       phrase: "Alex, please let me finish my sentence before jumping in.",
     },
+    {
+      situation: "A family catch-up where everyone is talking over each other",
+      move: "Raise a hand gently and say how long you need.",
+      phrase: "Hang on, let me finish this one bit and then it's your turn.",
+    },
   ],
   calibration: {
     working: [
@@ -256,12 +289,15 @@ export const TC139: CardData = {
       "You hand the floor back smoothly as promised.",
       "The room treats your point as part of the decision.",
       "You don't feel resentful after the meeting.",
+      "People start waiting for your last sentence before they speak.",
     ],
     adjust: [
       "They keep talking straight over you: ask an ally or use TC150, or state a direct firm boundary.",
       "You notice you're rambling after reclaiming the floor: land the plane fast (TC151).",
       "Your voice crept up in pitch and speed: drop your pace by one notch.",
       "You apologised three times just for speaking: swap 'sorry' for 'give me ten seconds'.",
+      "You get the floor and go well past twenty seconds: stop at the headline and hand it back (TC044).",
+      "They cut in again right after you hand over: acknowledge them and let them go, you've already made your point.",
     ],
   },
   drill: [
@@ -307,6 +343,7 @@ export const TC139: CardData = {
     "Did I promise their turn next when helpful?",
     "Did I finish concisely instead of dragging it out?",
     "Did I actually hand the floor back as promised?",
+    "Did I keep it friendly rather than telling them off?",
   ],
   example: {
     without: [
@@ -393,6 +430,7 @@ export const TC139: CardData = {
     "A dominant talker hijacks your half-finished idea",
     "You swallow your sentence mid-air",
     "You catch yourself speeding up to beat an interruption",
+    "You notice you've stopped mid-sentence and nobody has noticed.",
   ],
   depthDial: [
     {
@@ -437,12 +475,31 @@ export const TC139: CardData = {
       soundsLike: '"Can nobody let me speak for once?!"',
       better: '"Alex, please let me finish my sentence before jumping in."',
     },
+    {
+      mistake: "Waiting for a perfect gap",
+      soundsLike: "Sitting on your point until the meeting ends.",
+      better: '"Before we move on, can I add one thing on that?"',
+    },
+    {
+      mistake: "Naming the interrupter",
+      soundsLike: '"You always do this."',
+      better: '"I want to hear that. Give me ten seconds first."',
+    },
+    {
+      mistake: "Pitching your voice up",
+      soundsLike: "Getting higher and faster to talk over the top of them.",
+      better:
+        "Keep your pace steady and slightly lower, then use the hold line.",
+    },
   ],
   recoveryPhrases: [
     "That came out sharper than I meant, I just wanted to finish the thought.",
     "Sorry, over to you now, thanks for waiting.",
     "Thanks for holding on. What were you going to add?",
     "Sorry if that sounded blunt, I didn't want to lose the thread. Over to you.",
+    "Sorry, I said that more sharply than I meant. Over to you.",
+    "Thanks for waiting, that was the last bit. What did you want to add?",
+    "I know I held you up there, so what was your point?",
   ],
   bestRecoveryLine:
     "Sorry if that sounded sharp, I just didn't want to lose the thread. Over to you.",
@@ -463,6 +520,23 @@ export const TC139: CardData = {
       example: [
         '"Let me wrap this last bit, then I want to bring Sam back in."',
         '"Sam, you were saying something earlier before we got cut off, want to pick that back up?"',
+      ],
+    },
+    {
+      label: "Reclaim then pause",
+      sequence: "Graceful floor reclaim (TC139), then strategic pause (TC035)",
+      example: [
+        '"Give me ten seconds to finish this bit."',
+        '"That\'s the last piece. Over to you."',
+      ],
+    },
+    {
+      label: "Reclaim then bring others in",
+      sequence:
+        "Graceful floor reclaim (TC139), then bringing quiet voices in (TC150)",
+      example: [
+        '"Let me finish this point and then I\'ll hand over."',
+        "\"Before we move on, I'd like to hear from anyone who hasn't had a say yet.\"",
       ],
     },
   ],
@@ -486,6 +560,16 @@ export const TC139: CardData = {
       id: "TC151",
       reason:
         "Landing the plane: finish crisply once you have reclaimed the floor.",
+    },
+    {
+      id: "TC044",
+      reason:
+        "BLUF gives the headline fast so your reclaimed ten seconds are used well.",
+    },
+    {
+      id: "TC035",
+      reason:
+        "Strategic pause lets your last line sit before you hand the floor back.",
     },
   ],
 };
