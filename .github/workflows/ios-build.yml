@@ -1,0 +1,47 @@
+name: iPhone app build check
+
+# Manual only. macOS runners use about 10x the GitHub Actions minutes of
+# Linux ones, so this never runs on its own. It checks that the Capacitor
+# Xcode project in native/ios still compiles, without signing anything and
+# without any Apple account.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  simulator:
+    name: Xcode build (iOS Simulator, unsigned)
+    runs-on: macos-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout Codebase
+        uses: actions/checkout@v7
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v6
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: "pnpm"
+
+      - name: Install Dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build web app and copy it into the iOS project
+        run: pnpm --filter @workspace/native ios:sync
+
+      - name: Build for the iOS Simulator
+        working-directory: native/ios/App
+        run: >
+          xcodebuild build
+          -project App.xcodeproj
+          -scheme App
+          -configuration Debug
+          -sdk iphonesimulator
+          -destination "generic/platform=iOS Simulator"
+          CODE_SIGNING_ALLOWED=NO

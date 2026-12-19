@@ -33,6 +33,7 @@ verifyDepsBeforeRun: error
 packages:
   - artifacts/*
   - scripts
+  - native
 
 catalog:
   "@tailwindcss/vite": ^4.3.4

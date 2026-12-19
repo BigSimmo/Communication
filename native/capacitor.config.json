@@ -1,0 +1,11 @@
+{
+  "appId": "com.bigsimmo.tcreference",
+  "appName": "TC Reference",
+  "webDir": "www",
+  "backgroundColor": "#0f1724",
+  "ios": {
+    "contentInset": "never",
+    "scheme": "TC Reference",
+    "limitsNavigationsToAppBoundDomains": false
+  }
+}
