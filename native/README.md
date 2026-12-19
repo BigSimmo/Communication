@@ -11,13 +11,14 @@ The website keeps working whether or not this folder exists.
 
 ## What's here
 
-| Path                          | What it is                                                                                 |
-| ----------------------------- | ------------------------------------------------------------------------------------------ |
-| `capacitor.config.json`       | App name, bundle ID (`com.bigsimmo.tcreference`) and web folder                            |
-| `scripts/copy-web-build.mjs`  | Copies `artifacts/tc-reference/dist/public` into `www/`, leaving out the `.br`/`.gz` twins |
-| `ios/`                        | The Xcode project (Swift Package Manager, iOS 16 or later)                                 |
-| `ios/App/App/Assets.xcassets` | App icon and launch image, rendered from `favicon.svg`                                     |
-| `www/`                        | The copied web build (git-ignored)                                                         |
+| Path                           | What it is                                                                                 |
+| ------------------------------ | ------------------------------------------------------------------------------------------ |
+| `capacitor.config.json`        | App name, bundle ID (`com.bigsimmo.tcreference`) and web folder                            |
+| `scripts/copy-web-build.mjs`   | Copies `artifacts/tc-reference/dist/public` into `www/`, leaving out the `.br`/`.gz` twins |
+| `ios/`                         | The Xcode project (Swift Package Manager, iOS 16 or later)                                 |
+| `ios/App/App/Assets.xcassets`  | App icon and launch image, rendered from `favicon.svg`                                     |
+| `www/`                         | The copied web build (git-ignored)                                                         |
+| `ios/App/CapApp-SPM/symlinks/` | Link to the Capacitor package, made by `ios:sync` (git-ignored)                            |
 
 ## Build and run (needs a Mac with Xcode 26 or later)
 

@@ -1,2 +1,5 @@
 # Copied from the web build by scripts/copy-web-build.mjs
 /www/
+
+# Link to node_modules/@capacitor/ios, recreated by `cap sync` (ios:sync)
+/ios/App/CapApp-SPM/symlinks/
