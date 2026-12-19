@@ -1,0 +1,21 @@
+{
+  "name": "@workspace/native",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Native iPhone shell (Capacitor) around the TC Reference web app. Not part of the web build or deploy.",
+  "scripts": {
+    "web:copy": "node scripts/copy-web-build.mjs",
+    "ios:sync": "pnpm --filter @workspace/tc-reference build && node scripts/copy-web-build.mjs && cap sync ios",
+    "ios:open": "cap open ios",
+    "doctor": "cap doctor ios",
+    "test": "node --test scripts/*.test.mjs"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "9.2.0"
+  },
+  "dependencies": {
+    "@capacitor/core": "9.2.0",
+    "@capacitor/ios": "9.2.0"
+  }
+}

@@ -15,6 +15,9 @@ export default tseslint.config(
       // Temporary agent worktrees
       ".claude/worktrees/**",
       "artifacts/tc-reference/public/**",
+      // iPhone shell: generated Xcode project and the copied web build
+      "native/ios/**",
+      "native/www/**",
     ],
   },
   js.configs.recommended,
@@ -53,6 +56,7 @@ export default tseslint.config(
     files: [
       "scripts/**/*.{js,mjs,cjs,ts}",
       "artifacts/tc-reference/scripts/**/*.{js,mjs,ts}",
+      "native/scripts/**/*.{js,mjs}",
       "**/*.config.{js,mjs,cjs,ts}",
       "artifacts/tc-reference/server.mjs",
     ],
