@@ -21,6 +21,7 @@ import { PdfProvider } from "@/lib/pdf-context";
 import { AppLayout } from "@/components/app-layout";
 import { AppErrorBoundary } from "@/components/app-error-boundary";
 import { UpdateToast } from "@/components/update-toast";
+import { FavouritesSaveWarning } from "@/components/favourites-save-warning";
 import { DataSafetyNudge } from "@/components/data-safety-nudge";
 import { PreferencesSync } from "@/lib/preferences";
 
@@ -90,6 +91,7 @@ function App() {
                     <RoutedContent />
                   </AppLayout>
                   <UpdateToast />
+                  <FavouritesSaveWarning />
                   <DataSafetyNudge />
                   <PreferencesSync />
                 </WouterRouter>
