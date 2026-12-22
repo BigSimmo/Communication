@@ -1,6 +1,6 @@
 import { act, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { FavouritesSaveWarning } from "../components/favourites-save-warning";
+import { ToastStack } from "../components/toast-stack";
 import { FavouritesProvider, useFavourites } from "../lib/favourites-context";
 
 function Toggle() {
@@ -13,6 +13,11 @@ const press = () =>
     fireEvent.click(screen.getByText("Toggle"));
   });
 
+vi.mock("../lib/sw-update", () => ({
+  useUpdateAvailable: () => true,
+  applyUpdate: () => {},
+}));
+
 describe("favourites save warning", () => {
   afterEach(() => {
     vi.restoreAllMocks();
@@ -23,7 +28,7 @@ describe("favourites save warning", () => {
     render(
       <FavouritesProvider>
         <Toggle />
-        <FavouritesSaveWarning />
+        <ToastStack />
       </FavouritesProvider>,
     );
     expect(screen.queryByRole("alert")).toBeNull();
@@ -41,5 +46,34 @@ describe("favourites save warning", () => {
     refuse.mockRestore();
     await press();
     expect(screen.queryByRole("alert")).toBeNull();
+  });
+
+  it("stacks with the update toast, can be dismissed, and returns on the next refusal", async () => {
+    render(
+      <FavouritesProvider>
+        <Toggle />
+        <ToastStack />
+      </FavouritesProvider>,
+    );
+    vi.spyOn(Storage.prototype, "setItem").mockImplementation(() => {
+      throw new DOMException("full", "QuotaExceededError");
+    });
+    await press();
+
+    // Both sit in the flow of one fixed column, so neither covers the other.
+    for (const id of ["update-toast", "favourites-save-warning"]) {
+      const card = screen.getByTestId(id);
+      expect(card.parentElement).toBe(screen.getByTestId("toast-stack"));
+      expect(card.classList.contains("fixed")).toBe(false);
+    }
+
+    await act(async () => {
+      fireEvent.click(screen.getByRole("button", { name: "Dismiss" }));
+    });
+    expect(screen.queryByRole("alert")).toBeNull();
+    expect(screen.getByTestId("update-toast")).toBeTruthy();
+
+    await press();
+    expect(screen.getByRole("alert")).toBeTruthy();
   });
 });

@@ -160,8 +160,10 @@ function setSaveFailed(failed: boolean) {
   queueMicrotask(() => saveListeners.forEach((listener) => listener()));
 }
 
-/** True while the latest attempt to store favourites was refused. */
+/** True after a refused save, until a save succeeds or the warning is dismissed. */
 export const favouritesSaveFailed = () => saveFailed;
+
+export const dismissFavouritesSaveWarning = () => setSaveFailed(false);
 
 export function subscribeFavouritesSave(listener: () => void): () => void {
   saveListeners.add(listener);
