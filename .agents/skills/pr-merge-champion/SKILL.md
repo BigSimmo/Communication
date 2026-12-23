@@ -25,11 +25,11 @@ A systematic playbook for preparing, reviewing, and documenting pull requests to
 
 ## How It Works
 
-### Step 1: Pre-Flight Clean Up & Rebase
+### Step 1: Pre-Flight Check & Update
 
-Before presenting your code to reviewers, clean up any workspace noise and ensure your branch is up to date:
-1. Rebase your feature branch on top of the latest target branch (e.g., `main` or `master`) to resolve conflicts early.
-2. Clean up untracked, temp, or swap files from your repository.
+Before presenting your code to reviewers, bring your branch up to date without touching other people's work (see the Git safety rules in `AGENTS.md`):
+1. Fetch and merge `origin/main` into your branch (`git fetch origin && git merge origin/main`). Never rebase commits that have been pushed, never force-push and never push to `main`.
+2. Leave uncommitted and untracked files alone unless you created them in this task; they may be another agent's unsaved work. Do not run `git clean`, `git reset --hard` or `git stash` to tidy up. Stage only your own files by name.
 3. Run local linters, formatters, and compilers to ensure no stylistic or syntax errors exist.
 
 ### Step 2: Critical Self-Review
@@ -108,7 +108,7 @@ git diff | grep -E "(console\.log|debugger|print\(|var_dump|binding\.pry)"
 - **Problem:** A PR is left open for a long time due to minor formatting or style comments.
   **Solution:** Always run the repository's local formatter (e.g., Prettier, ESLint, Black) before committing.
 - **Problem:** Merge conflicts occur immediately after opening the PR.
-  **Solution:** Pull the latest main branch and rebase or merge it into your branch daily.
+  **Solution:** Merge the latest `origin/main` into your branch daily; do not rebase a pushed branch.
 
 ## Related Skills
 

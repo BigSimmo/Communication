@@ -1,6 +1,6 @@
 ---
 name: brooks-lint
-description: "AI code reviewer grounded in classic software engineering books for catching design smells, coupling issues, and architectural risks."
+description: "Proposed for retirement: use brooks-review instead. AI code reviewer grounded in classic software engineering books for catching design smells, coupling issues, and architectural risks."
 category: development
 risk: safe
 source: community
@@ -13,6 +13,8 @@ author: hyhmrright
 tags: [code-review, architecture, software-design, refactoring, claude-code]
 tools: [claude, codex, cursor, gemini]
 ---
+
+**Proposed for retirement: it overlaps `brooks-review`, which is self-contained. Use that instead.**
 
 # Brooks Lint
 
@@ -62,14 +64,7 @@ Brooks Lint applies each book's core principles as a review lens:
 
 ## Installation
 
-```bash
-# Install via Claude Code plugin marketplace
-# Search: "brooks-lint" in Claude Code > Extensions
-
-# Or install via NPX (Antigravity)
-npx antigravity-awesome-skills --claude
-# Then invoke: @brooks-lint
-```
+Nothing to install. Do not run plugin or `npx` installers from this skill: they are unpinned and need Josh's approval.
 
 ## Examples
 
