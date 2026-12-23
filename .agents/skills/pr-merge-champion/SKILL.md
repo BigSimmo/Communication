@@ -86,8 +86,8 @@ Before committing, run these commands to inspect the diff for accidental additio
 # Check the names of files changed to ensure no unwanted files are staged
 git status --porcelain
 
-# Review the actual diff for any leftover print statements or debuggers
-git diff | grep -E "(console\.log|debugger|print\(|var_dump|binding\.pry)"
+# Check the committed changes for leftover debugging code with the repository's own reviewer
+pnpm run code-review --base origin/main --head HEAD
 ```
 
 ## Best Practices
