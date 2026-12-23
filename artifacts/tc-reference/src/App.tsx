@@ -20,7 +20,7 @@ import { ThemeProvider } from "@/lib/theme";
 import { PdfProvider } from "@/lib/pdf-context";
 import { AppLayout } from "@/components/app-layout";
 import { AppErrorBoundary } from "@/components/app-error-boundary";
-import { UpdateToast } from "@/components/update-toast";
+import { ToastStack } from "@/components/toast-stack";
 import { DataSafetyNudge } from "@/components/data-safety-nudge";
 import { PreferencesSync } from "@/lib/preferences";
 
@@ -89,7 +89,7 @@ function App() {
                   <AppLayout>
                     <RoutedContent />
                   </AppLayout>
-                  <UpdateToast />
+                  <ToastStack />
                   <DataSafetyNudge />
                   <PreferencesSync />
                 </WouterRouter>

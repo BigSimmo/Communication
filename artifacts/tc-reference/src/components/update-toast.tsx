@@ -14,7 +14,7 @@ export function UpdateToast() {
       role="status"
       aria-live="polite"
       data-testid="update-toast"
-      className="update-toast fixed z-50 flex items-center gap-3 rounded-2xl px-4 py-3"
+      className="pointer-events-auto flex items-center gap-3 rounded-2xl px-4 py-3"
       style={{
         background: "var(--surface-dd)",
         border: "1px solid var(--fg-15)",

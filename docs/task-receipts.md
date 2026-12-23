@@ -1,8 +1,8 @@
 # Communication: task lifecycle and receipt handoff
 
-Owning repository: `BigSimmo/Communication`. One existing canonical task source owns this project. Obtain its destination through the approved coordinator or private owner mapping; never invent or create a competing ledger. The receipt is a reconciliation handoff, not proof of delivery.
+Owning repository: `BigSimmo/Communication`. Paperclip is the only task ledger. Use this project's task there; never create a competing ledger. The receipt is a reconciliation handoff, not proof of delivery.
 
-Reuse the coding task ID and existing private checkpoint/completion receipt. No tracked project task ledger was found; the canonical Notion source is the task list, not this export directory.
+Reuse the coding task ID and existing private checkpoint/completion receipt. The task list is Paperclip, not this export directory and not the old Notion list.
 
 ## Update at lifecycle events
 

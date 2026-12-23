@@ -611,13 +611,13 @@ body {
 }
 
 /* "A new version is ready" toast: above the tab bar, clear of notches. */
-.update-toast {
+.toast-stack {
   left: max(12px, var(--safe-left));
   right: max(12px, var(--safe-right));
   bottom: calc(env(safe-area-inset-bottom, 0px) + 88px);
 }
 @media (min-width: 768px) {
-  .update-toast {
+  .toast-stack {
     left: auto;
     right: max(24px, var(--safe-right));
     width: 360px;

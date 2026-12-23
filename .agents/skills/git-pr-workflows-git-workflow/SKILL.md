@@ -37,9 +37,9 @@ Orchestrate a comprehensive git workflow from code review through PR creation, l
 - `--skip-tests`: Skip automated test execution (use with caution)
 - `--draft-pr`: Create PR as draft for work-in-progress
 - `--no-push`: Perform all checks but don't push to remote
-- `--squash`: Squash commits before pushing
+- `--squash`: Squash only commits that have never been pushed
 - `--conventional`: Enforce Conventional Commits format strictly
-- `--trunk-based`: Use trunk-based development workflow
+- `--trunk-based`: Use short-lived branches; changes still reach `main` only by pull request
 - `--feature-branch`: Use feature branch workflow (default)
 
 ## Supported execution and authority
@@ -93,7 +93,7 @@ External scanners, AI services, profilers and model choices in role prompts are 
 
 ### 1. Branch Management
 - Perform this role directly, or assign it through an available permitted agent tool using the role prompt below.
-- Prompt: "Based on workflow type [--trunk-based or --feature-branch], prepare branch strategy. For feature branch: ensure branch name follows pattern (feature|bugfix|hotfix)/<ticket>-<description>. For trunk-based: prepare for direct main push with feature flag strategy if needed. Current branch: [insert branch], target: [insert target branch]. Verify no conflicts with target branch."
+- Prompt: "Based on workflow type [--trunk-based or --feature-branch], prepare branch strategy. For feature branch: ensure branch name follows pattern (feature|bugfix|hotfix)/<ticket>-<description>. For trunk-based: use a short-lived branch and a pull request, with a feature flag if needed. Never push to `main`, and never force-push or rebase pushed commits (see `AGENTS.md`). Current branch: [insert branch], target: [insert target branch]. Verify no conflicts with target branch."
 - Expected output: Branch preparation commands and conflict status
 
 ### 2. Pre-Push Validation

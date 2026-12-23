@@ -22,6 +22,10 @@ import {
   NUDGE_DELAY_MS,
 } from "../components/data-safety-nudge";
 import { BackupSection } from "../components/backup-section";
+import {
+  dismissFavouritesSaveWarning,
+  saveFavouritesState,
+} from "../lib/favourites-state";
 
 const IPHONE_SAFARI =
   "Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1";
@@ -237,6 +241,26 @@ describe("DataSafetyNudge", () => {
     );
     fireEvent.click(screen.getByRole("button", { name: "Not now" }));
     expect(loadDataSafety().backupReminderDismissedAt).not.toBeNull();
+  });
+
+  it("waits while the favourites save warning is up", async () => {
+    vi.useFakeTimers();
+    setUserAgent(IPHONE_SAFARI);
+    updateDataSafety({ visits: 5 });
+    localStorage.setItem("tc_favourites", JSON.stringify({ cards: ["TC001"] }));
+    renderNudge("/favourites");
+    act(() => vi.advanceTimersByTime(NUDGE_DELAY_MS));
+    const refuse = vi
+      .spyOn(Storage.prototype, "setItem")
+      .mockImplementation(() => {
+        throw new DOMException("full", "QuotaExceededError");
+      });
+    await act(async () => saveFavouritesState({ cardIds: [], phrases: [] }));
+    refuse.mockRestore();
+    expect(screen.queryByTestId("data-safety-nudge")).toBeNull();
+
+    await act(async () => dismissFavouritesSaveWarning());
+    expect(screen.getByTestId("data-safety-nudge")).toBeTruthy();
   });
 
   it("does not appear on screens with a bottom dock", () => {

@@ -1,8 +1,12 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import { useLocation } from "wouter";
 import { Share, ShieldCheck, X } from "lucide-react";
 import { useUpdateAvailable } from "@/lib/sw-update";
 import { saveBackup } from "@/lib/backup";
+import {
+  favouritesSaveFailed,
+  subscribeFavouritesSave,
+} from "@/lib/favourites-state";
 import {
   hasUserData,
   isBackupReminderDue,
@@ -49,6 +53,10 @@ function pickNudge(): Nudge {
 export function DataSafetyNudge() {
   const [location] = useLocation();
   const updateAvailable = useUpdateAvailable();
+  const saveFailed = useSyncExternalStore(
+    subscribeFavouritesSave,
+    favouritesSaveFailed,
+  );
   const [nudge, setNudge] = useState<Nudge>(null);
   const [closed, setClosed] = useState(false);
 
@@ -73,7 +81,8 @@ export function DataSafetyNudge() {
     return () => window.clearTimeout(timer);
   }, [closed, nudge, eligibleRoute]);
 
-  if (!nudge || closed || updateAvailable || !eligibleRoute) return null;
+  if (!nudge || closed || updateAvailable || saveFailed || !eligibleRoute)
+    return null;
 
   const dismiss = () => {
     if (nudge === "install") updateDataSafety({ installHintDismissed: true });

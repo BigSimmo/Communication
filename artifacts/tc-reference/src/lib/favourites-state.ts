@@ -141,10 +141,35 @@ export function loadFavouritesState(rephrased?: RephrasedMap): FavouritesState {
 
 export function saveFavouritesState(state: FavouritesState): void {
   // Private browsing / quota-exceeded must not break the toggle handlers —
-  // the in-memory state still updates, persistence just silently degrades.
+  // the in-memory state still updates, and the person is told it wasn't kept.
   try {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-  } catch {}
+    setSaveFailed(false);
+  } catch {
+    setSaveFailed(true);
+  }
+}
+
+let saveFailed = false;
+const saveListeners = new Set<() => void>();
+
+function setSaveFailed(failed: boolean) {
+  if (failed === saveFailed) return;
+  saveFailed = failed;
+  // Saves can run inside a React state updater, so tell listeners afterwards.
+  queueMicrotask(() => saveListeners.forEach((listener) => listener()));
+}
+
+/** True after a refused save, until a save succeeds or the warning is dismissed. */
+export const favouritesSaveFailed = () => saveFailed;
+
+export const dismissFavouritesSaveWarning = () => setSaveFailed(false);
+
+export function subscribeFavouritesSave(listener: () => void): () => void {
+  saveListeners.add(listener);
+  return () => {
+    saveListeners.delete(listener);
+  };
 }
 
 export function toggleFavouriteCard(

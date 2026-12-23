@@ -22,9 +22,9 @@ Before committing, always check the current branch:
 git branch --show-current
 ```
 
-**If you're on `main` or `master`, you MUST create a feature branch first** — unless the user explicitly asked to commit to main. Do not ask the user whether to create a branch; just proceed with branch creation. The `create-branch` skill will still propose a branch name for the user to confirm.
+**If you're on `main` or `master`, you MUST create a feature branch first**. Changes reach `main` only through a pull request (`AGENTS.md`). Do not ask the user whether to create a branch; just proceed with branch creation. The `create-branch` skill will still propose a branch name for the user to confirm.
 
-Use the `create-branch` skill to create the branch. After `create-branch` completes, verify the current branch has changed before proceeding:
+Use the `create-branch` skill to create the branch, or `git switch -c <type>/<short-name>` if that skill is not available. Then, verify the current branch has changed before proceeding:
 
 ```bash
 git branch --show-current
