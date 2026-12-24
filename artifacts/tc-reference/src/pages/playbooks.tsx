@@ -25,6 +25,7 @@ import { categoryStyleFor } from "@/lib/design-tokens";
 import { Button } from "@/components/ui/button";
 import { useFocusTrap } from "@/hooks/use-focus-trap";
 import { PageIntro } from "@/components/page-intro";
+import { SURFACE_CARD } from "@/components/surface-card";
 import { PlaybookTemplateList } from "@/components/playbook-template-list";
 import {
   PLAYBOOK_TEMPLATES,
@@ -39,9 +40,9 @@ const CARD_COLOR: Record<string, string> = Object.fromEntries(
   ),
 );
 
-const FIELD_LABEL = "text-[13px] font-bold tracking-[0.06em] uppercase";
+const FIELD_LABEL = "text-[0.8125rem] font-bold tracking-[0.06em] uppercase";
 const FIELD_INPUT =
-  "w-full text-[16px] px-3.5 rounded-xl outline-none border border-[var(--fg-08)] bg-[var(--fg-05)] text-[var(--fg-90)] focus:border-[var(--brand)]";
+  "w-full text-[1rem] px-3.5 rounded-xl outline-none border border-[var(--fg-08)] bg-[var(--fg-05)] text-[var(--fg-90)] focus:border-[var(--brand)]";
 
 /** The sheet a playbook prints as: its steps in order, one line each. */
 function PlaybookPrintSheet({ playbook }: { playbook: Playbook }) {
@@ -252,7 +253,7 @@ export default function Playbooks() {
             style={{ borderColor: "var(--fg-05)" }}
           >
             <h3
-              className="font-bold text-[17px]"
+              className="font-bold text-[1.0625rem]"
               style={{ color: "var(--fg-90)" }}
             >
               {editingId ? "Edit playbook" : "New playbook"}
@@ -338,7 +339,7 @@ export default function Playbooks() {
                 return (
                   <div key={category} className="flex flex-col gap-1.5">
                     <p
-                      className="flex items-center gap-2 px-3 pt-2 text-[13px] font-bold"
+                      className="flex items-center gap-2 px-3 pt-2 text-[0.8125rem] font-bold"
                       style={{ color: "var(--fg-70)" }}
                     >
                       <span
@@ -355,7 +356,7 @@ export default function Playbooks() {
                           key={card.id}
                           onClick={() => handleToggleCardSelection(card.id)}
                           aria-pressed={isSel}
-                          className="flex items-center justify-between gap-2 text-left px-3 py-2 rounded-lg text-[15px] transition-colors"
+                          className="flex items-center justify-between gap-2 text-left px-3 py-2 rounded-lg text-[0.9375rem] transition-colors"
                           style={{
                             minHeight: 44,
                             background: isSel
@@ -373,7 +374,7 @@ export default function Playbooks() {
                               {card.title}
                             </span>
                             <span
-                              className="text-[12px] font-semibold ml-2"
+                              className="text-[0.8125rem] font-semibold ml-2"
                               style={{ color: "var(--fg-55)" }}
                             >
                               {card.id}
@@ -414,7 +415,7 @@ export default function Playbooks() {
                 return (
                   <li
                     key={id}
-                    className="flex items-center gap-2 text-[15px] rounded-xl pl-3 pr-1 min-h-11"
+                    className="flex items-center gap-2 text-[0.9375rem] rounded-xl pl-3 pr-1 min-h-11"
                     style={{ background: "var(--fg-05)" }}
                   >
                     <span
@@ -471,10 +472,8 @@ export default function Playbooks() {
           {playbooks.length === 0 ? (
             <div
               className="flex flex-col items-center justify-center p-10 rounded-2xl text-center border gap-3"
-              style={{
-                borderColor: "var(--fg-08)",
-                background: "var(--fg-02)",
-              }}
+              data-testid="playbooks-empty"
+              style={SURFACE_CARD}
             >
               <FolderHeart
                 className="w-10 h-10 stroke-[1.5]"
@@ -483,13 +482,13 @@ export default function Playbooks() {
               />
               <div>
                 <p
-                  className="font-bold text-[17px]"
+                  className="font-bold text-[1.0625rem]"
                   style={{ color: "var(--fg-90)" }}
                 >
                   No playbooks yet
                 </p>
                 <p
-                  className="text-[15px] leading-snug max-w-[300px] mx-auto mt-1"
+                  className="text-[0.9375rem] leading-snug max-w-[300px] mx-auto mt-1"
                   style={{ color: "var(--fg-60)" }}
                 >
                   Build your own sequence of cards, or start from one of the
@@ -521,21 +520,21 @@ export default function Playbooks() {
                 >
                   <div className="px-4 pt-4 pb-3">
                     <h2
-                      className="font-bold text-[18px] leading-snug"
+                      className="font-bold text-[1.125rem] leading-snug"
                       style={{ color: "var(--fg-90)" }}
                     >
                       {pb.name}
                     </h2>
                     {pb.description && (
                       <p
-                        className="text-[15px] leading-snug mt-1"
+                        className="text-[0.9375rem] leading-snug mt-1"
                         style={{ color: "var(--fg-60)" }}
                       >
                         {pb.description}
                       </p>
                     )}
                     <p
-                      className="text-[13px] font-semibold mt-1.5"
+                      className="text-[0.8125rem] font-semibold mt-1.5"
                       style={{ color: "var(--fg-55)" }}
                     >
                       {steps.length} {steps.length === 1 ? "step" : "steps"}
@@ -561,7 +560,7 @@ export default function Playbooks() {
                               style={{ minHeight: 56 }}
                             >
                               <span
-                                className="w-8 h-8 rounded-[10px] flex items-center justify-center text-[15px] font-bold flex-shrink-0 tabular-nums"
+                                className="w-8 h-8 rounded-[10px] flex items-center justify-center text-[0.9375rem] font-bold flex-shrink-0 tabular-nums"
                                 style={{
                                   background: `color-mix(in srgb, ${CARD_COLOR[cid]} 16%, transparent)`,
                                   color: "var(--fg-90)",
@@ -573,13 +572,13 @@ export default function Playbooks() {
                               </span>
                               <span className="flex-1 min-w-0">
                                 <span
-                                  className="block text-[16px] font-semibold leading-snug"
+                                  className="block text-[1rem] font-semibold leading-snug"
                                   style={{ color: "var(--fg-90)" }}
                                 >
                                   {c.title}
                                 </span>
                                 <span
-                                  className="block text-[14px] leading-snug mt-0.5"
+                                  className="block text-[0.875rem] leading-snug mt-0.5"
                                   style={{ color: "var(--fg-60)" }}
                                 >
                                   {c.summary}
@@ -689,14 +688,14 @@ export default function Playbooks() {
               <div className="flex flex-col gap-1">
                 <h3
                   id="delete-dialog-title"
-                  className="font-bold text-[17px] leading-tight"
+                  className="font-bold text-[1.0625rem] leading-tight"
                   style={{ color: "var(--fg-90)" }}
                 >
                   Delete playbook?
                 </h3>
                 <p
                   id="delete-dialog-desc"
-                  className="text-[15px] leading-snug"
+                  className="text-[0.9375rem] leading-snug"
                   style={{ color: "var(--fg-60)" }}
                 >
                   Are you sure you want to delete{" "}
@@ -712,7 +711,7 @@ export default function Playbooks() {
               <button
                 ref={cancelDeleteButtonRef}
                 onClick={() => setDeletingPlaybook(null)}
-                className="px-4 py-2 rounded-xl text-[15px] font-semibold transition-all active:scale-95"
+                className="px-4 py-2 rounded-xl text-[0.9375rem] font-semibold transition-all active:scale-95"
                 style={{
                   minHeight: 44,
                   background: "var(--fg-05)",
@@ -724,7 +723,7 @@ export default function Playbooks() {
               </button>
               <button
                 onClick={handleConfirmDelete}
-                className="px-4 py-2 rounded-xl text-[15px] font-bold text-white bg-red-600 hover:bg-red-700 transition-all shadow-sm active:scale-95"
+                className="px-4 py-2 rounded-xl text-[0.9375rem] font-bold text-white bg-red-600 hover:bg-red-700 transition-all shadow-sm active:scale-95"
                 style={{ minHeight: 44 }}
               >
                 Delete

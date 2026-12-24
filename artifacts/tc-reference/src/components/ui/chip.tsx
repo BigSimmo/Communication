@@ -26,7 +26,7 @@ export function Chip({
       type={type}
       aria-pressed={selected}
       className={cn(
-        "inline-flex flex-none items-center gap-[7px] h-[38px] px-3.5 rounded-full text-[14px] font-semibold whitespace-nowrap transition-colors",
+        "inline-flex flex-none items-center gap-[7px] h-[38px] px-3.5 rounded-full text-[0.875rem] font-semibold whitespace-nowrap transition-colors",
         selected
           ? "bg-[var(--fg-90)] text-[hsl(var(--background))]"
           : "bg-[var(--fg-08)] text-[var(--fg-80)]",
@@ -47,7 +47,7 @@ export function Chip({
           DOM text that the accessible name is checked against */}
       {count !== undefined && " "}
       {count !== undefined && (
-        <span className="text-[12px] font-semibold tabular-nums">
+        <span className="text-[0.8125rem] font-semibold tabular-nums">
           {/* Same grouping as the page's own counts ("1,275 phrases") */}
           {count.toLocaleString("en-GB")}
         </span>

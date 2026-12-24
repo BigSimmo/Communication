@@ -149,11 +149,11 @@ test.describe("core flows", () => {
     await expect(
       page.getByRole("heading", { level: 1, name: "Daily Drill" }),
     ).toBeVisible();
-    await expect(
-      page.getByRole("button", { name: "Rate it to finish" }),
-    ).toBeDisabled();
+    // On a phone the ratings are the docked action; finish appears after one.
+    await expect(page.getByTestId("drill-finish")).toHaveCount(0);
 
     const rating = page
+      .getByTestId("dock-bar")
       .getByRole("group", { name: "How does this technique feel?" })
       .getByRole("button", { name: "Getting there" });
     await rating.click();

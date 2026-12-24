@@ -34,7 +34,7 @@ export function DepthDialSection({ cardData }: { cardData: CardData }) {
             above={
               <span className="flex flex-wrap items-baseline gap-x-2">
                 <span
-                  className="text-[14px] font-semibold"
+                  className="text-[0.875rem] font-semibold"
                   style={{ color: "var(--fg-90)" }}
                 >
                   {row.depth}
@@ -63,13 +63,13 @@ export function FieldTipSection({ cardData }: { cardData: CardData }) {
     <CardBlock title="Field tip">
       <Surface className="p-4 flex flex-col gap-2" data-testid="field-tip">
         <p
-          className="text-[17px] font-semibold leading-[1.3]"
+          className="text-[1.0625rem] font-semibold leading-[1.3]"
           style={{ color: "var(--fg-90)" }}
         >
           {tip.headline}
         </p>
         <p
-          className="text-[14px] leading-[1.5] whitespace-pre-line"
+          className="text-[0.875rem] leading-[1.5] whitespace-pre-line"
           style={{ color: "var(--fg-75)" }}
         >
           {tip.body}
@@ -77,7 +77,7 @@ export function FieldTipSection({ cardData }: { cardData: CardData }) {
         {tip.example && (
           <SayBlock className="mt-1">
             <span
-              className="text-[14px] leading-[1.45]"
+              className="text-[0.875rem] leading-[1.45]"
               style={{ color: "var(--fg-80)" }}
             >
               {labelled(
@@ -88,7 +88,7 @@ export function FieldTipSection({ cardData }: { cardData: CardData }) {
             </span>
             {tip.dont && (
               <span
-                className="text-[14px] leading-[1.45]"
+                className="text-[0.875rem] leading-[1.45]"
                 style={{ color: "var(--accent-red)" }}
               >
                 {labelled("Don't", tip.dont, /^(don't|do not)\b/i)}
@@ -96,7 +96,7 @@ export function FieldTipSection({ cardData }: { cardData: CardData }) {
             )}
             {tip.do && (
               <span
-                className="text-[14px] leading-[1.45]"
+                className="text-[0.875rem] leading-[1.45]"
                 style={{ color: "var(--accent-green)" }}
               >
                 {labelled("Do", tip.do, /^do\b(?! not)/i)}
@@ -113,7 +113,7 @@ function StepBody({ step, selfId }: { step: MethodStep; selfId: string }) {
   return (
     <>
       <p
-        className="text-[15px] leading-[1.5] whitespace-pre-line"
+        className="text-[0.9375rem] leading-[1.5] whitespace-pre-line"
         style={{ color: "var(--fg-80)" }}
       >
         <CardRefText text={step.body} selfId={selfId} />
@@ -157,7 +157,7 @@ export function MethodSection({ cardData }: { cardData: CardData }) {
             <>
               <NumberDisc active={open}>{m.step}</NumberDisc>
               <span
-                className="flex-1 min-w-0 text-[17px] font-semibold leading-[1.3]"
+                className="flex-1 min-w-0 text-[1.0625rem] font-semibold leading-[1.3]"
                 style={{ color: "var(--fg-90)" }}
               >
                 <span className="sr-only">Step {m.step}: </span>
@@ -178,7 +178,7 @@ export function MethodSection({ cardData }: { cardData: CardData }) {
             {cardData.liveThreadClues.map((clue) => (
               <li
                 key={clue}
-                className="text-[14px] leading-snug px-3 py-1.5 rounded-[14px]"
+                className="text-[0.875rem] leading-snug px-3 py-1.5 rounded-[14px]"
                 style={{ background: "var(--fg-08)", color: "var(--fg-85)" }}
               >
                 {clue}

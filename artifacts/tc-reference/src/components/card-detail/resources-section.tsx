@@ -39,7 +39,7 @@ export function ResourcesSection({ cardData }: { cardData: CardData }) {
             />
             <span className="flex-1 min-w-0 flex flex-col gap-0.5">
               <span
-                className="text-[16px] font-semibold leading-[1.3]"
+                className="text-[1rem] font-semibold leading-[1.3]"
                 style={{ color: "var(--fg-90)" }}
               >
                 View the visual card
@@ -69,7 +69,7 @@ export function ResourcesSection({ cardData }: { cardData: CardData }) {
               />
               <span className="flex-1 min-w-0 flex flex-col gap-0.5">
                 <span
-                  className="text-[16px] font-semibold leading-[1.3]"
+                  className="text-[1rem] font-semibold leading-[1.3]"
                   style={{ color: "var(--fg-90)" }}
                 >
                   {resource.label}

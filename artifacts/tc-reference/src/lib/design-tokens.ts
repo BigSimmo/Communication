@@ -1,11 +1,9 @@
 import type { CardImpact } from "./data";
 
 /**
- * Single source of truth for impact-badge styling across pages.
- * Colour values live in index.css as `--impact-*` custom properties with
- * dark defaults and light-theme overrides, so the same mapping adapts to
- * both themes: High = amber (the only coloured tier, so it leads),
- * Medium = strong neutral, Low = muted neutral.
+ * Single source of truth for impact-badge styling across pages. All three
+ * tiers are neutral so none reads as a warning; they differ by fill: High has
+ * the strongest, Medium a light one, Low the faintest with muted text.
  */
 export const IMPACT_STYLES: Record<
   CardImpact,
@@ -13,18 +11,18 @@ export const IMPACT_STYLES: Record<
 > = {
   high: {
     label: "High",
-    color: "var(--impact-high)",
-    bg: "color-mix(in srgb, var(--impact-high) 20%, transparent)",
+    color: "var(--fg-90)",
+    bg: "var(--fg-15)",
   },
   medium: {
     label: "Medium",
     color: "var(--impact-medium)",
-    bg: "var(--fg-08)",
+    bg: "var(--fg-06)",
   },
   low: {
     label: "Low",
     color: "var(--impact-low)",
-    bg: "var(--fg-06)",
+    bg: "var(--fg-04)",
   },
 };
 

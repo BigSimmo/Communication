@@ -79,7 +79,7 @@ function ActionButton({
         {icon}
       </span>
       <span
-        className="text-[13px] font-medium"
+        className="text-[0.8125rem] font-medium"
         style={{ color: "var(--fg-80)" }}
       >
         {label}
@@ -174,7 +174,7 @@ function ShareSheetBody({
           data-testid="share-preview"
         >
           {item.cardTitle && (
-            <span className="flex items-center gap-1.5 text-[13px] font-semibold">
+            <span className="flex items-center gap-1.5 text-[0.8125rem] font-semibold">
               <span
                 aria-hidden="true"
                 className="w-2 h-2 rounded-full"
@@ -187,21 +187,24 @@ function ShareSheetBody({
           )}
           {mode === "link" && link ? (
             <span
-              className="text-[15px] break-all"
+              className="text-[0.9375rem] break-all"
               style={{ color: "var(--fg-80)" }}
             >
               {link}
             </span>
           ) : (
             <span
-              className="font-serif text-[26px] leading-[1.25]"
+              className="font-serif text-[1.625rem] leading-[1.25]"
               style={{ color: "var(--fg-90)" }}
             >
               &ldquo;{item.text}&rdquo;
             </span>
           )}
           {item.hint && mode === "phrase" && (
-            <span className="text-[13px]" style={{ color: "var(--fg-60)" }}>
+            <span
+              className="text-[0.8125rem]"
+              style={{ color: "var(--fg-60)" }}
+            >
               {item.hint}
             </span>
           )}
@@ -230,7 +233,7 @@ function ShareSheetBody({
                     setStatus(null);
                     setCopied(false);
                   }}
-                  className="h-10 rounded-[11px] text-[15px] font-semibold"
+                  className="h-10 rounded-[11px] text-[0.9375rem] font-semibold"
                   style={
                     selected
                       ? {
@@ -291,7 +294,7 @@ function ShareSheetBody({
         <p
           role="status"
           aria-live="polite"
-          className="min-h-5 text-[13px] text-center"
+          className="min-h-5 text-[0.8125rem] text-center"
           style={{ color: "var(--fg-70)" }}
         >
           {status}

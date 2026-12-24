@@ -100,6 +100,10 @@ export function filterPhrases(
 export interface FilterCounts {
   tone: Partial<Record<CanonicalTone, number>>;
   length: Partial<Record<PhraseLength, number>>;
+  /** Distinct phrases that "Any" would show in each row. Not the sum of the
+      chips: a line with several tones is counted under each of them. */
+  anyTone: number;
+  anyLength: number;
 }
 
 /**
@@ -114,16 +118,22 @@ export function countFacets(
   const query = normalise(filter.query.trim());
   const tone: FilterCounts["tone"] = {};
   const length: FilterCounts["length"] = {};
+  let anyTone = 0;
+  let anyLength = 0;
   for (const p of phrases) {
     if (!matchesQuery(p, query)) continue;
     const len = phraseLength(p.text);
     const tones = phraseTones(p);
-    if (!filter.length || len === filter.length)
+    if (!filter.length || len === filter.length) {
+      anyTone += 1;
       for (const t of tones) tone[t] = (tone[t] ?? 0) + 1;
-    if (!filter.tone || tones.includes(filter.tone))
+    }
+    if (!filter.tone || tones.includes(filter.tone)) {
+      anyLength += 1;
       length[len] = (length[len] ?? 0) + 1;
+    }
   }
-  return { tone, length };
+  return { tone, length, anyTone, anyLength };
 }
 
 export interface PhraseGroupByCard {

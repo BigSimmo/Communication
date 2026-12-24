@@ -6,6 +6,11 @@
 .phrase-text {
   font-family: var(--app-font-phrase);
 }
+/* Settings > Larger text. Type and spacing are in rem, so raising the root
+   scales every screen; saveable lines grow a little more. */
+:root[data-large-phrases] {
+  font-size: 112.5%;
+}
 :root[data-large-phrases] .phrase-text {
   font-size: 1.1875rem !important;
   line-height: 1.4 !important;
@@ -177,7 +182,7 @@
 
 /* Settings sheet building blocks */
 .settings-eyebrow {
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -201,13 +206,13 @@
   border-top: 1px solid var(--fg-07);
 }
 .settings-row-title {
-  font-size: 17px;
+  font-size: 1.0625rem;
   font-weight: 600;
   line-height: 1.3;
   color: var(--fg-90);
 }
 .settings-row-meta {
-  font-size: 14px;
+  font-size: 0.875rem;
   line-height: 1.4;
   color: var(--fg-70);
 }

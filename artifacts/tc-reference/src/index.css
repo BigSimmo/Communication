@@ -246,7 +246,6 @@
   --gradient-active: linear-gradient(135deg, #fbbf24 0%, #d97706 100%);
 
   /* ── Semantic metric colours (impact / difficulty / misuse badges) ── */
-  --impact-high: #f59e0b;
   --impact-medium: var(--fg-80);
   --impact-low: var(--fg-65);
 
@@ -295,7 +294,7 @@
   --safe-left: env(safe-area-inset-left, 0px);
   --safe-right: env(safe-area-inset-right, 0px);
   --content-safe-left: var(--safe-left);
-  --sidebar-w: calc(200px + var(--safe-left));
+  --sidebar-w: calc(13.5rem + var(--safe-left));
   --z-overlay: 50;
   --z-modal: 60;
   --z-search: 70;
@@ -417,7 +416,6 @@
   --brand-text: #9f4708;
 
   /* Semantic metric colours — darkened for contrast on light surfaces */
-  --impact-high: #92400e;
   --impact-medium: var(--fg-80);
   --impact-low: var(--fg-65);
 
@@ -547,7 +545,7 @@ body {
 /* Small phones (iPhone SE): keep "Playbooks" whole */
 @media (max-width: 359.98px) {
   .tab-bar-label {
-    font-size: 10.5px;
+    font-size: min(0.6875rem, 3.3vw);
     letter-spacing: -0.02em;
     padding-inline: 0;
   }
@@ -871,7 +869,7 @@ body {
   input,
   textarea,
   select {
-    font-size: 16px;
+    font-size: max(16px, 1rem);
   }
 }
 

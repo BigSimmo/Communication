@@ -7,14 +7,13 @@ import {
   Search,
   ChevronRight,
   X,
-  Settings,
   Share,
 } from "lucide-react";
 import { useFavourites } from "@/lib/favourites-context";
 import type { FavouritePhrase } from "@/lib/favourites-state";
 import { LIBRARY_CATEGORIES } from "@/lib/data";
 import { useCopyFeedback } from "@/hooks/use-copy-feedback";
-import { categoryStyleFor } from "@/lib/design-tokens";
+import { categoryStyleFor, difficultyLabel } from "@/lib/design-tokens";
 import { SegmentedTabs } from "@/components/ui/segmented-tabs";
 import { ListRow } from "@/components/ui/list-row";
 import { Button } from "@/components/ui/button";
@@ -23,6 +22,8 @@ import { SettingsSheet } from "@/components/settings-sheet";
 import { ShareSheet } from "@/components/share-sheet";
 import type { ShareItem } from "@/components/share-sheet";
 import { usePageTitleRef } from "@/lib/page-title";
+import { PAGE_TITLE_CLASS } from "@/components/page-intro";
+import { SURFACE_CARD } from "@/components/surface-card";
 
 const CARD_META: Record<
   string,
@@ -57,8 +58,8 @@ function CategoryMeta({ category }: { category: string }) {
 function EmptyPanel({ children }: { children: string }) {
   return (
     <p
-      className="settings-card px-5 py-6 text-center text-[15px]"
-      style={{ color: "var(--fg-70)" }}
+      className="settings-card px-5 py-6 text-center text-[0.9375rem]"
+      style={{ ...SURFACE_CARD, color: "var(--fg-70)" }}
     >
       {children}
     </p>
@@ -130,34 +131,20 @@ export default function Favourites() {
 
   return (
     <div className="flex flex-col bg-background w-full max-w-2xl mx-auto">
-      <div className="px-4 md:px-6 pt-4 md:pt-6 pb-3 flex items-end justify-between gap-3">
-        <div className="flex flex-col gap-1 min-w-0">
-          <span
-            className="text-[13px] font-bold tracking-[0.06em] uppercase"
-            style={{ color: "var(--fg-60)" }}
-          >
-            {totalSaved} {totalSaved === 1 ? "item" : "items"} · on this device
-          </span>
-          <h1
-            ref={pageTitleRef}
-            className="text-[34px] leading-[1.1] font-extrabold tracking-[-0.02em]"
-            style={{ color: "var(--fg-90)" }}
-          >
-            Saved
-          </h1>
-        </div>
-        <button
-          type="button"
-          onClick={() => setSettingsOpen(true)}
-          aria-label="Settings"
-          aria-haspopup="dialog"
-          data-testid="open-settings"
-          data-print-hide
-          className={iconButton}
-          style={{ background: "var(--fg-08)", color: "var(--fg-90)" }}
+      <div className="px-4 md:px-6 pt-4 md:pt-6 pb-3 flex flex-col gap-1">
+        <span
+          className="text-[0.8125rem] font-bold tracking-[0.06em] uppercase"
+          style={{ color: "var(--fg-60)" }}
         >
-          <Settings className="w-5 h-5" aria-hidden="true" />
-        </button>
+          {totalSaved} {totalSaved === 1 ? "item" : "items"} · on this device
+        </span>
+        <h1
+          ref={pageTitleRef}
+          className={PAGE_TITLE_CLASS}
+          style={{ color: "var(--fg-90)" }}
+        >
+          Saved
+        </h1>
       </div>
 
       <div className="px-4 md:px-6 pb-12 flex flex-col gap-5">
@@ -202,7 +189,7 @@ export default function Favourites() {
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search saved items"
                 aria-label="Search saved items"
-                className="w-full text-[15px] pl-10 pr-11 h-11 rounded-xl outline-none"
+                className="w-full text-[0.9375rem] pl-10 pr-11 h-11 rounded-xl outline-none"
                 style={{
                   background: "var(--fg-05)",
                   border: "1px solid var(--fg-08)",
@@ -238,7 +225,11 @@ export default function Favourites() {
                     : "Tap the heart on any technique to save it here."}
                 </EmptyPanel>
               ) : (
-                <ul className="settings-card" aria-label="Saved techniques">
+                <ul
+                  className="settings-card"
+                  style={SURFACE_CARD}
+                  aria-label="Saved techniques"
+                >
                   {favCards.map((id) => {
                     const meta = CARD_META[id];
                     return (
@@ -254,7 +245,7 @@ export default function Favourites() {
                               <span className="flex flex-wrap items-center gap-x-2">
                                 <CategoryMeta category={meta.category} />
                                 <span aria-hidden="true">·</span>
-                                <span>{meta.difficulty}</span>
+                                <span>{difficultyLabel(meta.difficulty)}</span>
                               </span>
                             }
                             className="pr-1"
@@ -302,6 +293,7 @@ export default function Favourites() {
                       key={cardId}
                       aria-label={title}
                       className="settings-card"
+                      style={SURFACE_CARD}
                       data-testid={`favourite-phrase-group-${cardId}`}
                     >
                       <Link
@@ -310,14 +302,14 @@ export default function Favourites() {
                       >
                         <span className="flex-1 min-w-0 flex flex-col">
                           <span
-                            className="text-[15px] font-semibold truncate"
+                            className="text-[0.9375rem] font-semibold truncate"
                             style={{ color: "var(--fg-90)" }}
                           >
                             {title}
                           </span>
                           {meta && (
                             <span
-                              className="text-[13px]"
+                              className="text-[0.8125rem]"
                               style={{ color: "var(--fg-60)" }}
                             >
                               <CategoryMeta category={meta.category} />
@@ -354,7 +346,7 @@ export default function Favourites() {
                                 className="flex-1 min-w-0 flex items-center gap-3 pl-4 pr-1 py-3 min-h-14 text-left"
                               >
                                 <span
-                                  className="phrase-text flex-1 text-[17px] leading-snug"
+                                  className="phrase-text flex-1 text-[1.0625rem] leading-snug"
                                   style={{
                                     color: isCopied
                                       ? "var(--brand-text)"
@@ -417,6 +409,7 @@ export default function Favourites() {
 
         <div
           className="settings-card"
+          style={SURFACE_CARD}
           data-testid="backup-nudge"
           data-print-hide
         >

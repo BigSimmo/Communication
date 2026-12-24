@@ -125,6 +125,36 @@ describe("Library home", () => {
     expect(screen.queryByTestId("library-help-now")).not.toBeInTheDocument();
   });
 
+  it("puts the welcome and drill in one card, with no Quick Lookup row", () => {
+    render(
+      <Wrapper>
+        <Library />
+      </Wrapper>,
+    );
+    const card = screen.getByTestId("library-today");
+    expect(card).toContainElement(screen.getByTestId("library-welcome"));
+    expect(card).toContainElement(screen.getByTestId("library-today-drill"));
+    expect(card).not.toContainElement(screen.getByTestId("library-help-now"));
+    expect(screen.getByTestId("library-welcome-scope")).toHaveTextContent(
+      "This app helps with words, not clinical risk decisions. Follow your local protocol.",
+    );
+    expect(screen.queryByTestId("library-today-quick")).not.toBeInTheDocument();
+  });
+
+  it("names categories in words and hides TC codes in rows", () => {
+    render(
+      <Wrapper>
+        <Library />
+      </Wrapper>,
+    );
+    expect(
+      screen.getByRole("heading", { level: 2, name: /Voice and presence/ }),
+    ).toBeInTheDocument();
+    expect(screen.getByTestId("card-link-TC001")).not.toHaveTextContent(
+      "TC001",
+    );
+  });
+
   it("skips the welcome for a reader who has already opened a card", () => {
     recordRecentCard("TC001");
     render(

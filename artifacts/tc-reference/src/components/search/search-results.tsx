@@ -54,7 +54,7 @@ function Message({ children }: { children: ReactNode }) {
   return (
     <p
       role="status"
-      className="py-10 text-center text-[15px]"
+      className="py-10 text-center text-[0.9375rem]"
       style={{ color: "var(--fg-70)" }}
     >
       {children}
@@ -101,7 +101,7 @@ export function SearchResults({
       <div className="flex flex-col items-center gap-3 py-10">
         <p
           role="status"
-          className="text-[15px]"
+          className="text-[0.9375rem]"
           style={{ color: "var(--fg-70)" }}
         >
           Search is unavailable right now.
@@ -132,13 +132,13 @@ export function SearchResults({
       <div className="flex flex-col gap-4" data-testid="search-no-results">
         <div className="flex flex-col gap-1" role="status">
           <h1
-            className="text-[22px] leading-[1.2] font-bold tracking-[-0.01em]"
+            className="text-[1.375rem] leading-[1.2] font-bold tracking-[-0.01em]"
             style={{ color: "var(--fg-90)" }}
           >
             Nothing for “{results.query}”
           </h1>
           <p
-            className="text-[15px] leading-[1.45]"
+            className="text-[0.9375rem] leading-[1.45]"
             style={{ color: "var(--fg-70)" }}
           >
             Try fewer words or a different one, or start from here.
@@ -236,7 +236,7 @@ export function SearchResults({
 
       {results.correctedQuery ? (
         <p
-          className="text-[13px] leading-[1.35]"
+          className="text-[0.8125rem] leading-[1.35]"
           style={{ color: "var(--fg-60)" }}
           data-testid="search-corrected"
         >
@@ -246,7 +246,7 @@ export function SearchResults({
       ) : (
         also.length > 0 && (
           <p
-            className="text-[13px] leading-[1.35]"
+            className="text-[0.8125rem] leading-[1.35]"
             style={{ color: "var(--fg-60)" }}
             data-testid="search-also"
           >
@@ -273,7 +273,7 @@ export function SearchResults({
                     aria-hidden="true"
                   />
                   <span
-                    className="flex-1 min-w-0 truncate text-[15px]"
+                    className="flex-1 min-w-0 truncate text-[0.9375rem]"
                     style={{ color: "var(--fg-90)" }}
                   >
                     {suggestion}
@@ -327,7 +327,7 @@ export function SearchResults({
                       type="button"
                       onClick={() => onKind(group)}
                       data-testid={`search-see-all-${group}`}
-                      className="tap-target-y -my-2 min-h-6 pl-3 text-[13px] font-semibold"
+                      className="tap-target-y -my-2 min-h-6 pl-3 text-[0.8125rem] font-semibold"
                       style={{ color: "var(--brand-text)" }}
                     >
                       See all {counts[group]}
@@ -367,7 +367,7 @@ export function SearchResults({
                 )}
                 {expanded === shown && beyond > 0 && (
                   <p
-                    className="text-center text-[13px]"
+                    className="text-center text-[0.8125rem]"
                     style={{ color: "var(--fg-60)" }}
                   >
                     Showing the closest {fetched} of {results.totals[shown]}.

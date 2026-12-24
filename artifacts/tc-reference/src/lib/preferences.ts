@@ -8,7 +8,7 @@ import { useStorageSync } from "./storage-sync";
  * A missing, corrupt or old-shaped record reads as the defaults.
  */
 export interface Preferences {
-  /** Show phrases (anything marked `.phrase-text`) at a larger size. */
+  /** Larger text everywhere; the key keeps its older name for saved data. */
   largePhrases: boolean;
 }
 

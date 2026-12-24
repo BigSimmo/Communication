@@ -2,21 +2,14 @@ import { useEffect, useRef, useState } from "react";
 import { Check, ChevronDown } from "lucide-react";
 
 // Segment style inside the single line filter bar: inactive segments sit flat
-// on the bar, the active one lifts into an amber pill
+// on the bar, the active one takes the selected chip's navy fill
 const segmentStyle = (active: boolean, open: boolean): React.CSSProperties => ({
-  background: active
-    ? "var(--gradient-active)"
-    : open
-      ? "var(--fg-08)"
-      : "transparent",
+  background: active ? "var(--fg-90)" : open ? "var(--fg-08)" : "transparent",
   color: active
-    ? "var(--brand-contrast)"
+    ? "hsl(var(--background))"
     : open
       ? "var(--fg-90)"
       : "var(--fg-60)",
-  boxShadow: active
-    ? "0 1px 6px color-mix(in srgb, var(--brand) 30%, transparent)"
-    : "none",
 });
 
 export interface DropdownOption {
@@ -131,7 +124,7 @@ export function FilterDropdown({
         aria-label={`${label} filter${active ? `: ${currentLabel}` : ""}`}
         title={active ? currentLabel : undefined}
         data-testid={testId}
-        className="library-filter-control w-full inline-flex h-full min-w-0 items-center justify-center gap-1 rounded-full px-1.5 text-[11.5px] font-semibold transition-all"
+        className="library-filter-control w-full inline-flex h-full min-w-0 items-center justify-center gap-1 rounded-full px-1.5 text-[0.8125rem] font-semibold transition-all"
         style={segmentStyle(active, open)}
       >
         {icon}
@@ -179,7 +172,7 @@ export function FilterDropdown({
                   tabIndex={-1}
                   onClick={() => select(option.value)}
                   data-testid={`${testId}-option-${slug}`}
-                  className="tap-target-y w-full flex items-center justify-between gap-3 rounded-lg px-3 py-2 text-left text-[13px] font-medium transition-colors whitespace-nowrap hover:bg-[var(--fg-05)]"
+                  className="tap-target-y w-full flex items-center justify-between gap-3 rounded-lg px-3 py-2 text-left text-[0.8125rem] font-medium transition-colors whitespace-nowrap hover:bg-[var(--fg-05)]"
                   style={{
                     color: selected ? "var(--brand-text)" : "var(--fg-60)",
                     background: selected

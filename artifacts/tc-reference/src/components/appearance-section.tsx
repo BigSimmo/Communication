@@ -1,4 +1,5 @@
 import { useId } from "react";
+import { SURFACE_CARD } from "@/components/surface-card";
 import { useTheme } from "@/lib/theme";
 import type { ThemeChoice } from "@/lib/theme";
 import { usePreferences } from "@/lib/preferences";
@@ -40,7 +41,7 @@ export function AppearanceSection() {
               aria-checked={active}
               onClick={() => setChoice(value)}
               data-testid={`appearance-${value}`}
-              className="h-10 rounded-[11px] text-[15px] font-semibold transition-colors"
+              className="h-10 rounded-[11px] text-[0.9375rem] font-semibold transition-colors"
               style={
                 active
                   ? {
@@ -56,15 +57,15 @@ export function AppearanceSection() {
           );
         })}
       </div>
-      <div className="settings-card">
+      <div className="settings-card" style={SURFACE_CARD}>
         <div className="settings-row">
           <label
             htmlFor={switchId}
             className="settings-row-title flex-1 min-w-0 flex flex-col gap-0.5 cursor-pointer"
           >
-            Larger phrase text
+            Larger text
             <span className="settings-row-meta">
-              Easier to read a line at a glance
+              Makes everything in the app bigger
             </span>
           </label>
           <input

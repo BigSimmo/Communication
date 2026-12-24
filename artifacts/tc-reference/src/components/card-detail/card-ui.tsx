@@ -22,7 +22,7 @@ export function useCardCopy(): CardCopy {
 }
 
 // ── Type ──────────────────────────────────────────────────────────────────
-export const EYEBROW = "text-[12px] font-bold uppercase tracking-[0.06em]";
+export const EYEBROW = "text-[0.8125rem] font-bold uppercase tracking-[0.06em]";
 
 /** Words to say: a touch larger than body copy, never truncated. */
 export function Phrase({
@@ -43,10 +43,10 @@ export function Phrase({
         // .phrase-text follows the Settings sheet's larger-phrases switch.
         // The hero size is already bigger than that setting, so it is left.
         size === "lg"
-          ? "text-[21px] leading-[1.3] font-semibold tracking-[-0.01em]"
+          ? "text-[1.3125rem] leading-[1.3] font-semibold tracking-[-0.01em]"
           : size === "sm"
-            ? "phrase-text text-[15px] leading-[1.4]"
-            : "phrase-text text-[17px] leading-[1.35]",
+            ? "phrase-text text-[0.9375rem] leading-[1.4]"
+            : "phrase-text text-[1.0625rem] leading-[1.35]",
         className,
       )}
       style={{ color: muted ? "var(--fg-70)" : "var(--fg-90)" }}
@@ -69,7 +69,7 @@ export function Label({
   return (
     <span
       className={cn(
-        "flex items-center gap-1.5 text-[12px] font-bold uppercase tracking-[0.04em]",
+        "flex items-center gap-1.5 text-[0.8125rem] font-bold uppercase tracking-[0.04em]",
         className,
       )}
       style={{ color }}
@@ -88,7 +88,7 @@ export function Meta({
 }) {
   return (
     <span
-      className={cn("block text-[13px] leading-[1.4]", className)}
+      className={cn("block text-[0.8125rem] leading-[1.4]", className)}
       style={{ color: "var(--fg-60)" }}
     >
       {children}
@@ -139,7 +139,7 @@ export function CardBlock({
         {action ??
           (meta !== undefined && (
             <span
-              className="text-[13px] flex-none"
+              className="text-[0.8125rem] flex-none"
               style={{ color: "var(--fg-60)" }}
             >
               {meta}
@@ -247,7 +247,7 @@ export function NumberDisc({
       aria-hidden="true"
       className={cn(
         "flex-none rounded-full flex items-center justify-center font-bold tabular-nums",
-        small ? "w-6 h-6 text-[12px]" : "w-7 h-7 text-[14px]",
+        small ? "w-6 h-6 text-[0.8125rem]" : "w-7 h-7 text-[0.875rem]",
       )}
       style={
         active
@@ -282,7 +282,7 @@ export function MarkedList({
             {mark}
           </span>
           <span
-            className="flex-1 min-w-0 text-[15px] leading-[1.45]"
+            className="flex-1 min-w-0 text-[0.9375rem] leading-[1.45]"
             style={{ color: "var(--fg-85)" }}
           >
             {renderItem ? renderItem(item) : item}
@@ -482,7 +482,7 @@ export function Disclosure({
         aria-expanded={open}
         aria-controls={panelId}
         data-testid={testId}
-        className="self-start -ml-2 px-2 min-h-11 inline-flex items-center gap-1.5 rounded-lg text-[14px] font-semibold transition-colors hover:bg-[var(--fg-05)] active:bg-[var(--fg-05)]"
+        className="self-start -ml-2 px-2 min-h-11 inline-flex items-center gap-1.5 rounded-lg text-[0.875rem] font-semibold transition-colors hover:bg-[var(--fg-05)] active:bg-[var(--fg-05)]"
         style={{ color: "var(--brand-text)" }}
       >
         {open ? (openLabel ?? label) : label}

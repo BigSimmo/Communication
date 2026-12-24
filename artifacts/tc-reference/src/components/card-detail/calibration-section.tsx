@@ -29,7 +29,7 @@ function Signals({
         {items.map((item, i) => (
           <li
             key={i}
-            className="text-[14px] leading-[1.45]"
+            className="text-[0.875rem] leading-[1.45]"
             style={{ color: "var(--fg-85)" }}
           >
             <CardRefText text={item} selfId={selfId} />

@@ -11,7 +11,7 @@ import { parseSpokenLine } from "./best-line";
 function Level({ children, color }: { children: string; color: string }) {
   return (
     <span
-      className="w-[52px] flex-none pt-[3px] text-[12px] font-bold uppercase tracking-[0.04em]"
+      className="w-[52px] flex-none pt-[3px] text-[0.8125rem] font-bold uppercase tracking-[0.04em]"
       style={{ color }}
     >
       {children}

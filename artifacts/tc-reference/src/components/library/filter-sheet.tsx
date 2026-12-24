@@ -123,7 +123,7 @@ export function LibraryFilterSheet({
           style={{ background: "var(--fg-15)" }}
         />
         <div className="flex flex-shrink-0 items-center justify-between gap-3 pl-4 pr-1.5 pt-1">
-          <h2 id={titleId} className="text-[16px] font-bold leading-tight">
+          <h2 id={titleId} className="text-[1rem] font-bold leading-tight">
             Filters
           </h2>
           <button
@@ -145,7 +145,7 @@ export function LibraryFilterSheet({
               <section key={group.testId} className="pt-3">
                 <h3
                   id={headingId}
-                  className="mb-2 text-[11px] font-bold uppercase tracking-[0.08em]"
+                  className="mb-2 text-[0.8125rem] font-bold uppercase tracking-[0.08em]"
                   style={{ color: "var(--fg-50)" }}
                 >
                   {group.label}
@@ -164,13 +164,13 @@ export function LibraryFilterSheet({
                         aria-pressed={selected}
                         onClick={() => group.onChange(option.value)}
                         data-testid={`${group.testId}-${slugify(option.value)}`}
-                        className="inline-flex min-h-11 items-center gap-1.5 rounded-full px-3.5 text-[13px] font-semibold transition-colors"
+                        className="inline-flex min-h-11 items-center gap-1.5 rounded-full px-3.5 text-[0.8125rem] font-semibold transition-colors"
                         style={{
                           background: selected
-                            ? "var(--gradient-active)"
+                            ? "var(--fg-90)"
                             : "var(--fg-05)",
                           color: selected
-                            ? "var(--brand-contrast)"
+                            ? "hsl(var(--background))"
                             : "var(--fg-70)",
                           border: selected
                             ? "1px solid transparent"
@@ -205,7 +205,7 @@ export function LibraryFilterSheet({
             onClick={onClearAll}
             disabled={activeCount === 0}
             data-testid="library-filter-sheet-clear"
-            className="min-h-11 flex-shrink-0 rounded-full px-4 text-[13px] font-semibold transition-opacity disabled:opacity-40"
+            className="min-h-11 flex-shrink-0 rounded-full px-4 text-[0.8125rem] font-semibold transition-opacity disabled:opacity-40"
             style={{
               background: "var(--fg-05)",
               border: "1px solid var(--fg-08)",
@@ -218,9 +218,9 @@ export function LibraryFilterSheet({
             type="button"
             onClick={onClose}
             data-testid="library-filter-sheet-show"
-            className="min-h-11 min-w-0 flex-1 truncate rounded-full px-4 text-[14px] font-bold transition-transform active:scale-[0.98]"
+            className="min-h-11 min-w-0 flex-1 truncate rounded-full px-4 text-[0.875rem] font-bold transition-transform active:scale-[0.98]"
             style={{
-              background: "var(--gradient-active)",
+              background: "var(--brand)",
               color: "var(--brand-contrast)",
             }}
           >

@@ -116,7 +116,9 @@ describe("Saved page", () => {
 
   it("opens Settings with theme, phrase size, drill track, device and backup", () => {
     renderSaved();
-    fireEvent.click(screen.getByRole("button", { name: "Settings" }));
+    fireEvent.click(
+      screen.getByRole("button", { name: /Back up your saved items/ }),
+    );
     const sheet = screen.getByRole("dialog", { name: "Settings" });
 
     const theme = within(sheet).getByRole("radiogroup", { name: "Theme" });
@@ -126,9 +128,7 @@ describe("Saved page", () => {
     fireEvent.click(within(theme).getByRole("radio", { name: "System" }));
     expect(localStorage.getItem("tc_theme")).toBeNull();
 
-    fireEvent.click(
-      within(sheet).getByRole("switch", { name: /Larger phrase text/ }),
-    );
+    fireEvent.click(within(sheet).getByRole("switch", { name: /Larger text/ }));
     expect(document.documentElement).toHaveAttribute(
       "data-large-phrases",
       "true",

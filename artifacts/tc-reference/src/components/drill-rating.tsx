@@ -31,7 +31,7 @@ export function DrillRating({
     >
       <p
         id={promptId}
-        className="text-[12px] font-bold uppercase tracking-[0.06em]"
+        className="text-[0.8125rem] font-bold uppercase tracking-[0.06em]"
         style={{ color: "var(--fg-60)" }}
       >
         {prompt}
@@ -49,21 +49,23 @@ export function DrillRating({
               data-testid={`drill-rating-${rating}`}
               className="min-h-[52px] px-1 py-2 rounded-[14px] flex flex-col items-center justify-center gap-0.5 text-center transition-transform active:scale-[0.98] motion-reduce:transition-none"
               style={{
-                background: selected
-                  ? "color-mix(in srgb, var(--brand) 14%, transparent)"
-                  : "var(--fg-08)",
-                boxShadow: selected ? "inset 0 0 0 2px var(--brand)" : "none",
+                // Selected is navy, as on a chip; amber is the main action.
+                background: selected ? "var(--fg-90)" : "var(--fg-08)",
               }}
             >
               <span
-                className="text-[15px] leading-tight font-bold"
-                style={{ color: "var(--fg-90)" }}
+                className="text-[0.8125rem] min-[360px]:text-[0.9375rem] leading-tight font-bold"
+                style={{
+                  color: selected ? "hsl(var(--background))" : "var(--fg-90)",
+                }}
               >
                 {RATING_LABELS[rating]}
               </span>{" "}
               <span
-                className="text-[13px] leading-tight font-medium"
-                style={{ color: "var(--fg-60)" }}
+                className="text-[0.8125rem] leading-tight font-medium"
+                style={{
+                  color: selected ? "hsl(var(--background))" : "var(--fg-60)",
+                }}
               >
                 {shortGapLabel(gaps[rating])}
               </span>

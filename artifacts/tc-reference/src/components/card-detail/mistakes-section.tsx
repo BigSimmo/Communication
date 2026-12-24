@@ -30,7 +30,7 @@ export function MistakesSection({ cardData }: { cardData: CardData }) {
                 aria-hidden="true"
               />
               <span
-                className="flex-1 min-w-0 text-[16px] font-semibold leading-[1.3]"
+                className="flex-1 min-w-0 text-[1rem] font-semibold leading-[1.3]"
                 style={{ color: "var(--fg-90)" }}
               >
                 {m.mistake}

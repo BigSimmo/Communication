@@ -17,8 +17,7 @@ import {
 
 export type LibraryCardMeta = (typeof LIBRARY_CATEGORIES)[string][number];
 
-// One glyph per category gives the list a visual rhythm without repeating
-// the TC code, which already sits in each row's meta line.
+// One glyph per category gives the list a visual rhythm.
 const CATEGORY_ICON: Record<string, typeof BookOpen> = {
   "Voice / Presence": Mic,
   "Influence / Framing": Compass,
@@ -85,13 +84,13 @@ export function LibraryCardRow({
         </span>
         <span className="flex-1 min-w-0">
           <span
-            className="block text-[15px] font-semibold leading-snug line-clamp-2"
+            className="block text-[0.9375rem] font-semibold leading-snug line-clamp-2"
             style={{ color: "var(--fg-90)" }}
           >
             {card.title}
             {CORE_CARD_SET.has(card.id) && (
               <span
-                className="ml-1.5 inline-block align-middle rounded-full px-1.5 py-px text-[10.5px] font-semibold leading-4"
+                className="ml-1.5 inline-block align-middle rounded-full px-1.5 py-px text-[0.8125rem] font-semibold leading-4"
                 style={{
                   background:
                     "color-mix(in srgb, var(--brand) 14%, transparent)",
@@ -104,34 +103,27 @@ export function LibraryCardRow({
             )}
           </span>
           <span
-            className="mt-0.5 block text-[13px] leading-[1.4] line-clamp-2"
+            className="mt-0.5 block text-[0.8125rem] leading-[1.4] line-clamp-2"
             style={{ color: "var(--fg-70)" }}
             data-testid={`card-summary-${card.id}`}
           >
             {card.summary}
           </span>
           <span
-            className="mt-1.5 flex flex-wrap items-center gap-x-1.5 gap-y-1 text-[12px]"
+            className="mt-1.5 flex flex-wrap items-center gap-x-1.5 gap-y-1 text-[0.8125rem]"
             style={{ color: "var(--fg-55)" }}
           >
-            <span
-              className="font-medium tabular-nums"
-              style={{ color: "var(--fg-55)" }}
-            >
-              {card.id}
-            </span>
             {showCategory && (
               <>
-                <span aria-hidden="true">·</span>
                 <span>{cat.short}</span>
+                <span aria-hidden="true">·</span>
               </>
             )}
-            <span aria-hidden="true">·</span>
             <span>{difficultyLabel(card.difficulty)}</span>
             {/* Named in full, so "Medium · Medium impact" never reads as a
                 repeated word; matches the tags on the card itself. */}
             <span
-              className="ml-0.5 text-[11px] font-semibold px-1.5 py-px rounded-md whitespace-nowrap"
+              className="ml-0.5 text-[0.8125rem] font-semibold px-1.5 py-px rounded-md whitespace-nowrap"
               style={{ background: badge.bg, color: badge.color }}
               data-testid={`card-impact-${card.id}`}
             >

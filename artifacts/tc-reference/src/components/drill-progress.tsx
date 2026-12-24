@@ -9,7 +9,7 @@ import {
   type TechniqueStatus,
 } from "@/lib/drill-view";
 
-const EYEBROW = "text-[12px] font-bold uppercase tracking-[0.06em]";
+const EYEBROW = "text-[0.8125rem] font-bold uppercase tracking-[0.06em]";
 
 /** Fill for each status in the bars and the key. Shape and text carry the
     meaning too, so colour is never the only cue. */
@@ -99,7 +99,7 @@ export function DrillProgress({
         >
           Your progress
         </h2>
-        <span className="text-[13px]" style={{ color: "var(--fg-60)" }}>
+        <span className="text-[0.8125rem]" style={{ color: "var(--fg-60)" }}>
           {started} of {plural(overall.total, "technique")} started
         </span>
       </div>
@@ -125,13 +125,13 @@ export function DrillProgress({
                 }}
               />
               <dt
-                className="text-[13px] leading-[1.3] min-w-0"
+                className="text-[0.8125rem] leading-[1.3] min-w-0"
                 style={{ color: "var(--fg-70)" }}
               >
                 {STATUS_LABELS[s]}
               </dt>
               <dd
-                className="ml-auto text-[15px] font-bold tabular-nums"
+                className="ml-auto text-[0.9375rem] font-bold tabular-nums"
                 style={{ color: "var(--fg-90)" }}
               >
                 {overall.byStatus[s]}
@@ -140,13 +140,13 @@ export function DrillProgress({
           ))}
           <div className="col-span-2 flex items-center gap-2 pt-1 border-t border-[var(--fg-07)]">
             <dt
-              className="text-[13px] leading-[1.3] pt-1"
+              className="text-[0.8125rem] leading-[1.3] pt-1"
               style={{ color: "var(--fg-70)" }}
             >
               Due for review
             </dt>
             <dd
-              className="ml-auto pt-1 text-[15px] font-bold tabular-nums"
+              className="ml-auto pt-1 text-[0.9375rem] font-bold tabular-nums"
               style={{ color: "var(--fg-90)" }}
             >
               {overall.due}
@@ -173,13 +173,13 @@ export function DrillProgress({
               <span className="flex-1 min-w-0 flex flex-col gap-1.5">
                 <span className="flex items-baseline justify-between gap-2">
                   <span
-                    className="text-[15px] leading-[1.3] font-semibold min-w-0"
+                    className="text-[0.9375rem] leading-[1.3] font-semibold min-w-0"
                     style={{ color: "var(--fg-90)" }}
                   >
                     {style.label}
                   </span>
                   <span
-                    className="text-[13px] tabular-nums whitespace-nowrap"
+                    className="text-[0.8125rem] tabular-nums whitespace-nowrap"
                     style={{ color: "var(--fg-60)" }}
                   >
                     {confident} of {c.total}
@@ -188,7 +188,7 @@ export function DrillProgress({
                 </span>
                 <StatusBar counts={c} height={6} />
                 <span
-                  className="text-[13px] leading-[1.35]"
+                  className="text-[0.8125rem] leading-[1.35]"
                   style={{ color: "var(--fg-60)" }}
                 >
                   {progressSummary(c)}

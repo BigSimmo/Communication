@@ -69,13 +69,13 @@ export function PdfViewerModal({
               }}
             />
             <span
-              className="text-[13px] font-semibold"
+              className="text-[0.8125rem] font-semibold"
               style={{ color: "var(--fg-70)" }}
             >
               {cardId}: reference PDF
               {isPlaceholder && (
                 <span
-                  className="ml-2 text-[11px] font-normal"
+                  className="ml-2 text-[0.8125rem] font-normal"
                   style={{ color: "var(--fg-55)" }}
                 >
                   (placeholder)
@@ -134,11 +134,11 @@ export function PdfViewerModal({
               />
             </div>
             <div>
-              <p className="text-[15px] font-semibold text-foreground/80 mb-2">
+              <p className="text-[0.9375rem] font-semibold text-foreground/80 mb-2">
                 Couldn't display the PDF
               </p>
               <p
-                className="text-[13px] leading-relaxed max-w-[300px]"
+                className="text-[0.8125rem] leading-relaxed max-w-[300px]"
                 style={{ color: "var(--fg-55)" }}
               >
                 Your browser blocked the document. This can happen on mobile or
@@ -149,7 +149,7 @@ export function PdfViewerModal({
               href={url}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 text-[13px] font-semibold px-5 rounded-full transition-all active:scale-95"
+              className="flex items-center gap-2 text-[0.8125rem] font-semibold px-5 rounded-full transition-all active:scale-95"
               style={{
                 minHeight: 44,
                 background: "color-mix(in srgb, var(--brand) 12%, transparent)",
@@ -174,14 +174,17 @@ export function PdfViewerModal({
                   }}
                   aria-hidden="true"
                 />
-                <p className="text-[13px]" style={{ color: "var(--fg-55)" }}>
+                <p
+                  className="text-[0.8125rem]"
+                  style={{ color: "var(--fg-55)" }}
+                >
                   Loading PDF…
                 </p>
                 <a
                   href={url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-1.5 text-[12px] font-medium rounded-full px-4 transition-all active:scale-95"
+                  className="flex items-center gap-1.5 text-[0.8125rem] font-medium rounded-full px-4 transition-all active:scale-95"
                   style={{
                     minHeight: 44,
                     color: "var(--fg-55)",
@@ -209,7 +212,7 @@ export function PdfViewerModal({
                 href={url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-center gap-2 text-[13px] font-semibold flex-shrink-0"
+                className="flex items-center justify-center gap-2 text-[0.8125rem] font-semibold flex-shrink-0"
                 style={{
                   minHeight: 48,
                   borderTop: "1px solid var(--fg-08)",

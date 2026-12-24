@@ -14,7 +14,11 @@ import { CORE_CARD_SET, LIBRARY_CATEGORIES, CardImpact } from "@/lib/data";
 import { useNav } from "@/lib/nav-context";
 import { useFavourites } from "@/lib/favourites-context";
 import { useScrollDirection } from "@/hooks/use-scroll-direction";
-import { IMPACT_STYLES, categoryStyleFor } from "@/lib/design-tokens";
+import {
+  IMPACT_STYLES,
+  categoryStyleFor,
+  difficultyLabel,
+} from "@/lib/design-tokens";
 import {
   SCROLL_DIRECTION_THRESHOLD,
   SCROLL_FLIP_THRESHOLD,
@@ -27,10 +31,7 @@ import {
   writeSavedScroll,
 } from "@/lib/library-scroll";
 import { LibraryToday } from "@/components/library-today";
-import {
-  HelpNowTile,
-  StartHereShelf,
-} from "@/components/library/start-here-shelf";
+import { HelpNowTile } from "@/components/library/start-here-shelf";
 import { CategoryChips } from "@/components/library/category-chips";
 import { GroupedCardList } from "@/components/library/grouped-card-list";
 import {
@@ -75,9 +76,7 @@ const ALL_LOADED_CARDS = Object.values(LIBRARY_CATEGORIES)
 const CATEGORY_OPTIONS: DropdownOption[] = Object.keys(LIBRARY_CATEGORIES).map(
   (cat) => ({
     value: cat,
-    label: cat,
-    // "Influence / Framing" shows as "Influence" on the segment
-    short: cat.split(" / ")[0],
+    label: categoryStyleFor(cat).label,
   }),
 );
 
@@ -87,8 +86,7 @@ const IMPACT_OPTIONS: DropdownOption[] = (
 
 const DIFFICULTY_OPTIONS: DropdownOption[] = DIFFICULTY_LEVELS.map((diff) => ({
   value: diff,
-  label: diff,
-  short: diff === "Easy-Medium" ? "Easy-Med" : undefined,
+  label: difficultyLabel(diff),
 }));
 
 const SORT_OPTIONS: DropdownOption[] = [
@@ -176,7 +174,7 @@ export default function Library() {
     [
       categoryFilter?.split(" / ")[0],
       impactFilter && IMPACT_BADGE[impactFilter].label,
-      difficultyFilter,
+      difficultyFilter && difficultyLabel(difficultyFilter),
       SORT_OPTIONS.find((o) => o.value === sortBy)?.short,
     ]
       .filter(Boolean)
@@ -415,7 +413,7 @@ export default function Library() {
     ? [{ key: "sorted", heading: flatHeading ?? "", cards: flatCards }]
     : Object.entries(filteredLibrary).map(([category, cards]) => ({
         key: category,
-        heading: category,
+        heading: categoryStyleFor(category).label,
         cards: cards.map((card) => ({ ...card, category })),
       }));
 
@@ -502,7 +500,7 @@ export default function Library() {
                 href={searchHref()}
                 state={SEARCH_ENTRY_STATE}
                 data-testid="library-search-input"
-                className="flex items-center w-full min-w-0 h-9 pointer-coarse:h-11 text-[12px] rounded-xl transition-all focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[color:var(--brand)]"
+                className="flex items-center w-full min-w-0 h-9 pointer-coarse:h-11 text-[0.8125rem] rounded-xl transition-all focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[color:var(--brand)]"
                 style={{
                   background: "var(--fg-05)",
                   border: "1px solid var(--fg-08)",
@@ -535,7 +533,7 @@ export default function Library() {
                 // Starts with the visible "Reset 2" so voice control matches
                 aria-label={`Reset ${activeFilterCount} ${activeFilterCount === 1 ? "filter" : "filters"}`}
                 data-testid="reset-filters"
-                className="max-[400px]:hidden tap-target-y h-9 flex-shrink-0 inline-flex items-center gap-1.5 rounded-xl px-2.5 text-[11px] font-bold transition-all active:scale-95 whitespace-nowrap"
+                className="max-[400px]:hidden tap-target-y h-9 flex-shrink-0 inline-flex items-center gap-1.5 rounded-xl px-2.5 text-[0.8125rem] font-bold transition-all active:scale-95 whitespace-nowrap"
                 style={{
                   background:
                     "color-mix(in srgb, var(--brand) 10%, transparent)",
@@ -548,7 +546,7 @@ export default function Library() {
                 <X className="w-3 h-3" aria-hidden="true" />
                 Reset{" "}
                 <span
-                  className="ml-0.5 rounded-full px-1.5 py-0.5 text-[11px] leading-none"
+                  className="ml-0.5 rounded-full px-1.5 py-0.5 text-[0.8125rem] leading-none"
                   style={{
                     background:
                       "color-mix(in srgb, var(--brand) 16%, transparent)",
@@ -631,7 +629,7 @@ export default function Library() {
                 : `Filters: ${sheetSummary}`
             }
             data-testid="library-filters-button"
-            className="library-filter-control flex min-[400px]:hidden h-8 w-full min-w-0 items-center gap-2 rounded-full pl-3 pr-2 text-[12px] font-semibold transition-colors"
+            className="library-filter-control flex min-[400px]:hidden h-8 w-full min-w-0 items-center gap-2 rounded-full pl-3 pr-2 text-[0.8125rem] font-semibold transition-colors"
             style={{
               background: "var(--fg-05)",
               border: "1px solid var(--fg-08)",
@@ -646,9 +644,9 @@ export default function Library() {
             <span className="flex-shrink-0">Filters</span>{" "}
             {sheetFilterCount > 0 && (
               <span
-                className="flex-shrink-0 min-w-[18px] h-[18px] px-1.5 rounded-full text-[11px] font-bold leading-none inline-flex items-center justify-center"
+                className="flex-shrink-0 min-w-[18px] h-[18px] px-1.5 rounded-full text-[0.8125rem] font-bold leading-none inline-flex items-center justify-center"
                 style={{
-                  background: "var(--gradient-active)",
+                  background: "var(--brand)",
                   color: "var(--brand-contrast)",
                 }}
                 data-testid="library-filters-count"
@@ -657,7 +655,7 @@ export default function Library() {
               </span>
             )}{" "}
             <span
-              className="ml-auto min-w-0 truncate text-[11.5px] font-medium"
+              className="ml-auto min-w-0 truncate text-[0.8125rem] font-medium"
               style={{ color: "var(--fg-55)" }}
             >
               {sheetSummary}
@@ -686,7 +684,6 @@ export default function Library() {
         {!hasFiltersActive && (
           <div className="space-y-2">
             <HelpNowTile />
-            <StartHereShelf />
             <LibraryToday />
           </div>
         )}
@@ -694,7 +691,7 @@ export default function Library() {
           // space-y margins sit at zero specificity in Tailwind 4, so this
           // margin sets the gap to the first section (16px)
           <p
-            className="px-1 mb-4 text-[12px] font-medium"
+            className="px-1 mb-4 text-[0.8125rem] font-medium"
             style={{ color: "var(--fg-55)" }}
             role="status"
             aria-live="polite"
@@ -712,7 +709,7 @@ export default function Library() {
                 data-testid={`category-section-${key.toLowerCase().replace(/[\s/]+/g, "-")}`}
               >
                 <h2
-                  className="flex items-center gap-2 text-[11px] font-bold tracking-[0.08em] uppercase mb-2.5 px-1"
+                  className="flex items-center gap-2 text-[0.8125rem] font-bold tracking-[0.08em] uppercase mb-2.5 px-1"
                   style={{ color: "var(--fg-50)" }}
                 >
                   {cat && (
@@ -766,13 +763,13 @@ export default function Library() {
               />
             </div>
             <p
-              className="text-[16px] font-semibold mb-1.5"
+              className="text-[1rem] font-semibold mb-1.5"
               style={{ color: "var(--fg-60)" }}
             >
               No techniques found
             </p>
             <p
-              className="text-[13px] leading-relaxed mb-6 max-w-[240px]"
+              className="text-[0.8125rem] leading-relaxed mb-6 max-w-[240px]"
               style={{ color: "var(--fg-55)" }}
             >
               Try a different combination of filters, or start fresh.
@@ -780,7 +777,7 @@ export default function Library() {
             <button
               onClick={clearAllFilters}
               data-testid="clear-all-filters"
-              className="text-[13px] font-semibold px-5 min-h-11 rounded-full transition-all active:scale-95"
+              className="text-[0.8125rem] font-semibold px-5 min-h-11 rounded-full transition-all active:scale-95"
               style={{
                 background: "color-mix(in srgb, var(--brand) 12%, transparent)",
                 border:

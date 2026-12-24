@@ -100,6 +100,19 @@ describe("opening search from the header and the Library", () => {
     expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
   });
 
+  it("opens the Settings sheet from the header gear", async () => {
+    vi.mocked(useLocation).mockReturnValue(["/phrases", navigate]);
+    render(
+      <Wrapper>
+        <AppHeader />
+      </Wrapper>,
+    );
+    fireEvent.click(screen.getByRole("button", { name: "Settings" }));
+    expect(
+      await screen.findByRole("dialog", { name: "Settings" }),
+    ).toBeInTheDocument();
+  });
+
   it("goes to the search screen from the header search button", async () => {
     vi.mocked(useLocation).mockReturnValue(["/phrases", navigate]);
     render(

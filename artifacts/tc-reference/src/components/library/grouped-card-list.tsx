@@ -36,12 +36,12 @@ export function GroupedCardList<T extends { id: string }>({
           data-testid={`library-group-${slug(group.name ?? "")}`}
         >
           <h3
-            className="flex items-baseline gap-2 px-1 mb-2 text-[14px] font-semibold leading-tight"
+            className="flex items-baseline gap-2 px-1 mb-2 text-[0.875rem] font-semibold leading-tight"
             style={{ color: "var(--fg-85)" }}
           >
             <span className="flex-1 min-w-0">{group.name}</span>
             <span
-              className="text-[12px] font-medium"
+              className="text-[0.8125rem] font-medium"
               style={{ color: "var(--fg-55)" }}
             >
               {group.cards.length}

@@ -10,6 +10,8 @@ import { useFavourites } from "@/lib/favourites-context";
 import { useFocusTrap } from "@/hooks/use-focus-trap";
 import { useBodyScrollLock } from "@/hooks/use-body-scroll-lock";
 import { useCopyFeedback } from "@/hooks/use-copy-feedback";
+import { Chip } from "@/components/ui/chip";
+import { SURFACE_CARD } from "@/components/surface-card";
 
 interface QuickPhrase {
   text: string;
@@ -250,12 +252,12 @@ function QuickModeContent() {
       >
         <div className="flex items-center justify-between gap-3 mb-4">
           <div className="min-w-0">
-            <h2 className="text-[20px] font-bold text-foreground">
+            <h2 className="text-[1.25rem] font-bold text-foreground">
               Quick Lookup
             </h2>
             {scopedToCard ? (
               <p
-                className="text-[12px] truncate"
+                className="text-[0.8125rem] truncate"
                 style={{ color: "var(--fg-55)" }}
                 data-testid="quick-scope-title"
               >
@@ -263,7 +265,7 @@ function QuickModeContent() {
               </p>
             ) : (
               <p
-                className="hidden sm:block text-[12px]"
+                className="hidden sm:block text-[0.8125rem]"
                 style={{ color: "var(--fg-55)" }}
               >
                 Tap any line to copy it. Grouped by situation.
@@ -307,9 +309,11 @@ function QuickModeContent() {
                     opt.scoped ? "quick-scope-card" : "quick-scope-all"
                   }
                   onClick={() => changeView(opt.scoped, null)}
-                  className="min-h-10 rounded-lg px-3 text-[12px] font-semibold truncate transition-colors"
+                  className="min-h-10 rounded-lg px-3 text-[0.8125rem] font-semibold truncate transition-colors"
                   style={{
-                    background: selected ? "var(--card)" : "transparent",
+                    background: selected
+                      ? "var(--surface-segment-active)"
+                      : "transparent",
                     color: selected ? "var(--fg-90)" : "var(--fg-55)",
                     boxShadow: selected
                       ? "0 1px 3px rgba(0,0,0,0.12), 0 0 0 1px var(--fg-07)"
@@ -330,38 +334,24 @@ function QuickModeContent() {
           role="toolbar"
           aria-label="Filter phrases by situation"
         >
-          <button
+          <Chip
+            selected={!quickFilter}
             onClick={() => changeFilter(null)}
-            aria-pressed={!quickFilter}
             data-testid="quick-filter-all"
-            className="flex-shrink-0 text-[12px] font-semibold px-4 rounded-full transition-all whitespace-nowrap"
-            style={{
-              background: !quickFilter ? "var(--brand)" : "var(--fg-06)",
-              color: !quickFilter ? "var(--brand-contrast)" : "var(--fg-60)",
-              minHeight: 44,
-            }}
+            className="h-11"
           >
             All
-          </button>
+          </Chip>
           {allQuickGroups.map((g) => (
-            <button
+            <Chip
               key={g.id}
+              selected={quickFilter === g.id}
               onClick={() => changeFilter(quickFilter === g.id ? null : g.id)}
-              aria-pressed={quickFilter === g.id}
               data-testid={`quick-filter-${g.id}`}
-              className="flex-shrink-0 text-[12px] font-semibold px-4 rounded-full transition-all whitespace-nowrap"
-              style={{
-                background:
-                  quickFilter === g.id ? "var(--brand)" : "var(--fg-06)",
-                color:
-                  quickFilter === g.id
-                    ? "var(--brand-contrast)"
-                    : "var(--fg-60)",
-                minHeight: 44,
-              }}
+              className="h-11"
             >
               {g.label}
-            </button>
+            </Chip>
           ))}
         </div>
       </div>
@@ -371,7 +361,7 @@ function QuickModeContent() {
         {!quickGroups && !loadFailed && (
           <div role="status" aria-live="polite" className="py-14 text-center">
             <p
-              className="text-[14px] font-semibold"
+              className="text-[0.875rem] font-semibold"
               style={{ color: "var(--fg-55)" }}
             >
               Loading phrases…
@@ -381,7 +371,7 @@ function QuickModeContent() {
         {loadFailed && (
           <div role="status" className="py-14 text-center">
             <p
-              className="text-[14px] font-semibold"
+              className="text-[0.875rem] font-semibold"
               style={{ color: "var(--fg-55)" }}
             >
               Phrases are unavailable right now.
@@ -391,17 +381,20 @@ function QuickModeContent() {
         {quickGroups && filteredGroups.length === 0 && (
           <div className="flex flex-col items-center py-14 text-center">
             <p
-              className="text-[15px] font-semibold mb-1.5"
+              className="text-[0.9375rem] font-semibold mb-1.5"
               style={{ color: "var(--fg-50)" }}
             >
               No phrases in this group
             </p>
-            <p className="text-[13px] mb-5" style={{ color: "var(--fg-55)" }}>
+            <p
+              className="text-[0.8125rem] mb-5"
+              style={{ color: "var(--fg-55)" }}
+            >
               Try a different situation filter.
             </p>
             <button
               onClick={() => changeFilter(null)}
-              className="text-[12px] font-semibold px-5 py-2.5 rounded-full transition-all active:scale-95"
+              className="text-[0.8125rem] font-semibold px-5 py-2.5 rounded-full transition-all active:scale-95"
               style={{
                 background: "color-mix(in srgb, var(--brand) 12%, transparent)",
                 border:
@@ -417,22 +410,16 @@ function QuickModeContent() {
           <div key={group.id} data-testid={`quick-group-${group.id}`}>
             <div className="flex items-baseline gap-2 mb-2.5 ml-1">
               <p
-                className="text-[13px] font-bold"
+                className="text-[0.8125rem] font-bold"
                 style={{ color: "var(--fg-80)" }}
               >
                 {group.label}
               </p>
-              <p className="text-[11px]" style={{ color: "var(--fg-50)" }}>
+              <p className="text-[0.8125rem]" style={{ color: "var(--fg-50)" }}>
                 {group.tag}
               </p>
             </div>
-            <div
-              className="rounded-2xl overflow-hidden"
-              style={{
-                background: "var(--fg-02)",
-                border: "1px solid var(--fg-05)",
-              }}
-            >
+            <div className="rounded-2xl overflow-hidden" style={SURFACE_CARD}>
               {group.phrases.map((phrase, i) => {
                 // A shared line counts as saved from any card that lists it.
                 const savedFrom = Object.entries(phrase.allTextByCard).filter(
@@ -462,7 +449,7 @@ function QuickModeContent() {
                       className="flex-1 min-w-0 px-5 py-3.5 text-left active:scale-[0.99]"
                     >
                       <span
-                        className="text-[14px] leading-relaxed"
+                        className="text-[0.875rem] leading-relaxed"
                         style={{
                           color:
                             copiedPhrase === phrase.text
@@ -552,7 +539,7 @@ function QuickModeContent() {
           <button
             onClick={() => setVisibleCount((count) => count + QUICK_PAGE_SIZE)}
             aria-label={`Show more phrases (${remainingPhraseCount} remaining)`}
-            className="w-full min-h-11 rounded-xl px-4 py-3 text-[12px] font-semibold transition-all active:scale-[0.99]"
+            className="w-full min-h-11 rounded-xl px-4 py-3 text-[0.8125rem] font-semibold transition-all active:scale-[0.99]"
             style={{
               background: "var(--fg-05)",
               border: "1px solid var(--fg-08)",

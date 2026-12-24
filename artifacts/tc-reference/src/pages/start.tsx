@@ -30,7 +30,7 @@ export default function StartHere() {
     <div className="w-full max-w-full min-w-0 sm:max-w-2xl sm:mx-auto px-4 md:px-6 pt-3 pb-6">
       <Link
         href="/"
-        className="tap-target-y inline-flex items-center gap-1.5 text-[13px] font-semibold"
+        className="tap-target-y inline-flex items-center gap-1.5 text-[0.8125rem] font-semibold"
         style={{ color: "var(--brand-text)" }}
         data-testid="start-back"
       >
@@ -53,7 +53,7 @@ export default function StartHere() {
         }}
       >
         <p
-          className="text-[13px] font-semibold"
+          className="text-[0.8125rem] font-semibold"
           style={{ color: "var(--fg-70)" }}
           data-testid="start-progress"
         >
@@ -88,7 +88,7 @@ export default function StartHere() {
           </Link>
         ) : (
           <p
-            className="mt-3 text-[14px] leading-[1.5]"
+            className="mt-3 text-[0.875rem] leading-[1.5]"
             style={{ color: "var(--fg-70)" }}
             data-testid="start-complete"
           >
@@ -125,7 +125,7 @@ export default function StartHere() {
                 className="flex items-center gap-3 px-3.5 py-3 min-h-16 transition-colors hover:bg-[var(--surface-card-hover)] active:bg-[var(--surface-card-hover)]"
               >
                 <span
-                  className="w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0 text-[13px] font-bold tabular-nums"
+                  className="w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0 text-[0.8125rem] font-bold tabular-nums"
                   style={
                     seen
                       ? {
@@ -150,19 +150,19 @@ export default function StartHere() {
                 </span>
                 <span className="flex-1 min-w-0">
                   <span
-                    className="block text-[15px] font-semibold leading-snug"
+                    className="block text-[0.9375rem] font-semibold leading-snug"
                     style={{ color: "var(--fg-90)" }}
                   >
                     {card.title}
                   </span>
                   <span
-                    className="mt-0.5 block text-[13px] leading-[1.4]"
+                    className="mt-0.5 block text-[0.8125rem] leading-[1.4]"
                     style={{ color: "var(--fg-70)" }}
                   >
                     {card.summary}
                   </span>
                   <span
-                    className="mt-1 flex items-center gap-1.5 text-[12px]"
+                    className="mt-1 flex items-center gap-1.5 text-[0.8125rem]"
                     style={{ color: "var(--fg-55)" }}
                   >
                     <span

@@ -75,7 +75,7 @@ export function SegmentedTabs<T extends string>({
             tabIndex={selected ? 0 : -1}
             onClick={() => onChange(tab.id)}
             onKeyDown={onKeyDown}
-            className="h-10 rounded-[11px] text-[15px] font-semibold transition-colors"
+            className="h-10 rounded-[11px] text-[0.9375rem] font-semibold transition-colors"
             style={
               selected
                 ? {

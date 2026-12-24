@@ -43,7 +43,7 @@ const FOCUS_WITHIN =
 function Eyebrow({ children }: { children: ReactNode }) {
   return (
     <span
-      className="text-[12px] font-bold uppercase tracking-[0.06em]"
+      className="text-[0.8125rem] font-bold uppercase tracking-[0.06em]"
       style={{ color: "var(--fg-60)" }}
     >
       {children}
@@ -87,20 +87,20 @@ function TrackOption({
         />
         <span className="flex-1 min-w-0 flex flex-col gap-0.5">
           <span
-            className="text-[17px] leading-[1.3] font-semibold"
+            className="text-[1.0625rem] leading-[1.3] font-semibold"
             style={{ color: "var(--fg-90)" }}
           >
             {title}
           </span>
           <span
-            className="text-[13px] leading-[1.35]"
+            className="text-[0.8125rem] leading-[1.35]"
             style={{ color: "var(--fg-60)" }}
           >
             {detail}
           </span>
         </span>
         <span
-          className="text-[13px] tabular-nums whitespace-nowrap"
+          className="text-[0.8125rem] tabular-nums whitespace-nowrap"
           style={{ color: "var(--fg-60)" }}
         >
           {count}
@@ -244,7 +244,7 @@ export function DrillTrackSheet({
         <button
           type="button"
           onClick={onClose}
-          className="h-11 px-3 text-[17px] font-semibold"
+          className="h-11 px-3 text-[1.0625rem] font-semibold"
           style={{ color: "var(--brand-text)" }}
         >
           Cancel
@@ -326,7 +326,7 @@ export function DrillTrackSheet({
                   aria-label="Playbook"
                   value={playbook.id}
                   onChange={(e) => setPlaybookId(e.target.value)}
-                  className="w-full h-12 rounded-[14px] px-3 text-[16px]"
+                  className="w-full h-12 rounded-[14px] px-3 text-[1rem]"
                   style={{
                     background: "var(--fg-05)",
                     border: "1px solid var(--fg-15)",
@@ -376,7 +376,7 @@ export function DrillTrackSheet({
               <Eyebrow>Pace</Eyebrow>
             </span>
             <span
-              className="text-[13px]"
+              className="text-[0.8125rem]"
               style={{ color: "var(--fg-60)" }}
               aria-live="polite"
               data-testid="drill-track-timing"
@@ -393,7 +393,7 @@ export function DrillTrackSheet({
               return (
                 <label
                   key={p}
-                  className={`h-10 rounded-[11px] flex items-center justify-center text-[15px] font-semibold cursor-pointer transition-colors ${FOCUS_WITHIN}`}
+                  className={`h-10 rounded-[11px] flex items-center justify-center text-[0.9375rem] font-semibold cursor-pointer transition-colors ${FOCUS_WITHIN}`}
                   style={
                     selected
                       ? {
@@ -422,7 +422,7 @@ export function DrillTrackSheet({
 
         {trackChanged && started && (
           <p
-            className="text-[13px] leading-[1.4]"
+            className="text-[0.8125rem] leading-[1.4]"
             style={{ color: "var(--fg-70)" }}
             data-testid="drill-track-restart-note"
           >
@@ -439,7 +439,7 @@ export function DrillTrackSheet({
           }}
         >
           <p
-            className="flex items-center gap-2.5 text-[17px] leading-[1.3] font-semibold"
+            className="flex items-center gap-2.5 text-[1.0625rem] leading-[1.3] font-semibold"
             style={{ color: "var(--fg-90)" }}
           >
             <RefreshCw
@@ -450,7 +450,7 @@ export function DrillTrackSheet({
             Reviews come back when you need them
           </p>
           <p
-            className="text-[13px] leading-[1.45]"
+            className="text-[0.8125rem] leading-[1.45]"
             style={{ color: "var(--fg-60)" }}
           >
             Not yet brings a technique back tomorrow. Once it is sticking, the

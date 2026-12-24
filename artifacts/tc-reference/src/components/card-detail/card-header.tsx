@@ -18,7 +18,7 @@ function Tag({
 }) {
   return (
     <span
-      className="inline-flex items-center text-[12px] font-bold leading-none px-2 py-[5px] rounded-lg whitespace-nowrap"
+      className="inline-flex items-center text-[0.8125rem] font-bold leading-none px-2 py-[5px] rounded-lg whitespace-nowrap"
       style={{
         background: background ?? "var(--fg-08)",
         color: color ?? "var(--fg-75)",
@@ -55,7 +55,7 @@ export function CardHeader({
       <div className="px-4 pt-3">
         <h2
           ref={pageTitleRef}
-          className="text-[22px] font-bold leading-[1.2] tracking-[-0.01em]"
+          className="text-[1.375rem] font-bold leading-[1.2] tracking-[-0.01em]"
           style={{ color: "var(--fg-90)" }}
           data-testid="card-brief-title"
         >
@@ -72,7 +72,7 @@ export function CardHeader({
   return (
     <div className="px-4 pt-3 flex flex-col gap-2" data-testid="card-brief">
       <p
-        className="flex items-center gap-1.5 text-[13px] font-semibold leading-none"
+        className="flex items-center gap-1.5 text-[0.8125rem] font-semibold leading-none"
         style={{ color: category?.color ?? "var(--fg-60)" }}
       >
         <span
@@ -86,14 +86,14 @@ export function CardHeader({
       </p>
       <h2
         ref={pageTitleRef}
-        className="text-[28px] font-extrabold leading-[1.1] tracking-[-0.02em]"
+        className="text-[1.75rem] font-extrabold leading-[1.1] tracking-[-0.02em]"
         style={{ color: "var(--fg-90)" }}
         data-testid="card-brief-title"
       >
         {title}
       </h2>
       <p
-        className="text-[16px] leading-[1.45]"
+        className="text-[1rem] leading-[1.45]"
         style={{ color: "var(--fg-85)" }}
         data-testid="card-brief-move"
       >

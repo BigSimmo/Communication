@@ -100,12 +100,12 @@ export class AppErrorBoundary extends Component<Props, State> {
           <Heading
             ref={this.headingRef}
             tabIndex={-1}
-            className="text-[20px] font-bold text-foreground mb-2 outline-none"
+            className="text-[1.25rem] font-bold text-foreground mb-2 outline-none"
           >
             {isUpdate ? "A new version is available" : "Something went wrong"}
           </Heading>
           <p
-            className="text-[13px] leading-relaxed mb-6"
+            className="text-[0.8125rem] leading-relaxed mb-6"
             style={{ color: "var(--fg-55)" }}
           >
             {isUpdate
@@ -116,7 +116,7 @@ export class AppErrorBoundary extends Component<Props, State> {
             <button
               type="button"
               onClick={() => void reloadToLatest()}
-              className="inline-flex items-center justify-center gap-2 text-[13px] font-semibold px-5 min-h-11 rounded-full transition-all active:scale-95"
+              className="inline-flex items-center justify-center gap-2 text-[0.8125rem] font-semibold px-5 min-h-11 rounded-full transition-all active:scale-95"
               style={{
                 background: "color-mix(in srgb, var(--brand) 12%, transparent)",
                 border:
@@ -129,7 +129,7 @@ export class AppErrorBoundary extends Component<Props, State> {
             </button>
             <Link
               href="/"
-              className="inline-flex items-center justify-center text-[13px] font-semibold px-5 min-h-11 rounded-full"
+              className="inline-flex items-center justify-center text-[0.8125rem] font-semibold px-5 min-h-11 rounded-full"
               style={{ color: "var(--fg-65)" }}
             >
               Go to library

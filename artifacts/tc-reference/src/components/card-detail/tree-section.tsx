@@ -20,7 +20,7 @@ export function TreeSection({ cardData }: { cardData: CardData }) {
           const above = (
             <>
               <span
-                className="block text-[13px] leading-[1.4]"
+                className="block text-[0.8125rem] leading-[1.4]"
                 style={{ color: "var(--fg-70)" }}
               >
                 {condition.lead && (
@@ -31,7 +31,7 @@ export function TreeSection({ cardData }: { cardData: CardData }) {
                 {condition.text}
               </span>
               <span
-                className="block text-[16px] font-semibold leading-[1.35] mb-1"
+                className="block text-[1rem] font-semibold leading-[1.35] mb-1"
                 style={{ color: "var(--fg-90)" }}
               >
                 <CardRefText

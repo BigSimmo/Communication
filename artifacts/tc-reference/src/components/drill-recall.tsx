@@ -23,7 +23,7 @@ export function DrillRecall({ move, shown, onShow }: DrillRecallProps) {
         role="status"
         aria-live="polite"
         data-testid="drill-recall"
-        className="phrase-text text-[17px] leading-[1.4]"
+        className="phrase-text text-[1.0625rem] leading-[1.4]"
         style={{ color: "var(--fg-90)" }}
       >
         {move}
@@ -37,7 +37,7 @@ export function DrillRecall({ move, shown, onShow }: DrillRecallProps) {
       data-testid="drill-recall"
     >
       <p
-        className="text-[15px] leading-[1.45]"
+        className="text-[0.9375rem] leading-[1.45]"
         style={{ color: "var(--fg-70)" }}
       >
         Say it in your head first, then check.

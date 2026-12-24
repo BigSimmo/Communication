@@ -163,12 +163,6 @@ export default function Phrases() {
     );
   }
 
-  const toneTotal = allTones.reduce((n, t) => n + (counts.tone[t] ?? 0), 0);
-  const lengthTotal = PHRASE_LENGTHS.reduce(
-    (n, l) => n + (counts.length[l.id] ?? 0),
-    0,
-  );
-
   return (
     <div className="w-full max-w-full min-w-0 sm:max-w-2xl sm:mx-auto px-4 md:px-6 pt-3 md:pt-6 pb-8">
       <PageIntro
@@ -193,13 +187,13 @@ export default function Phrases() {
             aria-hidden="true"
           />
           <span
-            className="flex-1 text-[16px] font-semibold"
+            className="flex-1 text-[1rem] font-semibold"
             style={{ color: "var(--fg-90)" }}
           >
             Your saved phrases
           </span>
           <span
-            className="text-[14px] font-semibold tabular-nums"
+            className="text-[0.875rem] font-semibold tabular-nums"
             style={{ color: "var(--fg-60)" }}
           >
             {savedPhraseCount}
@@ -233,7 +227,7 @@ export default function Phrases() {
             placeholder="Search phrases or techniques"
             aria-label="Search phrases"
             data-testid="phrases-search-input"
-            className="flex-1 min-w-0 bg-transparent outline-none text-[16px] placeholder:text-[color:var(--fg-50)] [&::-webkit-search-cancel-button]:hidden"
+            className="flex-1 min-w-0 bg-transparent outline-none text-[1rem] placeholder:text-[color:var(--fg-50)] [&::-webkit-search-cancel-button]:hidden"
             style={{ color: "var(--fg-90)" }}
           />
           {query && (
@@ -256,7 +250,7 @@ export default function Phrases() {
         <FilterRow label="Tone">
           <Chip
             selected={!tone}
-            count={toneTotal}
+            count={counts.anyTone}
             onClick={() => setTone(null)}
             data-testid="tone-filter-all"
           >
@@ -279,7 +273,7 @@ export default function Phrases() {
         <FilterRow label="Length">
           <Chip
             selected={!length}
-            count={lengthTotal}
+            count={counts.anyLength}
             onClick={() => setLength(null)}
             data-testid="length-filter-all"
           >
@@ -303,7 +297,7 @@ export default function Phrases() {
       {/* ── Count and reset ── */}
       <div className="mt-4 mb-2 flex items-center justify-between gap-3 min-h-11">
         <p
-          className="text-[13px] font-semibold"
+          className="text-[0.8125rem] font-semibold"
           style={{ color: "var(--fg-60)" }}
           aria-live="polite"
           data-testid="phrases-count"
@@ -321,7 +315,7 @@ export default function Phrases() {
             onClick={clearAll}
             aria-label="Clear all filters"
             data-testid="phrases-reset"
-            className="tap-target-y inline-flex items-center gap-1 text-[13px] font-bold px-3 rounded-full min-h-9"
+            className="tap-target-y inline-flex items-center gap-1 text-[0.8125rem] font-bold px-3 rounded-full min-h-9"
             style={{
               background: "color-mix(in srgb, var(--brand) 10%, transparent)",
               color: "var(--brand-text)",
@@ -331,7 +325,7 @@ export default function Phrases() {
             Reset
           </button>
         ) : (
-          <span className="text-[13px]" style={{ color: "var(--fg-55)" }}>
+          <span className="text-[0.8125rem]" style={{ color: "var(--fg-55)" }}>
             Tap a line to copy
           </span>
         )}
@@ -354,18 +348,18 @@ export default function Phrases() {
             />
           </div>
           <p
-            className="text-[16px] font-semibold"
+            className="text-[1rem] font-semibold"
             style={{ color: "var(--fg-80)" }}
           >
             No phrases match
           </p>
-          <p className="text-[14px]" style={{ color: "var(--fg-60)" }}>
+          <p className="text-[0.875rem]" style={{ color: "var(--fg-60)" }}>
             Try another tone, length or search.
           </p>
           <button
             type="button"
             onClick={clearAll}
-            className="mt-1 text-[14px] font-semibold px-4 min-h-11 rounded-full"
+            className="mt-1 text-[0.875rem] font-semibold px-4 min-h-11 rounded-full"
             style={{
               background: "color-mix(in srgb, var(--brand) 10%, transparent)",
               color: "var(--brand-text)",
@@ -413,7 +407,7 @@ export default function Phrases() {
           type="button"
           onClick={() => setVisibleCount((c) => c + PAGE_SIZE * 3)}
           data-testid="phrases-show-more"
-          className="w-full mt-5 rounded-2xl min-h-12 text-[15px] font-bold"
+          className="w-full mt-5 rounded-2xl min-h-12 text-[0.9375rem] font-bold"
           style={{
             background: "var(--fg-08)",
             color: "var(--fg-90)",
@@ -444,7 +438,7 @@ function FilterRow({
     >
       <span
         aria-hidden="true"
-        className="flex-none w-[52px] md:pt-2.5 text-[13px] font-semibold"
+        className="flex-none w-[52px] md:pt-2.5 text-[0.8125rem] font-semibold"
         style={{ color: "var(--fg-60)" }}
       >
         {label}
@@ -492,7 +486,7 @@ function PhraseGroup({
           style={{ background: cat.color }}
         />
         <span
-          className="flex-1 min-w-0 truncate text-[16px] font-bold"
+          className="flex-1 min-w-0 truncate text-[1rem] font-bold"
           style={{ color: "var(--fg-90)" }}
         >
           {cardTitle}
@@ -557,13 +551,13 @@ function PhraseRow({ phrase, copied, faved, onCopy, onFav }: PhraseRowProps) {
             line too (WCAG 2.5.3 label in name) */}
         <span className="sr-only">Copy:</span>{" "}
         <span
-          className="phrase-text text-[16px] leading-[1.4] font-medium"
+          className="phrase-text text-[1rem] leading-[1.4] font-medium"
           style={{ color: copied ? "var(--brand-text)" : "var(--fg-90)" }}
         >
           {phrase.text}
         </span>{" "}
         <span
-          className="text-[12px] font-semibold truncate"
+          className="text-[0.8125rem] font-semibold truncate"
           style={{ color: "var(--fg-55)" }}
         >
           {copied ? "Copied" : phrase.groupLabel}

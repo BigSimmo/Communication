@@ -58,6 +58,26 @@ describe("Phrase Bank tone and length filters", () => {
     );
   });
 
+  it("counts each phrase once on the Any chips", async () => {
+    const all = await loadAllAggregatedPhrases();
+    await renderPhrases();
+    const anyTone = screen.getByTestId("tone-filter-all");
+    const anyLength = screen.getByTestId("length-filter-all");
+    const shows = (n: number) => `Any ${n.toLocaleString("en-GB")}`;
+    expect(anyTone.textContent).toBe(shows(all.length));
+    expect(anyLength.textContent).toBe(shows(all.length));
+
+    fireEvent.click(screen.getByTestId("tone-filter-warm"));
+    fireEvent.change(screen.getByTestId("phrases-search-input"), {
+      target: { value: "you" },
+    });
+    const filter = { tone: null, length: null, query: "you" };
+    expect(anyTone.textContent).toBe(shows(filterPhrases(all, filter).length));
+    expect(anyLength.textContent).toBe(
+      shows(filterPhrases(all, { ...filter, tone: "Warm" }).length),
+    );
+  });
+
   it("groups lines under a link to their technique", async () => {
     await renderPhrases();
     const link = (await screen.findAllByTestId(/^phrase-card-link-/))[0];

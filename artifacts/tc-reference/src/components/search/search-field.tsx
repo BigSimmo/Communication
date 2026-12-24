@@ -56,7 +56,7 @@ export function SearchField({
           spellCheck={false}
           data-testid="search-input"
           // search-modal-input: the pill shows focus, not a ring on the bare input
-          className="search-modal-input flex-1 min-w-0 h-full bg-transparent text-[17px] outline-none [&::-webkit-search-cancel-button]:appearance-none"
+          className="search-modal-input flex-1 min-w-0 h-full bg-transparent text-[1.0625rem] outline-none [&::-webkit-search-cancel-button]:appearance-none"
           style={{ color: "var(--fg-90)" }}
         />
         {value && (
@@ -79,7 +79,7 @@ export function SearchField({
         type="button"
         onClick={onCancel}
         data-testid="search-cancel"
-        className="flex-none h-11 px-1 text-[17px] font-semibold"
+        className="flex-none h-11 px-1 text-[1.0625rem] font-semibold"
         style={{ color: "var(--brand-text)" }}
       >
         Cancel
