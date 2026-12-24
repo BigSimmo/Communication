@@ -1,3 +1,4 @@
+import { useLayoutEffect } from "react";
 import { Link, useRoute } from "wouter";
 import {
   ArrowLeft,
@@ -35,7 +36,15 @@ const surface = {
   border: "1px solid var(--fg-07)",
 } as const;
 
+const safetySurface = {
+  background: "color-mix(in srgb, var(--accent-red) 8%, var(--surface-card))",
+  border: "1px solid color-mix(in srgb, var(--accent-red) 30%, transparent)",
+} as const;
+
+// The safety situation leads the picker so nobody has to scroll to find it.
+const SAFETY_SITUATIONS = SITUATIONS.filter((s) => s.safetyNote);
 const EVERYDAY_SITUATIONS = SITUATIONS.filter((s) => !s.safetyNote);
+const PICKER_SITUATIONS = [...SAFETY_SITUATIONS, ...EVERYDAY_SITUATIONS];
 const LONE_EVERYDAY_ID =
   EVERYDAY_SITUATIONS.length % 2 === 1
     ? EVERYDAY_SITUATIONS[EVERYDAY_SITUATIONS.length - 1].id
@@ -64,6 +73,7 @@ function BackLink({ href, label }: { href: string; label: string }) {
       href={href}
       className="tap-target-y inline-flex items-center gap-1.5 text-[14px] font-semibold"
       style={{ color: "var(--brand-text)" }}
+      onClick={() => window.scrollTo(0, 0)}
       data-testid="help-back"
     >
       <ArrowLeft className="w-4 h-4" aria-hidden="true" />
@@ -112,7 +122,7 @@ function HelpPicker() {
         aria-label="Situations"
         data-testid="help-situations"
       >
-        {SITUATIONS.map((s) => (
+        {PICKER_SITUATIONS.map((s) => (
           <li
             key={s.id}
             // A safety situation spans the row so it stands apart and its
@@ -128,12 +138,19 @@ function HelpPicker() {
               href={`/help/${s.id}`}
               data-testid={`help-situation-${s.id}`}
               className="flex-1 flex flex-col justify-center gap-1 rounded-2xl p-3.5 min-h-[92px] transition-colors hover:bg-[var(--surface-card-hover)] active:bg-[var(--surface-card-hover)]"
-              style={surface}
+              style={s.safetyNote ? safetySurface : surface}
             >
               <span
-                className="text-[16px] font-bold leading-snug"
+                className="flex items-start gap-2 text-[16px] font-bold leading-snug"
                 style={{ color: "var(--fg-90)" }}
               >
+                {s.safetyNote && (
+                  <ShieldAlert
+                    className="mt-0.5 w-[18px] h-[18px] flex-none"
+                    style={{ color: "var(--accent-red)" }}
+                    aria-hidden="true"
+                  />
+                )}
                 {s.label}
               </span>
               <span
@@ -183,6 +200,12 @@ function HelpAnswer({ situation }: { situation: Situation }) {
   const next = CARD_BY_ID.get(situation.followOn.cardId);
   const leadCat = categoryStyleFor(lead?.category ?? "");
 
+  // The picker and the answer share a route, so the page would otherwise keep
+  // the picker's scroll position and open below the safety note.
+  useLayoutEffect(() => {
+    window.scrollTo(0, 0);
+  }, [situation.id]);
+
   return (
     <div className="w-full max-w-full min-w-0 sm:max-w-2xl sm:mx-auto px-4 md:px-6 pt-3 md:pt-6 pb-8">
       <BackLink href="/help" label="All situations" />
@@ -199,12 +222,7 @@ function HelpAnswer({ situation }: { situation: Situation }) {
         <section
           aria-labelledby="help-safety"
           className="mt-4 rounded-2xl p-4 flex flex-col gap-1.5"
-          style={{
-            background:
-              "color-mix(in srgb, var(--accent-red) 8%, var(--surface-card))",
-            border:
-              "1px solid color-mix(in srgb, var(--accent-red) 30%, transparent)",
-          }}
+          style={safetySurface}
           data-testid="help-safety"
         >
           <h2
