@@ -81,6 +81,21 @@ test.describe("core flows", () => {
     ).toHaveValue("mirroring");
   });
 
+  test("a Help situation opens at the top, with the safety note in view", async ({
+    page,
+  }) => {
+    await page.goto("/help");
+    await expect(page.getByTestId("help-situations")).toBeVisible();
+    await page.evaluate(() => window.scrollTo(0, 150));
+    await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(150);
+    // Dispatched, so the click itself cannot scroll the page first
+    await page
+      .getByTestId("help-situation-distressed-or-unsafe")
+      .dispatchEvent("click");
+    await expect(page.getByTestId("help-safety")).toBeInViewport({ ratio: 1 });
+    expect(await page.evaluate(() => window.scrollY)).toBe(0);
+  });
+
   test("Help me right now opens a situation and copies a line", async ({
     page,
     clipboard,

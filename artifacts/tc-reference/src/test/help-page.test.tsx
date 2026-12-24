@@ -45,6 +45,24 @@ describe("Help me right now", () => {
     }
   });
 
+  it("puts the safety situation first on the picker", () => {
+    renderAt("/help");
+    const first = screen
+      .getByTestId("help-situations")
+      .querySelector("li:first-child a");
+    expect(first).toHaveAttribute("href", "/help/distressed-or-unsafe");
+  });
+
+  it("opens an answer at the top of the page, not where the picker was", async () => {
+    const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {});
+    renderAt("/help");
+    expect(scrollTo).not.toHaveBeenCalled();
+    fireEvent.click(screen.getByTestId("help-situation-distressed-or-unsafe"));
+    expect(await screen.findByTestId("help-safety")).toBeInTheDocument();
+    expect(scrollTo).toHaveBeenCalledWith(0, 0);
+    scrollTo.mockRestore();
+  });
+
   it("shows the scope note on the picker", () => {
     renderAt("/help");
     expect(screen.getByTestId("help-scope-note")).toHaveTextContent(
