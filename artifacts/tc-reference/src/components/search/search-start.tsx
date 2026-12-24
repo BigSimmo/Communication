@@ -54,12 +54,15 @@ export function BrowseCategories() {
                   style={{ background: color }}
                 />
                 <span
-                  className="flex-1 min-w-0 text-[16px] font-semibold"
+                  className="flex-1 min-w-0 text-[1rem] font-semibold"
                   style={{ color: "var(--fg-90)" }}
                 >
                   {label}
                 </span>
-                <span className="text-[13px]" style={{ color: "var(--fg-60)" }}>
+                <span
+                  className="text-[0.8125rem]"
+                  style={{ color: "var(--fg-60)" }}
+                >
                   {count}
                   <span className="sr-only"> techniques</span>
                 </span>
@@ -91,13 +94,13 @@ export function SearchStart({
     <div className="flex flex-col gap-4" data-testid="search-start">
       <div className="flex flex-col gap-1">
         <h1
-          className="text-[32px] leading-[1.1] font-extrabold tracking-[-0.02em]"
+          className="text-[2rem] leading-[1.1] font-extrabold tracking-[-0.02em]"
           style={{ color: "var(--fg-90)" }}
         >
           Search
         </h1>
         <p
-          className="text-[15px] leading-[1.45]"
+          className="text-[0.9375rem] leading-[1.45]"
           style={{ color: "var(--fg-70)" }}
         >
           Type a situation, a feeling or a name.
@@ -117,7 +120,7 @@ export function SearchStart({
               type="button"
               onClick={onClearRecents}
               data-testid="search-clear-recents"
-              className="tap-target-y -my-2 pl-3 text-[13px] font-semibold"
+              className="tap-target-y -my-2 pl-3 text-[0.8125rem] font-semibold"
               style={{ color: "var(--brand-text)" }}
             >
               Clear
@@ -165,7 +168,7 @@ export function CategoryBrowse({
         replace
         state={window.history.state}
         data-testid="search-category-back"
-        className="tap-target-y -ml-1.5 self-start inline-flex items-center gap-0.5 pr-2 text-[15px] font-semibold"
+        className="tap-target-y -ml-1.5 self-start inline-flex items-center gap-0.5 pr-2 text-[0.9375rem] font-semibold"
         style={{ color: "var(--brand-text)" }}
       >
         <ChevronLeft className="w-5 h-5" aria-hidden="true" />
@@ -173,12 +176,12 @@ export function CategoryBrowse({
       </Link>
       <div className="flex flex-col gap-1">
         <h1
-          className="text-[28px] leading-[1.15] font-extrabold tracking-[-0.02em]"
+          className="text-[1.75rem] leading-[1.15] font-extrabold tracking-[-0.02em]"
           style={{ color: "var(--fg-90)" }}
         >
           {style.label}
         </h1>
-        <p className="text-[15px]" style={{ color: "var(--fg-70)" }}>
+        <p className="text-[0.9375rem]" style={{ color: "var(--fg-70)" }}>
           {cards.length} techniques
         </p>
       </div>

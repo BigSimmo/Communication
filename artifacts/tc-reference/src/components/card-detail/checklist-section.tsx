@@ -55,7 +55,7 @@ export function ChecklistSection({
                 )}
               </span>
               <span
-                className="flex-1 min-w-0 text-[15px] leading-[1.45] pt-px"
+                className="flex-1 min-w-0 text-[0.9375rem] leading-[1.45] pt-px"
                 style={{
                   color: checked ? "var(--fg-60)" : "var(--fg-90)",
                   textDecoration: checked ? "line-through" : "none",

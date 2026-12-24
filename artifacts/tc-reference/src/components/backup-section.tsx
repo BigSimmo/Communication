@@ -1,6 +1,7 @@
 import { useRef, useState } from "react";
 import { Download, RotateCcw, Upload } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { SURFACE_CARD } from "@/components/surface-card";
 import {
   BackupError,
   checkBackupFileSize,
@@ -172,11 +173,12 @@ export function BackupSection() {
       {snapshot && confirmUndo && !pending && (
         <div
           className="settings-card p-4"
+          style={SURFACE_CARD}
           role="group"
           aria-label="Confirm undo restore"
         >
           <p
-            className="text-[15px] leading-relaxed mb-3"
+            className="text-[0.9375rem] leading-relaxed mb-3"
             style={{ color: "var(--fg-80)" }}
           >
             This puts back your saved items, drill progress, playbooks and
@@ -207,11 +209,12 @@ export function BackupSection() {
       {pending && (
         <div
           className="settings-card p-4"
+          style={SURFACE_CARD}
           role="group"
           aria-label="Confirm import"
         >
           <p
-            className="text-[15px] leading-relaxed mb-3"
+            className="text-[0.9375rem] leading-relaxed mb-3"
             style={{ color: "var(--fg-80)" }}
           >
             Importing <strong>{pending.name}</strong> replaces your current
@@ -242,7 +245,7 @@ export function BackupSection() {
       {error && (
         <p
           role="alert"
-          className="text-[15px] leading-relaxed"
+          className="text-[0.9375rem] leading-relaxed"
           style={{ color: "hsl(var(--destructive))" }}
         >
           {error}

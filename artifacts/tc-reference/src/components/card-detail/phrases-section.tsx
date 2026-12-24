@@ -44,7 +44,7 @@ export function SayThisSection({
           onClick={() => setSheetOpen(true)}
           aria-haspopup="dialog"
           data-testid="button-all-phrases"
-          className="tap-band -mr-2 px-2 h-8 rounded-lg text-[13px] font-semibold flex-none transition-colors hover:bg-[var(--fg-05)] active:bg-[var(--fg-05)]"
+          className="tap-band -mr-2 px-2 h-8 rounded-lg text-[0.8125rem] font-semibold flex-none transition-colors hover:bg-[var(--fg-05)] active:bg-[var(--fg-05)]"
           style={{ color: "var(--brand-text)" }}
         >
           All {total} phrases

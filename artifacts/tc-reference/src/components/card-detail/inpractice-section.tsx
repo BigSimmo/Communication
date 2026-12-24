@@ -80,7 +80,7 @@ export function HearDifferenceSection({ cardData }: { cardData: CardData }) {
           <SayBlock>
             <Label>Going further</Label>
             <span
-              className="text-[14px] leading-[1.5]"
+              className="text-[0.875rem] leading-[1.5]"
               style={{ color: "var(--fg-80)" }}
             >
               {cardData.example.note}

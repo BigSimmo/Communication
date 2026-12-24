@@ -71,7 +71,7 @@ export function DrillReviewSheet({
       <div className="flex flex-col gap-4 pt-1">
         <div className="flex flex-col gap-1">
           <p
-            className="flex items-center gap-2 text-[13px] font-semibold"
+            className="flex items-center gap-2 text-[0.8125rem] font-semibold"
             style={{ color: "var(--fg-70)" }}
           >
             <span
@@ -82,7 +82,7 @@ export function DrillReviewSheet({
             {category.label}
           </p>
           <h3
-            className="text-[22px] leading-[1.2] font-bold tracking-[-0.01em]"
+            className="text-[1.375rem] leading-[1.2] font-bold tracking-[-0.01em]"
             style={{ color: "var(--fg-90)" }}
           >
             {drillCardTitle(cardId)}
@@ -97,7 +97,7 @@ export function DrillReviewSheet({
           }}
         >
           <p
-            className="text-[17px] leading-[1.3] font-semibold"
+            className="text-[1.0625rem] leading-[1.3] font-semibold"
             style={{ color: "var(--fg-90)" }}
           >
             What is the move?
@@ -109,7 +109,7 @@ export function DrillReviewSheet({
             <div className="flex flex-col items-start gap-2.5">
               <p
                 role="alert"
-                className="text-[15px] leading-[1.45]"
+                className="text-[0.9375rem] leading-[1.45]"
                 style={{ color: "var(--fg-70)" }}
               >
                 This technique can't be loaded right now. You can still rate it
@@ -128,7 +128,7 @@ export function DrillReviewSheet({
           ) : (
             <p
               aria-busy={loaded === null}
-              className="text-[15px] leading-[1.45]"
+              className="text-[0.9375rem] leading-[1.45]"
               style={{ color: "var(--fg-70)" }}
             >
               {loaded === null

@@ -114,13 +114,16 @@ export function DataSafetyNudge() {
           style={{ color: "var(--brand-text)" }}
         />
         <div className="flex-1 min-w-0">
-          <h2 id={titleId} className="text-[15px] font-semibold leading-snug">
+          <h2
+            id={titleId}
+            className="text-[0.9375rem] font-semibold leading-snug"
+          >
             {isInstall ? "Keep your progress safe" : "Time for a backup?"}
           </h2>
           {isInstall ? (
             <>
               <p
-                className="mt-1 text-[14px] leading-relaxed"
+                className="mt-1 text-[0.875rem] leading-relaxed"
                 style={{ color: "var(--fg-70)" }}
               >
                 Safari can clear saved items from sites you haven't opened for a
@@ -128,7 +131,7 @@ export function DataSafetyNudge() {
                 works offline too.
               </p>
               <p
-                className="mt-2 text-[14px] leading-relaxed"
+                className="mt-2 text-[0.875rem] leading-relaxed"
                 style={{ color: "var(--fg-80)" }}
               >
                 Tap{" "}
@@ -142,7 +145,7 @@ export function DataSafetyNudge() {
             </>
           ) : (
             <p
-              className="mt-1 text-[14px] leading-relaxed"
+              className="mt-1 text-[0.875rem] leading-relaxed"
               style={{ color: "var(--fg-70)" }}
             >
               Your saved items and progress live only on this device. A backup
@@ -169,8 +172,8 @@ export function DataSafetyNudge() {
                   }}
                   className="min-h-[44px] px-4 text-sm font-semibold rounded-lg"
                   style={{
-                    background: "var(--gradient-active)",
-                    color: "#0f1724",
+                    background: "var(--brand)",
+                    color: "var(--brand-contrast)",
                   }}
                 >
                   Back up now

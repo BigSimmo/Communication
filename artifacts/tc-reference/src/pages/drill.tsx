@@ -66,8 +66,9 @@ import {
 import { usePlaybooks } from "@/lib/playbook-context";
 import { useStorageSync } from "@/lib/storage-sync";
 import { usePageTitleRef } from "@/lib/page-title";
+import { cn } from "@/lib/utils";
 
-const EYEBROW = "text-[12px] font-bold uppercase tracking-[0.06em]";
+const EYEBROW = "text-[0.8125rem] font-bold uppercase tracking-[0.06em]";
 
 /** A playbook track's name comes from the reader's playbooks, so only this
     needs the playbook context; the other tracks name themselves. */
@@ -100,6 +101,7 @@ function isUntouched(state: DrillState): boolean {
 
 export default function Drill() {
   const pageTitleRef = usePageTitleRef<HTMLHeadingElement>();
+  const wide = useMediaQuery("(min-width: 768px)");
   const [, navigate] = useLocation();
   const [state, setState] = useState<DrillState>(() => loadDrillState());
   const [srsMap, setSrsMap] = useState(() => loadSRSMap());
@@ -298,7 +300,7 @@ export default function Drill() {
         </p>
         <h1
           ref={pageTitleRef}
-          className="sr-only md:not-sr-only md:text-[32px] md:leading-[1.1] md:font-extrabold md:tracking-[-0.02em]"
+          className="sr-only md:not-sr-only md:text-[1.75rem] md:leading-tight md:font-bold md:tracking-tight"
           style={{ color: "var(--fg-90)" }}
         >
           Daily Drill
@@ -478,8 +480,34 @@ export default function Drill() {
   const everything = durationLabel(trackDays(state.track, state.pace));
   const core = durationLabel(trackDays({ kind: "core" }, 3));
 
+  // Shown once: in the page from tablet width up, in the dock on phones.
+  const rating = (
+    <DrillRating
+      value={draft.rating}
+      onChange={(next) => updateDraft({ rating: next })}
+      gaps={previewGaps(currentId, srsMap[currentId])}
+    />
+  );
+  const finishButton = (
+    <Button
+      variant="primary"
+      className={wide ? "flex-1" : "w-full"}
+      style={{ boxShadow: "var(--shadow-dock)" }}
+      disabled={!draft.rating}
+      onClick={finish}
+      data-testid="drill-finish"
+    >
+      {draft.rating
+        ? completedToday
+          ? "Finish this task"
+          : "Finish today's drill"
+        : "Rate it to finish"}
+    </Button>
+  );
+
   return (
-    <div className={page}>
+    // Phones: room under the content for the dock, taller once rated.
+    <div className={cn(page, draft.rating ? "pb-40" : "pb-24", "md:pb-10")}>
       {header}
 
       {isUntouched(state) && (
@@ -496,13 +524,13 @@ export default function Drill() {
         >
           <span className="flex-1 min-w-0 flex flex-col gap-0.5">
             <span
-              className="text-[17px] leading-[1.3] font-semibold"
+              className="text-[1.0625rem] leading-[1.3] font-semibold"
               style={{ color: "var(--fg-90)" }}
             >
               Pick a track that fits
             </span>
             <span
-              className="text-[13px] leading-[1.4]"
+              className="text-[0.8125rem] leading-[1.4]"
               style={{ color: "var(--fg-70)" }}
             >
               Everything takes {everything.about ? "about " : ""}
@@ -524,7 +552,7 @@ export default function Drill() {
           <h2
             ref={taskHeadingRef}
             tabIndex={-1}
-            className="min-w-0 flex items-center gap-2 text-[17px] leading-[1.3] font-semibold outline-none"
+            className="min-w-0 flex items-center gap-2 text-[1.0625rem] leading-[1.3] font-semibold outline-none"
             style={{ color: "var(--fg-90)" }}
           >
             <span
@@ -535,7 +563,7 @@ export default function Drill() {
             <span className="truncate">{drillCardTitle(currentId)}</span>
           </h2>
           <span
-            className="text-[13px] whitespace-nowrap"
+            className="text-[0.8125rem] whitespace-nowrap"
             style={{ color: "var(--fg-60)" }}
           >
             {dayLabel}
@@ -576,31 +604,23 @@ export default function Drill() {
         <ChevronRight className="w-4 h-4" aria-hidden="true" />
       </Button>
 
-      <DrillRating
-        value={draft.rating}
-        onChange={(rating) => updateDraft({ rating })}
-        gaps={previewGaps(currentId, srsMap[currentId])}
-      />
+      {wide && rating}
 
       <DrillReviews due={due} onOpen={setReviewId} />
 
       {progressSection}
 
       <Dock>
-        <Button
-          variant="primary"
-          className="flex-1"
-          style={{ boxShadow: "var(--shadow-dock)" }}
-          disabled={!draft.rating}
-          onClick={finish}
-          data-testid="drill-finish"
-        >
-          {draft.rating
-            ? completedToday
-              ? "Finish this task"
-              : "Finish today's drill"
-            : "Rate it to finish"}
-        </Button>
+        {wide ? (
+          finishButton
+        ) : (
+          // The ratings are the action until one is chosen, so the dock
+          // never holds a button that can't be pressed.
+          <div className="flex-1 min-w-0 flex flex-col gap-2">
+            {rating}
+            {draft.rating && finishButton}
+          </div>
+        )}
       </Dock>
       {sheets}
     </div>

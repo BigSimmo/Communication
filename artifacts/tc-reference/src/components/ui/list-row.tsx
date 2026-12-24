@@ -39,14 +39,17 @@ export function ListRow({
       {leading}
       <div className="flex-1 min-w-0 flex flex-col gap-1">
         <div
-          className="text-[17px] leading-[1.3] font-semibold"
+          className="text-[1.0625rem] leading-[1.3] font-semibold"
           style={{ color: "var(--fg-90)" }}
         >
           {title}
         </div>
         {description && (
           <div
-            className={cn("text-[14px] leading-[1.45]", !wrap && "truncate")}
+            className={cn(
+              "text-[0.875rem] leading-[1.45]",
+              !wrap && "truncate",
+            )}
             style={{ color: "var(--fg-70)" }}
           >
             {description}
@@ -54,7 +57,7 @@ export function ListRow({
         )}
         {meta && (
           <div
-            className="text-[13px] leading-[1.35]"
+            className="text-[0.8125rem] leading-[1.35]"
             style={{ color: "var(--fg-60)" }}
           >
             {meta}

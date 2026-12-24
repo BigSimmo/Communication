@@ -54,7 +54,7 @@ export function ExampleLines({
           return (
             <p
               key={i}
-              className="pt-2 text-[12px] font-semibold text-foreground/70"
+              className="pt-2 text-[0.8125rem] font-semibold text-foreground/70"
             >
               {block.text}
             </p>
@@ -63,7 +63,7 @@ export function ExampleLines({
         if (block.kind === "notes") {
           return (
             <div key={i} className="pt-2">
-              <p className="text-[12px] font-semibold text-foreground/70 mb-1">
+              <p className="text-[0.8125rem] font-semibold text-foreground/70 mb-1">
                 {block.label}
               </p>
               {block.items.length > 0 && (
@@ -71,7 +71,7 @@ export function ExampleLines({
                   {block.items.map((item, j) => (
                     <li
                       key={j}
-                      className="text-[13px] leading-relaxed"
+                      className="text-[0.8125rem] leading-relaxed"
                       style={{ color }}
                     >
                       {item.charAt(0).toUpperCase() + item.slice(1)}
@@ -84,7 +84,11 @@ export function ExampleLines({
         }
         const m = block.text.match(SPEAKER);
         return (
-          <p key={i} className="text-[14px] leading-relaxed" style={{ color }}>
+          <p
+            key={i}
+            className="text-[0.875rem] leading-relaxed"
+            style={{ color }}
+          >
             {m ? (
               <>
                 <span className="font-semibold text-foreground/85">

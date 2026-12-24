@@ -15,7 +15,7 @@ function StepNumber({ n, state }: { n: number; state: StepState }) {
         : { background: "var(--fg-10)", color: "var(--fg-80)" };
   return (
     <span
-      className="w-7 h-7 rounded-full flex items-center justify-center flex-none text-[14px] font-bold tabular-nums"
+      className="w-7 h-7 rounded-full flex items-center justify-center flex-none text-[0.875rem] font-bold tabular-nums"
       style={style}
     >
       {state === "done" ? (
@@ -49,7 +49,7 @@ function Step({
       <div className="flex items-center gap-3">
         <StepNumber n={n} state={state} />
         <div
-          className="text-[17px] leading-[1.3] font-semibold"
+          className="text-[1.0625rem] leading-[1.3] font-semibold"
           style={{ color: "var(--fg-90)" }}
         >
           {title}
@@ -114,7 +114,7 @@ export function DrillTaskCard({
         title={taskTitle}
       >
         <p
-          className="text-[15px] leading-[1.45]"
+          className="text-[0.9375rem] leading-[1.45]"
           style={{ color: "var(--fg-90)" }}
         >
           {task}
@@ -135,7 +135,7 @@ export function DrillTaskCard({
           aria-describedby={hintId}
           autoComplete="off"
           enterKeyHint="done"
-          className="w-full h-12 rounded-[14px] px-3.5 text-[16px] placeholder:text-[var(--fg-55)]"
+          className="w-full h-12 rounded-[14px] px-3.5 text-[1rem] placeholder:text-[var(--fg-55)]"
           style={{
             background: "var(--fg-05)",
             border: "1px solid var(--fg-15)",
@@ -144,7 +144,7 @@ export function DrillTaskCard({
         />
         <p
           id={hintId}
-          className="mt-1.5 text-[13px] leading-[1.35]"
+          className="mt-1.5 text-[0.8125rem] leading-[1.35]"
           style={{ color: "var(--fg-60)" }}
         >
           Just for now. It is not saved.

@@ -93,7 +93,7 @@ export function TechniqueRow({
           chevron
         ) : (
           <span
-            className="text-[12px] font-bold px-2 py-1 rounded-lg flex-none"
+            className="text-[0.8125rem] font-bold px-2 py-1 rounded-lg flex-none"
             style={{ background: "var(--fg-08)", color: "var(--fg-70)" }}
           >
             Soon
@@ -145,13 +145,13 @@ export function PhraseRow({
       >
         <span className="flex-1 min-w-0 flex flex-col gap-1">
           <span
-            className="phrase-text text-[17px] leading-[1.35]"
+            className="phrase-text text-[1.0625rem] leading-[1.35]"
             style={{ color: "var(--fg-90)" }}
           >
             <Highlighted text={phrase.text} {...highlight} />
           </span>
           <span
-            className="flex items-center gap-1.5 text-[13px] leading-[1.35]"
+            className="flex items-center gap-1.5 text-[0.8125rem] leading-[1.35]"
             style={{ color: "var(--fg-60)" }}
           >
             <CategoryDot category={phrase.category} small />
@@ -232,7 +232,7 @@ export function BestTechnique({
         <span className="flex items-center justify-between gap-3">
           <Eyebrow accent>Best match</Eyebrow>
           <span
-            className="flex items-center gap-1.5 text-[13px]"
+            className="flex items-center gap-1.5 text-[0.8125rem]"
             style={{ color: "var(--fg-60)" }}
           >
             <CategoryDot category={technique.category} small />
@@ -242,7 +242,7 @@ export function BestTechnique({
         </span>
         <span className="flex items-center gap-3">
           <span
-            className="flex-1 min-w-0 text-[20px] leading-[1.2] font-bold tracking-[-0.01em]"
+            className="flex-1 min-w-0 text-[1.25rem] leading-[1.2] font-bold tracking-[-0.01em]"
             style={{ color: "var(--fg-90)" }}
           >
             <Highlighted text={technique.title} {...highlight} />
@@ -251,7 +251,7 @@ export function BestTechnique({
         </span>
         {summary && (
           <span
-            className="text-[14px] leading-[1.45]"
+            className="text-[0.875rem] leading-[1.45]"
             style={{ color: "var(--fg-70)" }}
           >
             {summary}
@@ -269,7 +269,7 @@ export function BestTechnique({
             style={{ background: "var(--fg-06)" }}
           >
             <span
-              className="phrase-text flex-1 min-w-0 text-[17px] leading-[1.35]"
+              className="phrase-text flex-1 min-w-0 text-[1.0625rem] leading-[1.35]"
               style={{ color: "var(--fg-90)" }}
             >
               {quoted(phrase.text)}
@@ -303,13 +303,13 @@ export function BestPlaybook({
       >
         <span className="flex items-center justify-between gap-3">
           <Eyebrow accent>Best match</Eyebrow>
-          <span className="text-[13px]" style={{ color: "var(--fg-60)" }}>
+          <span className="text-[0.8125rem]" style={{ color: "var(--fg-60)" }}>
             {stepCount(playbook)}
           </span>
         </span>
         <span className="flex items-center gap-3">
           <span
-            className="flex-1 min-w-0 text-[20px] leading-[1.2] font-bold tracking-[-0.01em]"
+            className="flex-1 min-w-0 text-[1.25rem] leading-[1.2] font-bold tracking-[-0.01em]"
             style={{ color: "var(--fg-90)" }}
           >
             <Highlighted text={playbook.name} {...highlight} />
@@ -317,7 +317,7 @@ export function BestPlaybook({
           {chevron}
         </span>
         <span
-          className="text-[14px] leading-[1.45] line-clamp-3"
+          className="text-[0.875rem] leading-[1.45] line-clamp-3"
           style={{ color: "var(--fg-70)" }}
         >
           {playbook.description}

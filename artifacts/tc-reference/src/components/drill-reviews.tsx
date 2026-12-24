@@ -32,12 +32,12 @@ export function DrillReviews({ due, onOpen }: DrillReviewsProps) {
       <div className="flex items-center justify-between gap-3">
         <h2
           id="drill-reviews-heading"
-          className="text-[12px] font-bold uppercase tracking-[0.06em]"
+          className="text-[0.8125rem] font-bold uppercase tracking-[0.06em]"
           style={{ color: "var(--fg-60)" }}
         >
           Reviews due
         </h2>
-        <span className="text-[13px]" style={{ color: "var(--fg-60)" }}>
+        <span className="text-[0.8125rem]" style={{ color: "var(--fg-60)" }}>
           {due.length === 1 ? "1 technique" : `${due.length} techniques`}
         </span>
       </div>
@@ -66,13 +66,13 @@ export function DrillReviews({ due, onOpen }: DrillReviewsProps) {
                 />
                 <span className="flex-1 min-w-0 flex flex-col gap-0.5">
                   <span
-                    className="text-[17px] leading-[1.3] font-semibold"
+                    className="text-[1.0625rem] leading-[1.3] font-semibold"
                     style={{ color: "var(--fg-90)" }}
                   >
                     {drillCardTitle(item.cardId)}
                   </span>
                   <span
-                    className="text-[13px] leading-[1.35]"
+                    className="text-[0.8125rem] leading-[1.35]"
                     style={{ color: "var(--fg-60)" }}
                   >
                     {dueLabel(item.nextReviewDate)}
@@ -92,7 +92,7 @@ export function DrillReviews({ due, onOpen }: DrillReviewsProps) {
         <button
           type="button"
           onClick={() => setShowAll(true)}
-          className="self-start h-11 px-1 text-[15px] font-bold"
+          className="self-start h-11 px-1 text-[0.9375rem] font-bold"
           style={{ color: "var(--brand-text)" }}
         >
           Show all {due.length}

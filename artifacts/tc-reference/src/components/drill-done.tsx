@@ -82,14 +82,14 @@ export function DrillDone({
         </span>
         <div className="flex flex-col gap-1">
           <h2
-            className="text-[22px] leading-[1.2] font-bold tracking-[-0.01em]"
+            className="text-[1.375rem] leading-[1.2] font-bold tracking-[-0.01em]"
             style={{ color: "var(--fg-90)" }}
           >
             {title}
           </h2>
           {detail && (
             <p
-              className="text-[15px] leading-[1.45]"
+              className="text-[0.9375rem] leading-[1.45]"
               style={{ color: "var(--fg-70)" }}
             >
               {detail}
@@ -110,7 +110,7 @@ export function DrillDone({
 
       {milestone && (
         <p
-          className="text-[15px] leading-[1.45]"
+          className="text-[0.9375rem] leading-[1.45]"
           style={{ color: "var(--fg-70)" }}
           data-testid="drill-milestone"
         >
@@ -124,7 +124,7 @@ export function DrillDone({
       >
         <div className="flex items-center justify-between gap-3">
           <p
-            className="flex items-center gap-2 text-[17px] leading-[1.3] font-semibold"
+            className="flex items-center gap-2 text-[1.0625rem] leading-[1.3] font-semibold"
             style={{ color: "var(--fg-90)" }}
           >
             <Flame
@@ -134,7 +134,7 @@ export function DrillDone({
             />
             {streak} day streak
           </p>
-          <span className="text-[13px]" style={{ color: "var(--fg-60)" }}>
+          <span className="text-[0.8125rem]" style={{ color: "var(--fg-60)" }}>
             This week
           </span>
         </div>
@@ -145,7 +145,7 @@ export function DrillDone({
           {week.map((day, i) => (
             <span key={i} className="flex justify-center">
               <span
-                className="w-7 h-7 rounded-full flex items-center justify-center text-[14px] font-bold"
+                className="w-7 h-7 rounded-full flex items-center justify-center text-[0.875rem] font-bold"
                 style={DAY_STYLE[day.state]}
                 data-day-state={day.state}
               >
@@ -165,13 +165,13 @@ export function DrillDone({
           data-testid="drill-next"
         >
           <p
-            className="text-[13px] leading-[1.35]"
+            className="text-[0.8125rem] leading-[1.35]"
             style={{ color: "var(--fg-60)" }}
           >
             {next.meta}
           </p>
           <p
-            className="text-[17px] leading-[1.3] font-semibold"
+            className="text-[1.0625rem] leading-[1.3] font-semibold"
             style={{ color: "var(--fg-90)" }}
           >
             {next.title}

@@ -67,14 +67,14 @@ export function EmptyState({
         />
       </div>
       <Title
-        className="text-[20px] font-bold leading-tight mb-2 text-balance"
+        className="text-[1.25rem] font-bold leading-tight mb-2 text-balance"
         style={{ color: "var(--fg-90)" }}
       >
         {title}
       </Title>
       {children && (
         <div
-          className="text-[15px] leading-relaxed max-w-[320px] text-pretty"
+          className="text-[0.9375rem] leading-relaxed max-w-[320px] text-pretty"
           style={{ color: "var(--fg-70)" }}
         >
           {children}

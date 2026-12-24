@@ -5,6 +5,7 @@ import { BottomSheet } from "@/components/ui/bottom-sheet";
 import { AppearanceSection } from "@/components/appearance-section";
 import { BackupSection } from "@/components/backup-section";
 import { OfflineCardsSection } from "@/components/offline-cards-section";
+import { SURFACE_CARD } from "@/components/surface-card";
 import { categoryStyleFor } from "@/lib/design-tokens";
 import { loadDrillState } from "@/lib/drill-state";
 import type { DrillPace, DrillTrack } from "@/lib/drill-state";
@@ -72,7 +73,7 @@ function PracticeSection({ onNavigate }: { onNavigate: () => void }) {
       <h3 id="practice-heading" className="settings-eyebrow">
         Practice
       </h3>
-      <div className="settings-card">
+      <div className="settings-card" style={SURFACE_CARD}>
         <Link
           href="/drill"
           onClick={onNavigate}
@@ -107,7 +108,7 @@ function DeviceSection() {
       <h3 id="device-heading" className="settings-eyebrow">
         This device
       </h3>
-      <div className="settings-card">
+      <div className="settings-card" style={SURFACE_CARD}>
         <div className="settings-row" data-testid="setting-offline">
           {ready ? (
             <Check
@@ -178,7 +179,7 @@ function DeviceSection() {
             {showHomeHelp && (
               <ol
                 id="home-screen-help"
-                className="list-decimal pl-9 pr-4 pb-4 flex flex-col gap-1.5 text-[15px] leading-snug"
+                className="list-decimal pl-9 pr-4 pb-4 flex flex-col gap-1.5 text-[0.9375rem] leading-snug"
                 style={{ color: "var(--fg-80)" }}
               >
                 <li>Open this page in Safari.</li>

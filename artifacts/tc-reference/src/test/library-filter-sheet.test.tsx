@@ -76,6 +76,10 @@ describe("Library phone filter sheet", () => {
     const category = "Voice / Presence";
     const expected = LIBRARY_CATEGORIES[category].length;
     const chip = within(sheet).getByTestId("sheet-category-voice-presence");
+    expect(chip).toHaveTextContent("Voice and presence");
+    expect(
+      within(sheet).getByTestId("sheet-difficulty-easy-medium"),
+    ).toHaveTextContent("Easy to medium");
     fireEvent.click(chip);
     expect(chip).toHaveAttribute("aria-pressed", "true");
     expect(showButton).toHaveTextContent(`Show ${expected} techniques`);

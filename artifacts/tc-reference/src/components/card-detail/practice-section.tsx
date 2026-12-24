@@ -81,14 +81,14 @@ export function PracticeSection({
         </div>
         <div className="flex flex-col gap-1">
           <span
-            className="text-[17px] font-semibold leading-[1.3]"
+            className="text-[1.0625rem] font-semibold leading-[1.3]"
             style={{ color: "var(--fg-90)" }}
           >
             <span className="sr-only">{today.day}: </span>
             {today.title}
           </span>
           <span
-            className="text-[15px] leading-[1.45]"
+            className="text-[0.9375rem] leading-[1.45]"
             style={{ color: "var(--fg-80)" }}
           >
             <CardRefText text={today.task} selfId={cardData.id} />
@@ -125,14 +125,14 @@ export function PracticeSection({
               <NumberDisc>{d.day.replace(/^Day\s+/i, "")}</NumberDisc>
               <span className="flex-1 min-w-0 flex flex-col gap-0.5 pt-[3px]">
                 <span
-                  className="text-[16px] font-semibold leading-[1.3]"
+                  className="text-[1rem] font-semibold leading-[1.3]"
                   style={{ color: "var(--fg-90)" }}
                 >
                   <span className="sr-only">{d.day}: </span>
                   {d.title}
                 </span>
                 <span
-                  className="text-[14px] leading-[1.45]"
+                  className="text-[0.875rem] leading-[1.45]"
                   style={{ color: "var(--fg-70)" }}
                 >
                   <CardRefText text={d.task} selfId={cardData.id} />

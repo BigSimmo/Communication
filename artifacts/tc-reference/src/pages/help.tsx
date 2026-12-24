@@ -20,6 +20,7 @@ import { quoted } from "@/lib/utils";
 import { buttonClass } from "@/components/ui/button";
 import { EmptyState } from "@/components/ui/empty-state";
 import { usePageTitleRef } from "@/lib/page-title";
+import { PAGE_TITLE_CLASS } from "@/components/page-intro";
 
 // Help me right now: pick what is happening, then get one move, three lines
 // to say, what to do next and one thing to avoid. Built only from the light
@@ -59,7 +60,7 @@ function Eyebrow({
 }) {
   return (
     <p
-      className="text-[12px] font-bold uppercase tracking-[0.08em] flex items-center gap-1.5"
+      className="text-[0.8125rem] font-bold uppercase tracking-[0.08em] flex items-center gap-1.5"
       style={{ color: brand ? "var(--brand-text)" : "var(--fg-60)" }}
     >
       {children}
@@ -71,7 +72,7 @@ function BackLink({ href, label }: { href: string; label: string }) {
   return (
     <Link
       href={href}
-      className="tap-target-y inline-flex items-center gap-1.5 text-[14px] font-semibold"
+      className="tap-target-y inline-flex items-center gap-1.5 text-[0.875rem] font-semibold"
       style={{ color: "var(--brand-text)" }}
       onClick={() => window.scrollTo(0, 0)}
       data-testid="help-back"
@@ -102,13 +103,13 @@ function HelpPicker() {
       </Eyebrow>
       <h1
         ref={pageTitleRef}
-        className="mt-1.5 text-[28px] font-bold leading-tight tracking-tight"
+        className={`mt-1.5 ${PAGE_TITLE_CLASS}`}
         style={{ color: "var(--fg-90)" }}
       >
         What's happening?
       </h1>
       <p
-        className="mt-1.5 text-[14px] leading-[1.5]"
+        className="mt-1.5 text-[0.875rem] leading-[1.5]"
         style={{ color: "var(--fg-60)" }}
         data-testid="help-scope-note"
       >
@@ -141,7 +142,7 @@ function HelpPicker() {
               style={s.safetyNote ? safetySurface : surface}
             >
               <span
-                className="flex items-start gap-2 text-[16px] font-bold leading-snug"
+                className="flex items-start gap-2 text-[1rem] font-bold leading-snug"
                 style={{ color: "var(--fg-90)" }}
               >
                 {s.safetyNote && (
@@ -154,7 +155,7 @@ function HelpPicker() {
                 {s.label}
               </span>
               <span
-                className="text-[13px] leading-snug"
+                className="text-[0.8125rem] leading-snug"
                 style={{ color: "var(--fg-60)" }}
               >
                 {s.tagline}
@@ -168,7 +169,7 @@ function HelpPicker() {
         type="button"
         onClick={openSearch}
         data-testid="help-describe"
-        className="mt-5 w-full flex items-center gap-2.5 h-12 rounded-2xl px-4 text-left text-[16px]"
+        className="mt-5 w-full flex items-center gap-2.5 h-12 rounded-2xl px-4 text-left text-[1rem]"
         style={{
           background: "var(--fg-05)",
           border: "1px solid var(--fg-08)",
@@ -179,7 +180,7 @@ function HelpPicker() {
         Or describe it in your own words
       </button>
 
-      <p className="mt-4 text-[14px]" style={{ color: "var(--fg-60)" }}>
+      <p className="mt-4 text-[0.875rem]" style={{ color: "var(--fg-60)" }}>
         Want more options?{" "}
         <Link
           href="/phrases"
@@ -212,7 +213,7 @@ function HelpAnswer({ situation }: { situation: Situation }) {
 
       <h1
         ref={pageTitleRef}
-        className="mt-2 text-[26px] font-bold leading-tight tracking-tight"
+        className="mt-2 text-[1.625rem] font-bold leading-tight tracking-tight"
         style={{ color: "var(--fg-90)" }}
       >
         {situation.label}
@@ -227,7 +228,7 @@ function HelpAnswer({ situation }: { situation: Situation }) {
         >
           <h2
             id="help-safety"
-            className="flex items-center gap-1.5 text-[12px] font-bold uppercase tracking-[0.08em]"
+            className="flex items-center gap-1.5 text-[0.8125rem] font-bold uppercase tracking-[0.08em]"
             style={{ color: "var(--fg-70)" }}
           >
             <ShieldAlert
@@ -238,7 +239,7 @@ function HelpAnswer({ situation }: { situation: Situation }) {
             Safety first
           </h2>
           <p
-            className="text-[16px] font-semibold leading-[1.45]"
+            className="text-[1rem] font-semibold leading-[1.45]"
             style={{ color: "var(--fg-90)" }}
           >
             {situation.safetyNote}
@@ -261,13 +262,13 @@ function HelpAnswer({ situation }: { situation: Situation }) {
           <Eyebrow brand>Do this first</Eyebrow>
         </h2>
         <p
-          className="text-[20px] font-bold leading-snug"
+          className="text-[1.25rem] font-bold leading-snug"
           style={{ color: "var(--fg-90)" }}
         >
           {lead?.summary}
         </p>
         <p
-          className="flex items-center gap-1.5 text-[14px]"
+          className="flex items-center gap-1.5 text-[0.875rem]"
           style={{ color: "var(--fg-70)" }}
         >
           <span
@@ -305,7 +306,7 @@ function HelpAnswer({ situation }: { situation: Situation }) {
                   }}
                 >
                   <span
-                    className="flex-1 min-w-0 text-[20px] leading-[1.35] font-semibold"
+                    className="flex-1 min-w-0 text-[1.25rem] leading-[1.35] font-semibold"
                     style={{
                       color: isCopied ? "var(--brand-text)" : "var(--fg-90)",
                     }}
@@ -333,7 +334,7 @@ function HelpAnswer({ situation }: { situation: Situation }) {
         <p
           role="status"
           aria-live="polite"
-          className="mt-2 text-[13px] min-h-[1.25rem]"
+          className="mt-2 text-[0.8125rem] min-h-[1.25rem]"
           style={{ color: "var(--fg-60)" }}
           data-testid="help-copy-status"
         >
@@ -354,13 +355,13 @@ function HelpAnswer({ situation }: { situation: Situation }) {
         >
           <span className="flex-1 min-w-0">
             <span
-              className="block text-[16px] font-bold leading-snug"
+              className="block text-[1rem] font-bold leading-snug"
               style={{ color: "var(--fg-90)" }}
             >
               {next?.title}
             </span>
             <span
-              className="mt-0.5 block text-[14px] leading-snug"
+              className="mt-0.5 block text-[0.875rem] leading-snug"
               style={{ color: "var(--fg-70)" }}
             >
               {quoted(situation.followOn.line)}
@@ -387,7 +388,7 @@ function HelpAnswer({ situation }: { situation: Situation }) {
       >
         <h2
           id="help-avoid"
-          className="flex items-center gap-1.5 text-[12px] font-bold uppercase tracking-[0.08em]"
+          className="flex items-center gap-1.5 text-[0.8125rem] font-bold uppercase tracking-[0.08em]"
           style={{ color: "var(--fg-70)" }}
         >
           <X
@@ -398,7 +399,7 @@ function HelpAnswer({ situation }: { situation: Situation }) {
           Avoid
         </h2>
         <p
-          className="mt-1.5 text-[15px] leading-[1.5]"
+          className="mt-1.5 text-[0.9375rem] leading-[1.5]"
           style={{ color: "var(--fg-90)" }}
         >
           {situation.avoid}

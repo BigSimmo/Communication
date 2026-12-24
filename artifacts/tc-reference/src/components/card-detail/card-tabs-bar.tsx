@@ -94,7 +94,7 @@ export function CardTabsBar({
                   data-testid={`jump-${id}`}
                   aria-current={active ? "true" : undefined}
                   onClick={() => onJump(id)}
-                  className="card-section-pill h-[30px] px-3 rounded-full text-[13px] whitespace-nowrap flex-shrink-0 transition-colors duration-150"
+                  className="card-section-pill h-[30px] px-3 rounded-full text-[0.8125rem] whitespace-nowrap flex-shrink-0 transition-colors duration-150"
                   style={{
                     fontWeight: active ? 700 : 600,
                     background: active

@@ -50,12 +50,12 @@ export function PrevNextNav({
           )}
           <span className="min-w-0 flex-1" aria-hidden="true">
             <span
-              className="block text-[11px] font-semibold uppercase tracking-[0.08em]"
+              className="block text-[0.8125rem] font-semibold uppercase tracking-[0.08em]"
               style={{ color: "var(--fg-50)" }}
             >
               {dir} · {card.id}
             </span>{" "}
-            <span className="block text-[13px] font-semibold leading-snug text-foreground/85 line-clamp-2 mt-0.5">
+            <span className="block text-[0.8125rem] font-semibold leading-snug text-foreground/85 line-clamp-2 mt-0.5">
               {CARD_TITLE_MAP[card.id] ?? card.id}
             </span>
           </span>

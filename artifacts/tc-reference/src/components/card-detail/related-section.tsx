@@ -32,7 +32,7 @@ export function RelatedSection({
           >
             <span className="flex-1 min-w-0 flex flex-col gap-0.5">
               <span
-                className="text-[17px] font-semibold leading-[1.3]"
+                className="text-[1.0625rem] font-semibold leading-[1.3]"
                 style={{ color: "var(--fg-90)" }}
               >
                 {CARD_TITLE_MAP[rt.id] ?? rt.id}

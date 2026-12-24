@@ -42,7 +42,7 @@ export function ChainsSection({ cardData }: { cardData: CardData }) {
       <Surface className="p-4 flex flex-col gap-3" data-testid="chain">
         <div className="flex flex-col gap-0.5">
           <span
-            className="text-[16px] font-semibold leading-[1.3]"
+            className="text-[1rem] font-semibold leading-[1.3]"
             style={{ color: "var(--fg-90)" }}
           >
             {chain.label}

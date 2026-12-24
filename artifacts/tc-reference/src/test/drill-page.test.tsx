@@ -115,17 +115,42 @@ describe("Drill page: today's task", () => {
     expect(screen.getByText("Day 2 of 3")).toBeInTheDocument();
   });
 
-  it("cannot finish until the technique is rated", async () => {
+  it("docks the ratings on phones, with no finish button until one is chosen", async () => {
+    vi.stubGlobal("matchMedia", (query: string) => ({
+      matches: false,
+      media: query,
+      addEventListener: () => {},
+      removeEventListener: () => {},
+    }));
+    try {
+      await renderDrill();
+      expect(screen.getAllByTestId("drill-rating")).toHaveLength(1);
+      expect(screen.getByTestId("dock-bar")).toContainElement(
+        screen.getByTestId("drill-rating"),
+      );
+      expect(screen.queryByTestId("drill-finish")).toBeNull();
+      fireEvent.click(ratingButton(/^Getting there/));
+      expect(ratingButton(/^Getting there/)).toHaveAttribute(
+        "aria-pressed",
+        "true",
+      );
+      const finish = screen.getByTestId("drill-finish");
+      expect(screen.getByTestId("dock-bar")).toContainElement(finish);
+      expect(finish).toBeEnabled();
+      expect(finish).toHaveTextContent("Finish today's drill");
+    } finally {
+      vi.unstubAllGlobals();
+    }
+  });
+
+  it("keeps the ratings in the page on wider screens", async () => {
+    // jsdom's window is 1024px wide, so this is the desktop layout
     await renderDrill();
-    const finish = screen.getByTestId("drill-finish");
-    expect(finish).toBeDisabled();
-    fireEvent.click(ratingButton(/^Getting there/));
-    expect(ratingButton(/^Getting there/)).toHaveAttribute(
-      "aria-pressed",
-      "true",
-    );
-    expect(finish).toBeEnabled();
-    expect(finish).toHaveTextContent("Finish today's drill");
+    expect(screen.queryByTestId("dock-bar")).toBeNull();
+    expect(screen.getAllByTestId("drill-rating")).toHaveLength(1);
+    expect(screen.getByTestId("drill-finish")).toBeDisabled();
+    fireEvent.click(ratingButton(/^Confident/));
+    expect(screen.getByTestId("drill-finish")).toBeEnabled();
   });
 
   it("says when each rating brings the technique back", async () => {

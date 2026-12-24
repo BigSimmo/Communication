@@ -66,13 +66,13 @@ export function AppLayout({ children }: AppLayoutProps) {
           </span>
           <span className="min-w-0">
             <span
-              className="block text-[16px] font-bold leading-tight"
+              className="block text-[1rem] font-bold leading-tight"
               style={{ color: "var(--fg-90)" }}
             >
               TC Reference
             </span>
             <span
-              className="block text-[11px] font-medium mt-0.5"
+              className="block text-[0.8125rem] font-medium mt-0.5"
               style={{ color: "var(--fg-50)" }}
             >
               {TOTAL_CARDS} communication techniques
@@ -110,14 +110,14 @@ export function AppLayout({ children }: AppLayoutProps) {
                       aria-hidden="true"
                     />
                     <span
-                      className="flex-1 text-[13px]"
+                      className="flex-1 text-[0.8125rem]"
                       style={{ fontWeight: active ? 700 : 600 }}
                     >
                       {item.label}
                     </span>
                     {badge && (
                       <span
-                        className="min-w-[18px] h-[18px] px-1.5 rounded-full text-[11px] font-bold leading-none flex items-center justify-center"
+                        className="min-w-[18px] h-[18px] px-1.5 rounded-full text-[0.8125rem] font-bold leading-none flex items-center justify-center"
                         style={{
                           background: active ? "var(--brand)" : "var(--fg-08)",
                           color: active
@@ -141,7 +141,7 @@ export function AppLayout({ children }: AppLayoutProps) {
           style={{ borderTop: "1px solid var(--fg-06)" }}
         >
           <p
-            className="keyboard-hint px-3 pt-1 text-[11px] leading-snug"
+            className="keyboard-hint px-3 pt-1 text-[0.8125rem] leading-snug"
             style={{ color: "var(--fg-45)" }}
           >
             <kbd

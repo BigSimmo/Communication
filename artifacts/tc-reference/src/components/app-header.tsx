@@ -1,4 +1,4 @@
-import { useEffect, useState, lazy, Suspense } from "react";
+import { useCallback, useEffect, useState, lazy, Suspense } from "react";
 import { Link, useLocation } from "wouter";
 import {
   Search,
@@ -7,6 +7,7 @@ import {
   Heart,
   Sun,
   Moon,
+  Settings,
   SlidersHorizontal,
   BookOpen,
   FileText,
@@ -23,6 +24,13 @@ import { useHeaderTitleShown } from "@/lib/page-title";
 // user enters a query.
 const SearchModal = lazy(() =>
   import("@/components/search-modal").then((m) => ({ default: m.SearchModal })),
+);
+
+// Lazy too, so the sheet and its sections stay out of the first load.
+const SettingsSheet = lazy(() =>
+  import("@/components/settings-sheet").then((m) => ({
+    default: m.SettingsSheet,
+  })),
 );
 
 const CARD_META: Record<string, { cardTitle: string; cardCategory: string }> =
@@ -119,6 +127,8 @@ export function AppHeader() {
   const { pdfUrl, pdfOpen, setPdfOpen } = usePdf();
   const { isCardFav, toggleCard } = useFavourites();
   const { theme, toggle } = useTheme();
+  const [settingsOpen, setSettingsOpen] = useState(false);
+  const closeSettings = useCallback(() => setSettingsOpen(false), []);
   // Slides away while scrolling down, returns on the first deliberate
   // scroll up or near the top. The shared hook clamps iOS
   // overscroll so rubber banding can't make the header flicker.
@@ -192,7 +202,18 @@ export function AppHeader() {
     </HeaderIconButton>
   );
 
-  // Phones reach the theme setting from Saved; the header stays light
+  const settingsButton = (testId: string, className?: string) => (
+    <HeaderIconButton
+      label="Settings"
+      testId={testId}
+      onClick={() => setSettingsOpen(true)}
+      className={className}
+    >
+      <Settings className="w-4 h-4" aria-hidden="true" />
+    </HeaderIconButton>
+  );
+
+  // Phones reach the theme setting from Settings; the header stays light
   const themeButton = (testId: string, className: string) => (
     <HeaderIconButton
       label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
@@ -256,7 +277,7 @@ export function AppHeader() {
                 {/* The ID tag gives way to the title on narrow phones */}
                 {cardMeta && (
                   <span
-                    className="hidden sm:inline text-[11px] font-bold px-1.5 py-0.5 rounded flex-shrink-0"
+                    className="hidden sm:inline text-[0.8125rem] font-bold px-1.5 py-0.5 rounded flex-shrink-0"
                     style={{
                       background: "var(--brand)",
                       color: "var(--brand-contrast)",
@@ -271,7 +292,7 @@ export function AppHeader() {
                   className="font-bold leading-tight truncate"
                   style={{
                     color: "var(--fg-90)",
-                    fontSize: 15.5,
+                    fontSize: "0.96875rem",
                     ...titleFade,
                   }}
                   data-testid="card-title"
@@ -313,6 +334,8 @@ export function AppHeader() {
                 {searchButton("button-card-search")}
                 {quickButton}
                 {themeButton("button-theme-toggle-card", "header-desktop-only")}
+                {/* No room for it beside a card title on phones */}
+                {settingsButton("button-settings-card", "header-desktop-only")}
               </div>
             </>
           )}
@@ -331,7 +354,7 @@ export function AppHeader() {
                     width: 30,
                     height: 30,
                     borderRadius: 9,
-                    background: "var(--gradient-active)",
+                    background: "var(--brand)",
                     boxShadow:
                       "0 1px 4px color-mix(in srgb, var(--brand) 30%, transparent), inset 0 1px 0 rgba(255,255,255,0.3)",
                   }}
@@ -345,7 +368,7 @@ export function AppHeader() {
                 <div className="min-w-0 leading-none">
                   {/* The app name. From md up the sidebar already carries it */}
                   <p
-                    className="md:hidden text-[11px] font-bold tracking-[0.12em] uppercase leading-none mb-[3px]"
+                    className="md:hidden text-[min(0.8125rem,3.4vw)] font-bold tracking-[0.12em] uppercase whitespace-nowrap leading-none mb-[3px]"
                     style={{
                       color: "var(--brand-text)",
                       // Centred on the icon while the page title is away
@@ -360,7 +383,7 @@ export function AppHeader() {
                     className="font-bold leading-none truncate"
                     style={{
                       color: "var(--fg-90)",
-                      fontSize: 17,
+                      fontSize: "1.0625rem",
                       ...titleFade,
                     }}
                     // The page's own h1 names it; this copy is visual only
@@ -394,11 +417,19 @@ export function AppHeader() {
                 )}
                 {quickButton}
                 {themeButton("button-theme-toggle", "header-desktop-only")}
+                {settingsButton("open-settings")}
               </div>
             </div>
           )}
         </div>
       </div>
+
+      {/* Outside the bar, so focus in the sheet doesn't count as header focus */}
+      {settingsOpen && (
+        <Suspense fallback={null}>
+          <SettingsSheet open onClose={closeSettings} />
+        </Suspense>
+      )}
 
       {/* Search modal rendered as portal; lazy chunk loads on first open */}
       {searchOpen && (

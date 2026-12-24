@@ -39,7 +39,10 @@ export function UpdateToast() {
         type="button"
         onClick={applyUpdate}
         className="min-h-[44px] px-4 text-sm font-semibold rounded-lg"
-        style={{ background: "var(--gradient-active)", color: "#0f1724" }}
+        style={{
+          background: "var(--brand)",
+          color: "var(--brand-contrast)",
+        }}
       >
         Reload
       </button>

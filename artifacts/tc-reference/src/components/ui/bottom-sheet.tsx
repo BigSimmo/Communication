@@ -89,7 +89,7 @@ export function BottomSheet({
         <div className="flex items-center justify-between h-[52px] pl-5 pr-2 flex-none">
           <h2
             id={titleId}
-            className="text-[22px] font-bold tracking-[-0.01em]"
+            className="text-[1.375rem] font-bold tracking-[-0.01em]"
             style={{ color: "var(--fg-90)" }}
           >
             {title}
@@ -98,7 +98,7 @@ export function BottomSheet({
             <button
               type="button"
               onClick={onClose}
-              className="h-11 px-3 text-[17px] font-bold"
+              className="h-11 px-3 text-[1.0625rem] font-bold"
               style={{ color: "var(--brand-text)" }}
             >
               Done

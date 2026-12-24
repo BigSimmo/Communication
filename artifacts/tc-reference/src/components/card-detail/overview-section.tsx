@@ -18,7 +18,7 @@ export function WhenToUseSection({ cardData }: { cardData: CardData }) {
           {items.map((item) => (
             <li
               key={item}
-              className="inline-flex items-center min-h-[34px] px-3.5 py-1.5 rounded-[17px] text-[14px] leading-snug font-medium"
+              className="inline-flex items-center min-h-[34px] px-3.5 py-1.5 rounded-[17px] text-[0.875rem] leading-snug font-medium"
               style={{
                 border: "1px solid var(--fg-15)",
                 color: "var(--fg-90)",
@@ -63,7 +63,7 @@ export function SkipWhenSection({ cardData }: { cardData: CardData }) {
         />
         {cardData.overview.misuse && (
           <p
-            className="px-4 py-3 text-[14px] leading-[1.5]"
+            className="px-4 py-3 text-[0.875rem] leading-[1.5]"
             style={{
               color: "var(--fg-75)",
               borderTop: "1px solid var(--fg-07)",
@@ -86,7 +86,7 @@ export function CoreFormula({ cardData }: { cardData: CardData }) {
   return (
     <Surface className="p-4 flex flex-col gap-2.5">
       <p
-        className="text-[12px] font-bold uppercase tracking-[0.04em]"
+        className="text-[0.8125rem] font-bold uppercase tracking-[0.04em]"
         style={{ color: "var(--brand-text)" }}
       >
         In short
@@ -98,7 +98,7 @@ export function CoreFormula({ cardData }: { cardData: CardData }) {
           return (
             <li
               key={i}
-              className="flex gap-3 text-[15px] leading-[1.45]"
+              className="flex gap-3 text-[0.9375rem] leading-[1.45]"
               style={{ color: i === 0 ? "var(--fg-90)" : "var(--fg-80)" }}
             >
               <span

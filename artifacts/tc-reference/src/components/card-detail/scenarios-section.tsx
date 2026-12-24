@@ -25,7 +25,7 @@ export function ScenariosSection({
             above={
               <>
                 <span
-                  className="block text-[14px] font-semibold leading-[1.35]"
+                  className="block text-[0.875rem] font-semibold leading-[1.35]"
                   style={{ color: "var(--fg-90)" }}
                 >
                   {s.situation}

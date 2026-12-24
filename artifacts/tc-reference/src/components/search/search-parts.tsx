@@ -18,7 +18,7 @@ export function Eyebrow({
   return (
     <Tag
       id={id}
-      className="text-[12px] font-bold uppercase tracking-[0.06em]"
+      className="text-[0.8125rem] font-bold uppercase tracking-[0.06em]"
       style={{ color: accent ? "var(--brand-text)" : "var(--fg-60)" }}
     >
       {children}
@@ -170,7 +170,7 @@ export function PillButton({
       type="button"
       onClick={onClick}
       data-testid={testId}
-      className="tap-target-y inline-flex items-center gap-[7px] h-[38px] px-3.5 rounded-full text-[14px] font-semibold whitespace-nowrap transition-transform active:scale-[0.97] motion-reduce:transition-none"
+      className="tap-target-y inline-flex items-center gap-[7px] h-[38px] px-3.5 rounded-full text-[0.875rem] font-semibold whitespace-nowrap transition-transform active:scale-[0.97] motion-reduce:transition-none"
       style={{ background: "var(--fg-08)", color: "var(--fg-80)" }}
     >
       {children}

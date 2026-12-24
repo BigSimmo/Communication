@@ -16,7 +16,7 @@ A mobile-first reference app for 157 communication techniques. It runs entirely 
 - Saved: keep cards and phrases (a line saved from any card that lists it shows as saved everywhere)
 - Quick Lookup overlay for fast in-conversation phrase recall, scoped to the open card with one tap to widen to all cards
 - Full-screen search at `/search` (the search button, or `Cmd+K` / `Ctrl+K`) across techniques, phrases and playbooks: it matches as you type, keeps the search in the address so Back returns to your results, forgives typos and word forms, and maps everyday words to card vocabulary through a hand-kept synonym list (`artifacts/tc-reference/src/lib/search-synonyms.ts`); left/right arrow keys step between cards
-- Settings (from the Saved page): light/dark theme, larger phrase text, drill track, offline status and backup
+- Settings (from the Saved page): light/dark theme, larger text, drill track, offline status and backup
 - Back up and restore your data: export saved items, drill progress, playbooks and settings to a JSON file, and import it on any device
 - Mobile-first navigation with a bottom tab bar, 44px touch targets and safe-area (notch) support
 - Installable PWA: the app shell, global search, the Phrase Bank and Quick Lookup work offline after the first visit (a slim card text index is precached); full card pages and downloads work offline once they have been opened while online, and **Save all cards for offline** in Settings saves every card (about 4 MB) in one step; downloads stay on demand

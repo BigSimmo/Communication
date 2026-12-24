@@ -18,7 +18,7 @@ export function WhySection({ cardData }: { cardData: CardData }) {
     return (
       <CardBlock id="why" title="Why it works">
         <p
-          className="text-[16px] leading-[1.5]"
+          className="text-[1rem] leading-[1.5]"
           style={{ color: "var(--fg-85)" }}
         >
           {cardData.whyItWorks}
@@ -29,7 +29,7 @@ export function WhySection({ cardData }: { cardData: CardData }) {
   return (
     <CardBlock id="why" title="Why it works">
       <p
-        className="text-[16px] leading-[1.5]"
+        className="text-[1rem] leading-[1.5]"
         style={{ color: "var(--fg-90)" }}
         data-testid="why-principle"
       >
@@ -47,7 +47,7 @@ export function WhySection({ cardData }: { cardData: CardData }) {
             {payoff.gains.map((gain) => (
               <li
                 key={gain}
-                className="text-[14px] leading-snug font-medium px-3 py-1.5 rounded-[14px]"
+                className="text-[0.875rem] leading-snug font-medium px-3 py-1.5 rounded-[14px]"
                 style={{ background: "var(--fg-08)", color: "var(--fg-85)" }}
               >
                 {gain}
