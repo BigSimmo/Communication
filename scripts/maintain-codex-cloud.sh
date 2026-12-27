@@ -37,9 +37,7 @@ if ! command -v pnpm >/dev/null 2>&1; then
   exec bash scripts/setup-codex-cloud.sh
 fi
 
-# A cached node_modules may belong to a different revision. Let pnpm
-# reconcile it against the selected workspace without rewriting its lockfile.
-log "Checking locked dependencies."
+log "Reconciling installed dependencies with the lockfile."
 pnpm install --frozen-lockfile
 
 log "Communication Codex Cloud maintenance complete."
