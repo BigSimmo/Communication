@@ -17,7 +17,7 @@
   },
   "devDependencies": {
     "@fontsource/inter": "^5.3.2",
-    "@playwright/test": "1.66.0",
+    "@playwright/test": "1.66.1",
     "@tailwindcss/vite": "catalog:",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^8.0.0",
@@ -29,7 +29,7 @@
     "axe-core": "4.14.1",
     "jsdom": "^31.3.0",
     "lucide-react": "catalog:",
-    "minisearch": "7.2.0",
+    "minisearch": "7.3.0",
     "react": "catalog:",
     "react-dom": "catalog:",
     "tailwindcss": "catalog:",
