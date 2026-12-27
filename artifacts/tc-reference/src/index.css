@@ -654,14 +654,20 @@ body {
   }
 }
 
-/* Header slides away while reading; it keeps one height so nothing reflows */
+/* Header slides away while reading; it keeps one height so nothing reflows.
+   Bars stuck under it must move with it, frame for frame. Without the same
+   transition they jump a header's height while the header is still sliding. */
+:root {
+  --header-slide: 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
 .app-header {
-  transition: transform 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  transition: transform var(--header-slide);
   will-change: transform;
 }
 
 .sticky-under-header {
-  transition: none;
+  transition: top var(--header-slide);
 }
 
 @media (pointer: coarse) {

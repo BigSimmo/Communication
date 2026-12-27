@@ -466,7 +466,7 @@ export default function Library() {
           paddingBottom: showHeaderDetails ? 6 : 0,
           transform: "translateZ(0)",
           transition:
-            "max-height 220ms ease, opacity 160ms ease, padding 220ms ease, border-color 180ms ease, top 180ms ease",
+            "max-height 220ms ease, opacity 160ms ease, padding 220ms ease, border-color 180ms ease, top var(--header-slide)",
           pointerEvents: showHeaderDetails ? "auto" : "none",
         }}
       >
