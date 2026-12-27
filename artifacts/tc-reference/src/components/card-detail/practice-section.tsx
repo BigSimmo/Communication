@@ -23,7 +23,12 @@ function useDrillPlace(cardId: string, taskCount: number) {
     isCompletedToday(state) &&
     state.prevCardIndex >= 0 &&
     state.prevDayIndex >= 0;
-  const dayIndex = doneToday ? state.prevDayIndex : state.dayIndex;
+  // A pace changed after today's drill can leave the finished day past the
+  // new pace's last day; read it as that last day, as the pace change does.
+  const dayIndex = Math.min(
+    doneToday ? state.prevDayIndex : state.dayIndex,
+    state.pace - 1,
+  );
   const inDrill =
     drillCardId(state, doneToday ? state.prevCardIndex : state.cardIndex) ===
     cardId;
