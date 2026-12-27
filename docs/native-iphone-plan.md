@@ -1,7 +1,8 @@
 # Native iPhone app: plan
 
-Status, 19 December 2026: phase 0 (the scaffold) is in a draft pull request.
-Nothing has been bought, enrolled in or signed up for.
+Status, checked 27 December 2026: phase 0 (the scaffold) was merged in pull
+request #166 on 20 December 2026 (AWST). When the plan was written, nothing had
+been bought, enrolled in or signed up for.
 
 ## Why a native shell
 
