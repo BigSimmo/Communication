@@ -25,7 +25,6 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 0
-          ref: ${{ github.event.pull_request.head.sha || github.sha }}
 
       # Version comes from packageManager in package.json
       - name: Setup pnpm
@@ -65,5 +64,5 @@ jobs:
         env:
           CODE_REVIEW_SKIP_CHECKS: "1"
           REVIEW_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
-          REVIEW_HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
+          REVIEW_HEAD: ${{ github.sha }}
         run: pnpm run code-review --base "$REVIEW_BASE" --head "$REVIEW_HEAD"

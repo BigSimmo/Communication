@@ -115,9 +115,11 @@ still need separate acceptance.
 `pnpm code-review` scans the union of staged, unstaged and non-ignored untracked
 paths using current working content. It reports rule, file and line without
 printing source snippets or raw tool output. For an exact committed comparison,
-run `pnpm code-review --base <commit> --head <commit>`. Both references must
-resolve, HEAD must match the selected head, and the checkout must be clean. CI
-uses the PR or push event's exact head and base; an unavailable base fails closed.
+run `pnpm code-review --base <commit> --head <commit>`. The checkout must be clean and
+match the selected head. Pull requests check the GitHub merge commit against
+the base revision. Pushes compare the event commit with its predecessor.
+An all-zero predecessor on a new branch selects every tracked file.
+Other missing references fail the review.
 Formatting uses installed local Prettier without a package download. Focused
 offline regressions are available through:
 

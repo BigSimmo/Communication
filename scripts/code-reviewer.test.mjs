@@ -37,6 +37,7 @@ function fixture() {
         stdout: `${args.at(-1).startsWith("HEAD") ? f.checkout : args.at(-1).startsWith("BASE") ? base : head}\n`,
         stderr: marker,
       };
+    if (args[0] === "ls-tree") return { status: 0, stdout: "src/a.ts\0" };
     if (args[0] === "status") return { status: 0, stdout: f.dirty };
     if (args[0] === "cat-file" && args[1] === "--filters")
       return { status: 0, stdout: f.blob ?? f.files[args[2].slice(41)] };
@@ -302,4 +303,30 @@ test("negative control: old diagnostic form leaks the same synthetic secret on n
   const findings = audit([{ file: "src/a.ts", content: source }]);
   assert.equal(findings.length, 2);
   assert(!JSON.stringify(findings).includes(marker));
+});
+
+test("new branch pushes review every tracked file without resolving the zero SHA", () => {
+  const f = fixture();
+  const result = review(
+    { mode: "committed", base: "0".repeat(40), head: "HEAD" },
+    f,
+  );
+  assert.equal(result.exitCode, 0);
+  assert(
+    f.calls.some(({ args }) => args[0] === "ls-tree" && args.includes(head)),
+  );
+  assert(
+    !f.calls.some(({ args }) =>
+      args.some((arg) => arg.includes("0".repeat(40))),
+    ),
+  );
+});
+
+test("a synthetic alphabetic API key is reported without echoing its value", () => {
+  const value = "AbCdEfGhIj".repeat(3);
+  const findings = audit([
+    { file: "src/a.ts", content: `const apiKey = "${value}";` },
+  ]);
+  assert(findings.some((f) => f.name === "Hardcoded Credential / Secret Leak"));
+  assert(!JSON.stringify(findings).includes(value));
 });
