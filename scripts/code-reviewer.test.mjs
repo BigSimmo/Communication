@@ -322,7 +322,7 @@ test("new branch pushes review every tracked file without resolving the zero SHA
   );
 });
 
-test("prose may name a debugger statement, code may not contain one", () => {
+test("documentation may quote a breakpoint statement but source code rejects it", () => {
   const content = "deb" + "ugger;";
   assert.equal(audit([{ file: "docs/a.md", content }]).length, 0);
   assert.equal(audit([{ file: "src/a.ts", content }]).length, 1);
