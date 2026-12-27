@@ -31,7 +31,7 @@ A mobile-first reference app for 157 communication techniques. It runs entirely 
 
 | Layer           | Technology                      |
 | --------------- | ------------------------------- |
-| Framework       | React + Vite                    |
+| Framework       | React 19.3.1 + Vite             |
 | Language        | TypeScript 6.0                  |
 | Styling         | Tailwind CSS                    |
 | Routing         | Wouter                          |
