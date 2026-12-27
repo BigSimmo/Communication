@@ -37,9 +37,9 @@ if ! command -v pnpm >/dev/null 2>&1; then
   exec bash scripts/setup-codex-cloud.sh
 fi
 
-if [[ ! -d node_modules ]]; then
-  log "node_modules missing; installing locked dependencies."
-  pnpm install --frozen-lockfile
-fi
+# A cached node_modules may belong to a different revision. Let pnpm
+# reconcile it against the selected workspace without rewriting its lockfile.
+log "Checking locked dependencies."
+pnpm install --frozen-lockfile
 
 log "Communication Codex Cloud maintenance complete."
