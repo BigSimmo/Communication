@@ -542,11 +542,10 @@ body {
   transition: transform 120ms ease;
 }
 
-/* Small phones (iPhone SE): keep "Playbooks" whole */
-@media (max-width: 359.98px) {
+/* Phones up to 389px: keep "Playbooks" whole at 12px */
+@media (max-width: 389.98px) {
   .tab-bar-label {
-    font-size: min(0.6875rem, 3.3vw);
-    letter-spacing: -0.02em;
+    letter-spacing: -0.03em;
     padding-inline: 0;
   }
 }
@@ -662,7 +661,7 @@ body {
 }
 
 .sticky-under-header {
-  transition: top 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  transition: none;
 }
 
 @media (pointer: coarse) {

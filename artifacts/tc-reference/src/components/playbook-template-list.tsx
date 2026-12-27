@@ -92,7 +92,7 @@ export function PlaybookTemplateList({
                     type="button"
                     onClick={() => onUse(t)}
                     data-testid={`playbook-template-${t.id}`}
-                    className="w-full h-full text-left flex items-start gap-3 rounded-2xl px-4 py-3.5 transition-all active:scale-[0.98] bg-[var(--surface-card)] hover:bg-[var(--surface-card-hover)]"
+                    className="w-full h-full text-left flex items-start gap-3 rounded-2xl px-4 py-3.5 transition-transform active:scale-[0.98] bg-[var(--surface-card)] hover:bg-[var(--surface-card-hover)]"
                     style={{
                       border: "1px solid var(--fg-07)",
                       boxShadow: "var(--shadow-card)",

@@ -137,7 +137,7 @@ export function BottomTabBar() {
                   )}
                 </span>{" "}
                 <span
-                  className="tab-bar-label text-[min(0.75rem,3.1vw)] leading-none truncate max-w-full px-1"
+                  className="tab-bar-label text-[0.75rem] leading-none truncate max-w-full px-1"
                   style={{ fontWeight: active ? 700 : 600 }}
                 >
                   {item.label}

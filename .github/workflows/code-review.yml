@@ -25,7 +25,6 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 0
-          ref: ${{ github.event.pull_request.head.sha || github.sha }}
 
       # Version comes from packageManager in package.json
       - name: Setup pnpm
@@ -52,6 +51,9 @@ jobs:
       - name: Typecheck
         run: pnpm run typecheck
 
+      - name: Test workspace guards
+        run: pnpm run test:guards
+
       - name: Test
         run: pnpm -r --if-present run test
 
@@ -64,6 +66,7 @@ jobs:
       - name: Run Automated Code Reviewer
         env:
           CODE_REVIEW_SKIP_CHECKS: "1"
-          REVIEW_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
-          REVIEW_HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
+          # The merge commit's first parent is the base it was built on; the event's base can be older.
+          REVIEW_BASE: ${{ github.event_name == 'pull_request' && format('{0}^1', github.sha) || github.event.before }}
+          REVIEW_HEAD: ${{ github.sha }}
         run: pnpm run code-review --base "$REVIEW_BASE" --head "$REVIEW_HEAD"

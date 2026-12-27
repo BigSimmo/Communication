@@ -56,7 +56,15 @@ export function parseSpokenLine(raw: string): SpokenLine {
   }
 
   const segments = [...body.matchAll(QUOTED_SEGMENT)].map((m) => m[1].trim());
-  const say = (segments.length > 0 ? segments.join(" ") : body)
+  // Whole quoted sentences are the words to say. Quoted fragments only make
+  // sense in the sentence around them, less any "Do this:" lead-in.
+  const sentences =
+    segments.length === 1 || segments.every((s) => /[.!?…]$/.test(s));
+  const say = (
+    segments.length > 0 && sentences
+      ? segments.join(" ")
+      : body.replace(/^[^"“”]*:\s*(?=["“])/, "").replace(/["“”]/g, "")
+  )
     .replace(/\[[^\]]*\]/g, " ")
     .replace(/\s+/g, " ")
     .trim();

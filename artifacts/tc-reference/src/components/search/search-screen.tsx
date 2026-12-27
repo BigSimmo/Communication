@@ -1,4 +1,10 @@
-import { useCallback, useEffect, useLayoutEffect, useRef } from "react";
+import {
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+} from "react";
 import { preloadSearchIndex } from "@/lib/search-index";
 import { useRecentSearches } from "@/lib/use-recent-searches";
 import { useCopyFeedback } from "@/hooks/use-copy-feedback";
@@ -18,7 +24,8 @@ interface SearchScreenProps {
   category: string | null;
   onCancel: () => void;
   /** A result is about to open; `scrollTop` is how far the list was scrolled. */
-  onLeave: (scrollTop: number) => void;
+  onLeave: (scrollTop: number, expanded?: boolean) => void;
+  initialExpanded?: boolean;
   /** Scroll position to return to once the content is back on screen. */
   initialScroll?: number;
   /** Put the cursor in the field on arrival. */
@@ -39,8 +46,11 @@ export function SearchScreen({
   onCancel,
   onLeave,
   initialScroll = 0,
+  initialExpanded = false,
   focusOnArrival = false,
 }: SearchScreenProps) {
+  // Only the search the screen opened with may start expanded.
+  const [openedQuery] = useState(query);
   const screenRef = useRef<HTMLDivElement>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -85,9 +95,10 @@ export function SearchScreen({
     if (trimmed) addRecent(trimmed);
   }, [trimmed, addRecent]);
 
-  const handleOpen = () => {
+  const handleOpen = (expanded = false) => {
     remember();
-    onLeave(scrollRef.current?.scrollTop ?? 0);
+    if (expanded === true) onLeave(scrollRef.current?.scrollTop ?? 0, true);
+    else onLeave(scrollRef.current?.scrollTop ?? 0);
   };
 
   const handleCopy = (text: string) => {
@@ -173,6 +184,7 @@ export function SearchScreen({
         <div className="mx-auto w-full max-w-[640px] px-5 pb-6 pt-[max(12px,env(safe-area-inset-top,0px))] md:pt-5">
           {trimmed ? (
             <SearchResults
+              initialExpanded={initialExpanded && query === openedQuery}
               status={status}
               results={results}
               suggestions={suggestions}

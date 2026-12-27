@@ -43,7 +43,8 @@ interface SearchResultsProps {
   /** Replace the query, from a suggestion or a starter. */
   onPick: (query: string) => void;
   /** A result is about to open. */
-  onOpen: () => void;
+  onOpen: (expanded?: boolean) => void;
+  initialExpanded?: boolean;
   onCopy: (text: string) => void;
   /** Text of the phrase just copied, for the tick. */
   copied: string | null;
@@ -82,18 +83,22 @@ export function SearchResults({
   kind,
   onKind,
   onPick,
-  onOpen,
+  onOpen: openResult,
+  initialExpanded = false,
   onCopy,
   copied,
   onRetry,
 }: SearchResultsProps) {
   // "Show more" reveals the fainter matches of one group; a new search
   // starts folded again.
-  const [expanded, setExpanded] = useState<Group | null>(null);
+  const [expanded, setExpanded] = useState<Group | null>(
+    initialExpanded && kind !== "all" ? kind : null,
+  );
+  const onOpen = () => openResult(expanded === kind);
   const [expandedFor, setExpandedFor] = useState(results?.query);
-  if (results?.query !== expandedFor) {
-    setExpandedFor(results?.query);
-    setExpanded(null);
+  if (results && results.query !== expandedFor) {
+    setExpandedFor(results.query);
+    if (expandedFor !== undefined) setExpanded(null);
   }
 
   if (status === "failed") {

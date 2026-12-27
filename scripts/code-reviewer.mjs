@@ -91,7 +91,8 @@ export function selectFiles(
         );
       return sha;
     };
-    baseSha = resolve(options.base);
+    const initialPush = /^0{40}$/.test(options.base);
+    baseSha = initialPush ? options.base : resolve(options.base);
     headSha = resolve(options.head);
     if (resolve("HEAD") !== headSha)
       throw new ReviewError(
@@ -104,36 +105,44 @@ export function selectFiles(
       throw new ReviewError(
         "Committed mode requires the selected head's clean tracked/index/untracked checkout",
       );
-    candidates = nulList(
-      git(
-        [
-          "diff",
-          "--name-only",
-          "-z",
-          "--no-renames",
-          "--diff-filter=ACMRT",
-          baseSha,
-          headSha,
-          "--",
-        ],
-        context,
-      ),
-    );
-    deleted = nulList(
-      git(
-        [
-          "diff",
-          "--name-only",
-          "-z",
-          "--no-renames",
-          "--diff-filter=D",
-          baseSha,
-          headSha,
-          "--",
-        ],
-        context,
-      ),
-    );
+    if (initialPush) {
+      candidates = nulList(
+        git(["ls-tree", "-r", "--name-only", "-z", headSha, "--"], context),
+      );
+    } else {
+      candidates = nulList(
+        git(
+          [
+            "diff",
+            "--merge-base",
+            "--name-only",
+            "-z",
+            "--no-renames",
+            "--diff-filter=ACMRT",
+            baseSha,
+            headSha,
+            "--",
+          ],
+          context,
+        ),
+      );
+      deleted = nulList(
+        git(
+          [
+            "diff",
+            "--merge-base",
+            "--name-only",
+            "-z",
+            "--no-renames",
+            "--diff-filter=D",
+            baseSha,
+            headSha,
+            "--",
+          ],
+          context,
+        ),
+      );
+    }
   } else {
     candidates = [
       ...new Set([
@@ -207,7 +216,7 @@ export function selectFiles(
     }
     if (
       options.mode === "committed" &&
-      content !== git(["show", `${headSha}:${file}`], context)
+      content !== git(["cat-file", "--filters", `${headSha}:${file}`], context)
     )
       throw new ReviewError(
         `Selected content differs from head commit: ${JSON.stringify(file)}`,
@@ -229,7 +238,7 @@ export function audit(files) {
     {
       name: "Hardcoded Credential / Secret Leak",
       pattern:
-        /(const|let|var|env)\s+\w*(key|secret|password|token|auth)\w*\s*=\s*['"`](?=[^'"`]*\d)[A-Za-z0-9+/=_-]{16,}['"`]/i,
+        /(const|let|var|env)\s+\w*(key|secret|password|token|auth)\w*\s*=\s*['"`](?=[^'"`]*\d|[A-Za-z]{16,}['"`])[A-Za-z0-9+/=_-]{16,}['"`]/i,
       severity: "error",
       message:
         "Potential hardcoded credential; move it to an approved environment variable.",
@@ -246,6 +255,7 @@ export function audit(files) {
       pattern: new RegExp("\\bdeb" + "ugger\\b"),
       severity: "error",
       message: "Remove the active deb" + "ugger statement.",
+      exclude: /\.mdx?$/i,
     },
     {
       name: "Unresolved TO" + "DO Task",

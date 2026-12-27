@@ -19,10 +19,23 @@ function useDrillPlace(cardId: string, taskCount: number) {
   // Read once per card: the page is keyed by card, and drill progress only
   // changes on the Drill tab.
   const [state] = useState(loadDrillState);
-  const inDrill = drillCardId(state, state.cardIndex) === cardId;
+  const doneToday = isCompletedToday(state);
+  // Changing track after today's drill clears the finished place, so only the
+  // new track's current one is left to show.
+  const showFinished =
+    doneToday && state.prevCardIndex >= 0 && state.prevDayIndex >= 0;
+  // A pace changed after today's drill can leave the finished day past the
+  // new pace's last day; read it as that last day, as the pace change does.
+  const dayIndex = Math.min(
+    showFinished ? state.prevDayIndex : state.dayIndex,
+    state.pace - 1,
+  );
+  const inDrill =
+    drillCardId(state, showFinished ? state.prevCardIndex : state.cardIndex) ===
+    cardId;
   if (!inDrill) return { inDrill, taskIndex: 0, label: null, doneToday: false };
   const taskIndex = Math.min(
-    drillTaskIndex(state.pace, state.dayIndex),
+    drillTaskIndex(state.pace, dayIndex),
     Math.max(0, taskCount - 1),
   );
   return {
@@ -31,8 +44,8 @@ function useDrillPlace(cardId: string, taskCount: number) {
     label:
       state.pace === 1
         ? "Today's drill"
-        : `Drill day ${state.dayIndex + 1} of ${state.pace}`,
-    doneToday: isCompletedToday(state),
+        : `Drill day ${dayIndex + 1} of ${state.pace}`,
+    doneToday,
   };
 }
 
