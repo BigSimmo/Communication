@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState, lazy, Suspense } from "react";
+import { useCallback, useLayoutEffect, useState, lazy, Suspense } from "react";
 import { Link, useLocation } from "wouter";
 import {
   Search,
@@ -160,7 +160,9 @@ export function AppHeader() {
     scrollingDown && !searchOpen && !quickOpen && !pdfOpen && !focusWithin;
   const headerHeight = 52;
 
-  useEffect(() => {
+  // A layout effect, so the bars below start moving in the same frame as the
+  // header rather than one frame behind it.
+  useLayoutEffect(() => {
     // Includes the top safe-area inset so sticky elements offset by this var
     // sit flush below the header when it extends under the status bar
     // (standalone PWA with viewport-fit=cover; env() is 0px elsewhere).
