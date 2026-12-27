@@ -204,9 +204,12 @@ export default function Library() {
     if (!entry) return;
     let anchorEl = anchor ?? null;
     if (!anchorEl && rootRef.current) {
-      // First card whose bottom clears the sticky chrome
+      // First card whose bottom clears the sticky chrome. The controls keep
+      // their height while faded out, so they only count while they show.
+      const panel = panelRef.current;
+      const panelRect = panel?.getBoundingClientRect();
       const chromeBottom =
-        panelRef.current?.getBoundingClientRect().bottom ?? 0;
+        (panel?.inert ? panelRect?.top : panelRect?.bottom) ?? 0;
       anchorEl =
         Array.from(
           rootRef.current.querySelectorAll<HTMLElement>("[data-library-card]"),
@@ -266,25 +269,24 @@ export default function Library() {
             return;
           }
           let target = desiredTop(saved);
-          // A downward jump makes the header controls fold away (or, with a
-          // search active, the search row), which moves the list up. Aim for
-          // where the card will sit once that settles: correcting upward
-          // afterwards would read as a scroll up and unfold them again.
+          // With filters active, a downward jump folds the search row away,
+          // which moves the list up. Aim for where the card will sit once
+          // that settles: correcting upward afterwards would read as a
+          // scroll up and unfold it again.
           const panel = panelRef.current;
           if (
             panel &&
             target >= SCROLL_DIRECTION_THRESHOLD &&
             target - window.scrollY >= SCROLL_FLIP_THRESHOLD
           ) {
-            const current = panel.getBoundingClientRect().height;
             const rowHeight = searchRowRef.current?.offsetHeight ?? 0;
             // Already folded (header details closed): nothing will move
-            if (current > 1) {
-              target -= hasFiltersActiveRef.current
-                ? rowHeight > 0
-                  ? rowHeight + 6
-                  : 0
-                : current - 1;
+            if (
+              hasFiltersActiveRef.current &&
+              rowHeight > 0 &&
+              panel.getBoundingClientRect().height > 1
+            ) {
+              target -= rowHeight + 6;
             }
           }
           scrollWindowTo(target);
@@ -454,19 +456,22 @@ export default function Library() {
           background: "var(--surface-header)",
           backdropFilter: "blur(16px) saturate(1.2)",
           WebkitBackdropFilter: "blur(16px) saturate(1.2)",
-          borderBottom: showHeaderDetails
+          borderBottom: headerDetailsOpen
             ? "1px solid var(--fg-07)"
             : "1px solid transparent",
-          maxHeight: showHeaderDetails ? 144 : 0,
+          // Closing the controls folds them. Scrolling only fades them:
+          // folding would move the whole list while it is being scrolled.
+          maxHeight: headerDetailsOpen ? 144 : 0,
           opacity: showHeaderDetails ? 1 : 0,
+          visibility: showHeaderDetails ? "visible" : "hidden",
           // Visible when open so the filter dropdown popovers can extend
           // below the collapsible header without being clipped
-          overflow: showHeaderDetails ? "visible" : "hidden",
-          paddingTop: showHeaderDetails ? 6 : 0,
-          paddingBottom: showHeaderDetails ? 6 : 0,
+          overflow: headerDetailsOpen ? "visible" : "hidden",
+          paddingTop: headerDetailsOpen ? 6 : 0,
+          paddingBottom: headerDetailsOpen ? 6 : 0,
           transform: "translateZ(0)",
           transition:
-            "max-height 220ms ease, opacity 160ms ease, padding 220ms ease, border-color 180ms ease, top var(--header-slide)",
+            "max-height 220ms ease, opacity 160ms ease, padding 220ms ease, border-color 180ms ease, visibility 160ms",
           pointerEvents: showHeaderDetails ? "auto" : "none",
         }}
       >
@@ -482,7 +487,7 @@ export default function Library() {
               opacity: searchRowCollapsed ? 0 : 1,
               // Hidden rather than just transparent so the collapsed row
               // drops out of the tab order and can't swallow taps
-              visibility: searchRowCollapsed ? "hidden" : "visible",
+              visibility: searchRowCollapsed ? "hidden" : undefined,
               overflow: searchRowCollapsed ? "hidden" : "visible",
               transition:
                 "max-height 220ms ease, margin-bottom 220ms ease, opacity 160ms ease, visibility 220ms",

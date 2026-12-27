@@ -19,6 +19,7 @@ import { useTheme } from "@/lib/theme";
 import { usePdf } from "@/lib/pdf-context";
 import { LIBRARY_CATEGORIES } from "@/lib/data";
 import { useScrollDirection } from "@/hooks/use-scroll-direction";
+import { setHeaderHeight } from "@/lib/header-slide";
 import { useHeaderTitleShown } from "@/lib/page-title";
 // Lazily loaded — global search builds its cached aggregate index only after a
 // user enters a query.
@@ -160,15 +161,14 @@ export function AppHeader() {
     scrollingDown && !searchOpen && !quickOpen && !pdfOpen && !focusWithin;
   const headerHeight = 52;
 
-  // A layout effect, so the bars below start moving in the same frame as the
-  // header rather than one frame behind it.
+  // A layout effect, so the header and the bars below start moving in the
+  // same frame. The header's own position follows from this height too.
   useLayoutEffect(() => {
     // Includes the top safe-area inset so sticky elements offset by this var
     // sit flush below the header when it extends under the status bar
     // (standalone PWA with viewport-fit=cover; env() is 0px elsewhere).
     // While hidden, sticky sub-bars move up to sit under the status bar.
-    document.documentElement.style.setProperty(
-      "--app-header-height",
+    setHeaderHeight(
       hidden
         ? "env(safe-area-inset-top, 0px)"
         : `calc(${headerHeight}px + env(safe-area-inset-top, 0px))`,
@@ -243,9 +243,7 @@ export function AppHeader() {
           paddingTop: "env(safe-area-inset-top, 0px)",
           height: `calc(${headerHeight}px + env(safe-area-inset-top, 0px))`,
           // Slides up but leaves the status bar strip covered
-          transform: hidden
-            ? "translateY(calc(-100% + env(safe-area-inset-top, 0px)))"
-            : "translateY(0)",
+          transform: "translateY(calc(var(--app-header-height, 100%) - 100%))",
         }}
         data-testid="app-header"
         data-hidden={hidden}
