@@ -93,6 +93,13 @@ describe("card tabs: the best line", () => {
     expect(parseSpokenLine('Follow "draining", not "where".').say).toBe(
       "Follow draining, not where.",
     );
+    // Whole quoted sentences are the words to say; the coaching around them is not.
+    expect(
+      parseSpokenLine('Mirror the loaded word: "Risky?" or "Feels risky?"').say,
+    ).toBe("Risky? Feels risky?");
+    expect(
+      parseSpokenLine('Use one modest label: "frustrating," or "heavy."').say,
+    ).toBe("frustrating, or heavy.");
     expect(parseSpokenLine("(Edging away mid-sentence)")).toMatchObject({
       action: true,
       text: "Edging away mid-sentence",

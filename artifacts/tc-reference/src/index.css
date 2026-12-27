@@ -542,11 +542,10 @@ body {
   transition: transform 120ms ease;
 }
 
-/* Small phones (iPhone SE): keep "Playbooks" whole */
-@media (max-width: 359.98px) {
+/* Phones up to 389px: keep "Playbooks" whole at 12px */
+@media (max-width: 389.98px) {
   .tab-bar-label {
-    font-size: 0.75rem;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.03em;
     padding-inline: 0;
   }
 }

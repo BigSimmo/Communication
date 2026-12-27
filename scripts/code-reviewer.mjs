@@ -255,6 +255,7 @@ export function audit(files) {
       pattern: new RegExp("\\bdeb" + "ugger\\b"),
       severity: "error",
       message: "Remove the active deb" + "ugger statement.",
+      exclude: /\.mdx?$/i,
     },
     {
       name: "Unresolved TO" + "DO Task",

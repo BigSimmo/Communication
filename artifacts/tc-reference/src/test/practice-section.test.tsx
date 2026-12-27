@@ -72,6 +72,20 @@ describe("practice section: where the drill is", () => {
     expect(renderPractice(FIRST).getByText("Drill day 3 of 3")).toBeTruthy();
   });
 
+  it("still reads as done today after the track changes", () => {
+    seedDrill({
+      pace: 3,
+      cardIndex: 0,
+      dayIndex: 0,
+      prevCardIndex: -1,
+      prevDayIndex: -1,
+      lastCompletionDate: getTodayISO(),
+    });
+    const first = renderPractice(FIRST);
+    expect(first.getByText("Drill day 1 of 3")).toBeTruthy();
+    expect(first.getByText(/^Done today/)).toBeTruthy();
+  });
+
   it("uses the current place when no drill was finished today", () => {
     seedDrill({
       pace: 3,

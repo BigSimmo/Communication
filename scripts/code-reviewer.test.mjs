@@ -322,6 +322,12 @@ test("new branch pushes review every tracked file without resolving the zero SHA
   );
 });
 
+test("prose may name a debugger statement, code may not contain one", () => {
+  const content = "deb" + "ugger;";
+  assert.equal(audit([{ file: "docs/a.md", content }]).length, 0);
+  assert.equal(audit([{ file: "src/a.ts", content }]).length, 1);
+});
+
 test("a synthetic alphabetic API key is reported without echoing its value", () => {
   const value = "AbCdEfGhIj".repeat(3);
   const findings = audit([

@@ -1,4 +1,10 @@
-import { useCallback, useEffect, useLayoutEffect, useRef } from "react";
+import {
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+} from "react";
 import { preloadSearchIndex } from "@/lib/search-index";
 import { useRecentSearches } from "@/lib/use-recent-searches";
 import { useCopyFeedback } from "@/hooks/use-copy-feedback";
@@ -43,6 +49,8 @@ export function SearchScreen({
   initialExpanded = false,
   focusOnArrival = false,
 }: SearchScreenProps) {
+  // Only the search the screen opened with may start expanded.
+  const [openedQuery] = useState(query);
   const screenRef = useRef<HTMLDivElement>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -176,7 +184,7 @@ export function SearchScreen({
         <div className="mx-auto w-full max-w-[640px] px-5 pb-6 pt-[max(12px,env(safe-area-inset-top,0px))] md:pt-5">
           {trimmed ? (
             <SearchResults
-              initialExpanded={initialExpanded}
+              initialExpanded={initialExpanded && query === openedQuery}
               status={status}
               results={results}
               suggestions={suggestions}
