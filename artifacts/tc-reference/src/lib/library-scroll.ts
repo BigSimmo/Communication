@@ -5,8 +5,9 @@
 // no id, so it starts at the top.
 const SCROLL_STORAGE_KEY = "tc_library_scroll";
 const HISTORY_ENTRY_KEY = "tcLibraryEntry";
-// Must match the useScrollDirection threshold below
-export const SCROLL_DIRECTION_THRESHOLD = 60;
+// The Library's controls stay until the space they hold (header plus controls,
+// up to 196px) has scrolled away, so hiding them never leaves a blank band
+export const SCROLL_DIRECTION_THRESHOLD = 200;
 export const SCROLL_FLIP_THRESHOLD = 12;
 
 export interface SavedLibraryScroll {

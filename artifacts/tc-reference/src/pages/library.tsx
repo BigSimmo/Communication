@@ -487,7 +487,7 @@ export default function Library() {
               opacity: searchRowCollapsed ? 0 : 1,
               // Hidden rather than just transparent so the collapsed row
               // drops out of the tab order and can't swallow taps
-              visibility: searchRowCollapsed ? "hidden" : "visible",
+              visibility: searchRowCollapsed ? "hidden" : undefined,
               overflow: searchRowCollapsed ? "hidden" : "visible",
               transition:
                 "max-height 220ms ease, margin-bottom 220ms ease, opacity 160ms ease, visibility 220ms",
