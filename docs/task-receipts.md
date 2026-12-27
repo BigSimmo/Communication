@@ -31,3 +31,7 @@ Codex and Cursor Agent use the root AGENTS.md. Claude Code uses CLAUDE.md and it
 Use the supported global adapter for shared master preferences; the maintained source is the user's ai-rules/global-rules.md. Propose evidence-backed shared changes to that source's owner; update relevant owned project documentation and the same task receipt locally. Do not copy the master or create another ledger. A source change, a file sync and actual loaded context are separate evidence states.
 
 To load the rules for the current checkout, select its workspace and verify the intended branch and revision, then start a fresh session (or use a supported context reload and verify it). Unmerged changes apply only in workspaces that contain them; integration into another checkout follows its reviewed repository workflow. An existing chat can retain older context; file changes do not retroactively enforce instructions. No universal event capture is installed.
+
+## Local receipt checks
+
+Use Python 3.8 or later. Run `python -B scripts/test_task_receipt.py` for isolated verification. A checkpoint keeps the previous verification date when omitted. Completion still requires an explicit timestamp and nonblank evidence. Blocked tasks need a blocker at every checkpoint. The exporter replaces the old file only after writing the new one successfully.
