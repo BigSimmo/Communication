@@ -497,3 +497,28 @@ test("real main dispatcher holds state coordination around run and stop, includi
   );
   assert(!runBody.includes("process.exit("));
 });
+
+test("a Linux zombie has exited, while unreadable or malformed state cannot prove exit", async () => {
+  const probe = (readStat) =>
+    waitForProcessExit(process.pid, {
+      platform: "linux",
+      readStat,
+      delay: async () => {},
+      attempts: 1,
+    });
+  await probe(() => `${process.pid} (worker ) name) Z 1 2`);
+  await assert.rejects(
+    probe(() => `${process.pid} (Z) S 1 2`),
+    /state preserved/,
+  );
+  await assert.rejects(
+    probe(() => "Z"),
+    /state preserved/,
+  );
+  await assert.rejects(
+    probe(() => {
+      throw new Error("unavailable");
+    }),
+    /state preserved/,
+  );
+});
