@@ -281,7 +281,12 @@ export async function waitForProcessExit(
           try {
             const stat = readStat(`/proc/${id}/stat`, "utf8");
             const end = stat.lastIndexOf(") ");
-            if (stat.startsWith(`${id} (`) && end > 0 && stat.slice(end + 2).startsWith("Z ")) return false;
+            if (
+              stat.startsWith(`${id} (`) &&
+              end > 0 &&
+              stat.slice(end + 2).startsWith("Z ")
+            )
+              return false;
           } catch {
             // Missing procfs cannot confirm exit. Retry the normal PID probe.
           }

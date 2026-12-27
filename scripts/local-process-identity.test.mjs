@@ -507,7 +507,18 @@ test("a Linux zombie has exited, while unreadable or malformed state cannot prov
       attempts: 1,
     });
   await probe(() => `${process.pid} (worker ) name) Z 1 2`);
-  await assert.rejects(probe(() => `${process.pid} (Z) S 1 2`), /state preserved/);
-  await assert.rejects(probe(() => "Z"), /state preserved/);
-  await assert.rejects(probe(() => { throw new Error("unavailable"); }), /state preserved/);
+  await assert.rejects(
+    probe(() => `${process.pid} (Z) S 1 2`),
+    /state preserved/,
+  );
+  await assert.rejects(
+    probe(() => "Z"),
+    /state preserved/,
+  );
+  await assert.rejects(
+    probe(() => {
+      throw new Error("unavailable");
+    }),
+    /state preserved/,
+  );
 });
