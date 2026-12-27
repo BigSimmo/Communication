@@ -65,8 +65,12 @@ for (const width of [393, 320]) {
 
     // The same measurement with the bar's slide switched off must see the
     // jump, or a pass above would prove nothing.
-    await page.addStyleTag({
-      content: ".sticky-under-header { transition: none !important; }",
+    await page.evaluate(() => {
+      const animate = Element.prototype.animate;
+      Element.prototype.animate = function (keyframes, options) {
+        const still = this.matches(".sticky-under-header");
+        return animate.call(this, still ? [] : keyframes, options);
+      };
     });
     const jumping = await worstGap(page);
     console.log(
@@ -115,4 +119,25 @@ test("keyboard focus brings the hidden header back above the card's bar", async 
       }),
     )
     .toBeLessThanOrEqual(1);
+});
+
+test("the Library's controls hide without moving the list", async ({
+  page,
+}) => {
+  await page.goto("/");
+  const panel = page.getByTestId("library-header-details");
+  await expect(panel).toBeVisible();
+  await expect(page.locator('[aria-busy="true"]')).toHaveCount(0);
+  const height = () =>
+    panel.evaluate((el) => Math.round(el.getBoundingClientRect().height));
+  const open = await height();
+
+  await page.evaluate(() => window.scrollTo({ top: 300 }));
+  await expect(panel).toBeHidden();
+  // Past the end of every transition on the panel
+  await page.waitForTimeout(400);
+  expect(await height()).toBe(open);
+
+  await page.evaluate(() => window.scrollTo({ top: 200 }));
+  await expect(panel).toBeVisible();
 });
