@@ -271,9 +271,21 @@ export async function stopVerifiedProcess(
 export async function waitForProcessExit(
   pid,
   {
+    platform = process.platform,
+    readStat = readFileSync,
     isAlive = (id) => {
       try {
         process.kill(id, 0);
+        // An unreaped Linux child retains its PID after exit. Its name can contain ')'.
+        if (platform === "linux") {
+          try {
+            const stat = readStat(`/proc/${id}/stat`, "utf8");
+            const end = stat.lastIndexOf(") ");
+            if (stat.startsWith(`${id} (`) && end > 0 && stat.slice(end + 2).startsWith("Z ")) return false;
+          } catch {
+            // Missing procfs cannot confirm exit. Retry the normal PID probe.
+          }
+        }
         return true;
       } catch (error) {
         if (error.code === "ESRCH") return false;
