@@ -90,6 +90,9 @@ describe("card tabs: the best line", () => {
     expect(
       parseSpokenLine("Let me take a second so I answer properly. [pause]"),
     ).toMatchObject({ say: "Let me take a second so I answer properly." });
+    expect(parseSpokenLine('Follow "draining", not "where".').say).toBe(
+      "Follow draining, not where.",
+    );
     expect(parseSpokenLine("(Edging away mid-sentence)")).toMatchObject({
       action: true,
       text: "Edging away mid-sentence",

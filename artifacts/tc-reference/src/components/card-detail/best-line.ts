@@ -56,7 +56,7 @@ export function parseSpokenLine(raw: string): SpokenLine {
   }
 
   const segments = [...body.matchAll(QUOTED_SEGMENT)].map((m) => m[1].trim());
-  const say = (segments.length > 0 ? segments.join(" ") : body)
+  const say = (segments.length === 1 ? segments[0] : body.replace(/["“”]/g, ""))
     .replace(/\[[^\]]*\]/g, " ")
     .replace(/\s+/g, " ")
     .trim();

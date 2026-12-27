@@ -97,7 +97,18 @@ export function savedSearchScroll(): number {
   return typeof y === "number" && y > 0 ? y : 0;
 }
 
+export function savedSearchExpanded(): boolean {
+  return historyState().tcSearchExpanded === true;
+}
+
 /** The current entry's state with the scroll position refreshed. */
-export function searchEntryState(scrollTop: number): Record<string, unknown> {
-  return { ...historyState(), [SCROLL_KEY]: Math.round(scrollTop) };
+export function searchEntryState(
+  scrollTop: number,
+  expanded = false,
+): Record<string, unknown> {
+  return {
+    ...historyState(),
+    [SCROLL_KEY]: Math.round(scrollTop),
+    tcSearchExpanded: expanded,
+  };
 }

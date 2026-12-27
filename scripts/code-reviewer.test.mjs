@@ -38,8 +38,8 @@ function fixture() {
         stderr: marker,
       };
     if (args[0] === "status") return { status: 0, stdout: f.dirty };
-    if (args[0] === "show")
-      return { status: 0, stdout: f.blob ?? f.files[args[1].slice(41)] };
+    if (args[0] === "cat-file" && args[1] === "--filters")
+      return { status: 0, stdout: f.blob ?? f.files[args[2].slice(41)] };
     const names = args.includes("--diff-filter=D")
       ? f.deleted || []
       : args[0] === "ls-files"
@@ -121,6 +121,7 @@ test("committed selection binds explicit base/head and clean checkout content", 
       (c) =>
         c.command === "git" &&
         c.args[0] === "diff" &&
+        c.args.includes("--merge-base") &&
         c.args.includes(base) &&
         c.args.includes(head),
     ),

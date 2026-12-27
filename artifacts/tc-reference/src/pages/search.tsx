@@ -5,6 +5,7 @@ import {
   openedFromApp,
   parseSearchUrl,
   savedSearchScroll,
+  savedSearchExpanded,
   searchEntryState,
   searchHref,
   type SearchUrlState,
@@ -40,18 +41,19 @@ export default function SearchPage() {
   // the keyboard away) or a fresh search (cursor straight in the field).
   const [arrival] = useState(() => ({
     scroll: savedSearchScroll(),
+    expanded: savedSearchExpanded(),
     focus: !url.q && !url.category,
   }));
 
   const write = useCallback(
-    (change: Partial<SearchUrlState>, scrollTop = 0) => {
+    (change: Partial<SearchUrlState>, scrollTop = 0, expanded = false) => {
       const next = { q: query, kind: url.kind, category: url.category };
       Object.assign(next, change);
       if (!next.q.trim()) next.kind = "all";
       try {
         navigate(searchHref(next), {
           replace: true,
-          state: searchEntryState(scrollTop),
+          state: searchEntryState(scrollTop, expanded),
         });
       } catch {
         // History updates are rate limited in Safari; the screen itself
@@ -87,11 +89,12 @@ export default function SearchPage() {
       onKindChange={(kind) => write({ kind })}
       category={url.category}
       onCancel={cancel}
-      onLeave={(scrollTop) => {
+      onLeave={(scrollTop, expanded) => {
         leaving.current = true;
-        write({}, scrollTop);
+        write({}, scrollTop, expanded);
       }}
       initialScroll={arrival.scroll}
+      initialExpanded={arrival.expanded}
       focusOnArrival={arrival.focus}
     />
   );

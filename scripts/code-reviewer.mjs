@@ -108,6 +108,7 @@ export function selectFiles(
       git(
         [
           "diff",
+          "--merge-base",
           "--name-only",
           "-z",
           "--no-renames",
@@ -123,6 +124,7 @@ export function selectFiles(
       git(
         [
           "diff",
+          "--merge-base",
           "--name-only",
           "-z",
           "--no-renames",
@@ -207,7 +209,7 @@ export function selectFiles(
     }
     if (
       options.mode === "committed" &&
-      content !== git(["show", `${headSha}:${file}`], context)
+      content !== git(["cat-file", "--filters", `${headSha}:${file}`], context)
     )
       throw new ReviewError(
         `Selected content differs from head commit: ${JSON.stringify(file)}`,
