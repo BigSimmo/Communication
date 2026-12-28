@@ -46,8 +46,12 @@ export function parseSpokenLine(raw: string): SpokenLine {
     note = sentenceCase(aside[2]);
   } else if (/^["“]/.test(body)) {
     // Opens with a quoted line: anything after the last closing quote is
-    // commentary about it.
-    const lastQuote = Math.max(body.lastIndexOf('"'), body.lastIndexOf("”"));
+    // commentary about it. When a finished quote is followed by a new
+    // sentence, the commentary starts there, even if it quotes a word itself.
+    const finished = body.match(/^["“][^"“”]*[.?!]["”](?=\s+[A-Z])/);
+    const lastQuote = finished
+      ? finished[0].length - 1
+      : Math.max(body.lastIndexOf('"'), body.lastIndexOf("”"));
     const trailing = body.slice(lastQuote + 1).trim();
     if (lastQuote > 0 && trailing) {
       note = sentenceCase(trailing);
