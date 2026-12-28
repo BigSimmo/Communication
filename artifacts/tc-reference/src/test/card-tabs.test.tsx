@@ -100,6 +100,15 @@ describe("card tabs: the best line", () => {
     expect(
       parseSpokenLine('Use one modest label: "frustrating," or "heavy."').say,
     ).toBe("frustrating, or heavy.");
+    // Commentary after a finished quote can quote a word of its own.
+    expect(
+      parseSpokenLine(
+        '"I see why, but we had no choice." Validates, then the "but" quietly erases it.',
+      ),
+    ).toMatchObject({
+      say: "I see why, but we had no choice.",
+      note: 'Validates, then the "but" quietly erases it.',
+    });
     expect(parseSpokenLine("(Edging away mid-sentence)")).toMatchObject({
       action: true,
       text: "Edging away mid-sentence",

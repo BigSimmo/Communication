@@ -64,12 +64,17 @@ for (const width of [393, 320]) {
     const moving = await worstGap(page);
 
     // The same measurement with the bar's slide switched off must see the
-    // jump, or a pass above would prove nothing.
+    // jump, or a pass above would prove nothing. The header slides slowly and
+    // evenly here: its real slide covers most of the way in the first frames,
+    // so a slow machine could read only the tail and miss the jump.
     await page.evaluate(() => {
       const animate = Element.prototype.animate;
+      const slow = { duration: 600, easing: "linear" };
       Element.prototype.animate = function (keyframes, options) {
         const still = this.matches(".sticky-under-header");
-        return animate.call(this, still ? [] : keyframes, options);
+        return still
+          ? animate.call(this, [], options)
+          : animate.call(this, keyframes, slow);
       };
     });
     const jumping = await worstGap(page);
